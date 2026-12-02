@@ -455,7 +455,7 @@ def _weekly(s):
     return {"dates": [str(d.date()) for d in w.index], "values": [round(float(v), 6) for v in w.values]}
 
 
-def save_portfolio_data(a, bt=None, perf=None, research=None, name="portfolio", title="Portfolio", path=None):
+def save_portfolio_data(a, bt=None, perf=None, research=None, name="portfolio", title="Portfolio", path=None, variants=None):
     """Alles fuer das Portfolio-Dashboard: Analyse (Bestand, Risiko, Optimierung), Backtest, echte Performance und
     die Research-Sicht der anderen Agenten."""
     path = Path(path or PORTFOLIO_DATA)
@@ -466,7 +466,10 @@ def save_portfolio_data(a, bt=None, perf=None, research=None, name="portfolio", 
          "bench_stats": a.get("bench_stats"), "stress": a.get("stress"), "opt_stats": a.get("opt_stats"),
          "opt_weights": {k: dict(zip(tick, [float(x) for x in v])) for k, v in (a.get("opt") or {}).items()},
          "curve_port": _weekly(a.get("port_curve")), "curve_bench": _weekly(a.get("bench_curve")),
-         "research": research or {}}
+         "research": research or {}, "model_returns": a.get("mu_model")}
+    if variants:
+        d["variants"] = variants
+        d["variants_asof"] = a.get("date")
     if bt:
         d["backtest"] = {"start": bt.get("start"), "end": bt.get("end"), "stats": bt.get("stats"),
                          "curves": {k: _weekly(v) for k, v in (bt.get("curves") or {}).items()}}

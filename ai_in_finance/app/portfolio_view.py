@@ -30,7 +30,7 @@ CSS = HOME_CSS + r"""
 """
 
 JS = COMMON_JS + r"""
-const PAL=['#185FA5','#1D9E75','#7F77DD','#D85A30','#BA7517','#D4537E','#378ADD','#888780'];
+const PAL=['#A87B1F','#2E6FC0','#B4472F','#008F8C','#7B4FA0','#3E8E4E','#C25E9A','#A0522D','#888780'];
 const eur=v=>v==null?'–':(v<0?'−€':'€')+NF(0).format(Math.abs(v));
 const eurS=v=>v==null?'–':(v>0?'+€':v<0?'−€':'€')+NF(0).format(Math.abs(v));
 const num=(v,d=2)=>v==null?'–':NF(d).format(v);
@@ -152,8 +152,8 @@ export default function(component){
  // Optimierung
  const O=D.opt||[];
  h+=`<div class="card c12 sect" id="s-opt"><div class="ch"><div><h3>Optimisation${ii('Alternative weightings (minimum variance, max Sharpe, risk parity, equal weight) under a position limit, estimated from the price history; the backtest rebalances quarterly. A model view, not a trading recommendation.')}<span class="beta" title="Beta: simplified model, results not yet validated">Beta</span></h3><div class="meta">estimates from ${D.years_hist||3} years of history, position limit ${pct(D.cap,0,false)} · not a trading recommendation</div></div><div class="seg" id="os">${O.filter(o=>o.k!=='current').map((o,i)=>`<button data-k="${esc(o.name)}" class="${i?'':'on'}">${esc(o.name)}</button>`).join('')}</div></div>
-  <div class="grid" style="gap:18px"><div class="c5"><div class="scroll"><table class="tbl"><tr><th>Strategy</th><th>Return</th><th>Vol</th><th>Sharpe</th><th>Turnover</th></tr>
-  ${O.map(o=>`<tr><td>${o.k==='current'?'<b>'+esc(o.name)+'</b>':esc(o.name)}</td><td>${pct(o.exp_return)}</td><td>${pct(o.vol,0,false)}</td><td>${num(o.sharpe)}</td><td>${pct(o.turnover,0,false)}</td></tr>`).join('')}</table></div>
+  <div class="grid" style="gap:18px"><div class="c5"><div class="scroll"><table class="tbl"><tr><th>Strategy</th><th>Return</th>${O.some(o=>o.exp_return_model!=null)?'<th title="Expected return if your own price targets (forecast model) are right">Own targets</th>':''}<th>Vol</th><th>Sharpe</th><th>Turnover</th></tr>
+  ${O.map(o=>`<tr><td>${o.k==='current'?'<b>'+esc(o.name)+'</b>':esc(o.name)}</td><td>${pct(o.exp_return)}</td>${O.some(x=>x.exp_return_model!=null)?`<td>${pct(o.exp_return_model)}</td>`:''}<td>${pct(o.vol,0,false)}</td><td>${num(o.sharpe)}</td><td>${pct(o.turnover,0,false)}</td></tr>`).join('')}</table></div>
   <div class="sm mut" style="margin-top:12px">Weights: current (grey) vs. selected strategy (blue)</div><div id="ow"></div></div>
   <div class="c7"><div class="sm" style="font-weight:600;margin-bottom:4px">Backtest ${esc(D.bt.start||'')} to ${esc(D.bt.end||'')}</div><div id="btc"></div>
   <div class="scroll" style="margin-top:8px"><table class="tbl"><tr><th>Strategy</th><th>Return p.a.</th><th>Vol</th><th>Sharpe</th><th>Max DD</th></tr>
@@ -184,9 +184,9 @@ export default function(component){
 
  // Performance-Chart
  const SR=D.series; const draws=[];
- if(!DEP&&SR&&SR.twr&&SR.btwr){const ser=[{name:'Portfolio',d:SR.twr.d,v:SR.twr.v,color:'#378ADD',w:2.2},{name:'Benchmark',d:SR.btwr.d,v:SR.btwr.v,color:'#888780',dash:'5 4'}];
+ if(!DEP&&SR&&SR.twr&&SR.btwr){const ser=[{name:'Portfolio',d:SR.twr.d,v:SR.twr.v,color:'#B89A5A',w:2.2},{name:'Benchmark',d:SR.btwr.d,v:SR.btwr.v,color:'#888780',dash:'5 4'}];
   draws.push(lineChart($('#pc'),ser,{fmt:v=>NF(0).format(v),norm:true,H:280,range0:'Max'}))}
- else if(SR&&SR.value){const ser=[{name:'Portfolio',d:SR.value.d,v:SR.value.v,color:'#378ADD',w:2.2}];
+ else if(SR&&SR.value){const ser=[{name:'Portfolio',d:SR.value.d,v:SR.value.v,color:'#B89A5A',w:2.2}];
   if(SR.bench)ser.push({name:'Benchmark',d:SR.bench.d,v:SR.bench.v,color:'#888780',dash:'5 4'});if(SR.invested)ser.push({name:'Net invested',d:SR.invested.d,v:SR.invested.v,color:'#BA7517',dash:'2 3',w:1.4});
   const RET=SR.kind==='eur'?[SR.twr&&{name:'Portfolio',...SR.twr},SR.btwr&&{name:'Benchmark',...SR.btwr}].filter(Boolean):ser.filter(s=>s.name!=='Net invested');
   draws.push(lineChart($('#pc'),ser,{fmt:SR.kind==='eur'?(v=>'€'+NF(0).format(v/1000)+'k'):(v=>NF(0).format(v)),norm:SR.kind!=='eur',H:280,range0:'Max',ret:RET}))}
@@ -195,8 +195,8 @@ export default function(component){
  // Kalenderjahre
  if($('#yc')){const Y=D.years;const mx=Math.max(.05,...Y.flatMap(y=>[Math.abs(y.r||0),Math.abs(y.b||0)]));
   $('#yc').innerHTML=Y.map(y=>`<div class="hb"><span class="lab">${esc(y.p)}</span><div class="trk"><div class="mid"></div>
-   ${[[y.r,'#378ADD',0],[y.b,'var(--line2)',9]].map(([v,c,o])=>v==null?'':`<div style="position:absolute;top:${o}px;height:7px;border-radius:3px;background:${c};${v>=0?`left:50%;width:${v/mx*50}%`:`right:50%;width:${-v/mx*50}%`}"></div>`).join('')}</div>
-   <span class="v"><b class="${cls(y.r)}">${pct(y.r)}</b> <span class="mut">${pct(y.b)}</span></span></div>`).join('')+'<div class="legend"><span><i class="sw" style="background:#378ADD"></i>Portfolio</span><span><i class="sw" style="background:var(--line2)"></i>Benchmark</span></div>'}
+   ${[[y.r,'#B89A5A',0],[y.b,'var(--line2)',9]].map(([v,c,o])=>v==null?'':`<div style="position:absolute;top:${o}px;height:7px;border-radius:3px;background:${c};${v>=0?`left:50%;width:${v/mx*50}%`:`right:50%;width:${-v/mx*50}%`}"></div>`).join('')}</div>
+   <span class="v"><b class="${cls(y.r)}">${pct(y.r)}</b> <span class="mut">${pct(y.b)}</span></span></div>`).join('')+'<div class="legend"><span><i class="sw" style="background:#B89A5A"></i>Portfolio</span><span><i class="sw" style="background:var(--line2)"></i>Benchmark</span></div>'}
 
  // Positionstabelle
  let sortK='w',sortD=-1;
@@ -310,12 +310,12 @@ export default function(component){
 
  // Risikoanteil
  const RC=(D.positions||[]).filter(p=>p.rc!=null).sort((a,b)=>b.rc-a.rc).slice(0,6);const rmx=Math.max(.01,...RC.map(p=>Math.max(p.rc,p.w||0)));
- if($('#rcb'))$('#rcb').innerHTML=RC.map(p=>`<div style="display:flex;align-items:center;gap:10px;margin:6px 0" class="sm"><span class="tk" style="width:84px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${esc(p.t)}</span><div class="grow"><div class="bar" style="height:7px;margin-bottom:3px"><i style="width:${p.rc/rmx*100}%;background:${p.rc>1.3*(p.w||0)?'#E24B4A':'#378ADD'}"></i></div><div class="bar" style="height:4px"><i style="width:${(p.w||0)/rmx*100}%;background:var(--line2)"></i></div></div><span style="width:86px;text-align:right">${pct(p.rc,1,false)} <span class="mut">/ ${pct(p.w,0,false)}</span></span></div>`).join('');
+ if($('#rcb'))$('#rcb').innerHTML=RC.map(p=>`<div style="display:flex;align-items:center;gap:10px;margin:6px 0" class="sm"><span class="tk" style="width:84px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${esc(p.t)}</span><div class="grow"><div class="bar" style="height:7px;margin-bottom:3px"><i style="width:${p.rc/rmx*100}%;background:${p.rc>1.3*(p.w||0)?'#E24B4A':'#B89A5A'}"></i></div><div class="bar" style="height:4px"><i style="width:${(p.w||0)/rmx*100}%;background:var(--line2)"></i></div></div><span style="width:86px;text-align:right">${pct(p.rc,1,false)} <span class="mut">/ ${pct(p.w,0,false)}</span></span></div>`).join('');
 
  // Optimierung: Gewichte
  const OW=D.opt_w||{};const cur=OW['Current weights']||{};
  function drawW(name){const tw=OW[name]||{};const T=Object.keys(cur).sort((a,b)=>(cur[b]||0)-(cur[a]||0));const mx=Math.max(.01,...T.flatMap(t=>[cur[t]||0,tw[t]||0]));
-  $('#ow').innerHTML=T.map(t=>`<div style="display:flex;align-items:center;gap:10px;margin:5px 0" class="sm"><span class="tk" style="width:84px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${esc(t)}</span><div class="grow"><div class="bar" style="height:5px;margin-bottom:2px"><i style="width:${(cur[t]||0)/mx*100}%;background:var(--line2)"></i></div><div class="bar" style="height:5px"><i style="width:${(tw[t]||0)/mx*100}%;background:#378ADD"></i></div></div><span style="width:110px;text-align:right">${pct(cur[t],1,false)} → <b>${pct(tw[t],1,false)}</b></span></div>`).join('')}
+  $('#ow').innerHTML=T.map(t=>`<div style="display:flex;align-items:center;gap:10px;margin:5px 0" class="sm"><span class="tk" style="width:84px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${esc(t)}</span><div class="grow"><div class="bar" style="height:5px;margin-bottom:2px"><i style="width:${(cur[t]||0)/mx*100}%;background:var(--line2)"></i></div><div class="bar" style="height:5px"><i style="width:${(tw[t]||0)/mx*100}%;background:#B89A5A"></i></div></div><span style="width:110px;text-align:right">${pct(cur[t],1,false)} → <b>${pct(tw[t],1,false)}</b></span></div>`).join('')}
  const fo=(D.opt||[]).find(o=>o.k!=='current'); if(fo&&$('#ow'))drawW(fo.name); $$('#os button').forEach(b=>b.onclick=()=>{$$('#os button').forEach(x=>x.classList.toggle('on',x===b));drawW(b.dataset.k)});
 
  // Backtest

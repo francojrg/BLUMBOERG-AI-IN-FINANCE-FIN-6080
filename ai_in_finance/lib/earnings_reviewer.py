@@ -45,7 +45,16 @@ def get_annual_report_baseline(ticker_symbol: Annotated[str, "ticker symbol"]) -
         head_ = "Key takeaways (older report without structured theses; treat them as the theses to check)"
     return (f"ANNUAL REPORT BASELINE ({b['path']}, based on the 10-K filed {b['filing_date']}; cite as [4]).\n"
             f"{head_}:\n{tk}\n\nKey takeaways:\n" + "\n".join(f"- {t}" for t in b["takeaways"]) +
-            f"\n\nInvestment summary:\n{b['summary']}\n\nRisk assessment:\n{b['risks']}")
+            f"\n\nInvestment summary:\n{b['summary']}\n\nRisk assessment:\n{b['risks']}" + _workbench_note(ticker_symbol))
+
+
+def _workbench_note(t):
+    """Entscheidungen aus der Thesis Workbench (ueberarbeitete, gestrichene, neue Thesen) fuer die Pruefung."""
+    try:
+        from .thesis_workbench import baseline_note
+        return baseline_note(t)
+    except Exception:
+        return ""
 
 
 def get_quarterly_scorecard(

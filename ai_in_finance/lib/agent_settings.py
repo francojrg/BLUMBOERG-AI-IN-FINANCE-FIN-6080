@@ -30,15 +30,21 @@ def _x(key, label, default, kind="pct", lo=0.0, hi=1.0, step=0.01, help_=""):
 
 AGENTS = [
     {"key": "annual_report", "name": "Annual Report", "desc": "Reads the 10-K and market data and writes the annual report with 3–4 investment theses and signposts.",
-     "prompts": [_p("annual.analyst", "Analysis tools – system prompt", "lib.report_agent", "ANALYST_SYSTEM",
+     "prompts": [_p("annual.task", "Task – what the report must contain", "lib.report_agent", "ANNUAL_TASK", True,
+                    help_="The full assignment: sections, takeaways, theses, valuation focus, citations. Lengths come from the sliders below."),
+                 _p("annual.system", "Agent – system prompt", "lib.report_agent", "AGENT_SYSTEM"),
+                 _p("annual.analyst", "Analysis tools – system prompt", "lib.report_agent", "ANALYST_SYSTEM",
                     help_="Used by the analysis tools that turn 10-K text and financial tables into the report sections.")],
-     "extra": "annual.extra", "params": []},
+     "extra": "annual.extra",
+     "params": [_x("annual.section_words", "Words per report section (about)", 400, kind="int", lo=200, hi=700, step=50),
+                _x("annual.summary_words", "Words in the investment summary (about)", 150, kind="int", lo=80, hi=300, step=10)]},
     {"key": "quarter_review", "name": "Quarter records (Thesis Tracker)", "desc": "Turns theses into measurable milestones (thesis book) and reviews every quarter separately.",
      "prompts": [_p("thesis.book", "Thesis book prompt", "lib.thesis_tracker", "BOOK_PROMPT", True),
                  _p("thesis.quarter", "Quarter record prompt", "lib.thesis_tracker", "QPROMPT", True)],
      "extra": None, "params": []},
     {"key": "earnings_review", "name": "Earnings Review", "desc": "Covers all quarters since the 10-K as a PDF report with a thesis status per quarter.",
-     "prompts": [_p("earnings.system", "System prompt", "lib.earnings_reviewer_multi", "SYSTEM")],
+     "prompts": [_p("earnings.system", "System prompt", "lib.earnings_reviewer_multi", "SYSTEM"),
+                 _p("earnings.task", "Task – steps and output", "lib.earnings_reviewer_multi", "EARNINGS_TASK", True)],
      "extra": "earnings.extra", "params": []},
     {"key": "news", "name": "News Tracker", "desc": "Rates news (relevance, direction, materiality), links stories, writes the weekly digest.",
      "prompts": [_p("news.classify", "Rating news items", "lib.news_tracker", "CLASSIFY_SYSTEM"),
@@ -60,18 +66,27 @@ AGENTS = [
                 _x("brief.earnings_window", "Flag upcoming results within (days)", 14, kind="int", lo=3, hi=45, step=1)]},
     {"key": "committee", "name": "Investment Committee (Beta)", "desc": "CIO and three analyst groups debate and vote. Roles come from FinRobot's experiments config.",
      "prompts": [], "extra": "committee.extra", "params": []},
-    {"key": "forecast", "name": "Forecast (Beta)", "desc": "Weekly direction forecast with a range (FinGPT-Forecaster).",
-     "prompts": [_p("forecast.system", "System prompt", "lib.forecaster", "SYSTEM")], "extra": "forecast.extra", "params": []},
     {"key": "preview", "name": "Earnings Preview (Beta)", "desc": "One page before quarterly results: what to watch and three scenarios.",
      "prompts": [_p("preview.prompt", "Prompt", "lib.earnings_preview", "PROMPT", True)], "extra": None, "params": []},
     {"key": "reads", "name": "Interesting Reads (Beta)", "desc": "Picks 5–7 reads, podcasts or videos from real candidates.",
      "prompts": [_p("reads.prompt", "Prompt", "lib.reads", "PROMPT", True)], "extra": None, "params": []},
     {"key": "valuation", "name": "AI base case (Reverse DCF)", "desc": "Proposes growth, margin, WACC and terminal growth from the annual report.",
      "prompts": [_p("valuation.case", "Prompt", "lib.valuation_data", "CASE_PROMPT", True)], "extra": None, "params": []},
+    {"key": "model", "name": "Forecast model (Beta)", "desc": "Sets bull/base/bear drivers for the 5-year model; Python computes EPS, DCF, price target and rating.",
+     "prompts": [_p("model.drivers", "Prompt", "lib.forward_model", "DRIVER_PROMPT", True)], "extra": None, "params": []},
+    {"key": "workbench", "name": "Thesis workbench (Beta)", "desc": "Discusses a weakened or broken thesis with you, pulls data itself and proposes how to resolve it.",
+     "prompts": [_p("workbench.prompt", "Prompt", "lib.thesis_workbench", "PROMPT", True)], "extra": None, "params": []},
     {"key": "chat", "name": "Chat (Ask)", "desc": "Answers questions from your own research with sources.",
      "prompts": [_p("chat.system", "System prompt", "lib.chat", "SYSTEM")], "extra": None, "params": []},
-    {"key": "style", "name": "Style rules (all agents)", "desc": "Shared writing rules, derived from investor letters. A change applies to every prompt that contains them.",
-     "prompts": [_p("style.rules", "Style rules", "lib.style", "STYLE_RULES")], "extra": None, "params": []},
+    {"key": "style", "name": "Shared blocks (all agents)", "desc": "Written once, used by every agent whose prompt contains the marker: investor profile, common rules, thesis status scale, KPI playbook, style rules.",
+     "prompts": [_p("profile.investor", "Investor profile  [[INVESTOR_PROFILE]]", "lib.prompt_blocks", "INVESTOR_PROFILE",
+                    help_="Strategy, horizon, base currency, benchmark, language. Every agent reads it."),
+                 _p("shared.status", "Thesis status scale  [[STATUS_SCALE]]", "lib.prompt_blocks", "STATUS_SCALE",
+                    help_="When a thesis counts as strengthened, intact, weakened or broken (earnings review, quarter records, brief, portfolio, workbench)."),
+                 _p("shared.rules", "Common rules  [[COMMON_RULES]]", "lib.prompt_blocks", "COMMON_RULES"),
+                 _p("shared.kpis", "KPI playbook  [[KPI_PLAYBOOK]]", "lib.prompt_blocks", "KPI_PLAYBOOK",
+                    help_="Company-specific metrics per business model for the earnings review."),
+                 _p("style.rules", "Style rules  [[STYLE_RULES]]", "lib.style", "STYLE_RULES")], "extra": None, "params": []},
 ]
 INFO = {'annual_report': {'what': 'Writes the equity research report for one company after each new 10-K (or 20-F): business, market position, results, risks, competitors, valuation and 3–4 investment theses, each with evidence, a measurable signpost and what would prove it wrong.', 'sources': '10-K sections (business, risk factors, MD&A) straight from SEC EDGAR; financial statements, prices, consensus, liquidity, reverse DCF and quality scores from Yahoo Finance; peer candidates from Finnhub with Yahoo data.', 'output': 'PDF report plus all texts as data (reports/<TICKER>_<YEAR>_…); every number is fact-checked against the sources, with one self-correction round. Afterwards valuation data, AI base case and thesis book are refreshed.', 'when': 'When a new annual report is filed at the SEC, or when you rebuild it.'}, 'quarter_review': {'what': 'Thesis tracker. The thesis book turns each thesis into 1–3 measurable milestones and a fixed KPI list. Then every quarter since the 10-K – including Q4 – is reviewed on its own: KPIs, guidance, management messages and a status per thesis.', 'sources': "The 8-K earnings release and the 10-Q of exactly that quarter (SEC EDGAR), quarterly statements from Yahoo Finance, the thesis book and the previous quarter's statuses.", 'output': "Thesis book (reports/thesis_books/) and one quarter record per quarter (reports/quarter_records/<TICKER>/). Python checks the milestones and flags when they contradict the model's status; the Weekly Brief uses these statuses.", 'when': 'For every quarter without a record, before the earnings review.'}, 'earnings_review': {'what': 'Earnings and thesis update covering all quarters since the 10-K: how the business developed quarter by quarter, results vs. prior year, company-specific KPIs, a status per thesis per quarter, risks and outlook.', 'sources': '8-K earnings releases and 10-Q MD&A since the 10-K (SEC EDGAR), the multi-quarter scorecard from Yahoo statements, consensus and revisions from Yahoo, the theses of the annual report and the thesis log.', 'output': 'PDF report (reports/<TICKER>_earnings_multi_…), KPI history for the charts and the thesis log; fact check with one self-correction round.', 'when': 'When new quarterly results are filed at the SEC.'}, 'news': {'what': 'Collects news on your holdings, removes duplicates, rates each item (relevance, direction, materiality, category) and links related items into stories. Once a week it writes the digest with themes and the market backdrop.', 'sources': 'Finnhub, Yahoo Finance, Google News RSS and SEC 8-K filings; price reaction vs. the index computed by Python (day 0 to 1).', 'output': 'News store (news/), signals and stories per holding, weekly digest as PDF and on the News page.', 'when': 'Daily for new items (or on the schedule set under Automation); digest weekly.'}, 'portfolio': {'what': 'Writes the portfolio review: performance, risk, structure, optimisation and backtest, your decisions, and recommendations that take thesis status, committee votes and news signals into account.', 'sources': 'Calculated by Python from your transactions or weights: value in EUR, time- and money-weighted return vs. MSCI ACWI, contributions, risk, stress tests, optimisation and walk-forward backtest (prices from Yahoo Finance); research views of the other agents.', 'output': 'Portfolio review PDF, the dashboard data behind the Portfolio pages and the snapshot for the Weekly Brief.', 'when': 'Weekly, and after new quarterly results or an annual report.'}, 'brief': {'what': 'One page per week across all agents: where a decision is needed, where you should read up, where nothing is to do. Fixed rules decide the level; the model explains what happened, why it matters and what to do next.', 'sources': 'Thesis tracker / earnings reviews, committee votes, forecasts, news signals and stories, upcoming results, the portfolio snapshot (weights, risk) and your notes from Done/Seen.', 'output': 'Weekly brief PDF and the action tiles on the Overview page.', 'when': 'Weekly, and after new quarterly results or an annual report.'}, 'committee': {'what': "A CIO and three analyst groups (configured in FinRobot's experiments) debate the company and vote: buy, hold or sell with a 6-month target price. Beta: slow and often without a target.", 'sources': 'Annual report, earnings reviews, news signals and stories from the other agents, plus Yahoo data tools.', 'output': 'Final report and full transcript (reports/committee/).', 'when': 'Only when switched on; then after new reports or when the last vote is older than the schedule.'}, 'forecast': {'what': 'Weekly direction forecast with a range (e.g. up 1–3%) and the main positive and negative factors – the FinGPT-Forecaster from the FinRobot tutorial.', 'sources': 'Company news from Finnhub, prices and basic financials from Yahoo Finance.', 'output': 'Forecast per company (forecasts/) – scored after five trading days (Log → Tools → Score forecasts).', 'when': 'Weekly (schedule under Automation).'}, 'preview': {'what': 'One page before quarterly results: what has to be reported for the theses to hold, thresholds to watch and three scenarios (bull, base, bear).', 'sources': 'Only existing data: consensus and revisions from Yahoo, your theses and signposts, the KPI history, the last earnings review.', 'output': 'Earnings preview on the company page; numbers checked against the inputs.', 'when': 'Up to 14 days before quarterly results.'}, 'reads': {'what': 'Picks 5–7 interviews, podcasts, videos or deep dives worth your time and says why in one sentence. It can only choose real candidates, never invent links.', 'sources': 'Your insight sources (bank research, blogs, YouTube channels, podcasts) and a Google News search on your holdings, watchlist and interests.', 'output': 'Interesting reads on the News page.', 'when': 'Once a week, or with the button on the News page.'}, 'valuation': {'what': 'Proposes a base case for the reverse DCF: revenue growth, target free-cash-flow margin, WACC and perpetual growth, with a short rationale, compared with what the market price implies.', 'sources': 'The annual report texts (summary, results, market position, risks, theses), the reverse DCF inputs and consensus growth from Yahoo Finance.', 'output': "AI base case on the company page ('Apply AI case' sets the sliders).", 'when': 'After each annual report, or with the button on the company page.'}, 'chat': {'what': 'Answers your questions about holdings and reports. Python first finds the relevant passages in your own results; the model answers only from them, with sources. It can suggest a run but never starts one itself.', 'sources': 'Your reports, quarter records, the Weekly Brief, news and portfolio data.', 'output': 'Answer with numbered sources; every number checked (green found, red not found).', 'when': 'When you ask a question on the Ask page.'}, 'style': {'what': 'Shared writing rules for all agents: lead with the result and the numbers, discuss problems before successes, give every number its context, name what would prove a view wrong, no promotional words, never invent facts – derived from investor letters (Fundsmith, Giverny, Pershing Square, Greenlight).', 'sources': '—', 'output': 'Inserted into the prompts of the writing agents.', 'when': 'Every run.'}}
 for _a in AGENTS:
@@ -103,13 +118,33 @@ def default(key):
 
 
 # =============================================================== Lesen (von den Agenten zur Laufzeit)
+BLOCKS = {"INVESTOR_PROFILE": "profile.investor", "STATUS_SCALE": "shared.status", "COMMON_RULES": "shared.rules",
+          "KPI_PLAYBOOK": "shared.kpis", "STYLE_RULES": "style.rules"}
+
+
+def _blocks(text, d):
+    """Marker [[NAME]] durch die aktuelle Fassung des gemeinsamen Bausteins ersetzen (Aenderung aus der App oder Standard)."""
+    if "[[" not in text:
+        return text
+    for name, key in BLOCKS.items():
+        m = f"[[{name}]]"
+        if m in text:
+            try:
+                val = (d["prompts"].get(key) or default(key)).strip()
+            except Exception:
+                val = ""
+            text = text.replace(m, val)
+    return text
+
+
 def get(key, dflt):
-    """Prompt fuer den Agenten: Aenderung aus der App oder Standard; geaenderte Stilregeln werden eingesetzt."""
+    """Prompt fuer den Agenten: Aenderung aus der App oder Standard; gemeinsame Bausteine ([[MARKER]]) und geaenderte
+    Stilregeln werden eingesetzt."""
     try:
         d = load()
     except Exception:
-        return dflt
-    text = d["prompts"].get(key) or dflt
+        return _blocks(dflt, {"prompts": {}})
+    text = _blocks(d["prompts"].get(key) or dflt, d)
     style = d["prompts"].get("style.rules")
     if style and key != "style.rules":
         try:
@@ -157,6 +192,8 @@ def validate(key, text):
     """Fehlertext oder None."""
     if not str(text).strip():
         return "The prompt is empty."
+    if key in BLOCKS.values() and any(c in str(text) for c in "{}") :
+        return "Shared blocks cannot contain curly braces (they are inserted into prompt templates)."
     if PROMPTS[key]["template"]:
         try:
             new = _fields(text)

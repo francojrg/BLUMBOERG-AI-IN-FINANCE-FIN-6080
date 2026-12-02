@@ -424,7 +424,7 @@ def expected_returns(r, bench_r, rf=0.02, erp=0.05, shrink=0.5):
 
 
 # =============================================================== Gesamtanalyse
-def analyze(portfolio, years_hist=3, rf=0.02, cap=0.10, sector_cap=0.35, prices=None, curr=None, fund=None):
+def analyze(portfolio, years_hist=3, rf=0.02, cap=0.10, sector_cap=0.35, prices=None, curr=None, fund=None, mu_model=None):
     """Analyse des aktuellen Portfolios plus Optimierungsvorschlaege. Alle Betraege in EUR."""
     tickers = [p["ticker"] for p in portfolio]
     bench_t = list(BENCHMARKS.values())
@@ -489,17 +489,29 @@ def analyze(portfolio, years_hist=3, rf=0.02, cap=0.10, sector_cap=0.35, prices=
     opt["max_sharpe"], frontier = max_sharpe(mu.values, cov.values, rf, cap, sectors, sector_cap)
     opt["hrp"] = cap_weights(hrp(cov.values, corr.values), cap)
     opt["equal_weight"] = np.full(len(tickers), 1 / len(tickers))
+    # Eigene Renditeerwartungen (Kursziele des Prognosemodells): fehlende Titel behalten die historische Schaetzung
+    mu_own = None
+    if mu_model and sum(1 for t in tickers if t in mu_model) >= max(2, len(tickers) // 3):
+        mu_own = mu.copy()
+        for t in tickers:
+            if t in mu_model:
+                mu_own[t] = float(mu_model[t])
+        opt["max_sharpe_model"], _ = max_sharpe(mu_own.values, cov.values, rf, cap, sectors, sector_cap)
     opt_stats = {}
     for k, ww in opt.items():
         vol = math.sqrt(float(ww @ cov.values @ ww))
         er = float(ww @ mu.values)
         opt_stats[k] = {"exp_return": er, "vol": vol, "sharpe": (er - rf) / vol if vol else None,
                         "max_weight": float(ww.max()), "turnover": float(np.abs(ww - w[tickers].values).sum() / 2)}
+        if mu_own is not None:
+            ero = float(ww @ mu_own.values)
+            opt_stats[k].update({"exp_return_model": ero, "sharpe_model": (ero - rf) / vol if vol else None})
     return {"date": date.today().isoformat(), "tickers": tickers, "weights": w, "values": values, "positions": pos,
             "structure": structure, "stats": stats, "bench_stats": bench_stats, "stress": stress, "cov_shrink": shrink,
             "corr": corr, "mu": mu, "opt": opt, "opt_stats": opt_stats, "frontier": frontier, "rf": rf, "cap": cap,
             "sector_cap": sector_cap, "port_curve": (1 + port_r).cumprod(),
-            "bench_curve": (1 + bench_r.fillna(0)).cumprod(), "prices": prices, "fund": fund, "years_hist": years_hist}
+            "bench_curve": (1 + bench_r.fillna(0)).cumprod(), "prices": prices, "fund": fund, "years_hist": years_hist,
+            "mu_model": {t: float(mu_own[t]) for t in tickers if t in (mu_model or {})} if mu_own is not None else None}
 
 
 # =============================================================== Backtest (walk-forward)

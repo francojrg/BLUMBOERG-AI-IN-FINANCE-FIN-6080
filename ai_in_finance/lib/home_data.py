@@ -214,7 +214,8 @@ def home_payload(tickers=None, refresh=False, events_fn=None, news_fn=None):
                    [x["text"] for x in p.get("triggers") or []]
             actions.append({"t": p["ticker"].upper(), "level": p["level"], "w": _num(p.get("weight")),
                             "why": _clean(it.get("what") or (trig[0] if trig else "")),
-                            "next": _clean(it.get("next_step")), "more": trig[1:3]})
+                            "next": _clean(it.get("next_step")), "more": trig[1:3],
+                            "thesis": any("thesis" in str(x.get("code") or "") for x in p.get("triggers") or [])})
     actions.sort(key=lambda a: (a["level"] != "decide", -(a["w"] or 0)))
 
     # Kennzahlen
@@ -309,6 +310,7 @@ def home_payload(tickers=None, refresh=False, events_fn=None, news_fn=None):
 
 # ------------------------------------------------------------------ Portfolio-Seite
 STRAT_DE = {"current": "Current weights", "min_variance": "Minimum variance", "max_sharpe": "Max Sharpe",
+            "max_sharpe_model": "Max Sharpe (own targets)",
             "hrp": "HRP (risk parity)", "equal_weight": "Equal weight",
             "Current weights (rebalanced)": "Current weights", "Equal weight": "Equal weight",
             "Min variance": "Minimum variance", "Max Sharpe": "Max Sharpe", "HRP": "HRP (risk parity)",
@@ -362,11 +364,25 @@ def _transactions_fallback():
     return []
 
 
-def portfolio_payload():
-    """Daten fuer die Portfolio-Detailseite (aus research/portfolio_dashboard.json, ergaenzt um den Brief-Status)."""
+def portfolio_periods():
+    """Verfuegbare Zeitfenster (Jahre) im Dashboard und das Standardfenster."""
+    dash = _load(RESEARCH / "portfolio_dashboard.json") or {}
+    return sorted(int(k) for k in (dash.get("variants") or {})), dash.get("years_hist") or 3
+
+
+def portfolio_payload(years=None):
+    """Daten fuer die Portfolio-Detailseite (aus research/portfolio_dashboard.json, ergaenzt um den Brief-Status).
+    years: Zeitfenster fuer Risiko, Optimierung und Backtest (1, 3 oder 5), sofern im Dashboard vorgerechnet."""
     dash = _load(RESEARCH / "portfolio_dashboard.json") or {}
     if not dash:
         return None
+    v = (dash.get("variants") or {}).get(str(years)) if years else None
+    if v:
+        dash = {**dash, **{k: v[k] for k in ("years_hist", "stats", "bench_stats", "opt_stats", "opt_weights",
+                                             "curve_port", "curve_bench", "backtest") if v.get(k) is not None}}
+        rk = v.get("risk") or {}
+        dash["positions"] = [{**p, **{k: x for k, x in (rk.get(p["ticker"]) or {}).items() if x is not None}}
+                             for p in dash.get("positions") or []]
     brief = _load(_newest(RESEARCH / "briefs" / "brief_*.json") or "") or {}
     lvl = {p["ticker"].upper(): p.get("level") for p in brief.get("positions") or []}
     worst = {}

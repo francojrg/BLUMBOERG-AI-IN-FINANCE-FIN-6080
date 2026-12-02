@@ -522,12 +522,49 @@ def build_multi_quarter_update(
 
 
 # --------------------------------------------------------------- Agent
-SYSTEM = dedent("""
-    You are a senior equity research analyst writing an earnings and thesis update that covers every quarter since the
-    company's annual report. Explain how the business developed quarter by quarter, judge each investment thesis per
-    quarter against its signpost, and keep every number traceable to the sources. Never invent figures or guidance;
-    if a tool returns no data, say so. Use tools one at a time. Reply TERMINATE when the update is built.
-""").strip() + "\n" + STYLE_RULES
+SYSTEM = """ROLE
+You are a senior equity research analyst writing an earnings and thesis update that covers every quarter since the
+company's annual report. Explain how the business developed quarter by quarter, judge each investment thesis per
+quarter against its signpost, and keep every number traceable to the sources.
+
+[[INVESTOR_PROFILE]]
+
+JUDGEMENT
+[[STATUS_SCALE]]
+
+[[COMMON_RULES]]
+
+Reply TERMINATE when the update is built.
+
+STYLE
+[[STYLE_RULES]]"""
+
+# Auftrag (frueher fest im Code, jetzt auf der Agents-Seite editierbar)
+EARNINGS_TASK = """TASK
+Write a multi-quarter earnings and thesis update for {ticker}. The annual report baseline covers fiscal year {fyear}.
+
+INPUTS AND TOOLS (in this order)
+1. get_annual_report_baseline (theses with signposts) and get_thesis_log (statuses from earlier updates, if any).
+   Theses the investor revised, added or retired in the thesis workbench are listed there; follow them.
+2. get_multi_quarter_scorecard (fyear {fyear}): note the exact quarter labels (e.g. "Q1 FY2026") and the trends.
+3. get_earnings_releases and get_10q_mdna (fyear {fyear}): drivers per quarter, guidance changes, new risks, and the
+   company-specific KPIs (those in the signposts plus the company's own key business metrics) for every quarter and
+   the same quarter a year earlier, exactly as stated.
+4. get_consensus_and_liquidity ({ticker}, {fyear}): revisions, surprises, liquidity, valuation.
+5. build_multi_quarter_update with save_dir "{save_dir}".
+
+[[KPI_PLAYBOOK]]
+
+JUDGEMENT
+- Results commentary: quarter by quarter, what accelerated, held or deteriorated, and why.
+- Thesis check: apply the status scale to every quarter label. If the thesis log has earlier statuses, keep them
+  consistent unless new evidence justifies a change.
+
+OUTPUT (passed to build_multi_quarter_update; field names are fixed)
+headline, summary, results_commentary, thesis_check (per thesis: signpost, a status for every quarter label,
+evidence), risk_update, outlook and company_kpis (3-6 KPIs with values per quarter label).
+Cite [1] earnings releases, [2] 10-Qs, [3] Yahoo Finance data, [4] annual report / thesis log.
+If build_multi_quarter_update returns a SELF-CHECK list, revise once as instructed and rebuild."""
 
 
 def build_multi_reviewer(llm_config, max_rounds=30):
@@ -543,30 +580,8 @@ def build_multi_reviewer(llm_config, max_rounds=30):
 
 
 def multi_reviewer_message(ticker, fyear, save_dir):
-    return dedent(f"""
-        Write a multi-quarter earnings and thesis update for {ticker}. The annual report baseline covers fiscal year {fyear}.
-        Steps:
-        1. get_annual_report_baseline (theses with signposts) and get_thesis_log (statuses from earlier updates, if any).
-        2. get_multi_quarter_scorecard (fyear {fyear}): note the exact quarter labels (e.g. "Q1 FY2026") and the trends.
-        3. get_earnings_releases and get_10q_mdna (fyear {fyear}): drivers per quarter, guidance changes, new risks, and
-           the company-specific KPIs (those in the signposts plus the company's own key business metrics) for every
-           quarter and the same quarter a year earlier, exactly as stated. Prefer the metrics that matter for this
-           business model, if the company reports them: software/SaaS - ARR, net revenue retention, RPO or backlog,
-           large-customer count; semiconductors/hardware - book-to-bill, backlog, segment revenue, inventory days;
-           payments/card networks - payments or purchase volume, cross-border volume, transactions processed;
-           ratings/data providers - issuance volumes, subscription or recurring revenue, organic growth; banks -
-           net interest margin, loan growth, credit losses; retail/consumer - comparable sales, traffic, units;
-           industrials - backlog, book-to-bill, price vs. volume; internet/e-commerce - GMV, paid units, cloud or ad
-           revenue growth; healthcare - procedure or script volumes, pipeline milestones. Never invent a metric the
-           company does not report.
-        4. get_consensus_and_liquidity ({ticker}, {fyear}): revisions, surprises, liquidity, valuation.
-        5. Call build_multi_quarter_update with save_dir "{save_dir}": headline, summary, results_commentary (quarter by
-           quarter: what accelerated, held or deteriorated, and why), thesis_check (per thesis: signpost, a status for
-           every quarter label, evidence), risk_update, outlook and company_kpis (3-6 KPIs with values per quarter label).
-           If the thesis log has earlier statuses, keep them consistent unless new evidence justifies a change.
-        Cite [1] earnings releases, [2] 10-Qs, [3] Yahoo Finance data, [4] annual report / thesis log.
-        If build_multi_quarter_update returns a SELF-CHECK list, revise once as instructed and rebuild.
-    """).strip()
+    """Auftrag aus der editierbaren Vorlage (earnings.task)."""
+    return _AS.get("earnings.task", EARNINGS_TASK).format(ticker=ticker, fyear=fyear, save_dir=save_dir).strip()
 
 
 def run_multi_review(llm_config, ticker, fyear, save_dir):

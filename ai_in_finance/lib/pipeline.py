@@ -131,6 +131,21 @@ def last_committee(symbol):
             "recommendation": rec.group(1).lower() if rec else None}
 
 
+def last_model(symbol):
+    """Letzter Stand des eigenen Prognosemodells (lib/forward_model.py): Kursziel, Rating, erwartete Rendite."""
+    try:
+        from . import forward_model as fm
+        o = fm.latest(symbol)
+    except Exception:
+        o = None
+    if not o:
+        return None
+    a = o.get("actuals") or {}
+    return {"date": (o.get("created") or "")[:10], "pt": o.get("pt"), "rating": o.get("rating"), "ret": o.get("ret"),
+            "price": a.get("price"), "cur": a.get("cur"), "bear": (o.get("scen") or {}).get("bear", {}).get("pt"),
+            "bull": (o.get("scen") or {}).get("bull", {}).get("pt")}
+
+
 def last_forecast(symbol):
     if not FORECAST_LOG.exists():
         return None
@@ -164,7 +179,7 @@ def ticker_state(t, edgar=None):
 
 
 # =============================================================== Planen
-def plan(tickers, today=None, committee_days=30, forecast_days=6, news_days=6, edgar=None, news=None,
+def plan(tickers, today=None, committee_days=30, forecast_days=6, news_days=6, edgar=None, news=None, include_forecast=False,
          with_portfolio=True, with_brief=True, force=()):
     """Welche Schritte sind faellig und warum (ohne LLM-Aufrufe).
     force: Schritte, die auch ohne neue Einreichung neu erstellt werden ('annual_report', 'earnings_review')."""
@@ -228,7 +243,7 @@ def plan(tickers, today=None, committee_days=30, forecast_days=6, news_days=6, e
             why.append("news signal: " + "; ".join(alarm[:2]))
         if why and (rep or new_report):
             steps.append({"step": "committee", "ticker": t, "fyear": fy, "reason": "; ".join(why)})
-        if fc is None or (today - pd.Timestamp(fc["date"])).days > forecast_days:
+        if include_forecast and (fc is None or (today - pd.Timestamp(fc["date"])).days > forecast_days):
             steps.append({"step": "forecast", "ticker": t,
                           "reason": "no forecast yet" if fc is None else f"last forecast {fc['date']}"})
     # Earnings Preview: Quartalszahlen in den naechsten 14 Tagen und noch keine Vorschau fuer diesen Termin
@@ -275,7 +290,7 @@ def research_views(tickers, news=None):
         rep, rev, com, fc = agent_report(sym), last_review(sym), last_committee(sym), last_forecast(sym)
         sig = (news.get("signals") or {}).get(t, {})
         v = {"ticker": t, "report_fy": rep["fyear"] if rep else None,
-             "theses": None, "thesis_status": None, "committee": None, "forecast": None,
+             "theses": None, "thesis_status": None, "committee": None, "forecast": None, "model": last_model(sym),
              "news_flags": sig.get("flags", []), "sentiment": sig.get("sentiment"),
              "sentiment_4w": sig.get("sentiment_4w"), "active_stories": sig.get("active_stories")}
         if rev:
@@ -288,15 +303,13 @@ def research_views(tickers, news=None):
             v["theses"] = len(b.get("theses") or [])
         if com:
             v["committee"] = {"date": com["date"], "recommendation": com["recommendation"], "target": com["target"]}
-        if fc:
-            v["forecast"] = fc
         out[t] = v
     return out
 
 
 def research_text(views):
     lines = ["RESEARCH VIEW by position (from the other agents: annual report theses, thesis log of the earnings reviewer, "
-             "investment committee, weekly forecaster, news tracker; cite as [R]):"]
+             "investment committee, own forecast model, news tracker; cite as [R]):"]
     for t, v in views.items():
         parts = []
         if v["thesis_status"]:
@@ -310,9 +323,12 @@ def research_text(views):
         if c:
             parts.append(f"committee {c['date']}: {c['recommendation'] or 'n/a'}"
                          + (f", 6-month target {c['target']:,.2f} (trading currency)" if c.get("target") else ""))
-        f = v["forecast"]
-        if f:
-            parts.append(f"weekly forecast {f['date']}: {f['direction']} ({f.get('low')}% to {f.get('high')}%)")
+        m = v.get("model")
+        if m and m.get("pt"):
+            parts.append(f"own forecast model {m['date']}: 12-month target {m['pt']:,.2f} {m.get('cur') or ''} "
+                         f"(bear {m['bear']:,.0f} / bull {m['bull']:,.0f}), rating {m['rating']}, expected return "
+                         f"{m['ret'] * 100:+.1f}%" if m.get("ret") is not None and m.get("bear") and m.get("bull") else
+                         f"own forecast model {m['date']}: target {m['pt']:,.2f}, rating {m.get('rating')}")
         if v["news_flags"]:
             parts.append("news flags: " + "; ".join(v["news_flags"][:3]))
         if v.get("sentiment") is not None:
@@ -337,9 +353,9 @@ def committee_context(t):
         lines.append("Developing stories (news tracker): " + "; ".join(f"{x['title']} ({x['status']})" for x in st[:5]))
     if v["news_flags"]:
         lines.append("News signals: " + "; ".join(v["news_flags"]))
-    if v["forecast"]:
-        f = v["forecast"]
-        lines.append(f"Latest weekly forecast {f['date']}: {f['direction']} ({f.get('low')}% to {f.get('high')}%)")
+    m = v.get("model")
+    if m and m.get("pt"):
+        lines.append(f"Own forecast model {m['date']}: 12-month target {m['pt']:,.2f} {m.get('cur') or ''}, rating {m.get('rating')}")
     lines.append("In the final deliverable, state for each investment thesis whether your analysis supports it.")
     return "\n".join(lines)
 
@@ -366,6 +382,16 @@ def warm_portfolio_extras():
             etf_lookthrough.payload(pos, refresh=True)
     except Exception:
         pass
+
+
+def _update_model(t, trigger, cfgs):
+    """Prognosemodell (Kursziel, Szenarien) nach neuen Zahlen neu rechnen; Revision wird protokolliert."""
+    try:
+        from . import forward_model as fm
+        from . import agent_settings as _AS
+        fm.run(t, trigger=trigger, model=_AS.model("model") or cfgs["writer"]["config_list"][0]["model"])
+    except Exception as e:
+        print(f"Forecast model for {t} not updated: {e}")
 
 
 def _run_step(step, cfgs, ctx):
@@ -403,11 +429,14 @@ def _run_step(step, cfgs, ctx):
                 tt.build_book(t, model=cfgs["writer"]["config_list"][0]["model"])
             except Exception as e:
                 print(f"Thesis book for {t} not built: {e}")
+            _update_model(t, "annual report", cfgs)
         return {"output": pdfs[-1] if pdfs else None, "ok": bool(pdfs)}
     if k == "quarter_review":
         from . import thesis_tracker as tt
         done = tt.review_missing(t, step["releases"], step["tenk_period"], step["fyear"],
                                  model=cfgs["writer"]["config_list"][0]["model"])
+        if done:
+            _update_model(t, "quarter " + ", ".join(r["label"] for r in done), cfgs)
         return {"output": ", ".join(r["label"] for r in done) or None, "ok": bool(done)}
     if k == "earnings_review":
         from .earnings_reviewer_multi import run_multi_review

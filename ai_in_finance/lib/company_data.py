@@ -292,7 +292,7 @@ def company_payload(t):
     forecast = None
     try:
         from . import pipeline as pl
-        forecast = pl.last_forecast(t)
+        forecast = None                       # Weekly Forecast ausgemustert (Dez. 2026)
     except Exception:
         pass
 

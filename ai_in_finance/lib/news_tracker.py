@@ -390,20 +390,34 @@ def _theses(ticker):
     return out
 
 
-CLASSIFY_SYSTEM = dedent(f"""
-    You classify news about listed companies for an equity analyst. Be strict: routine noise (price moves without news,
-    listicles, generic market commentary, ads) is materiality 1 and usually relevant=false. Return ONLY a JSON array,
-    one object per input item, with keys: id, relevant (true/false: is it really about this company?), category (one of
-    {', '.join(CATEGORIES)}), direction (positive / negative / neutral for the company's fundamentals or valuation),
-    materiality (1 = noise: opinion pieces, stock-price recaps, listicles, repeated or recycled stories, generic
-    commentary; 2 = NEW company-specific information such as results, guidance, orders/contracts, product or
-    regulatory decisions, management changes, rating changes by named banks; 3 = could change the investment case),
-    thesis (index of the affected
-    investment thesis from the list, or null), thesis_effect (supports / challenges / none), reason (max. 20 words,
-    facts from the item only). Use category "analyst rating" for rating or price-target actions by banks/brokers/research
-    firms and then add key analyst = {{firm, action (upgrade / downgrade / initiate / reiterate / target raise /
-    target cut), rating (e.g. Buy, Overweight), price_target (number or null), prior_target (number or null),
-    currency (or null)}}. Do not use knowledge beyond the item text.
+CLASSIFY_SYSTEM = """ROLE
+You classify news about the investor's holdings for an equity analyst. Be strict: most items are noise.
+
+JUDGEMENT
+- relevant: is the item really about this company? Routine noise is usually relevant=false.
+- materiality:
+  1 = noise: price recaps without news, listicles, opinion pieces, repeated or recycled stories, generic market
+      commentary, ads.
+  2 = NEW company-specific information: results, guidance, orders or contracts, product or regulatory decisions,
+      management changes, rating changes by named banks.
+  3 = could change the investment case: guidance cut or raise well beyond consensus, large M&A, loss of a key
+      customer, regulatory ban or major fine, CEO or CFO exit, fraud allegation.
+- direction: effect on the company's fundamentals or valuation (positive / negative / neutral).
+- thesis: index of the affected investment thesis from the list, or null; thesis_effect: supports / challenges / none.
+- Rating or price-target actions by banks, brokers or research firms get the category "analyst rating".
+
+RULES
+- Use only the item text; no knowledge beyond it.
+- reason: max. 20 words, facts from the item only."""
+
+# Ausgabeformat (gesperrt: Kategorien und Felder liest der Code)
+CLASSIFY_SCHEMA = dedent(f"""
+OUTPUT
+Return ONLY a JSON array, one object per input item, with keys: id, relevant (true/false), category (one of
+{', '.join(CATEGORIES)}), direction (positive / negative / neutral), materiality (1, 2 or 3), thesis (index or null),
+thesis_effect (supports / challenges / none), reason. For category "analyst rating" add key analyst = {{firm, action
+(upgrade / downgrade / initiate / reiterate / target raise / target cut), rating (e.g. Buy, Overweight), price_target
+(number or null), prior_target (number or null), currency (or null)}}.
 """).strip()
 
 
@@ -477,7 +491,7 @@ def classify(items, llm_config, batch=25, client=None, workers=4):
     lock, done, failed = threading.Lock(), [0], []
 
     def run(msg):
-        resp = client.create(messages=[{"role": "system", "content": _AS.get("news.classify", CLASSIFY_SYSTEM)},
+        resp = client.create(messages=[{"role": "system", "content": _AS.get("news.classify", CLASSIFY_SYSTEM) + "\n\n" + CLASSIFY_SCHEMA},
                                        {"role": "user", "content": msg}], cache=None)
         return _parse_json_array((client.extract_text_or_completion_object(resp) or [""])[0] or "")
 
@@ -1386,12 +1400,24 @@ def make_tools(state):
     return [get_news_overview, get_signals_and_stories, get_analyst_actions, get_investment_theses, build_news_digest]
 
 
-SYSTEM = dedent("""
-    You are an equity analyst writing a weekly news digest for a private portfolio. Use only the collected news and the
-    calculated market reactions; never add facts from memory. Separate signal from noise: focus on notable items
-    (materiality 2-3), relate them to the investment theses, and say where the market reaction contradicts the news.
-    'review' means worth a closer look, not a trading recommendation. Use tools one at a time; reply TERMINATE when done.
-""").strip() + "\n" + STYLE_RULES
+SYSTEM = """ROLE
+You are an equity analyst writing the weekly news digest for the investor's portfolio.
+
+[[INVESTOR_PROFILE]]
+
+JUDGEMENT
+- Separate signal from noise: focus on notable items (materiality 2-3) and write about stories, not single
+  headlines.
+- Relate the news to the investment theses, and say where the market reaction contradicts the news.
+- 'review' means worth a closer look, not a trading recommendation.
+
+[[COMMON_RULES]]
+- Use only the collected news and the calculated market reactions; never add facts from memory.
+
+Reply TERMINATE when done.
+
+STYLE
+[[STYLE_RULES]]"""
 
 
 def _save_transcript(messages, save_dir, name):

@@ -18,7 +18,7 @@ CSS = HOME_CSS + r"""
 .qchips{display:flex;gap:4px;align-items:center;flex-wrap:wrap;justify-content:flex-end}
 .qc{font-size:calc(14px*var(--bfs,1));padding:3px 7px;border-radius:6px;white-space:nowrap}
 .s-strengthened{background:rgba(29,158,117,.22);color:var(--ok)}.s-intact{background:var(--okbg);color:var(--ok)}
-.s-weakened{background:var(--rdbg);color:var(--rd)}.s-broken{background:var(--decbg);color:var(--dec)}.s-baseline{background:var(--soft);color:var(--mut)}
+.s-weakened{background:var(--rdbg);color:var(--rd)}.s-broken{background:var(--decbg);color:var(--dec)}.s-baseline{background:var(--soft);color:var(--mut)}.s-revised{background:var(--accbg);color:var(--acc)}.s-retired,.s-new{background:var(--soft);color:var(--mut)}.th-row.wbo{box-shadow:inset 3px 0 0 var(--dec)}
 .th-det{grid-column:1/-1;display:none;font-size:calc(16px*var(--bfs,1));color:var(--mut);padding:4px 0 2px}
 .th-row.open .th-det{display:block}
 .kgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
@@ -44,7 +44,7 @@ const NF=(d)=>new Intl.NumberFormat('en-US',{maximumFractionDigits:d,minimumFrac
 const pct=(v,d=1,sign=true)=>v==null?'–':(sign&&v>0?'+':'')+NF(d).format(v*100)+'%';
 const cls=v=>v==null?'':(v>=0?'pos':'neg');
 const LV={decide:'Decide',read:'Read up',none:'Calm'};
-const TH={broken:'broken',weakened:'weakened',intact:'intact',strengthened:'strengthened',baseline:'baseline'};
+const TH={broken:'broken',weakened:'weakened',intact:'intact',strengthened:'strengthened',baseline:'baseline',revised:'revised',retired:'retired',new:'new'};
 const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
 const fmtDate=s=>{if(!s)return '–';const [y,m,d]=s.slice(0,10).split('-');return m?`${d} ${MON[+m-1]} ${y}`:s};
 const ii=t=>`<span class="ii" data-tip="${esc(t)}">i</span>`;
@@ -117,9 +117,9 @@ export default function(component){
  h+=`<div class="card"><div class="ch"><div><h3>Investment theses${ii('Written by the Annual Report agent from the 10-K (3–4 theses, each with a signpost to watch). Every Earnings Review rates each thesis per quarter: strengthened, intact, weakened or broken.')}</h3><div class="meta">status per quarter from the earnings reviews · click shows evidence and signpost</div></div>
   <div class="legend" style="margin:0">${['strengthened','intact','weakened','broken'].map(s=>`<span class="qc s-${s}">${TH[s]}</span>`).join('')}</div></div>`;
  if(!(D.theses||[]).length) h+=`<div class="empty">No theses yet – run the Annual Report agent first.</div>`;
- (D.theses||[]).forEach((t,i)=>{h+=`<div class="th-row" data-i="${i}"><div><div style="font-weight:500">${esc(t.thesis)}</div>${t.signpost?`<div class="sm mut clamp" style="-webkit-line-clamp:1">Signpost: ${esc(t.signpost)}</div>`:''}</div>
+ (D.theses||[]).forEach((t,i)=>{h+=`<div class="th-row${t.wb_open?' wbo':''}" data-i="${i}"><div><div style="font-weight:500">${esc(t.thesis)}</div>${t.signpost?`<div class="sm mut clamp" style="-webkit-line-clamp:1">Signpost: ${esc(t.signpost)}</div>`:''}${t.wb_last?`<div class="sm mut">Decision ${esc(t.wb_last)}</div>`:''}</div>
    <div class="qchips">${allQ.map(q=>{const s=(t.statuses||{})[q];return s?`<span class="qc s-${s}" title="${esc(q)}: ${esc(TH[s]||s)}">${esc(q.replace(' FY',' '))}</span>`:`<span class="qc" style="background:var(--soft);color:var(--faint)">${esc(q.replace(' FY',' '))}</span>`}).join('')}
-    <span class="pill s-${t.status||'baseline'}" style="min-width:86px;text-align:center;margin-left:6px">${esc(TH[t.status]||t.status||'–')}</span></div>
+    <span class="pill s-${t.status||'baseline'}" style="min-width:86px;text-align:center;margin-left:6px">${esc(TH[t.status]||t.status||'–')}</span>${t.wb_id?`<button class="btn wbb${t.wb_open?' pri':''}" data-id="${esc(t.wb_id)}" style="height:30px;margin-left:8px;padding:0 10px">${t.wb_open?'Resolve':'Discuss'}</button>`:''}</div>
    <div class="th-det">${t.evidence?`<p><b>Current evidence:</b> ${esc(t.evidence)}</p>`:''}${t.baseline?`<p><b>Starting point (annual report):</b> ${esc(t.baseline)}</p>`:''}${t.signpost?`<p><b>Signpost:</b> ${esc(t.signpost)}</p>`:''}</div></div>`});
  h+=`</div>`;
 
@@ -185,6 +185,7 @@ export default function(component){
  const $=s=>root.querySelector(s),$$=s=>[...root.querySelectorAll(s)];
  if($('#bk'))$('#bk').onclick=()=>go('back'); if($('#upd'))$('#upd').onclick=()=>go('check',D.t); if($('#com'))$('#com').onclick=()=>go('committee',D.t); if($('#ord'))$('#ord').onclick=()=>go('report',D.reports[0].id);
  $$('.th-row').forEach(r=>r.onclick=()=>r.classList.toggle('open'));
+ $$('.wbb').forEach(b=>b.onclick=e=>{e.stopPropagation();go('thesis',b.dataset.id)});
  $$('.row.click').forEach(r=>r.onclick=()=>r.dataset.url&&window.open(r.dataset.url,'_blank','noopener'));
  $$('[data-o]').forEach(b=>b.onclick=()=>go('report',b.dataset.o));
  if($('#trb'))$('#trb').onclick=()=>{$('#trb').textContent='Creating …';go('tracker','book')};
@@ -408,4 +409,4 @@ def render_valuation(payload, key="valuation"):
 def render_company(payload, key="company"):
     return _company(data=payload, key=key, on_back_change=lambda: None, on_check_change=lambda: None,
                     on_report_change=lambda: None, on_committee_change=lambda: None,
-                    on_tracker_change=lambda: None)
+                    on_tracker_change=lambda: None, on_thesis_change=lambda: None)

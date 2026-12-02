@@ -11,11 +11,11 @@ CSS = r"""
  --mut:color-mix(in srgb,var(--tx) 58%,transparent);--faint:color-mix(in srgb,var(--tx) 40%,transparent);
  --line:color-mix(in srgb,var(--tx) 11%,transparent);--line2:color-mix(in srgb,var(--tx) 20%,transparent);
  --soft:color-mix(in srgb,var(--tx) 4%,transparent);--hov:color-mix(in srgb,var(--tx) 7%,transparent);
- --acc:#185FA5;--acc2:#378ADD;--accbg:rgba(55,138,221,.12);
+ --acc:#7A5F2C;--acc2:#9A7B3E;--accbg:rgba(184,154,90,.16);
  --dec:#A32D2D;--decbg:rgba(226,75,74,.13);--rd:#8a5208;--rdbg:rgba(239,159,39,.18);--ok:#0F6E56;--okbg:rgba(29,158,117,.13);
  --pos:#1a7f4b;--neg:#b42318;
  color:var(--tx);font-family:inherit;font-size:calc(17px*var(--bfs,1));line-height:1.45;font-variant-numeric:tabular-nums}
-.fr.dark{--acc:#85B7EB;--acc2:#85B7EB;--accbg:rgba(55,138,221,.16);--dec:#F7A1A1;--decbg:rgba(226,75,74,.24);--rd:#FAC775;--rdbg:rgba(239,159,39,.22);--ok:#7FD9B8;--okbg:rgba(29,158,117,.22);--pos:#5DCAA5;--neg:#F09595}
+.fr.dark{--acc:#D9BF84;--acc2:#C9A96A;--accbg:rgba(184,154,90,.20);--dec:#F7A1A1;--decbg:rgba(226,75,74,.24);--rd:#FAC775;--rdbg:rgba(239,159,39,.22);--ok:#7FD9B8;--okbg:rgba(29,158,117,.22);--pos:#5DCAA5;--neg:#F09595}
 .fr *{box-sizing:border-box}
 .top{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:0 0 14px}
 .top h1{font-size:calc(25px*var(--bfs,1));font-weight:600;margin:0;letter-spacing:-.01em}
@@ -90,12 +90,12 @@ svg text{fill:var(--mut);font-size:calc(14px*var(--bfs,1))}
 color:var(--mut);font:italic 600 11px/1 Georgia,serif;margin-left:7px;cursor:help;position:relative;vertical-align:2px;text-transform:none;letter-spacing:0}
 .ii:hover{color:var(--tx);border-color:var(--mut)}
 .ii:hover::after{content:attr(data-tip);position:absolute;left:50%;top:calc(100% + 7px);transform:translateX(-50%);width:max-content;max-width:320px;
-white-space:normal;background:#1d2329;color:#fff;font:400 calc(14px*var(--bfs,1))/1.45 system-ui,-apple-system,Segoe UI,sans-serif;padding:8px 11px;
+white-space:normal;background:#1E1B16;color:#fff;font:400 calc(14px*var(--bfs,1))/1.45 system-ui,-apple-system,Segoe UI,sans-serif;padding:8px 11px;
 border-radius:8px;z-index:60;box-shadow:0 6px 20px rgba(0,0,0,.2);text-align:left}
 """
 
 JS = r"""
-const PAL=['#185FA5','#1D9E75','#7F77DD','#D85A30','#BA7517','#D4537E','#378ADD','#5DCAA5','#888780','#993C1D','#AFA9EC','#639922'];
+const PAL=['#A87B1F','#2E6FC0','#B4472F','#008F8C','#7B4FA0','#3E8E4E','#C25E9A','#A0522D','#888780','#5E6E7E','#B7A57A','#6E5A86'];
 const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const NF=(d)=>new Intl.NumberFormat('en-US',{maximumFractionDigits:d,minimumFractionDigits:d});
 const eur=v=>v==null?'–':(v<0?'−€':'€')+NF(0).format(Math.abs(v));
@@ -160,7 +160,7 @@ export default function(component){
  if(PART==='full'){
  h+=`<div class="card c7"><div class="ch"><h3>Action needed</h3><span class="meta">rule-based from all agents · click opens research</span></div>`;
  if(!(D.actions||[]).length) h+=`<div class="empty">No position needs action.</div>`;
- (D.actions||[]).slice(0,6).forEach(a=>{h+=`<div class="row click" data-t="${esc(a.t)}"><span class="pill p-${a.level}" style="min-width:84px;text-align:center">${LV[a.level]}</span>
+ (D.actions||[]).slice(0,6).forEach(a=>{h+=`<div class="row click" data-t="${esc(a.t)}"${a.thesis?' data-wb="1" title="Opens the thesis workbench"':''}><span class="pill p-${a.level}" style="min-width:84px;text-align:center">${LV[a.level]}</span>
    <div class="grow"><div><span class="tk">${esc(a.t)}</span>${a.w!=null?` <span class="mut sm">· ${pct(a.w,1,false)}</span>`:''}</div>
    <div class="sm mut clamp" title="${esc(a.why)}">${esc(a.why)}</div>${a.next?`<div class="sm" style="margin-top:3px">→ ${esc(a.next)}</div>`:''}</div></div>`});
  h+=`</div>`;
@@ -190,7 +190,7 @@ export default function(component){
 
  // ---------- Interaktion
  const $=s=>root.querySelector(s), $$=s=>[...root.querySelectorAll(s)];
- $$('.row.click').forEach(r=>r.onclick=()=>{if(r.dataset.url){window.open(r.dataset.url,'_blank','noopener')}else if(r.dataset.t){go('research',r.dataset.t)}});
+ $$('.row.click').forEach(r=>r.onclick=()=>{if(r.dataset.url){window.open(r.dataset.url,'_blank','noopener')}else if(r.dataset.t){go(r.dataset.wb?'research_wb':'research',r.dataset.t)}});
  if($('#run'))$('#run').onclick=()=>go('run'); if($('#rf'))$('#rf').onclick=()=>setTriggerValue('refresh',Date.now());
  if($('#kact'))$('#kact').onclick=()=>setTriggerValue('jump',Date.now());
  if($('#kne')&&ne) $('#kne').onclick=()=>go('research',ne.t);

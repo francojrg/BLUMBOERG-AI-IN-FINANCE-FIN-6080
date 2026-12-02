@@ -172,7 +172,7 @@ def collect(tickers, today=None, earnings=None, snapshot=None, news=None, digest
         if trk:
             theses = trk["theses"]
         ev = _review_evidence(_last_log(sym))
-        com, fc, rep = pl.last_committee(sym), pl.last_forecast(sym), pl.agent_report(sym)
+        com, fc, rep = pl.last_committee(sym), pl.last_model(sym), pl.agent_report(sym)
         sig = sig_all.get(t, {})
         flags = sig.get("flags") or []
         stories = (news.get("stories") or {}).get(t) or []
@@ -244,7 +244,7 @@ def collect(tickers, today=None, earnings=None, snapshot=None, news=None, digest
         level = max((x["level"] for x in trig), key=lambda k: LEVELS[k], default="none")
         rows.append({"ticker": t, "name": ps.get("name"), "weight": w, "risk_contrib": rc, "ret_1y": ps.get("ret_1y"),
                      "level": level, "triggers": trig, "theses": theses, "evidence": ev,
-                     "review_date": review["date"] if review else None, "committee": com, "forecast": fc,
+                     "review_date": review["date"] if review else None, "committee": com, "model": fc,
                      "sentiment": sig.get("sentiment"), "period_ar": sig.get("period_ar"),
                      "stories": stories[:3], "news_note": digest["notes"].get(t.upper()), "next_earnings": e_date})
     rows.sort(key=lambda r: (-LEVELS[r["level"]], -(r["weight"] or 0)))
@@ -319,10 +319,18 @@ def brief_lines(data):
                     f"{t} · News tracker stories {nd}")
             if r.get("period_ar") is not None:
                 add(f"    stock vs MSCI ACWI in the news week: {r['period_ar'] * 100:+.1f}%", f"{t} · News signals {nd}")
-            if r.get("forecast"):
-                f = r["forecast"]
-                add(f"    weekly forecast {f['date']}: {f['direction']} {f.get('low')}-{f.get('high')}% "
-                    f"(low reliability: the forecaster gave the same range for all positions)", f"{t} · Forecaster {f['date']}")
+            m = r.get("model") or {}
+            if m.get("pt"):
+                add(f"    own forecast model {m['date']}: 12-month target {m['pt']:,.0f} {m.get('cur') or ''}, rating "
+                    f"{m.get('rating')}" + (f", expected return {m['ret'] * 100:+.1f}%" if m.get("ret") is not None else ""),
+                    f"{t} · Forecast model {m['date']}")
+            try:                                   # Entscheidungen aus der Thesis Workbench (Journal)
+                from . import thesis_workbench as _tw
+                for j in _tw.load(t)["journal"][-3:]:
+                    add(f"    investor decision {j['date']} on {j['tid']} (thesis workbench): {j['summary']}"
+                        + (f" - {j['note'][:160]}" if j.get("note") else ""), f"{t} · Thesis workbench journal {j['date']}")
+            except Exception:
+                pass
             if r.get("next_earnings"):
                 add(f"    next quarterly results: {r['next_earnings']}", f"{t} · Yahoo Finance calendar")
     st = data.get("structure") or {}
@@ -475,11 +483,11 @@ def _build_pdf(pdf_path, title, texts, data, fc):
         "a thesis is weakened or broken, a sell vote of the investment committee, or news that challenges a thesis. Read up: "
         "a weakened thesis, a position above the limit, risk share well above weight, an escalating news story, news and "
         "price moving in opposite directions, unusual news volume, negative analyst revisions, or quarterly results within "
-        "14 days. The weekly forecaster is shown for context only. The language model writes the explanations; it cannot "
+        "14 days. The own forecast model (price target, rating) is shown for context. The language model writes the explanations; it cannot "
         "change the levels. For academic purposes only; not investment advice.", small)]
     refs = [f"Outputs of the research agents as of {data['date']}: thesis log and earnings reviews, annual report theses, "
-            f"news signals ({data['news_date']}) and news digest ({data['digest_date']}), investment committee, weekly "
-            f"forecaster, portfolio snapshot of the portfolio manager ({data['snapshot_date']}); earnings dates from Yahoo "
+            f"news signals ({data['news_date']}) and news digest ({data['digest_date']}), investment committee, own "
+            f"forecast model, portfolio snapshot of the portfolio manager ({data['snapshot_date']}); earnings dates from Yahoo "
             f"Finance."]
     content += heading("Sources") + [Paragraph(f"[1] {escape(refs[0])}", ParagraphStyle("RefB", parent=body, fontSize=8.5,
                                                                                          alignment=0, leading=11))]
@@ -587,14 +595,28 @@ def make_tools(state):
     return [get_brief_inputs, build_brief]
 
 
-SYSTEM = dedent("""
-    You write a one-page weekly brief for a private investor who runs several research agents. Your job is triage:
-    tell the reader where a decision is needed, what to read and what can wait. The level of each position is fixed by
-    rules in the inputs; never change it and never add positions. Explain each trigger in plain words with the figures
-    from the inputs, say why it matters for the thesis or the position size, and propose one concrete next step (a check,
-    a question or which report to read). Never give buy or sell orders; 'trim', 'add' or 'exit' may only appear as an
-    option to consider. Say when data is missing. Use tools one at a time; reply TERMINATE when done.
-""").strip() + "\n" + STYLE_RULES
+SYSTEM = """ROLE
+You write the weekly one-page brief for the investor below. Your job is triage: where is a decision needed, what
+should be read, what can wait.
+
+[[INVESTOR_PROFILE]]
+
+JUDGEMENT
+- The level of each position is fixed by rules in the inputs. Never change a level, never add or drop a position.
+- For each trigger: what happened (figures from the inputs), why it matters for the thesis or the position size,
+  and one concrete next step (a check, a question, a report to read, or "resolve thesis T<n> in the thesis
+  workbench").
+- A thesis the investor already resolved in the thesis workbench is context, not a new alarm: mention the decision
+  in one clause and raise it again only if new evidence arrived after that decision.
+[[STATUS_SCALE]]
+
+[[COMMON_RULES]]
+- Say when data is missing.
+
+Reply TERMINATE when done.
+
+STYLE
+[[STYLE_RULES]]"""
 
 
 def _save_transcript(messages, save_dir, name):

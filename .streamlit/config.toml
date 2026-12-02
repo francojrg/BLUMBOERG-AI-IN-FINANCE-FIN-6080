@@ -1,2 +1,29 @@
-# Keine Theme-Einstellungen hier: eine [theme]-Angabe ersetzt in Streamlit die Auswahl Hell/Dunkel.
-# Die Schriftgroesse der App steht deshalb im CSS von ai_in_finance/app/app.py (html{font-size:...}).
+# BLUMBOERG-Design: Gold, Braun, Schwarz. Getrennte Farben fuer Hell und Dunkel ([theme.light]/[theme.dark]);
+# die Auswahl Hell/Dunkel/System im Menue bleibt damit erhalten (ein einfaches [theme] wuerde sie ersetzen).
+# Die Schriftgroesse der App steht im CSS von ai_in_finance/app/app.py (html{font-size:...}).
+
+[theme.light]
+primaryColor = "#9A7B3E"
+backgroundColor = "#F7F3EA"
+secondaryBackgroundColor = "#EFE8D8"
+textColor = "#2A241C"
+linkColor = "#7A5F2C"
+borderColor = "#D8CDB6"
+chartCategoricalColors = ["#A87B1F", "#2E6FC0", "#B4472F", "#008F8C", "#7B4FA0", "#3E8E4E", "#C25E9A", "#A0522D"]
+
+[theme.light.sidebar]
+backgroundColor = "#EFE8D8"
+secondaryBackgroundColor = "#E6DCC6"
+
+[theme.dark]
+primaryColor = "#B89A5A"
+backgroundColor = "#15130F"
+secondaryBackgroundColor = "#1E1B16"
+textColor = "#F3ECDC"
+linkColor = "#D9BF84"
+borderColor = "#3A342A"
+chartCategoricalColors = ["#A87B1F", "#2E6FC0", "#B4472F", "#008F8C", "#7B4FA0", "#3E8E4E", "#C25E9A", "#A0522D"]
+
+[theme.dark.sidebar]
+backgroundColor = "#1E1B16"
+secondaryBackgroundColor = "#262420"

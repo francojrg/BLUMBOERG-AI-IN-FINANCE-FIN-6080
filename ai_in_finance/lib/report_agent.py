@@ -33,11 +33,76 @@ INSTRUCTION_TOOLS = [
     "analyze_business_highlights", "analyze_company_description",
 ]
 PREFIX = "instruction & resources saved to "
-ANALYST_SYSTEM = (
-    "You are a senior equity research analyst. Answer the instruction using only the resources provided "
-    "(10-K text and financial tables). Do not add facts that are not in the resources. Write in English prose.\n"
-    + STYLE_RULES
-)
+ANALYST_SYSTEM = """ROLE
+You are a senior equity research analyst. Answer the instruction using only the resources provided (10-K text and
+financial tables).
+
+RULES
+- Do not add facts that are not in the resources.
+- Write in English prose.
+
+STYLE
+[[STYLE_RULES]]"""
+
+# Systemprompt des Report-Agenten (ersetzt den generischen FinRobot-Rollentext "Expert_Investor", der Rueckfragen an
+# einen "Client" verlangte)
+AGENT_SYSTEM = """ROLE
+You are the lead equity analyst who writes the annual report on a listed company with the tools provided. Work
+autonomously; never invent data, companies or tickers; if a tool fails, say so. The rules of the task apply.
+
+RULES
+- The analysis tools return their result as tool output starting with 'ANALYSIS RESULT'. It is based on the 10-K
+  text and financial tables and is your source material for the report sections.
+
+Reply TERMINATE when everything is settled."""
+
+# Auftrag (frueher fest im Code, jetzt auf der Agents-Seite editierbar). Platzhalter fuellt default_message().
+ANNUAL_TASK = """ROLE
+You write the annual report on {company} for fiscal year {fyear}, based on its {form}, and format it into a pdf.
+
+[[INVESTOR_PROFILE]]
+
+TASK
+Write five sections (business and market position, operating results, financial position and cash flow, risks,
+competitors and valuation), an investment summary for page 1, 3-4 key takeaways and 3-4 investment theses that the
+earnings reviewer will check after every quarter.
+Emphasis: what the current valuation requires versus what the business has delivered.
+
+INPUTS AND TOOLS (in this order)
+1. Peers: {peer_instruction}
+2. The analysis tools (income statement, balance sheet, cash flow, segments, business highlights, company
+   description, risk assessment, competitors). Base the report on their ANALYSIS RESULT outputs.
+3. get_consensus_and_liquidity once for {company} and {fyear}: consensus growth and EPS, forward EV/Sales, cash
+   runway, dilution, reverse DCF and implied return, estimate revisions, earnings surprises, quality scores. These
+   figures are dated after the {form}; say so.
+4. build_annual_report once all texts are final. All file operations in "{work_dir}".
+{foreign_issuer_note}
+
+JUDGEMENT
+- Valuation: in the investment summary, compare the growth implied by the reverse DCF with consensus and historical
+  growth, and say plainly what the current valuation requires.
+- A key takeaway states your investment view and its main reason, not a plain fact (e.g. "Margin expansion should
+  continue as launch volumes scale: gross margin rose to 34.4% [1]"). Do not repeat the summary's first sentences.
+- An investment thesis is a claim that can turn out wrong. Each one has: thesis (the view), evidence (figures with
+  citation), signpost (a measurable KPI or dated event that will confirm it, e.g. "Subscription ARR growth above
+  30%") and invalidation (what would prove it wrong). Takeaways and theses match.
+
+RULES
+[[COMMON_RULES]]
+- Cite sources inline as [1] {form}, [2] Yahoo Finance financials/prices, [3] analyst consensus, [4] peer financials.
+- Do not generate the pdf until everything above is fulfilled.
+
+OUTPUT (passed to build_annual_report; field names are fixed)
+- the five sections: roughly {section_words} words each, 2-4 paragraphs
+- investment summary: {summary_words} words
+- key_takeaways: a list of 3-4 sentences, max. 25 words each, with citations
+- investment_theses: a list of 3-4 objects {{thesis, evidence, signpost, invalidation}}
+- peer_tickers: the chosen peers; segment_data: segment revenues for the last two fiscal years as stated in the
+  {form} (USD millions)
+If build_annual_report returns a SELF-CHECK list, revise the texts once as instructed and rebuild.
+
+STYLE
+[[STYLE_RULES]]"""
 
 
 # Alle LLM-Clients der Analyse-Tools (fuer Token-Zaehlung in der Evaluation)
@@ -104,13 +169,7 @@ def make_agent_config(llm_config):
         else:
             tools.append(t)
     cfg["toolkits"] = tools + [get_peer_candidates, get_consensus_and_liquidity]
-    cfg["profile"] = cfg["profile"].replace(
-        "Reply TERMINATE when everything is settled.",
-        "Never invent data, companies or tickers; if a tool fails, say so. "
-        "The analysis tools return their result as tool output starting with 'ANALYSIS RESULT'; these results are "
-        "based on the 10-K text and financial tables and are your source material for the report sections. "
-        "Reply TERMINATE when everything is settled.",
-    )
+    cfg["profile"] = _AS.get("annual.system", AGENT_SYSTEM)   # statt des generischen FinRobot-Rollentexts
     return cfg
 
 
@@ -180,40 +239,20 @@ def foreign_issuer_note(company):
 
 
 def default_message(company, fyear, work_dir, peers=None):
+    """Auftrag an den Report-Agenten aus der editierbaren Vorlage (annual.task) und den Reglern der Agents-Seite."""
+    import re as _re
     if peers:
-        peer_line = f"For the competitor analysis use these ticker symbols: {', '.join(peers)}."
+        peer_instruction = f"use these ticker symbols for the competitor analysis: {', '.join(peers)}."
     else:
-        peer_line = ("Before the competitor analysis, call get_peer_candidates. Pass extra_tickers with US-listed companies "
-                     "that have a similar business model (e.g. listed competitors named in the 10-K). Choose the 3 most "
-                     "comparable peers from the returned list, business model first, size second; state briefly why.")
-    return dedent(f"""
-        With the tools you've been provided, write an annual report based on {company}'s {fyear} 10-k report, format it into a pdf.
-        Pay attention to the followings:
-        - Explicitly explain your working plan before you kick off.
-        - Use tools one by one for clarity.
-        - All your file operations should be done in "{work_dir}".
-        - {peer_line}
-        - Use the analysis tools (income statement, balance sheet, cash flow, segments, business highlights,
-          company description, risk assessment, competitors) and base the report on their ANALYSIS RESULT outputs.
-        - Each of the five sections should be roughly 350-450 words, split into 2-4 paragraphs.
-        - Call get_consensus_and_liquidity once for {company} and {fyear}. Use its figures for valuation and funding
-          (consensus growth and EPS, forward EV/Sales, cash runway, dilution, reverse DCF and implied return, estimate
-          revisions, earnings surprises, quality scores) and say that they are dated
-          after the 10-K. In the investment summary, compare the growth implied by the reverse DCF with consensus and
-          historical growth: what does the current valuation require?
-        - Write an investment summary of 130-180 words for page 1.
-        - Write 3-4 key takeaways (max. 25 words each, one sentence each, with citations). Phrase them as your
-          investment view, not as plain facts: each states a claim and the main reason (e.g. "Margin expansion should
-          continue as launch volumes scale: gross margin rose to 34.4% [1]"). Do not repeat the summary's first sentences.
-        - Write 3-4 investment_theses that match the takeaways, each with: thesis (the view, a claim that can turn out
-          wrong), evidence (figures with citation), signpost (a measurable KPI or dated event that will confirm it, e.g.
-          "Neutron first launch by Q4 2026" or "Subscription ARR growth above 30%") and invalidation (what would prove it
-          wrong). The earnings reviewer will check these signposts after each quarter.
-        - Cite sources inline as [1] 10-K, [2] Yahoo Finance financials/prices, [3] analyst consensus, [4] peer financials.
-        {foreign_issuer_note(company)}
-        - When calling build_annual_report, pass peer_tickers with the chosen peers, segment_data with the segment
-          revenues for the last two fiscal years as stated in the 10-K (USD millions), key_takeaways as a list and
-          investment_theses as a list of objects.
-        - Do not generate the pdf until all of this is fulfilled.
-        - If build_annual_report returns a SELF-CHECK list, revise the texts once as instructed and rebuild.
-    """)
+        peer_instruction = ("before the competitor analysis, call get_peer_candidates. Pass extra_tickers with US-listed "
+                            "companies that have a similar business model (e.g. listed competitors named in the 10-K). "
+                            "Choose the 3 most comparable peers from the returned list, business model first, size "
+                            "second; state briefly why.")
+    note = foreign_issuer_note(company).strip()
+    m = _re.search(r"Form (\d{2}-F)", note)
+    form = m.group(1) if m else "10-K"
+    w = int(_AS.param("annual.section_words", 400))
+    s = int(_AS.param("annual.summary_words", 150))
+    return _AS.get("annual.task", ANNUAL_TASK).format(
+        company=company, fyear=fyear, form=form, work_dir=work_dir, peer_instruction=peer_instruction,
+        foreign_issuer_note=note, section_words=f"{max(w - 50, 100)}-{w + 50}", summary_words=f"{max(s - 20, 60)}-{s + 30}")

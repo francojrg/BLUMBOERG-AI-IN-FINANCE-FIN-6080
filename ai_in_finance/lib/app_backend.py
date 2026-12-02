@@ -212,7 +212,7 @@ def run_status(stamp):
         cands = sorted(glob.glob(str(AIF / "research" / "pipeline_runs" / "*.json")))
         cands = [c for c in cands if Path(c).stem >= stamp[:15].replace("_", "_")]
         pr = cands[-1] if cands else None
-    if pr and Path(pr).exists():
+    if pr:                                   # fehlende oder (unter Linux) Windows-Pfade -> kein Log
         try:
             run_log = json.load(open(pr, encoding="utf-8"))
         except Exception:

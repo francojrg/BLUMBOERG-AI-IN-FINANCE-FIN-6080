@@ -93,25 +93,31 @@ def load_book(t):
     return _load(book_path(t))
 
 
-BOOK_PROMPT = """You turn the investment theses of an equity research annual report on {t} (fiscal year {fy}) into a
-thesis book that can be tracked every quarter.
+BOOK_PROMPT = """ROLE
+You turn the investment theses of an equity research annual report on {t} (fiscal year {fy}) into a thesis book
+that can be tracked every quarter.
 
+INPUTS
 Theses from the annual report:
 {theses}
 
 KPIs that can be tracked each quarter (use ONLY these names, spelled exactly):
 {kpis}
 
-Return JSON only:
-{{"theses": [{{"id": "T1", "short": "<max 8 words>", "milestones": [{{"kpi": "<name from the list>",
-"measure": "level" or "yoy", "op": ">=" or "<=", "threshold": <number>, "text": "<e.g. ARR growth >= 10% YoY>"}}]}}],
-"kpis": [{{"name": "<name from the list>", "definition": "<one short line>"}}]}}
+JUDGEMENT
+- One entry per thesis in the same order (T1, T2, ...), each with 1-3 milestones that would show the thesis is on
+  track, tied to its signpost where possible.
+- "level" compares the reported value itself (for % metrics in percentage points, e.g. 35 for a 35% margin); "yoy"
+  compares growth versus the same quarter a year earlier in percent (e.g. 10 for +10%).
+- Thresholds must be realistic given the research text.
+- Choose 4-8 KPIs for the KPI list: all KPIs used in milestones plus the most important other ones."""
 
-Rules: one entry per thesis in the same order (T1, T2, ...). 1-3 milestones per thesis that would show the thesis is
-on track, each tied to its signpost where possible. "level" compares the reported value itself (for % metrics in
-percentage points, e.g. 35 for a 35% margin); "yoy" compares growth versus the same quarter a year earlier in percent
-(e.g. 10 for +10%). Thresholds must be realistic given the research text. Choose 4-8 KPIs for the "kpis" list: all
-KPIs used in milestones plus the most important other ones."""
+# Ausgabeformat (gesperrt: die Auswertung liest genau diese Felder)
+BOOK_SCHEMA = """OUTPUT
+Return JSON only:
+{"theses": [{"id": "T1", "short": "<max 8 words>", "milestones": [{"kpi": "<name from the list>",
+"measure": "level" or "yoy", "op": ">=" or "<=", "threshold": <number>, "text": "<e.g. ARR growth >= 10% YoY>"}]}],
+"kpis": [{"name": "<name from the list>", "definition": "<one short line>"}]}"""
 
 
 def build_book(t, model=None, llm=None):
@@ -137,7 +143,7 @@ def build_book(t, model=None, llm=None):
     prompt = _AS.get("thesis.book", BOOK_PROMPT).format(t=t, fy=fy, theses="\n".join(f"T{i}: {x['thesis']}\n   Signpost: {x['signpost'] or '-'}"
                                                              for i, x in enumerate(th, 1)),
                                 kpis="\n".join(f"- {n} ({u or 'number'})" for n, u in avail.items()))
-    raw, cost = (llm or call_llm)([{"role": "user", "content": prompt}], model=model, max_tokens=1600)
+    raw, cost = (llm or call_llm)([{"role": "user", "content": prompt + "\n\n" + BOOK_SCHEMA}], model=model, max_tokens=1600)
     j = _json(raw)
     names = {_norm(n): n for n in avail}
     theses = []
@@ -190,9 +196,13 @@ def _label(end, fy_end):
     return f"Q{(n - 1) % 4 + 1} FY{fy_end.year + 1 + (n - 1) // 4}"
 
 
-QPROMPT = """You are an equity analyst tracking investment theses on {t} quarter by quarter. Review ONLY the quarter
-{label} (quarter ended {end}) using the sources below. Never invent numbers; copy values exactly as reported.
+QPROMPT = """ROLE
+You are an equity analyst tracking investment theses on {t} quarter by quarter. Review ONLY the quarter {label}
+(quarter ended {end}) using the sources below.
 
+[[INVESTOR_PROFILE]]
+
+INPUTS
 THESIS BOOK
 {book}
 
@@ -207,18 +217,25 @@ EARNINGS RELEASE (8-K, filed {rel_date})
 FORM 10-Q MD&A
 {tenq}
 
+JUDGEMENT
+[[STATUS_SCALE]]
+- Report every thesis-book KPI the company disclosed for this quarter (skip those it did not report).
+- Guidance: what was given or changed this quarter; say "no guidance change" if nothing changed.
+
+RULES
+[[COMMON_RULES]]
+- Copy values exactly as reported. Percent values as numbers (12.5 for 12.5%), money in the unit stated."""
+
+# Ausgabeformat (gesperrt: die Auswertung liest genau diese Felder)
+QSCHEMA = """OUTPUT
 Return JSON only:
-{{"headline": "<max 22 words>", "summary": "<60-110 words on the quarter with figures>",
-"kpis": [{{"name": "<KPI name from the thesis book, exactly>", "value": <number>, "prior": <same quarter a year
-earlier or null>, "unit": "<unit>", "good_direction": "up" or "down", "source": "release" or "10-Q"}}],
+{"headline": "<max 22 words>", "summary": "<60-110 words on the quarter with figures>",
+"kpis": [{"name": "<KPI name from the thesis book, exactly>", "value": <number>, "prior": <same quarter a year
+earlier or null>, "unit": "<unit>", "good_direction": "up" or "down", "source": "release" or "10-Q"}],
 "guidance": "<guidance given or changed this quarter, 1-2 sentences, or 'no guidance change'>",
 "narrative": ["<3-5 key management messages this quarter, paraphrased, one sentence each>"],
-"theses": [{{"id": "T1", "status": "strengthened|intact|weakened|broken", "evidence": "<1-2 sentences with figures>"}}],
-"risks": ["<0-3 risks that emerged or grew this quarter>"]}}
-
-Rules: report every thesis-book KPI the company disclosed for this quarter (skip those it did not report). Percent
-values as numbers (12.5 for 12.5%), money in the unit stated. Keep statuses consistent with the previous status unless
-this quarter's evidence justifies a change."""
+"theses": [{"id": "T1", "status": "strengthened|intact|weakened|broken", "evidence": "<1-2 sentences with figures>"}],
+"risks": ["<0-3 risks that emerged or grew this quarter>"]}"""
 
 
 def _sources(release_text, tenq_text, yahoo_text, raw_vals):
@@ -290,7 +307,7 @@ def review_quarter(t, release_date, fyear, model=None, llm=None):
     prompt = _AS.get("thesis.quarter", QPROMPT).format(t=t, label=label, end=end.date(), book=btxt, prev=prev_txt, metrics=mtxt or "(not available)",
                             rel_date=rel.get("filing_date") or release_date, release=rtext[:16000] or "(not available)",
                             tenq=qtext[:11000] or "(no 10-Q for this quarter, e.g. the fourth quarter is covered by the 10-K)")
-    raw, cost = (llm or call_llm)([{"role": "user", "content": prompt}], model=model, max_tokens=2200)
+    raw, cost = (llm or call_llm)([{"role": "user", "content": prompt + "\n\n" + QSCHEMA}], model=model, max_tokens=2200)
     j = _json(raw)
     # KPIs: nur Namen aus dem Thesis Book, Werte gegen die Quellen pruefen
     names = {_norm(k["name"]): k["name"] for k in book["kpis"]}

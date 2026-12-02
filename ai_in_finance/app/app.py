@@ -68,21 +68,21 @@ padding:7px 8px;border-bottom:1px solid rgba(128,128,128,.3)}table.fr td{padding
 .ui-h{margin:0 0 4px}.ui-h h1{font-size:calc(25px*var(--bfs,1));font-weight:600;margin:0;padding:0;letter-spacing:-.01em}
 .ui-sub{color:rgba(128,128,128,1);font-size:calc(16px*var(--bfs,1));margin:2px 0 14px}
 .ui-step{display:flex;gap:10px;align-items:center;margin:0 0 6px}.ui-step b{font-size:calc(18px*var(--bfs,1));font-weight:600}
-.ui-num{width:24px;height:24px;border-radius:50%;background:rgba(55,138,221,.14);color:#378ADD;font-weight:600;display:flex;
+.ui-num{width:24px;height:24px;border-radius:50%;background:rgba(184,154,90,.14);color:light-dark(#8A6D32,#D9BF84);font-weight:600;display:flex;
 align-items:center;justify-content:center;font-size:calc(15.5px*var(--bfs,1));flex:none}
 .ui-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:6px 0 10px}
 .ui-kpi{background:rgba(128,128,128,.08);border-radius:12px;padding:11px 14px}.ui-kpi .l{font-size:calc(15.5px*var(--bfs,1));color:rgba(128,128,128,1)}
 .ui-kpi .v{font-size:calc(24px*var(--bfs,1));font-weight:600;margin-top:2px}.ui-kpi .s{font-size:calc(15px*var(--bfs,1));color:rgba(128,128,128,1)}
 .ui-pill{display:inline-block;font-size:calc(14.5px*var(--bfs,1));padding:2px 9px;border-radius:999px;background:rgba(128,128,128,.12);margin:0 4px 4px 0}
 .ui-pill.ok{background:rgba(29,158,117,.14);color:#1D9E75}.ui-pill.no{background:rgba(226,75,74,.14);color:#E24B4A}
-.ui-pill.run{background:rgba(55,138,221,.14);color:#378ADD}.ui-pill.wait{background:rgba(239,159,39,.16);color:#BA7517}
+.ui-pill.run{background:rgba(184,154,90,.14);color:light-dark(#8A6D32,#D9BF84)}.ui-pill.wait{background:rgba(239,159,39,.16);color:#BA7517}
 .ui-plan{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px;margin:6px 0 10px}
 .ui-pcard{border:1px solid rgba(128,128,128,.25);border-radius:12px;padding:11px 13px}
 .ui-pcard .t{font-weight:600}.ui-pcard .m{font-size:calc(15.5px*var(--bfs,1));color:rgba(128,128,128,1);margin-top:3px}
 .ui-tl{border-left:2px solid rgba(128,128,128,.25);margin:6px 0 6px 8px;padding-left:16px}
 .ui-tli{position:relative;padding:6px 0}.ui-tli:before{content:"";position:absolute;left:-23px;top:11px;width:12px;height:12px;
 border-radius:50%;background:rgba(128,128,128,.35);border:2px solid var(--background-color,#fff)}
-.ui-tli.ok:before{background:#1D9E75}.ui-tli.no:before{background:#E24B4A}.ui-tli.run:before{background:#378ADD}
+.ui-tli.ok:before{background:#1D9E75}.ui-tli.no:before{background:#E24B4A}.ui-tli.run:before{background:#B89A5A}
 .ui-tli .m{font-size:calc(15.5px*var(--bfs,1));color:rgba(128,128,128,1)}
 .ui-bar{display:flex;flex-direction:column;gap:8px;font-size:calc(15.5px*var(--bfs,1));color:rgba(128,128,128,1);padding:4px 2px}
 [data-testid="stSidebarNav"]::before{content:"";display:block;width:112px;height:112px;margin:0 auto 1.4rem;background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='9' fill='%230e2238'/><rect x='6.5' y='6.5' width='51' height='51' fill='none' stroke='%23b89a5a' stroke-width='1.8'/><rect x='11' y='11' width='42' height='42' fill='none' stroke='%23b89a5a' stroke-width='.8'/><text x='32' y='44' text-anchor='middle' font-family='Cormorant Garamond,Georgia,serif' font-weight='600' font-size='37' fill='%23d8c08a'>B</text></svg>") center/contain no-repeat}
@@ -92,14 +92,14 @@ border-radius:50%;background:rgba(128,128,128,.35);border:2px solid var(--backgr
 [data-testid="stAppDeployButton"]{display:none !important}
 [data-testid="stToolbar"] button,[data-testid="stToolbar"] [data-testid="stMainMenu"] *{color:#e9e1cf !important}
 [data-testid="stStatusWidget"]{color:#e9e1cf}
-.bh{margin:0 -2.2rem 1.4rem;background:light-dark(#0e2238,#262420);color:#f3ecdc;font-family:"IBM Plex Sans",system-ui,sans-serif}
+.bh{margin:0 -2.2rem 1.4rem;background:#1E1B16;color:#f3ecdc;font-family:"IBM Plex Sans",system-ui,sans-serif}
 .bh-top{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;min-height:62px;box-sizing:border-box;padding:8px calc(2.2rem + 48px) 8px 2.2rem;border-bottom:1px solid light-dark(#b89a5a,#8f7a4c)}
 .bh-wm{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:calc(34px*var(--bfs,1));letter-spacing:.34em;line-height:1;padding-left:.34em;color:#f3ecdc;text-align:center;white-space:nowrap}
 .bh-l,.bh-r{font-size:calc(12px*var(--bfs,1));letter-spacing:.16em;text-transform:uppercase;color:#b89a5a}.bh-r{text-align:right}
-.bt{display:flex;flex-wrap:wrap;gap:4px 22px;align-items:center;padding:7px 2.2rem;background:light-dark(#0a1a2c,#1f1d1a);font-size:calc(13.5px*var(--bfs,1));color:#d5dbe3;font-variant-numeric:tabular-nums}
+.bt{display:flex;flex-wrap:wrap;gap:4px 22px;align-items:center;padding:7px 2.2rem;background:#15130F;font-size:calc(13.5px*var(--bfs,1));color:#C9BFAA;font-variant-numeric:tabular-nums}
 .bh-demo{border:1px solid #b89a5a;color:#e2c98f;padding:2px 8px;border-radius:4px;letter-spacing:.18em}
 .bt-l{color:#b89a5a;letter-spacing:.06em;margin-right:3px}.bt .up{color:#4cc38a}.bt .dn{color:#f07a7a}
-.bt-a{margin-left:auto;color:light-dark(#7d8a9b,#8d877c);font-size:calc(12px*var(--bfs,1))}
+.bt-a{margin-left:auto;color:#8d877c;font-size:calc(12px*var(--bfs,1))}
 @media (max-width:900px){.bh-l{display:none}.bh-wm{font-size:calc(24px*var(--bfs,1))}}
 .st-key-ag_sel [role="radiogroup"]{gap:6px;display:flex;flex-direction:column;align-items:stretch}
 .st-key-ag_sel [role="radiogroup"] label{border:1px solid rgba(128,128,128,.28);border-radius:10px;padding:10px 12px;margin:0;width:100% !important;max-width:none;box-sizing:border-box}
@@ -111,8 +111,10 @@ border-radius:50%;background:rgba(128,128,128,.35);border:2px solid var(--backgr
 .ii{display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;border-radius:50%;border:1px solid rgba(128,128,128,.45);
 color:rgba(128,128,128,1);font:italic 600 11px/1 Georgia,serif;margin-left:7px;cursor:help;position:relative;vertical-align:2px}
 .ii:hover::after{content:attr(data-tip);position:absolute;left:50%;top:calc(100% + 7px);transform:translateX(-50%);width:max-content;max-width:320px;
-white-space:normal;background:#1d2329;color:#fff;font:400 calc(14px*var(--bfs,1))/1.45 system-ui,sans-serif;padding:8px 11px;border-radius:8px;z-index:999;
+white-space:normal;background:#1E1B16;color:#fff;font:400 calc(14px*var(--bfs,1))/1.45 system-ui,sans-serif;padding:8px 11px;border-radius:8px;z-index:999;
 box-shadow:0 6px 20px rgba(0,0,0,.2);text-align:left}
+.fm-k{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:6px 0 12px}.fm-k>div{background:rgba(128,128,128,.08);border-radius:8px;padding:9px 12px}.fm-k .l{font-size:calc(13px*var(--bfs,1));opacity:.75}.fm-k .v{font-size:calc(22px*var(--bfs,1));font-weight:600;line-height:1.3}.dl-g{font-weight:600;font-size:calc(14px*var(--bfs,1));margin:8px 0 2px;color:light-dark(#8A6D32,#D9BF84)}
+.wb-chip{display:inline-block;font-size:calc(12.5px*var(--bfs,1));border:1px solid rgba(128,128,128,.3);border-radius:6px;padding:0 6px;margin:0 4px 2px 0;opacity:.8}.wb-act{border:1px solid #B89A5A;border-radius:8px;padding:6px 10px;margin:2px 0}.pill-s{font-size:calc(13px*var(--bfs,1));border-radius:6px;padding:1px 8px;margin-left:6px;font-weight:600}.pill-s.s-broken{background:rgba(226,75,74,.15);color:light-dark(#A32D2D,#F7A1A1)}.pill-s.s-weakened{background:rgba(239,159,39,.18);color:light-dark(#8a5208,#FAC775)}.pill-s.s-intact,.pill-s.s-strengthened{background:rgba(29,158,117,.14);color:light-dark(#0F6E56,#7FD9B8)}.pill-s.s-revised,.pill-s.s-baseline,.pill-s.s-retired,.pill-s.s-new{background:rgba(184,154,90,.16);color:light-dark(#7A5F2C,#D9BF84)}
 .beta-b{display:inline-block;font-size:calc(14px*var(--bfs,1));font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:#B9770E;
 background:rgba(239,159,39,.15);border:1px solid rgba(239,159,39,.35);border-radius:6px;padding:0 6px;margin-left:10px;
 vertical-align:5px;line-height:18px;cursor:help}
@@ -813,6 +815,15 @@ def _home_open(o):
     if not o:
         return
     target = o.get("page")
+    if target == "research_wb" and o.get("t"):         # Thesen-Ausloeser: direkt in die Thesis Workbench
+        try:
+            from lib import thesis_workbench as tw
+            iss = tw.open_issues(o["t"].upper())
+            if iss:
+                st.session_state[f"wb_tid_{o['t'].upper()}"] = iss[0]["id"]
+        except Exception:
+            pass
+        target = "research"
     if target == "research" and o.get("t"):
         st.session_state["company"] = o["t"]
         st.session_state.pop("report_id", None)
@@ -876,7 +887,7 @@ def _ddmm(s_):
     return f"{int(s_[8:10])} {MON_DE[int(s_[5:7]) - 1]} {s_[2:4]}" if s_ and len(s_) >= 10 else "–"
 
 
-CH_PAL = ["#185FA5", "#1D9E75", "#7F77DD", "#D85A30", "#BA7517", "#D4537E", "#378ADD", "#5DCAA5", "#888780"]
+CH_PAL = ["#A87B1F", "#2E6FC0", "#B4472F", "#008F8C", "#7B4FA0", "#3E8E4E", "#C25E9A", "#A0522D", "#888780"]
 CH_CSS = """<style>
 .hbx{display:flex;flex-direction:column;gap:7px}.hbr{display:flex;align-items:center;gap:10px;font-size:calc(15.5px*var(--bfs,1))}
 .hbl{width:9.5em;flex:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.hbt{flex:1;display:flex;flex-direction:column;gap:2px}
@@ -890,7 +901,7 @@ CH_CSS = """<style>
 MON_DE = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 
 
-def _hbars(rows, labels, colors=("#378ADD", "#B4B2A9"), fmt=None):
+def _hbars(rows, labels, colors=("#B89A5A", "#B4B2A9"), fmt=None):
     """Horizontale Balkenpaare als HTML (ohne pyarrow): rows = [(Beschriftung, Wert A, Wert B)]."""
     fmt = fmt or (lambda v: _pct(v, 1))
     mx = max([max(a or 0, b or 0) for _, a, b in rows] + [1e-9])
@@ -941,6 +952,23 @@ def _received_dividends(days=365):
     return sum(x.get("amount") or 0 for x in tx if x.get("type") == "dividend" and x.get("date", "") >= since)
 
 
+def _xl_dl(sheets_fn, name, key, label="Excel"):
+    """Kleiner Download-Knopf (rechtsbuendig); die Tabelle wird erst beim Klick gebaut."""
+    from lib import downloads as dl
+
+    def _build():
+        return dl._xlsx({k: (v if isinstance(v, pd.DataFrame) else pd.DataFrame(v)) for k, v in sheets_fn().items()})
+    _, c = st.columns([6, 1.2])
+    c.download_button(label, _build, file_name=name, key=key, icon=":material/download:", width="stretch",
+                      mime="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet")
+
+
+def _flat(rows):
+    """Listen in Zellen als Text (z. B. 'via' bei der ETF-Durchschau)."""
+    return [{k: (", ".join(map(str, v)) if isinstance(v, (list, tuple)) else v) for k, v in r.items()
+             if not isinstance(v, dict)} for r in rows or []]
+
+
 def dividends_section():
     """Dividendenkalender: erwartete Zahlungen der naechsten 12 Monate, Rendite je Position, naechste Ex-Tage."""
     from lib import dividends as dv
@@ -980,6 +1008,8 @@ def dividends_section():
         nopay = [r["t"] for r in d["rows"] if not r["income"]]
         if nopay:
             st.caption("No dividend in the last 12 months: " + ", ".join(nopay))
+        _xl_dl(lambda: {"Dividends": _flat(d["rows"]), "Upcoming": _flat(d.get("upcoming"))},
+               f"dividends_{date.today()}.xlsx", "div_xl")
 
 
 def etf_section():
@@ -1029,6 +1059,8 @@ def etf_section():
             st.caption(f"Data source: {escape(w['proxy'])} ({escape(w['name'] or '')}) as US proxy with the "
                        f"same index, because Yahoo has no holdings data for the European UCITS versions"
                        + (" (VT tracks the FTSE Global All Cap, i.e. FTSE All-World plus small caps)." if w["proxy"] == "VT" else "."))
+            _xl_dl(lambda: {"Top 10 vs index": _flat(w["rows"]), "Outside top 10": _flat(w["extra"]),
+                            "Sectors": _flat(w["sectors"])}, f"world_etf_comparison_{date.today()}.xlsx", "wetf_xl")
         elif w is not None:
             st.caption("Yahoo currently has no holdings data for this ETF.")
     try:
@@ -1055,6 +1087,8 @@ def etf_section():
                          _pct(r["direct"]), _pct(r["etf"], 2), _pct(r["total"]), escape(", ".join(r["via"]) or "–")]
                         for r in d["rows"][:15]])
             st.caption("Bold = stock you hold directly that is also inside an ETF.")
+            _xl_dl(lambda: {"Look-through": _flat(d["rows"]), "ETFs": _flat(d["etfs"]), "Sectors": _flat(d.get("sectors"))},
+                   f"etf_lookthrough_{date.today()}.xlsx", "etf_xl")
         with c2:
             if d["sectors"]:
                 st.markdown(_hbars([(x["s"], x["direct"], x["etf"]) for x in d["sectors"]], ("Direct", "Via ETFs")),
@@ -1064,12 +1098,39 @@ def etf_section():
 def _portfolio_page(view, title):
     from lib import home_data as hd
     from portfolio_view import render_portfolio
-    payload = hd.portfolio_payload()
+    years = None
+    if view == "analysis":
+        avail, dflt = hd.portfolio_periods()
+        ui = ab.load_ui()
+        c1, c2, c3 = st.columns([1.3, 2.2, 1.6])
+        c1.markdown("<div class='small' style='margin-top:8px'>History window for risk, optimisation and backtest</div>",
+                    unsafe_allow_html=True)
+        opts = avail or [dflt]
+        pick = c2.segmented_control("Window", opts, default=ui.get("pf_years") if ui.get("pf_years") in opts else dflt,
+                                    format_func=lambda y: f"{y} year" + ("s" if y > 1 else ""), key="pf_years",
+                                    label_visibility="collapsed")
+        if pick and pick != ui.get("pf_years"):
+            ab.save_ui(pf_years=pick)
+        years = pick
+        if c3.button("Recalculate windows" if avail else "Add 1 and 5 years", key="pf_periods",
+                     icon=":material/refresh:", help="Recomputes risk, optimisation and backtest for 1, 3 and 5 years "
+                     "with today's prices and your own price targets (Yahoo, about a minute, no AI costs)."):
+            from lib import portfolio_periods as pp
+            with st.spinner("Loading prices and recomputing 1, 3 and 5 years …"):
+                try:
+                    pp.refresh()
+                    st.rerun()
+                except Exception as ex:
+                    st.error(f"Not recomputed: {ex}")
+    payload = hd.portfolio_payload(years)
     if not payload:
         ui_header(title)
         st.info("No portfolio data yet – first start a run under Setup and automation.")
         return False
     res = render_portfolio({**payload, "view": view, "title": title}, key=f"portfolio_{view}")
+    _xl_dl(lambda: {k: _flat(v) for k, v in payload.items()
+                    if isinstance(v, list) and v and isinstance(v[0], dict)} or {"Data": []},
+           f"{view}_{date.today()}.xlsx", f"pf_xl_{view}", label="Data as Excel")
     if res.open:
         st.session_state["company"] = res.open["t"]
         st.session_state.pop("report_id", None)
@@ -1285,6 +1346,7 @@ def page_research():
                 st.session_state.pop("confirm_committee", None)
                 st.rerun()
     payload = cd.company_payload(t)
+    payload, wb_cards = _wb_enrich(t, payload)
     res = render_company({**payload, "part": "top"}, key=f"company_{t}")
     if res.committee:
         st.session_state["confirm_committee"] = t
@@ -1320,8 +1382,15 @@ def page_research():
     if rid:
         report_viewer(t, rid)
     preview_section(t)
-    render_company({**payload, "part": "main"}, key=f"company_main_{t}")
+    committee_section(t)
+    thesis_workbench_section(t, wb_cards)
+    res_main = render_company({**payload, "part": "main"}, key=f"company_main_{t}")
+    if getattr(res_main, "thesis", None):
+        st.session_state[f"wb_tid_{t}"] = res_main.thesis["v"]
+        st.rerun()
     valuation_section(t)
+    forecast_model_section(t)
+    downloads_section(t)
     with st.expander("Rebuild reports"):
         st.caption("Rewrite the annual report and earnings review with the current agents, even if no "
                    "new filing exists (e.g. after a fix). Takes about 12 minutes, costs about $0.15.")
@@ -1367,6 +1436,308 @@ def valuation_section(t):
                 st.error(f"No AI case: {ex}")
                 return
         st.rerun()
+
+
+def _money(v, cur="USD", d=0):
+    if v is None:
+        return "–"
+    sym = {"USD": "$", "EUR": "€", "GBP": "£"}.get(cur or "USD", "")
+    return f"{'−' if v < 0 else ''}{sym}{abs(v):,.{d}f}" + ("" if sym else f" {cur}")
+
+
+def _p1(v):
+    return "–" if v is None else f"{v * 100:+.1f}%"
+
+
+def forecast_model_section(t):
+    """Eigenes Prognosemodell: Kursziel, Rating, Szenarien, Schaetzungen, Revisionen (lib/forward_model.py)."""
+    from lib import forward_model as fm
+    o = fm.latest(t)
+    with st.container(border=True, key=f"fm_box_{t}"):
+        c1, c2, c3 = st.columns([5, 1.3, 1.1])
+        sub = ("No model yet – builds a 5-year forecast with bull, base and bear case and an own price target "
+               "(about 20 seconds, AI drivers cost about $0.002).") if not o else (
+            f"updated {escape(o.get('created', '')[:10])} after {escape(str(o.get('trigger') or ''))} · drivers "
+            f"{'proposed by AI, bounded' if (o.get('meta') or {}).get('model') else 'from consensus and history'} · "
+            "Python computes EPS, DCF and price target")
+        c1.markdown(f"**Forecast model** {BETA_BADGE} <span class='ii' data-tip='Revenue growth, EBIT margin, D&A and "
+                    "capex per year are the drivers. Price target in 12 months = 50% DCF (5 plan years, 5 fade years, "
+                    "terminal value via NOPAT × (1 − g/RONIC)) + 50% target P/E × forward EPS; scenarios weighted "
+                    "25/50/25. BUY above +15% expected return, SELL below −10%.'>i</span><br>"
+                    f"<span class='small'>{sub}</span>", unsafe_allow_html=True)
+        if c2.button("Recalculate" if o else "Build model", key=f"fm_run_{t}", icon=":material/refresh:"):
+            ai = bool(ab.load_settings()["openrouter"])
+            with st.spinner("Loading actuals from Yahoo Finance and setting the drivers …"):
+                try:
+                    fm.run(t, trigger="manual", use_ai=ai)
+                    st.rerun()
+                except Exception as ex:
+                    st.error(f"Model not built: {ex}")
+        if not o:
+            return
+        c3.download_button("Excel", lambda: fm.export_xlsx(t), file_name=f"{t}_forecast_model.xlsx",
+                           mime="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                           key=f"fm_xl_{t}", icon=":material/download:")
+        a = o["actuals"]
+        cur = a.get("cur") or "USD"
+        hist = fm.history(t)
+        prev = hist[-2] if len(hist) >= 2 else None
+        rcol = {"BUY": "#1D9E75", "SELL": "#E24B4A"}.get(o.get("rating"), "var(--fm-acc,#B89A5A)")
+        tiles = [("Own price target (12m)", _money(o.get("pt"), cur), f"price {_money(a.get('price'), cur, 2)}"),
+                 ("Rating", f"<span style='color:{rcol}'>{escape(o.get('rating') or '–')}</span>",
+                  f"{_p1(o.get('ret'))} incl. dividend"),
+                 ("vs consensus target", _money(a.get("cons_pt"), cur) if a.get("cons_pt") else "–",
+                  (f"own target {abs(o['pt'] / a['cons_pt'] - 1) * 100:.0f}% "
+                   f"{'below' if o['pt'] < a['cons_pt'] else 'above'}") if a.get("cons_pt") and o.get("pt") else "no consensus"),
+                 ("Last revision", (_money(o["pt"] - prev["pt"], cur) if prev and prev.get("pt") is not None else "–"),
+                  f"from {_money(prev['pt'], cur)} ({escape(str(prev.get('trigger') or ''))}, {prev.get('date')})" if prev else "first version")]
+        st.markdown("<div class='fm-k'>" + "".join(f"<div><div class='l'>{l}</div><div class='v'>{v}</div><div class='l'>{s}</div></div>"
+                                                   for l, v, s in tiles) + "</div>", unsafe_allow_html=True)
+        txt = o.get("text") or {}
+        story = {"bull": txt.get("bull_case"), "base": txt.get("base_case"), "bear": txt.get("bear_case")}
+        rows = []
+        for s in ("bull", "base", "bear"):
+            r = o["scen"][s]
+            rows.append([f"<b>{s.capitalize()}</b>" if s == "base" else s.capitalize(), f"{o['weights'][s]:.0%}",
+                         _money(r["pt"], cur), _money(r["dcf_12m"], cur), _money(r.get("pe_val"), cur),
+                         f"{r['tv_share']:.0%}" if r.get("tv_share") else "–", escape(story[s] or "")])
+        html_table(["Scenario", "Weight", "Target", "DCF in 12m", "P/E value", "TV share", "What has to happen"], rows)
+        base = o["scen"]["base"]["rows"]
+        cons = {str(c.get("fy")): c for c in a.get("cons") or []}
+        fin = a.get("fin_cur") or cur
+        line = lambda lab, f: [lab] + [f(r) for r in base]
+        html_table(["Base case"] + [f"FY{r['fy']}E" for r in base], [
+            line(f"Revenue ({fin} bn)", lambda r: f"{r['rev'] / 1000:,.1f}"),
+            line("Growth", lambda r: f"{r['growth']:.1%}"),
+            line("EBIT margin", lambda r: f"{r['margin']:.1%}"),
+            line("<b>EPS (own)</b>", lambda r: f"<b>{r['eps']:.2f}</b>" if r.get("eps") is not None else "–"),
+            line("<span class='small'>EPS consensus</span>",
+                 lambda r: f"<span class='small'>{cons[str(r['fy'])]['eps']:.2f}</span>" if cons.get(str(r["fy"]), {}).get("eps") else "–"),
+            line(f"Free cash flow ({fin} bn)", lambda r: f"{r['ufcf'] / 1000:,.1f}"),
+            line("Capex % revenue", lambda r: f"{r['capex'] / r['rev']:.1%}")])
+        notes = []
+        if txt.get("key_driver"):
+            notes.append(f"Key driver: {escape(txt['key_driver'])}")
+        if (o.get("meta") or {}).get("ai_error"):
+            notes.append(f"AI drivers failed ({escape(o['meta']['ai_error'][:80])}) – defaults used")
+        d0 = o["drivers"]["base"]
+        notes.append(f"WACC {d0['wacc']:.1%} · perpetual growth {d0['tg']:.1%} · target P/E {d0['exit_pe']:.1f}x · "
+                     f"actuals as of {escape(str(a.get('asof', ''))[:10])} (Yahoo Finance)")
+        st.caption(" · ".join(notes))
+        with st.expander(f"Revisions ({len(hist)})"):
+            if len(hist) >= 2:
+                df = pd.DataFrame([{"date": h["date"], "Price target": h.get("pt"), "Share price": h.get("price")} for h in hist])
+                st.line_chart(df.groupby("date").last(), height=220, color=["#B89A5A", "#888780"])
+            yrs = sorted({y for h in hist for y in (h.get("eps") or {})})[:3]
+            html_table(["Date", "Trigger", "Price", "Target", "Rating"] + [f"EPS FY{y}" for y in yrs],
+                       [[h.get("date"), escape(str(h.get("trigger") or "")), _money(h.get("price"), cur, 2), _money(h.get("pt"), cur),
+                         h.get("rating") or "–"] + [f"{h['eps'][y]:.2f}" if (h.get("eps") or {}).get(y) is not None else "–" for y in yrs]
+                        for h in reversed(hist[-15:])])
+        with st.expander("Sensitivity of the DCF value per share (base case)"):
+            sg = o.get("sens") or {}
+            if sg.get("grid"):
+                html_table(["Perpetual growth \\ WACC"] + [f"{w:.1%}" for w in sg["wacc"]],
+                           [[f"{g:.1%}"] + [_money(v, cur) for v in row] for g, row in zip(sg["tg"], sg["grid"])])
+        with st.expander("Adjust drivers (base case)"):
+            st.caption("Change the base case; bull and bear keep their distance to it. Recalculates without new data "
+                       "or AI and is logged as a revision.")
+            yrs = [f"FY{r['fy']}E" for r in base]
+            ed = pd.DataFrame({"Driver": ["Revenue growth %", "EBIT margin %", "D&A % revenue", "Capex % revenue"],
+                               **{y: [round(d0[k][i] * 100, 2) for k in ("growth", "margin", "da_pct", "capex_pct")]
+                                  for i, y in enumerate(yrs)}})
+            new = st.data_editor(ed, hide_index=True, disabled=["Driver"], key=f"fm_ed_{t}", width="stretch")
+            e1, e2, e3, e4 = st.columns(4)
+            pe = e1.number_input("Target P/E", 4.0, 80.0, float(d0["exit_pe"]), 0.5, key=f"fm_pe_{t}")
+            wacc = e2.number_input("WACC %", 5.0, 16.0, round(d0["wacc"] * 100, 2), 0.25, key=f"fm_w_{t}")
+            tg = e3.number_input("Perpetual growth %", 0.0, 4.0, round(d0["tg"] * 100, 2), 0.25, key=f"fm_tg_{t}")
+            if e4.button("Recalculate", key=f"fm_re_{t}", type="primary"):
+                nb = dict(d0)
+                for j, k in enumerate(("growth", "margin", "da_pct", "capex_pct")):
+                    nb[k] = [round(float(new.iloc[j][y]) / 100, 4) for y in yrs]
+                nb.update({"exit_pe": float(pe), "wacc": float(wacc) / 100, "tg": float(tg) / 100})
+                drv = fm.rebase(o["drivers"], nb)
+                for s in ("bull", "bear"):
+                    drv[s]["tg"] = nb["tg"]
+                fm.recalc(t, drv)
+                st.rerun()
+
+
+def committee_section(t):
+    """Letztes Votum des Investment Committee (bisher nur als Datei vorhanden)."""
+    from lib import pipeline as pl
+    c = pl.last_committee(t)
+    if not c:
+        return
+    with st.container(border=True):
+        rec = (c.get("recommendation") or "no vote").upper()
+        col = {"BUY": "#1D9E75", "SELL": "#E24B4A"}.get(rec, "#B89A5A")
+        tp = f" · target {_money(c['target'])}" if c.get("target") else ""
+        st.markdown(f"**Investment Committee** {BETA_BADGE} <span class='small'>· vote of {escape(c.get('date') or '')}</span><br>"
+                    f"<span style='font-size:calc(18px*var(--bfs,1));font-weight:600;color:{col}'>{escape(rec)}</span>"
+                    f"<span class='small'>{escape(tp)}</span>", unsafe_allow_html=True)
+        with st.expander("Read the vote and minutes"):
+            try:
+                st.markdown(Path(c["path"]).read_text(encoding="utf-8"))
+            except Exception as ex:
+                st.caption(f"File not readable: {ex}")
+
+
+def downloads_section(t):
+    """Alle Agent-Ergebnisse dieser Firma einzeln und als ZIP (lib/downloads.py)."""
+    from lib import downloads as dl
+    items = dl.company_items(t)
+    with st.container(border=True, key=f"dl_box_{t}"):
+        h1, h2 = st.columns([5, 1.6])
+        h1.markdown(f"**Downloads** <span class='small'>· {len(items)} files from all agents for {escape(t)}</span>",
+                    unsafe_allow_html=True)
+        if not items:
+            st.caption("No agent results yet.")
+            return
+        h2.download_button("All as ZIP", lambda: dl.zip_bytes(items, t), file_name=f"{t}_BLUMBOERG_{date.today()}.zip",
+                           mime="application/zip", key=f"dl_zip_{t}", icon=":material/folder_zip:", type="primary")
+        groups = {}
+        for it in items:
+            groups.setdefault(it["group"], []).append(it)
+        for g, its in groups.items():
+            st.markdown(f"<div class='dl-g'>{escape(g)}</div>", unsafe_allow_html=True)
+            for i, it in enumerate(its[:6]):
+                c1, c2 = st.columns([5, 1.6])
+                c1.markdown(f"<span class='small'>{escape(it['label'])}</span>", unsafe_allow_html=True)
+                c2.download_button(it["fmt"], it["get"], file_name=it["name"], mime=it["mime"],
+                                   key=f"dl_{t}_{g}_{i}_{it['fmt']}", icon=":material/download:", width="stretch")
+
+
+def _wb_enrich(t, payload):
+    """Thesen der Firmenseite mit Workbench-Daten (ID, offen, letzte Entscheidung) ergaenzen; neue Thesen anhaengen."""
+    from lib import thesis_workbench as tw
+    try:
+        cs = tw.cards(t, payload)
+    except Exception:
+        return payload, []
+    rows = list(payload.get("theses") or [])
+    for r in rows:
+        k = tw._norm(r.get("thesis"))
+        c = next((c for c in cs if k in [tw._norm(c["thesis"])] + [tw._norm(h.get("thesis")) for h in c["history"]]), None)
+        if c:
+            r.update({"wb_id": c["id"], "wb_open": c["open"], "status": c["status"], "thesis": c["thesis"],
+                      "signpost": c["signpost"] or r.get("signpost"),
+                      "wb_last": f"{c['last']['date']}: {c['last']['summary']}" if c.get("last") else ""})
+    have = {r.get("wb_id") for r in rows}
+    for c in cs:
+        if c["id"] not in have:
+            rows.append({"thesis": c["thesis"], "status": c["status"] if c["status"] != "baseline" else "new",
+                         "statuses": {}, "evidence": "", "baseline": "", "signpost": c["signpost"], "wb_id": c["id"],
+                         "wb_open": c["open"],
+                         "wb_last": f"{c['last']['date']}: {c['last']['summary']}" if c.get("last") else ""})
+    return {**payload, "theses": rows}, cs
+
+
+def thesis_workbench_section(t, cs):
+    """Offene Thesen-Fragen und das Gespraech mit dem Thesen-Agenten (lib/thesis_workbench.py)."""
+    from lib import thesis_workbench as tw
+    opn = [c for c in cs if c["open"]]
+    tid = st.session_state.get(f"wb_tid_{t}")
+    if not opn and not tid:
+        return
+    with st.container(border=True, key=f"wb_box_{t}"):
+        if opn and not tid:
+            c1, c2 = st.columns([5, 1.6])
+            c1.markdown(f"**Thesis workbench** {BETA_BADGE} <span class='small'>· {len(opn)} "
+                        f"{'thesis needs' if len(opn) == 1 else 'theses need'} a decision: "
+                        + ", ".join(f"{escape(c['id'])} {escape(c['status'])}" for c in opn) + "</span>",
+                        unsafe_allow_html=True)
+            if c2.button("Resolve with agent", key=f"wb_go_{t}", type="primary", width="stretch"):
+                st.session_state[f"wb_tid_{t}"] = opn[0]["id"]
+                st.rerun()
+            return
+        c = next((x for x in cs if x["id"] == tid), None)
+        if not c:
+            st.session_state.pop(f"wb_tid_{t}", None)
+            return
+        wb = tw.load(t)
+        h1, h2, h3 = st.columns([4.6, 1.8, 0.9])
+        h1.markdown(f"**Thesis workbench · {escape(c['id'])}** <span class='pill-s s-{escape(c['status'])}'>{escape(c['status'])}</span>"
+                    f"<br><span class='small'>{escape(c['thesis'])}</span>", unsafe_allow_html=True)
+        auto = h2.toggle("Agent may apply changes itself", value=bool(wb.get("auto")), key=f"wb_auto_{t}")
+        if auto != bool(wb.get("auto")):
+            tw.set_auto(t, auto)
+        if h3.button("Close", key=f"wb_close_{t}", icon=":material/close:"):
+            st.session_state.pop(f"wb_tid_{t}", None)
+            st.rerun()
+        others = [x for x in cs if x["id"] != tid]
+        if others:
+            pick = st.segmented_control("Thesis", [x["id"] for x in cs], default=tid, key=f"wb_pick_{t}_{tid}",
+                                        label_visibility="collapsed",
+                                        format_func=lambda i: next(f"{x['id']} · {x['status']}" for x in cs if x["id"] == i))
+            if pick and pick != tid:
+                st.session_state[f"wb_tid_{t}"] = pick
+                st.rerun()
+        hist = wb["chats"].get(tid) or []
+        has_key = bool(ab.load_settings()["openrouter"])
+        if not hist:
+            st.caption("The agent pulls the data it needs (KPI history, quarter records, earnings review, news, model, "
+                       "your research) and starts with a diagnosis. About 20–40 seconds, a few cents at most.")
+            if st.button("Start diagnosis", key=f"wb_diag_{t}_{tid}", type="primary", disabled=not has_key):
+                with st.spinner("The agent is pulling data and diagnosing the thesis …"):
+                    try:
+                        tw.ask(t, tid)
+                    except Exception as ex:
+                        st.error(f"No answer: {ex}")
+                st.rerun()
+            if not has_key:
+                st.warning("No OpenRouter key – enter it under Settings first.")
+        for mi, m in enumerate(hist):
+            with st.chat_message("user" if m["role"] == "user" else "assistant"):
+                if m.get("tools"):
+                    st.markdown(" ".join(f"<span class='wb-chip'>{escape(x)}</span>" for x in m["tools"]), unsafe_allow_html=True)
+                st.markdown(m["content"])
+                applied = m.get("applied") or []
+                for ai, a in enumerate(m.get("actions") or []):
+                    done = ai < len(applied) and applied[ai]
+                    ca, cb = st.columns([5, 1.2])
+                    ca.markdown(f"<div class='wb-act'><b>{escape(tw.describe(a))}</b>"
+                                + (f"<br><span class='small'>{escape(str(a.get('note') or ''))}</span>" if a.get("note") else "")
+                                + "</div>", unsafe_allow_html=True)
+                    if done:
+                        cb.markdown(f"<span class='small'>{'✓ applied' if done.get('ok') else '✗ ' + escape(done.get('summary', ''))}</span>",
+                                    unsafe_allow_html=True)
+                    elif cb.button("Apply", key=f"wb_ap_{t}_{tid}_{mi}_{ai}", width="stretch"):
+                        r = tw.apply(t, tid, a)
+                        wb2 = tw.load(t)
+                        msg = wb2["chats"][tid][mi]
+                        msg["applied"] = (msg.get("applied") or []) + [None] * (len(msg.get("actions") or []) - len(msg.get("applied") or []))
+                        msg["applied"][ai] = r
+                        tw.save(t, wb2)
+                        if r.get("run"):
+                            _start_company_run(t, steps=[r["run"]], label=f"{t}: {r['run'].replace('_', ' ')} (thesis workbench)",
+                                               extra={"plan_args": {"force": [r["run"]]}} if r["run"] != "quarter_review" else None)
+                        st.rerun()
+                for a in applied:
+                    if a and a.get("run") and m.get("role") == "assistant" and wb.get("auto"):
+                        st.caption(f"Started: {a['run'].replace('_', ' ')} – results appear under Runs.")
+        if hist:
+            q = st.chat_input(f"Ask about {tid} …", key=f"wb_in_{t}_{tid}", disabled=not has_key)
+            if q:
+                with st.spinner("The agent is thinking …"):
+                    try:
+                        m = tw.ask(t, tid, q)
+                        for a in m.get("applied") or []:
+                            if a and a.get("run"):
+                                _start_company_run(t, steps=[a["run"]], label=f"{t}: {a['run'].replace('_', ' ')} (thesis workbench)")
+                    except Exception as ex:
+                        st.error(f"No answer: {ex}")
+                st.rerun()
+            b1, _ = st.columns([1.3, 5])
+            if b1.button("New conversation", key=f"wb_reset_{t}_{tid}", icon=":material/restart_alt:"):
+                tw.reset_chat(t, tid)
+                st.rerun()
+        jr = list(reversed(wb["journal"]))[:8]
+        if jr:
+            st.markdown("<div class='small' style='margin-top:6px;font-weight:600'>Journal</div>"
+                        + "".join(f"<div class='small'>{escape(j['date'])} · {escape(j['tid'])} · {escape(j['summary'])}"
+                                  + (" <i>(agent)</i>" if j.get("by") == "agent" else "")
+                                  + (f" – {escape(j['note'][:160])}" if j.get("note") else "") + "</div>" for j in jr),
+                        unsafe_allow_html=True)
 
 
 def report_viewer(t, rid):
@@ -1423,10 +1794,10 @@ CHAT_CSS = """<style>
 .ans .num.un{background:rgba(127,127,127,.12)}
 .ans .num.ctx{background:rgba(239,159,39,.16);border-bottom:2px dashed #BA7517}
 .ans .num[data-tip]:hover::after{content:attr(data-tip);position:absolute;left:0;top:calc(100% + 6px);z-index:50;width:max-content;
-max-width:420px;white-space:pre-line;background:#1d2329;color:#fff;font-size:calc(15.5px*var(--bfs,1));line-height:1.45;padding:8px 10px;border-radius:8px;
+max-width:420px;white-space:pre-line;background:#1E1B16;color:#fff;font-size:calc(15.5px*var(--bfs,1));line-height:1.45;padding:8px 10px;border-radius:8px;
 box-shadow:0 6px 20px rgba(0,0,0,.18);pointer-events:none}
 .ans .cite{display:inline-block;font-size:calc(14px*var(--bfs,1));line-height:16px;min-width:17px;text-align:center;border-radius:8px;
-background:rgba(55,138,221,.15);color:#378ADD;margin:0 1px;padding:0 4px;cursor:help;vertical-align:1px}
+background:rgba(184,154,90,.15);color:light-dark(#8A6D32,#D9BF84);margin:0 1px;padding:0 4px;cursor:help;vertical-align:1px}
 .srcs{font-size:calc(16px*var(--bfs,1))}.srcs .cited{font-weight:600}
 </style>"""
 
@@ -1507,6 +1878,25 @@ def page_chat():
                     st.error(f"No answer: {ex}")
                     return
         st.rerun()
+    if hist:
+        def _chat_md():
+            out = [f"# BLUMBOERG chat ({date.today()})", ""]
+            for m in hist:
+                if m["role"] == "user":
+                    out += [f"## {m['content']}", ""]
+                else:
+                    r = m.get("res") or {}
+                    out += [r.get("answer", ""), ""]
+                    fc = r.get("fc") or {}
+                    if fc.get("total"):
+                        out += [f"_Fact check: {fc.get('matched')}/{fc.get('total')} numbers found in the sources._", ""]
+                    srcs = r.get("sources") or []
+                    if srcs:
+                        out += ["Sources:"] + [f"[{i}] {h.get('label', '')}" for i, h in enumerate(srcs, 1)
+                                               if i in (r.get("cited") or range(1, len(srcs) + 1))] + [""]
+            return "\n".join(out).encode("utf-8")
+        st.download_button("Export chat (Markdown)", _chat_md, file_name=f"blumboerg_chat_{date.today()}.md",
+                           mime="text/markdown", key="chat_md", icon=":material/download:")
     if hist and st.button("Clear history"):
         st.session_state["chat"] = []
         st.rerun()
@@ -1530,7 +1920,7 @@ INS_CSS = """<style>.ins-r .ui-pill{flex:none;width:9.5em;overflow:hidden;text-o
 box-sizing:border-box;padding-left:6px;padding-right:6px}
 .ins-r{display:flex;gap:10px;align-items:baseline;padding:6px 0;border-top:1px solid rgba(128,128,128,.18);font-size:calc(17px*var(--bfs,1))}
 .ins-r:first-child{border-top:0}.ins-d{color:rgba(128,128,128,1);font-size:calc(15.5px*var(--bfs,1));min-width:70px}.ins-r a{text-decoration:none}
-.ins-r a:hover{text-decoration:underline}.ins-new{font-size:calc(14px*var(--bfs,1));font-weight:700;color:#185FA5;background:rgba(55,138,221,.13);
+.ins-r a:hover{text-decoration:underline}.ins-new{font-size:calc(14px*var(--bfs,1));font-weight:700;color:light-dark(#7A5F2C,#D9BF84);background:rgba(184,154,90,.13);
 border-radius:6px;padding:0 6px}</style>"""
 
 
@@ -1691,8 +2081,13 @@ def page_news():
         st.session_state["show_digest"] = True
     if st.session_state.get("show_digest"):
         st.divider()
-        c1, c2 = st.columns([6, 1])
+        c1, c3, c2 = st.columns([5, 1.3, 1])
         c1.subheader("News Digest")
+        import glob as _g
+        nd = sorted(_g.glob(str(AIF / "reports" / "news_*" / "*_news_digest.pdf")), key=os.path.getmtime)
+        if nd:
+            c3.download_button("PDF", Path(nd[-1]).read_bytes, file_name=Path(nd[-1]).name, mime="application/pdf",
+                               key="nd_pdf", icon=":material/download:")
         if c2.button("Close", key="close_digest"):
             st.session_state.pop("show_digest", None)
             st.rerun()
@@ -1779,7 +2174,7 @@ def page_log():
 LABEL_CSS = """<style>
 .lb-card{border:1px solid rgba(128,128,128,.25);border-radius:14px;padding:16px 18px;margin:4px 0 10px}
 .lb-card .meta{font-size:calc(15.5px*var(--bfs,1));color:rgba(128,128,128,1);margin-bottom:8px}
-.lb-card .sent{font-size:calc(19px*var(--bfs,1));line-height:1.6}.lb-card mark{background:#F5C451;color:#1d2329;border-radius:3px;padding:0 3px}
+.lb-card .sent{font-size:calc(19px*var(--bfs,1));line-height:1.6}.lb-card mark{background:#F5C451;color:#1E1B16;border-radius:3px;padding:0 3px}
 .lb-src{margin-top:12px;padding:10px 12px;border-radius:10px;background:rgba(128,128,128,.08);font-size:calc(16.5px*var(--bfs,1));line-height:1.55}
 .lb-src .h{font-weight:600;font-size:calc(15.5px*var(--bfs,1));margin-bottom:3px}.lb-src u{text-decoration-color:#1D9E75;text-underline-offset:2px}
 </style>"""
@@ -2114,6 +2509,8 @@ def tools_section():
                 state = "running" if running else ("finished" if p is None or p.returncode == 0 else f"exit code {p.returncode}")
                 with st.expander(f"Output ({state}, {time.strftime('%d %b %H:%M', time.localtime(log.stat().st_mtime))})", expanded=running):
                     st.code(txt[-6000:] or "(no output yet)", language=None)
+                    st.download_button("Download full output", txt.encode("utf-8"), file_name=log.name,
+                                       mime="text/plain", key=f"tool_dl_{i}", icon=":material/download:")
     if any(p.poll() is None for p in procs.values()):
         if st.button("Refresh output", icon=":material/refresh:"):
             st.rerun()

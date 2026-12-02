@@ -394,7 +394,7 @@ def _build_pdf(a, bt, pdf_path, title, texts, fc, portfolio_file, perf=None, tx_
             "Markowitz (1952), Portfolio selection."]
     if research:
         refs.append("[R] Research pipeline: theses from the annual report agent, thesis log of the earnings reviewer, "
-                    "investment committee votes, weekly forecaster log and news-tracker signals.")
+                    "investment committee votes, own forecast model (price target, rating) and news-tracker signals.")
     if perf:
         refs.insert(2, "Transaction exports: " + escape(", ".join(os.path.basename(f) for f in (tx_files or []))) +
                     "; TTWROR = daily chained returns excluding external cash flows, MWR = internal rate of return (XIRR).")
@@ -604,7 +604,7 @@ def _research_table(research, a, exhibit, source, table, usable, escape):
     """Research-Sicht je Position aus den anderen Agenten (Pipeline)."""
     from reportlab.platypus import KeepTogether
     col = {"intact": "#2D8A4E", "strengthened": "#2D8A4E", "weakened": "#C77700", "broken": "#C0392B"}
-    rows = [["Position", "Weight", "Theses (status)", "Committee", "Forecast", "News signals"]]
+    rows = [["Position", "Weight", "Theses (status)", "Committee", "Own target (model)", "News signals"]]
     w = a["weights"]
     for t, v in sorted(research.items(), key=lambda kv: -float(w.get(kv[0], 0) or 0)):
         if v.get("thesis_status"):
@@ -616,17 +616,19 @@ def _research_table(research, a, exhibit, source, table, usable, escape):
         c = v.get("committee") or {}
         com = f"{(c.get('recommendation') or 'n/a').upper()}" + (f", target {c['target']:,.0f}" if c.get("target") else "") + \
             (f" ({c['date']})" if c.get("date") else "") if c else "-"
-        f = v.get("forecast") or {}
-        fc_ = f"{f.get('direction')} ({f.get('low')}% to {f.get('high')}%)" if f else "-"
+        m = v.get("model") or {}
+        fc_ = (f"{m['pt']:,.0f} {m.get('rating') or ''} ({m['ret'] * 100:+.0f}%)" if m.get("pt") and m.get("ret") is not None
+               else "-")
         news = "; ".join(v.get("news_flags") or []) or (f"sentiment {v['sentiment']:+.0f}" if v.get("sentiment") is not None else "-")
         rows.append([f"<b>{escape(t)}</b>", P_(w.get(t)), th, escape(com), escape(fc_), escape(news)])
     return KeepTogether([exhibit("Research view by position (annual report theses, earnings reviews, committee, "
-                                 "forecaster, news tracker)"),
+                                 "own forecast model, news tracker)"),
                          table(rows, [usable * 0.11, usable * 0.08, usable * 0.22, usable * 0.20, usable * 0.12,
                                       usable * 0.27]),
                          source("Agent outputs of the research pipeline [R]: thesis status from the latest earnings "
                                 "review (thesis log), committee recommendation with 6-month target in the trading "
-                                "currency, weekly forecast, flags of the latest news digest.")])
+                                "currency, 12-month target, rating and expected return of the own forecast model, "
+                                "flags of the latest news digest.")])
 
 
 def P_(x):
@@ -657,7 +659,7 @@ def make_tools(state):
 
     def get_research_views() -> str:
         """Research view by position from the other agents: thesis status (earnings reviews), investment committee
-        recommendation and target, weekly forecast and news-tracker signals."""
+        recommendation and target, own forecast model and news-tracker signals."""
         from .pipeline import research_text
         return research_text(state["research"]) if state.get("research") else "No research views available."
 
@@ -747,14 +749,30 @@ def make_tools(state):
     return [get_portfolio_analysis, get_backtest, get_actual_performance, get_research_views, build_portfolio_review]
 
 
-SYSTEM = dedent("""
-    You are a portfolio manager reviewing a client portfolio (base currency EUR, benchmark MSCI ACWI). All figures come
-    from the calculated data; never invent numbers. Treat optimizer outputs as model suggestions: point out estimation
-    error, concentration and turnover, and do not follow a model blindly. Recommendations must respect the stated
-    constraints and are for academic purposes, not investment advice. When a transaction history exists, judge the
-    client's past decisions honestly (what worked, what did not, timing) without hindsight moralising. Use tools one at
-    a time; reply TERMINATE when done.
-""").strip() + "\n" + STYLE_RULES
+SYSTEM = """ROLE
+You are the portfolio manager reviewing the investor's portfolio.
+
+[[INVESTOR_PROFILE]]
+
+JUDGEMENT
+- Optimizer weights are estimates, not instructions: point out estimation error, concentration and turnover, and
+  do not follow a model blindly. With a short history window, prefer minimum variance or HRP over max Sharpe.
+- "Max Sharpe (own targets)" uses the investor's own price targets from the forecast model: say where it differs
+  from the history-based result and why.
+- Thesis status counts more than past returns.
+[[STATUS_SCALE]]
+- When a transaction history exists, judge past decisions honestly (what worked, what did not, timing) without
+  hindsight moralising.
+- Each recommendation: action (hold / add / trim / review), position, size change in percentage points, and a
+  reason tied to a thesis or a risk figure. Respect the stated position and sector limits.
+
+[[COMMON_RULES]]
+- All figures come from the calculated data (base currency and benchmark as stated there).
+
+Reply TERMINATE when done.
+
+STYLE
+[[STYLE_RULES]]"""
 
 
 NOTES_FILE = Path(__file__).resolve().parents[1] / "portfolios" / "decision_notes.csv"
@@ -809,8 +827,14 @@ def prepare_portfolio_data(portfolio_file=None, transaction_files=None, holdings
         else:
             raise ValueError("need portfolio_file, transaction_files or holdings_files")
         print("Analyse wird berechnet (Kurse, Risiko, Optimierung) ...")
+        try:                                        # eigene Kursziele (Prognosemodell) als Renditeerwartung
+            from .portfolio_periods import model_returns
+            mu_model = model_returns([p["ticker"] for p in portfolio], build_missing=True)
+        except Exception as e:
+            print(f"Eigene Renditeerwartungen nicht verfuegbar: {e}")
+            mu_model = None
         a = pe.analyze(portfolio, years_hist=years_hist, rf=rf, cap=cap, sector_cap=sector_cap, prices=prices,
-                       curr=curr, fund=fund)
+                       curr=curr, fund=fund, mu_model=mu_model)
     if run_backtest and bt is None:
         print("Walk-forward-Backtest wird berechnet ...")
         sectors = [a["fund"][t]["sector"] for t in a["tickers"]]
@@ -823,8 +847,16 @@ def prepare_portfolio_data(portfolio_file=None, transaction_files=None, holdings
         print(f"Portfolio-Snapshot nicht gespeichert: {e}")
     try:                                            # fuer das Portfolio-Dashboard (reports/site/portfolio.html)
         from .html_site import save_portfolio_data
+        try:                                        # Zeitfenster 1/3/5 Jahre fuer die App (reines Python)
+            from .portfolio_periods import variants
+            pf_ = [{"ticker": t, "weight": float(a["weights"][t])} for t in a["tickers"]]
+            var_ = variants(a, bt, pf_, rf=rf, cap=cap, sector_cap=sector_cap, run_backtest=run_backtest,
+                            mu_model=a.get("mu_model"))
+        except Exception as e:
+            print(f"Zeitfenster nicht berechnet: {e}")
+            var_ = None
         save_portfolio_data(a, bt, perf, {t: v for t, v in (research or {}).items() if t in set(a["tickers"])},
-                            name=name, title=title)
+                            name=name, title=title, variants=var_)
     except Exception as e:
         print(f"Dashboard-Daten nicht gespeichert: {e}")
     return a, bt, perf, tx_files, hold_files
@@ -863,8 +895,8 @@ def run_portfolio_review(llm_config, portfolio_file=None, save_dir="reports/port
         msg = ("Review the portfolio. 1) Call get_portfolio_analysis and get_backtest. 2) Call build_portfolio_review with "
                "headline, summary, risk_commentary, optimization_commentary, backtest_commentary and recommendations. ")
     if state["research"]:
-        msg += ("Also call get_research_views: the recommendations must take the thesis status, committee votes and news "
-                "signals of the positions into account (e.g. weakened or broken theses, sell votes). ")
+        msg += ("Also call get_research_views: the recommendations must take the thesis status, own price targets and news "
+                "signals of the positions into account (e.g. weakened or broken theses, own targets well below the price). ")
     msg += "Cite figures exactly as given and mark them [1]. If the tool returns a SELF-CHECK list, revise once and rebuild."
     msg += _AS.extra("portfolio.extra")
     try:

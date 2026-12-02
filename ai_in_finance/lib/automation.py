@@ -23,11 +23,10 @@ STATE = RES / "automation_state.json"
 LOG = RES / "automation_log.jsonl"
 TASK = "FINRobot Automatik"
 
-AGENTS = [  # key, Anzeige, Art, Standard an, Standardtakt in Tagen
+AGENTS = [  # key, Anzeige, Art, Standard an, Standardtakt in Tagen (retired: forecast, Dez. 2026)
     ("news", "News Tracker", "takt", True, 1),
     ("earnings_review", "Earnings Review", "ereignis", True, None),
     ("annual_report", "Annual Report", "ereignis", True, None),
-    ("forecast", "Forecast", "takt", True, 7),
     ("preview", "Earnings Preview", "ereignis", True, None),
     ("portfolio", "Portfolio Manager", "takt", True, 7),
     ("brief", "Weekly Brief", "takt", True, 7),
