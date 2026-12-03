@@ -1,0 +1,94 @@
+{
+ "ticker": "META",
+ "fyear": "2025",
+ "created": "2026-11-27T18:43",
+ "model": "google/gemini-4-neon",
+ "cost": 0.061533000000000004,
+ "annual_report": "../reports/META_2025_claude-haiku-5.5_pipeline/META_2025_annual_report.pdf",
+ "theses": [
+  {
+   "id": "T1",
+   "thesis": "Ad pricing and impression growth keep revenue growing near 20% into 2027.",
+   "signpost": "Q4 2026 results (early 2027): ad impressions growth at or above 10% and average price per ad growth at or above 8%.",
+   "short": "Ad pricing and impressions sustain ~20% revenue growth",
+   "milestones": [
+    {
+     "kpi": "Ad impressions growth y/y",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 10.0,
+     "unit": "%",
+     "text": "Ad impressions growth >= 10% YoY"
+    },
+    {
+     "kpi": "Average price per ad growth y/y",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 8.0,
+     "unit": "%",
+     "text": "Average price per ad growth >= 8% YoY"
+    },
+    {
+     "kpi": "Revenue growth y/y",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 18.0,
+     "unit": "%",
+     "text": "Revenue growth >= 18% YoY"
+    }
+   ]
+  },
+  {
+   "id": "T2",
+   "thesis": "Free cash flow falls again in 2026 because capex growth outpaces operating cash flow.",
+   "signpost": "FY2026 free cash flow reported in the early 2027 10-K is below the 2025 level of $43.59 billion [1].",
+   "short": "Capex growth pushes free cash flow lower",
+   "milestones": []
+  },
+  {
+   "id": "T3",
+   "thesis": "At the current price, the stock needs growth close to its historical pace, so a fade in consensus growth would push returns below the cost of capital.",
+   "signpost": "FY2027 consensus revenue stays at or above $313 billion (about 22% growth) in the next quarterly consensus updates through Q4 2026 results (early 2027) [3].",
+   "short": "Valuation requires sustaining ~22% revenue growth",
+   "milestones": [
+    {
+     "kpi": "Revenue growth y/y",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 20.0,
+     "unit": "%",
+     "text": "Revenue growth >= 20% YoY"
+    }
+   ]
+  },
+  {
+   "id": "T4",
+   "thesis": "Reality Labs losses stay near $19 billion a year and cap EPS growth until the AI and hardware payoff is visible.",
+   "signpost": "The FY2026 10-K (early 2027) reports a Reality Labs operating loss at or below $19.19 billion [1].",
+   "short": "Reality Labs losses stay near $19B, capping EPS",
+   "milestones": []
+  }
+ ],
+ "kpis": [
+  {
+   "name": "Revenue growth y/y",
+   "unit": "%",
+   "definition": "Year-over-year percentage change in total quarterly revenue."
+  },
+  {
+   "name": "Ad impressions growth y/y",
+   "unit": "%",
+   "definition": "Year-over-year percentage change in ad impressions delivered across Family of Apps."
+  },
+  {
+   "name": "Average price per ad growth y/y",
+   "unit": "%",
+   "definition": "Year-over-year percentage change in average price per ad across Family of Apps."
+  },
+  {
+   "name": "Operating margin",
+   "unit": "%",
+   "definition": "Income from operations divided by total revenue."
+  }
+ ]
+}

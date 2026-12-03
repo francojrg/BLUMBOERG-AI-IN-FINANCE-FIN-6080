@@ -1,0 +1,81 @@
+{
+ "ticker": "AMZN",
+ "fyear": "2025",
+ "created": "2026-11-27T18:34",
+ "model": "google/gemini-4-neon",
+ "cost": 0.062538,
+ "annual_report": "../reports/AMZN_2025_claude-haiku-5.5/AMZN_2025_annual_report.pdf",
+ "theses": [
+  {
+   "id": "T1",
+   "thesis": "AWS keeps compounding fast enough to fund the capex build-out.",
+   "signpost": "AWS sales growth of at least 18% and operating margin of at least 35% in each 2026 quarterly report.",
+   "short": "AWS compounding funds capex build-out",
+   "milestones": []
+  },
+  {
+   "id": "T2",
+   "thesis": "Capex peaks and free cash flow recovers in 2026.",
+   "signpost": "FY2026 free cash flow above $25 billion in the February 2027 10-K, with capex growth slowing.",
+   "short": "Capex peaks and free cash flow recovers",
+   "milestones": []
+  },
+  {
+   "id": "T3",
+   "thesis": "The valuation requires above-trend growth, so returns are exposed to any slowdown.",
+   "signpost": "FY2026 reported revenue at or above the $829 billion consensus in the February 2027 10-K.",
+   "short": "Valuation requires above-trend revenue growth",
+   "milestones": [
+    {
+     "kpi": "Revenue growth y/y",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 12.0,
+     "unit": "%",
+     "text": "Consolidated revenue growth >= 12% YoY"
+    }
+   ]
+  },
+  {
+   "id": "T4",
+   "thesis": "Regulatory and legal costs stay contained relative to the earnings base.",
+   "signpost": "No new settlement or tax reserve above $2.5 billion disclosed in 2026 filings.",
+   "short": "Regulatory and legal costs stay contained",
+   "milestones": [
+    {
+     "kpi": "Operating margin",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 10.0,
+     "unit": "%",
+     "text": "Consolidated operating margin >= 10%"
+    },
+    {
+     "kpi": "Net margin",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 8.0,
+     "unit": "%",
+     "text": "Consolidated net margin >= 8%"
+    }
+   ]
+  }
+ ],
+ "kpis": [
+  {
+   "name": "Revenue growth y/y",
+   "unit": "%",
+   "definition": "Year-over-year percentage change in consolidated net sales."
+  },
+  {
+   "name": "Operating margin",
+   "unit": "%",
+   "definition": "Consolidated operating income as a percentage of net sales."
+  },
+  {
+   "name": "Net margin",
+   "unit": "%",
+   "definition": "Consolidated net income as a percentage of net sales."
+  }
+ ]
+}

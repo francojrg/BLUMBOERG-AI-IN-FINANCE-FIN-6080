@@ -4,13 +4,12 @@ Stand 27.11.2026. In VS Code: diese Datei öffnen und mit `Strg+Shift+V` die Vor
 
 ---
 
-## 1. Die drei großen Ordner im Repository `FinRobot/`
+## 1. Die zwei großen Ordner im Repository
 
 | Ordner | Was drin ist | Anfassen? |
 |---|---|---|
 | **`ai_in_finance/`** | **Unser Projekt**: App, eigene Agenten, Daten, Reports, Evaluation | ja – hier passiert alles |
 | `finrobot_autogen/` | FinRobot-Bibliothek (Basis). Darin einige eigene Erweiterungen, siehe Abschnitt 6 | selten |
-| `finrobot_equity/`, `finrobot_desktop/` | weitere Teile des Original-Repos | nein |
 
 ---
 

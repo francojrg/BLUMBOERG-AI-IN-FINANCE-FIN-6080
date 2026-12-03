@@ -1,0 +1,92 @@
+{
+ "ticker": "DHR",
+ "fyear": "2025",
+ "created": "2026-11-27T18:39",
+ "model": "google/gemini-4-neon",
+ "cost": 0.06219,
+ "annual_report": "../reports/DHR_2025_claude-haiku-5.5_pipeline/DHR_2025_annual_report.pdf",
+ "theses": [
+  {
+   "id": "T1",
+   "thesis": "Biotechnology consumables growth will keep offsetting Life Sciences weakness through 2026.",
+   "signpost": "Biotechnology core sales growth at or above 5% and Life Sciences core sales turning positive in each 2026 quarterly report, with the first read at the Q4 2026 report in February 2027.",
+   "short": "Biotech consumables offset Life Sciences weakness",
+   "milestones": [
+    {
+     "kpi": "Non-GAAP core revenue growth y/y",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 3.0,
+     "unit": "%",
+     "text": "Non-GAAP core revenue growth >= 3% YoY"
+    }
+   ]
+  },
+  {
+   "id": "T2",
+   "thesis": "The current valuation requires growth well above history, so at consensus growth the shares are unlikely to earn their cost of capital.",
+   "signpost": "FY2026 reported revenue of at least $26.26B (about 6.9% growth), per the February 2027 annual filing [3].",
+   "short": "Valuation requires growth above consensus expectations",
+   "milestones": [
+    {
+     "kpi": "Revenue growth y/y",
+     "measure": "level",
+     "op": "<=",
+     "threshold": 6.9,
+     "unit": "%",
+     "text": "Reported revenue growth <= 6.9% YoY"
+    }
+   ]
+  },
+  {
+   "id": "T3",
+   "thesis": "Earnings momentum will continue as estimates keep rising.",
+   "signpost": "Q4 2026 EPS at or above consensus and FY2026 EPS of at least $8.59, reported in February 2027 [3].",
+   "short": "Earnings momentum continues with rising estimates",
+   "milestones": []
+  },
+  {
+   "id": "T4",
+   "thesis": "Shareholder returns will outrun free cash flow, so balance-sheet capacity narrows.",
+   "signpost": "FY2026 buybacks below $3.0B in the February 2027 annual filing, or net debt rising again in that filing [2].",
+   "short": "Shareholder returns outrun FCF, narrowing balance sheet",
+   "milestones": [
+    {
+     "kpi": "Free cash flow margin",
+     "measure": "level",
+     "op": "<=",
+     "threshold": 20.0,
+     "unit": "%",
+     "text": "Free cash flow margin <= 20%"
+    }
+   ]
+  }
+ ],
+ "kpis": [
+  {
+   "name": "Non-GAAP core revenue growth y/y",
+   "unit": "%",
+   "definition": "Year-over-year organic revenue growth excluding currency and M&A impacts."
+  },
+  {
+   "name": "Revenue growth y/y",
+   "unit": "%",
+   "definition": "Year-over-year percentage change in GAAP reported total revenue."
+  },
+  {
+   "name": "Free cash flow margin",
+   "unit": "%",
+   "definition": "Free cash flow as a percentage of total revenue."
+  },
+  {
+   "name": "Gross margin",
+   "unit": "%",
+   "definition": "Gross profit as a percentage of total revenue."
+  },
+  {
+   "name": "Operating margin",
+   "unit": "%",
+   "definition": "GAAP operating profit as a percentage of total revenue."
+  }
+ ]
+}

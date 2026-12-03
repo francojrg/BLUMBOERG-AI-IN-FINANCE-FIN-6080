@@ -1,0 +1,95 @@
+{
+ "ticker": "GOOG",
+ "fyear": "2025",
+ "created": "2026-11-27T18:41",
+ "model": "google/gemini-4-neon",
+ "cost": 0.063885,
+ "annual_report": "../reports/GOOG_2025_claude-haiku-5.5/GOOG_2025_annual_report.pdf",
+ "theses": [
+  {
+   "id": "T1",
+   "thesis": "Google Cloud's margin expansion continues and lifts group operating margin above 32% in FY2026.",
+   "signpost": "Cloud operating margin stays above 20% in each FY2026 quarterly report, with Cloud growth above 30% in the Q4 2026 report (early 2027).",
+   "short": "Cloud margin expansion lifts group operating margin",
+   "milestones": [
+    {
+     "kpi": "Google Cloud operating margin",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 20.0,
+     "unit": "%",
+     "text": "Google Cloud operating margin >= 20%"
+    },
+    {
+     "kpi": "Operating margin",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 32.0,
+     "unit": "%",
+     "text": "Group operating margin >= 32%"
+    }
+   ]
+  },
+  {
+   "id": "T2",
+   "thesis": "Free cash flow recovers toward or above its 2025 level of $73.3 billion in FY2026 as operating cash flow outgrows capex.",
+   "signpost": "FY2026 free cash flow reported at or above $73.3 billion in the Q4 2026 results (early 2027).",
+   "short": "Free cash flow recovers above $73.3 billion",
+   "milestones": [
+    {
+     "kpi": "Free cash flow margin",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 18.0,
+     "unit": "%",
+     "text": "Free cash flow margin >= 18%"
+    }
+   ]
+  },
+  {
+   "id": "T3",
+   "thesis": "Earnings estimates keep rising, so FY2026 EPS consensus stays above $12.76 despite recent misses.",
+   "signpost": "Q4 2026 EPS at or above consensus in early 2027, and FY2026 EPS consensus held at or above $12.76.",
+   "short": "EPS growth keeps FY2026 consensus above $12.76",
+   "milestones": []
+  },
+  {
+   "id": "T4",
+   "thesis": "At the current enterprise value the stock earns less than its cost of capital unless revenue growth stays near 21% for a decade.",
+   "signpost": "FY2026 revenue growth at or above the 24% consensus in the early 2027 results.",
+   "short": "Revenue growth stays above 24% to justify valuation",
+   "milestones": [
+    {
+     "kpi": "Revenue growth y/y",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 24.0,
+     "unit": "%",
+     "text": "Revenue growth >= 24% YoY"
+    }
+   ]
+  }
+ ],
+ "kpis": [
+  {
+   "name": "Google Cloud operating margin",
+   "unit": "%",
+   "definition": "Google Cloud operating income divided by Google Cloud revenue."
+  },
+  {
+   "name": "Operating margin",
+   "unit": "%",
+   "definition": "Consolidated operating income as a percentage of total revenues."
+  },
+  {
+   "name": "Free cash flow margin",
+   "unit": "%",
+   "definition": "Operating cash flow minus capital expenditures as a percentage of total revenues."
+  },
+  {
+   "name": "Revenue growth y/y",
+   "unit": "%",
+   "definition": "Year-over-year percentage change in consolidated total revenues."
+  }
+ ]
+}

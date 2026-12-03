@@ -1,0 +1,101 @@
+{
+ "ticker": "BE",
+ "fyear": "2025",
+ "created": "2026-11-27T18:37",
+ "model": "google/gemini-4-neon",
+ "cost": 0.06245099999999999,
+ "annual_report": "../reports/BE_2025_claude-haiku-5.5_pipeline/BE_2025_annual_report.pdf",
+ "theses": [
+  {
+   "id": "T1",
+   "thesis": "Bloom's revenue keeps compounding because AI and utility demand is converting into delivered sites.",
+   "signpost": "Fremont reaches a 2 GW annual run rate by end-2026, and FY2026 revenue lands within the $4.41-4.64 billion consensus range [3].",
+   "short": "AI and utility demand compounds revenue",
+   "milestones": [
+    {
+     "kpi": "Revenue growth y/y",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 20.0,
+     "unit": "%",
+     "text": "Revenue growth >= 20% YoY"
+    }
+   ]
+  },
+  {
+   "id": "T2",
+   "thesis": "Bloom keeps relying on refinancing and equity issuance until operating cash flow covers its debt.",
+   "signpost": "Share count growth below 5% year over year in the FY2026 10-K (early 2027), with full-year free cash flow positive.",
+   "short": "Cash flow must cover debt without dilution",
+   "milestones": [
+    {
+     "kpi": "Free cash flow margin",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 0.0,
+     "unit": "%",
+     "text": "Free cash flow margin >= 0% (positive FCF)"
+    }
+   ]
+  },
+  {
+   "id": "T3",
+   "thesis": "The current valuation needs earnings to convert within two years; at today's price the market is paying for growth well beyond history.",
+   "signpost": "A positive GAAP net income quarter in 2026, and FY2026 EPS consensus holding at or above $3.27 [3].",
+   "short": "Valuation requires rapid earnings conversion",
+   "milestones": [
+    {
+     "kpi": "Net margin",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 0.0,
+     "unit": "%",
+     "text": "GAAP net margin >= 0% (positive GAAP net income)"
+    }
+   ]
+  },
+  {
+   "id": "T4",
+   "thesis": "Gross margin expansion continues as volumes scale and one-off charges fade.",
+   "signpost": "Product gross margin is reported above its 2025 level in the Q1 2026 results, with no new Electrolyzer reserves.",
+   "short": "Gross margins expand as volumes scale",
+   "milestones": [
+    {
+     "kpi": "Gross margin (GAAP)",
+     "measure": "yoy",
+     "op": ">=",
+     "threshold": 1.0,
+     "unit": "%",
+     "text": "GAAP gross margin up >= 1% YoY"
+    }
+   ]
+  }
+ ],
+ "kpis": [
+  {
+   "name": "Revenue growth y/y",
+   "unit": "%",
+   "definition": "Year-over-year percentage change in quarterly revenue."
+  },
+  {
+   "name": "Gross margin (GAAP)",
+   "unit": "%",
+   "definition": "GAAP gross profit as a percentage of total revenue."
+  },
+  {
+   "name": "Operating margin",
+   "unit": "%",
+   "definition": "Operating income as a percentage of total revenue."
+  },
+  {
+   "name": "Net margin",
+   "unit": "%",
+   "definition": "GAAP net income as a percentage of total revenue."
+  },
+  {
+   "name": "Free cash flow margin",
+   "unit": "%",
+   "definition": "Free cash flow as a percentage of total revenue."
+  }
+ ]
+}

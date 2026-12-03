@@ -1,0 +1,104 @@
+{
+ "ticker": "ABNB",
+ "fyear": "2025",
+ "created": "2026-11-27T19:05",
+ "model": "google/gemini-4-neon",
+ "cost": 0.054474,
+ "annual_report": "../reports/ABNB_2025_claude-haiku-5.5_pipeline/ABNB_2025_annual_report.pdf",
+ "theses": [
+  {
+   "id": "T1",
+   "thesis": "Operating margin recovers in 2026 as sales and marketing growth falls below revenue growth.",
+   "signpost": "In the 2026 quarterly 10-Qs, sales and marketing growth is below revenue growth in Q2 and Q3, and the FY2026 10-K shows operating margin at or above 23%.",
+   "short": "Operating margin recovers as S&M slows",
+   "milestones": [
+    {
+     "kpi": "Operating margin",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 23.0,
+     "unit": "%",
+     "text": "Operating margin >= 23%"
+    }
+   ]
+  },
+  {
+   "id": "T2",
+   "thesis": "Buybacks keep shrinking the share count, funded from free cash flow.",
+   "signpost": "Quarterly share count falls below 589 million by the Q4 2026 report, and repurchases stay at or below free cash flow in each 2026 quarter.",
+   "short": "FCF-funded buybacks shrink share count",
+   "milestones": [
+    {
+     "kpi": "Free cash flow margin",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 35.0,
+     "unit": "%",
+     "text": "Free cash flow margin >= 35%"
+    }
+   ]
+  },
+  {
+   "id": "T3",
+   "thesis": "The stock needs consensus earnings to keep rising, because the current valuation implies returns close to the cost of capital.",
+   "signpost": "The Q2 2026 (June quarter) EPS beats estimates, and FY2026 consensus EPS rises above $5.58 by the Q3 2026 report.",
+   "short": "Consensus EPS must rise to support valuation",
+   "milestones": [
+    {
+     "kpi": "Revenue growth y/y",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 10.0,
+     "unit": "%",
+     "text": "Revenue growth >= 10% YoY"
+    }
+   ]
+  },
+  {
+   "id": "T4",
+   "thesis": "The IRS dispute is resolved without a cash payment above the existing reserve.",
+   "signpost": "A Tax Court ruling or settlement is disclosed in a 2026 10-Q or 10-K, with a payment at or below the existing reserve.",
+   "short": "IRS dispute resolves within existing reserve",
+   "milestones": [
+    {
+     "kpi": "Net margin",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 20.0,
+     "unit": "%",
+     "text": "Net margin >= 20%"
+    },
+    {
+     "kpi": "Free cash flow margin",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 35.0,
+     "unit": "%",
+     "text": "Free cash flow margin >= 35%"
+    }
+   ]
+  }
+ ],
+ "kpis": [
+  {
+   "name": "Operating margin",
+   "unit": "%",
+   "definition": "Operating income divided by total revenue."
+  },
+  {
+   "name": "Free cash flow margin",
+   "unit": "%",
+   "definition": "Free cash flow divided by total revenue."
+  },
+  {
+   "name": "Revenue growth y/y",
+   "unit": "%",
+   "definition": "Year-over-year percentage change in total revenue."
+  },
+  {
+   "name": "Net margin",
+   "unit": "%",
+   "definition": "Net income divided by total revenue."
+  }
+ ]
+}
