@@ -224,6 +224,13 @@ def portfolio_switcher():
                            key=f"pf_switch_{cur}_{st.session_state.get('pf_v', 0)}",
                            help="Switch between your portfolios and the DEMO portfolio. Company reports are shared; "
                                 "brief, review and dashboard are kept per portfolio.")
+    try:                                              # laufende Analyse: Wechsel ist gesperrt, das soll man sehen
+        if pf.run_active():
+            lr = ab.latest_run() or ""
+            st.sidebar.caption(f"An analysis is running (started {lr[11:13]}:{lr[13:15]}). You can switch portfolios when "
+                               "it has finished, or after “Stop run” under Setup and automation.")
+    except Exception:
+        pass
     if sel == cur:
         return
     try:
