@@ -46,6 +46,10 @@ CSS = r"""
 .kpi.sm .v{font-size:calc(22px*var(--bfs,1))}
 .pos{color:var(--pos)}.neg{color:var(--neg)}
 .pill{display:inline-block;font-size:calc(14.5px*var(--bfs,1));font-weight:500;padding:2px 9px;border-radius:999px;white-space:nowrap}
+.alertb{display:flex;gap:12px;align-items:center;padding:10px 14px;margin:0 0 12px;border-radius:10px;background:var(--rdbg);color:var(--rd);font-size:calc(15.5px*var(--bfs,1))}
+.agf{display:flex;gap:6px;flex-wrap:wrap;margin:2px 0 6px}.agc{font-size:calc(13px*var(--bfs,1));padding:2px 10px;border-radius:999px;cursor:pointer;border:1px solid transparent;background:var(--accbg);color:var(--acc)}
+.agc.on{border-color:currentColor}.agc.ag-company,.agt.ag-company{background:var(--decbg);color:var(--dec)}.agc.ag-strategic,.agt.ag-strategic{background:var(--rdbg);color:var(--rd)}.agc.ag-tactical,.agt.ag-tactical{background:var(--accbg);color:var(--acc)}
+.agh{margin:10px 0 2px}.agt{font-size:calc(12px*var(--bfs,1));padding:1px 7px;border-radius:999px;white-space:nowrap}.agb{flex:none;pointer-events:none}
 .p-decide{background:var(--decbg);color:var(--dec)}.p-read{background:var(--rdbg);color:var(--rd)}.p-none{background:var(--okbg);color:var(--ok)}
 .row{display:flex;gap:12px;align-items:flex-start;padding:10px 6px;border-top:1px solid var(--line);border-radius:8px}
 .row:first-of-type{border-top:0}
@@ -137,6 +141,7 @@ export default function(component){
  <button class="btn" id="rf">${svgIco('M20 11a8 8 0 10-2.3 5.7M20 4v7h-7')} Refresh</button>
  <button class="btn pri" id="run">${svgIco('M7 4v16l13-8z')} Start analysis</button></div>`;
 
+ if(D.alert){h+=`<div class="alertb"><span class="grow">${esc(D.alert.text)}</span><button class="btn" id="alb">${D.alert.kind==='own'?'Open automation':'Open settings'}</button></div>`}
  h+=`<div class="grid">`;
  const seg=(n,c)=>tt?`<i style="width:${n/tt*100}%;background:${c};display:inline-block;height:100%"></i>`:'';
  h+=`<div class="kpi c3"><div class="l">${K.value!=null?'Portfolio value':'Model portfolio'}${ii('Current market value of your holdings in EUR, from your transactions and live quotes (Yahoo, refreshed every 15 minutes).')}</div><div class="v">${K.value!=null?eur(K.value):'weights only'}</div>
@@ -154,15 +159,32 @@ export default function(component){
  if(D.headline||D.summary){h+=`<div class="brief c12"><div class="ico" style="background:var(--accbg);color:var(--acc)">${svgIco('M4 5h16v14H4zM8 9h8M8 13h5')}</div>
    <div class="grow"><b>${esc(D.headline)}</b><div class="sm mut" style="margin-top:2px">${esc(D.summary||'')}</div></div>
    <div style="display:flex;gap:8px;flex:none"><button class="btn" id="bpdf">${svgIco('M12 4v11M7 10l5 5 5-5M5 20h14')} PDF</button><button class="btn" id="bdoc">${svgIco('M9 12l2 2 4-4M4 5h16v14H4z')} With fact check</button></div></div>`}
+ const S=D.since;
+ if(S){const SN=(S.thesis||[]).length+(S.reports||[]).length+(S.moves||[]).length+(S.news||[]).length;
+  const PL={broken:'p-decide',weakened:'p-read',intact:'p-none',strengthened:'p-none'};
+  const grp=(t,rows)=>rows.length?`<div class="sm mut" style="margin:10px 0 2px">${t}</div>${rows.join('')}`:'';
+  h+=`<div class="card c12"><div class="ch"><h3>Since your last visit${ii('What changed since you last opened the app on an earlier day: thesis status, new reports, price moves of 5% or more and material headlines. Rule-based, no model call. Thesis and price changes need one earlier visit to compare with.')}</h3><span class="meta">${S.boot?'first visit · showing the last 7 days':esc(fmtDate(S.date))+' · '+(S.days===1?'yesterday':S.days+' days ago')} · ${SN} change${SN===1?'':'s'}</span></div>`;
+  if(!SN) h+=`<div class="empty">Nothing changed.</div>`;
+  h+=grp('Thesis status',(S.thesis||[]).map(x=>`<div class="row click" style="align-items:center;padding:7px 6px" data-t="${esc(x.t)}" data-go="research_wb"><span class="tk" style="min-width:64px">${esc(x.t)}</span><div class="grow sm clamp" title="${esc(x.thesis)}">${esc(x.thesis)}</div><span class="pill ${PL[x.from]||''}">${TH[x.from]||esc(x.from)}</span><span class="mut">→</span><span class="pill ${PL[x.to]||''}">${TH[x.to]||esc(x.to)}</span></div>`));
+  h+=grp('New reports',(S.reports||[]).map(x=>`<div class="row click" style="align-items:center;padding:7px 6px" ${x.page?'':`data-t="${esc(x.t)}"`}><span class="tk" style="min-width:64px">${esc(x.t)}</span><div class="grow sm">${esc(x.title)}</div><span class="sm mut">${esc(fmtDate(x.date))}</span></div>`));
+  h+=grp('Price moves of 5% or more',(S.moves||[]).map(x=>`<div class="row click" style="align-items:center;padding:7px 6px" data-t="${esc(x.t)}"><span class="tk" style="min-width:64px">${esc(x.t)}</span><div class="grow sm mut">since ${esc(fmtDate(S.date))}</div><span class="${cls(x.chg)}">${pct(x.chg,1)}</span></div>`));
+  h+=grp('Material headlines',(S.news||[]).map(x=>`<div class="row click" style="align-items:center;padding:7px 6px" data-url="${esc(x.url)}"><span class="tk" style="min-width:64px">${esc(x.t)}</span><div class="grow sm clamp">${esc(x.title)}</div><span class="sm mut">${esc(fmtDate(x.date))}</span></div>`));
+  h+=`</div>`}
  }
 
  // ---------- Handlungsbedarf + Termine
  if(PART==='full'){
- h+=`<div class="card c7"><div class="ch"><h3>Action needed</h3><span class="meta">rule-based from all agents · click opens research</span></div>`;
- if(!(D.actions||[]).length) h+=`<div class="empty">No position needs action.</div>`;
- (D.actions||[]).slice(0,6).forEach(a=>{h+=`<div class="row click" data-t="${esc(a.t)}"${a.thesis?' data-wb="1" title="Opens the thesis workbench"':''}><span class="pill p-${a.level}" style="min-width:84px;text-align:center">${LV[a.level]}</span>
-   <div class="grow"><div><span class="tk">${esc(a.t)}</span>${a.w!=null?` <span class="mut sm">· ${pct(a.w,1,false)}</span>`:''}</div>
-   <div class="sm mut clamp" title="${esc(a.why)}">${esc(a.why)}</div>${a.next?`<div class="sm" style="margin-top:3px">→ ${esc(a.next)}</div>`:''}</div></div>`});
+ const AG={company:['Company-specific','thesis affected by news or results','Resolve','Opens the thesis workbench'],strategic:['Strategic','portfolio structure and risk','Open analysis','Opens the portfolio analysis'],tactical:['Tactical','price and timing','Open company','Opens the company page']};
+ const ACTS=D.actions||[], AC={};ACTS.forEach(a=>{AC[a.cat]=(AC[a.cat]||0)+1});
+ h+=`<div class="card c7"><div class="ch"><h3>Action needed${ii('Grouped by rule from the trigger type: thesis status is company-specific, weight and risk concentration are strategic, price, news flow and dates are tactical. A position appears once, in the group of its leading trigger; other triggers show as tags.')}</h3><span class="meta">rule-based from all agents</span></div>`;
+ if(!ACTS.length) h+=`<div class="empty">No position needs action.</div>`;
+ else{h+=`<div class="agf"><span class="agc on" data-c="all">All ${ACTS.length}</span>`+Object.keys(AG).filter(k=>AC[k]).map(k=>`<span class="agc ag-${k}" data-c="${k}">${AG[k][0].split('-')[0]} ${AC[k]}</span>`).join('')+`</div>`;
+ Object.keys(AG).filter(k=>AC[k]).forEach(k=>{h+=`<div class="agg" data-c="${k}"><div class="agh"><b>${AG[k][0]}</b> <span class="mut sm">${AG[k][1]}</span></div>`;
+  ACTS.filter(a=>a.cat===k).slice(0,5).forEach(a=>{const lab=k==='company'&&a.level!=='decide'?'Discuss':AG[k][2];
+   h+=`<div class="row click" data-t="${esc(a.t)}" data-go="${k==='company'||(a.thesis&&k==='tactical')?'research_wb':k==='strategic'?'analysis':'research'}" title="${AG[k][3]}"><span class="pill p-${a.level}" style="min-width:84px;text-align:center">${LV[a.level]}</span>
+   <div class="grow"><div><span class="tk">${esc(a.t)}</span>${a.w!=null?` <span class="mut sm">· ${pct(a.w,1,false)}</span>`:''}${(a.also||[]).map(x=>` <span class="agt ag-${x.cat}">Also: ${esc(x.label)}</span>`).join('')}</div>
+   <div class="sm mut clamp" title="${esc(a.why)}">${esc(a.why)}</div>${a.next?`<div class="sm" style="margin-top:3px">→ ${esc(a.next)}</div>`:''}</div><span class="btn agb">${lab}</span></div>`});
+  h+=`</div>`})}
  h+=`</div>`;
  }
  if(PART!=='top'){
@@ -190,7 +212,9 @@ export default function(component){
 
  // ---------- Interaktion
  const $=s=>root.querySelector(s), $$=s=>[...root.querySelectorAll(s)];
- $$('.row.click').forEach(r=>r.onclick=()=>{if(r.dataset.url){window.open(r.dataset.url,'_blank','noopener')}else if(r.dataset.t){go(r.dataset.wb?'research_wb':'research',r.dataset.t)}});
+ $$('.row.click').forEach(r=>r.onclick=()=>{if(r.dataset.url){window.open(r.dataset.url,'_blank','noopener')}else if(r.dataset.t){go(r.dataset.go||(r.dataset.wb?'research_wb':'research'),r.dataset.t)}});
+ $$('.agc').forEach(c=>c.onclick=()=>{$$('.agc').forEach(x=>x.classList.toggle('on',x===c));$$('.agg').forEach(g=>g.style.display=(c.dataset.c==='all'||g.dataset.c===c.dataset.c)?'':'none')});
+ if($('#alb'))$('#alb').onclick=()=>go(D.alert&&D.alert.kind==='own'?'run':'settings');
  if($('#run'))$('#run').onclick=()=>go('run'); if($('#rf'))$('#rf').onclick=()=>setTriggerValue('refresh',Date.now());
  if($('#kact'))$('#kact').onclick=()=>setTriggerValue('jump',Date.now());
  if($('#kne')&&ne) $('#kne').onclick=()=>go('research',ne.t);

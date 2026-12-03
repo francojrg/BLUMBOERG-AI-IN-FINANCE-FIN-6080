@@ -207,16 +207,22 @@ def home_payload(tickers=None, refresh=False, events_fn=None, news_fn=None):
 
     # Handlungsbedarf
     actions = []
+    n_th = {x["t"]: x["n_th"] for x in positions}
     for p in bpos:
         if p.get("level") in ("decide", "read"):
             it = items.get(p["ticker"].upper(), {})
+            live = [x for x in p.get("triggers") or [] if x.get("level") in ("decide", "read")]
+            cat, also = _act_group(live)
+            # Ein Termin allein ist noch keine Entscheidung: nur zeigen, wenn Thesen an dem Ergebnis haengen
+            if live and all(x.get("code") == "earnings_soon" for x in live) and not n_th.get(p["ticker"].upper()):
+                continue
             trig = [x["text"] for x in p.get("triggers") or [] if x.get("level") == p["level"]] or \
                    [x["text"] for x in p.get("triggers") or []]
             actions.append({"t": p["ticker"].upper(), "level": p["level"], "w": _num(p.get("weight")),
                             "why": _clean(it.get("what") or (trig[0] if trig else "")),
-                            "next": _clean(it.get("next_step")), "more": trig[1:3],
+                            "next": _clean(it.get("next_step")), "more": trig[1:3], "cat": cat, "also": also,
                             "thesis": any("thesis" in str(x.get("code") or "") for x in p.get("triggers") or [])})
-    actions.sort(key=lambda a: (a["level"] != "decide", -(a["w"] or 0)))
+    actions.sort(key=lambda a: (ACT_ORDER.index(a["cat"]), a["level"] != "decide", -(a["w"] or 0)))
 
     # Kennzahlen
     stats = dash.get("stats") or {}
@@ -305,6 +311,8 @@ def home_payload(tickers=None, refresh=False, events_fn=None, news_fn=None):
         "positions": positions, "actions": actions, "upcoming": upcoming[:8], "announced": announced,
         "news": news, "events_updated": ev_updated, "run": _last_run(), "gaps": brief.get("gaps") or [],
         "quotes_asof": max((v.get("asof", "") for v in q.values()), default=None),
+        "since": _visit_since(bpos, q, tickers, news, brief.get("date")) if bpos else None,
+        "alert": _budget_alert(),
     }
 
 
@@ -407,7 +415,18 @@ def portfolio_payload(years=None):
     pos.sort(key=lambda x: -(x["w"] or 0))
     has_tx = _num(perf.get("final_value")) is not None
     bt = dash.get("backtest") or {}
+    var = {}
+    for y, v in (dash.get("variants") or {}).items():           # Zeitfenster je Karte umschaltbar (portfolio_periods)
+        vb = v.get("backtest") or {}
+        var[str(y)] = {"stats": v.get("stats") or {}, "bench_stats": v.get("bench_stats") or {},
+                       "opt": [{"k": k, "name": STRAT_DE.get(k, k), **(x or {})} for k, x in (v.get("opt_stats") or {}).items()],
+                       "opt_w": {STRAT_DE.get(k, k): x for k, x in (v.get("opt_weights") or {}).items()},
+                       "bt": {"start": vb.get("start"), "end": vb.get("end"),
+                              "stats": [{"name": STRAT_DE.get(k, k), **(x or {})} for k, x in (vb.get("stats") or {}).items()],
+                              "curves": [{"name": STRAT_DE.get(k, k), **(_curve(x) or {})} for k, x in (vb.get("curves") or {}).items()]},
+                       "rc": {t: (r or {}).get("risk_contrib") for t, r in (v.get("risk") or {}).items()}}
     return {
+        "variants": var, "attr_periods": perf.get("attribution_periods") or [], "cap_set": dash.get("cap_set"),
         "date": dash.get("date"), "title": "Portfolio", "mode": "tx" if has_tx else "weights",
         "cap": dash.get("cap"), "sector_cap": dash.get("sector_cap"), "years_hist": dash.get("years_hist"),
         "stats": dash.get("stats") or {}, "bench_stats": dash.get("bench_stats") or {},
@@ -492,6 +511,148 @@ def news_payload(tickers, days=21):
 
 
 # ------------------------------------------------------------------ Brief-Seite
+# ------------------------------------------------------------------ Seit dem letzten Besuch, Budget-Hinweis
+VISITS = RESEARCH / "visits.json"
+MOVE_MIN = 0.05          # Kursbewegung seit dem letzten Besuch, ab der sie gezeigt wird
+
+
+def _thesis_key(text):
+    text = str(text or "")
+    head = text.split(":")[0].strip()
+    return head if re.fullmatch(r"T\d+", head) else text[:40]
+
+
+def _visit_since(bpos, q, tickers, news, brief_date=None):
+    """Aenderungen seit dem letzten Besuch an einem frueheren Tag (Thesenstatus, neue Reports, Kurse, Meldungen).
+    Der Stand jedes Besuchstags wird je Portfolio in research/visits.json abgelegt; rein regelbasiert."""
+    today = date.today().isoformat()
+    try:
+        pid = (_load(RESEARCH / "portfolios" / "index.json") or {}).get("active") or "default"
+    except Exception:
+        pid = "default"
+    cur = {"date": today,
+           "theses": {p["ticker"].upper(): {_thesis_key(x.get("thesis")): x.get("status") for x in p.get("theses") or []
+                                            if x.get("status")} for p in bpos},
+           "prices": {t: v.get("price") for t, v in (q or {}).items() if _num(v.get("price"))}}
+    allv = _load(VISITS) or {}
+    st = allv.get(pid) or {}
+    base, latest = st.get("baseline"), st.get("latest")
+    if latest and latest.get("date") != today:
+        base = latest
+    allv[pid] = {"baseline": base, "latest": cur}
+    try:
+        VISITS.write_text(json.dumps(allv), encoding="utf-8")
+    except OSError:
+        pass
+    boot = base is None
+    if boot:                              # erster Besuch: die letzten 7 Tage, ohne Thesen- und Kursvergleich
+        base = {"date": (date.today() - timedelta(days=7)).isoformat(), "theses": {}, "prices": {}}
+    since = base["date"]
+    names = {p["ticker"].upper(): {_thesis_key(x.get("thesis")): str(x.get("thesis") or "") for x in p.get("theses") or []}
+             for p in bpos}
+    thesis = []
+    for t, th in cur["theses"].items():
+        for k, stt in th.items():
+            old = (base["theses"].get(t) or {}).get(k)
+            if old and old != stt:
+                thesis.append({"t": t, "thesis": names[t].get(k, k)[:110], "from": old, "to": stt})
+    rank = {"broken": 0, "weakened": 1, "strengthened": 2, "intact": 3}
+    thesis.sort(key=lambda x: rank.get(x["to"], 9))
+    reports = []
+    try:
+        from .company_data import load_index
+        seen = set()
+        for e in sorted(load_index(), key=lambda e: e.get("date", ""), reverse=True):
+            k = (e.get("ticker"), e.get("kind"))
+            if e.get("date", "") > since and e.get("ticker") in tickers and k not in seen:
+                seen.add(k)
+                reports.append({"t": e["ticker"], "date": e["date"],
+                                "title": e.get("title") or ("Annual report FY" + str(e.get("fy") or "")
+                                                            if e.get("kind") == "annual" else "Earnings review")})
+    except Exception:
+        pass
+    if brief_date and brief_date > since:
+        reports.insert(0, {"t": "Portfolio", "date": brief_date, "title": "Weekly brief", "page": "home"})
+    moves = []
+    for t in tickers:
+        a, b = _num((base["prices"] or {}).get(t)), _num(cur["prices"].get(t))
+        if a and b and abs(b / a - 1) >= MOVE_MIN:
+            moves.append({"t": t, "chg": b / a - 1})
+    moves.sort(key=lambda x: -abs(x["chg"]))
+    nw = [x for x in news or [] if x.get("date", "") > since][:5]
+    return {"date": since, "days": (date.today() - date.fromisoformat(since)).days, "boot": boot,
+            "thesis": thesis[:6], "reports": reports[:6], "moves": moves[:6], "news": nw}
+
+
+def _budget_alert():
+    """Hinweis, wenn nichts mehr aktualisiert wird: API-Guthaben aufgebraucht oder eigenes Monatsbudget erreicht."""
+    runs = sorted(glob.glob(str(RESEARCH / "pipeline_runs" / "*.json")), reverse=True)[:15]
+    pat = re.compile(r"limit exceeded|budget|\b402\b|insufficient|credit", re.I)
+    last_ok, hit = None, None
+    for i, f in enumerate(runs):
+        d = _load(f) or {}
+        steps = d.get("steps") or []
+        ok = [x for x in steps if x.get("ok", x.get("status") == "ok")]
+        stamp = str(d.get("finished") or d.get("started") or Path(f).stem)[:10]
+        if i == 0:
+            bad = [x for x in steps if not x.get("ok", True) and pat.search(str(x.get("error") or ""))]
+            if bad:
+                hit = {"n": len(bad), "of": len(steps), "date": stamp}
+            else:
+                break
+        if ok and not last_ok and i > 0:
+            last_ok = stamp
+            break
+    if hit:
+        return {"kind": "api", "text": f"API budget used up: {hit['n']} of {hit['of']} steps failed in the last run on "
+                                       f"{hit['date']}." + (f" Last successful update: {last_ok}." if last_ok else "")}
+    try:
+        from .automation import status
+        a = status()
+        if a.get("enabled") and a.get("budget") and a.get("spent", 0) >= a["budget"]:
+            return {"kind": "own", "text": f"Monthly automation budget of USD {a['budget']:.2f} reached "
+                                           f"(spent {a['spent']:.2f}). Scheduled runs pause until next month."}
+    except Exception:
+        pass
+    return None
+
+
+# Handlungsbedarf in drei Gruppen, regelbasiert aus dem Ausloeser-Code (kein LLM, reproduzierbar)
+ACT_GROUP = {"thesis_broken": "company", "thesis_weakened": "company", "thesis_milestones": "company",
+             "news_thesis_alert": "company", "committee_sell": "company", "story_escalating": "company",
+             "overweight_weak_thesis": "strategic", "overweight": "strategic", "risk_concentration": "strategic",
+             "earnings_soon": "tactical", "news_price_divergence": "tactical", "news_volume": "tactical",
+             "analyst_negative": "tactical"}
+ACT_ALSO = {"overweight": "Weight above limit", "overweight_weak_thesis": "Weight above limit",
+            "risk_concentration": "Risk concentration", "earnings_soon": "Earnings soon",
+            "news_price_divergence": "Price vs. news", "news_volume": "News volume", "analyst_negative": "Analyst cuts",
+            "thesis_broken": "Thesis broken", "thesis_weakened": "Thesis weakened", "news_thesis_alert": "News on thesis",
+            "committee_sell": "Committee: sell", "story_escalating": "Story escalating", "thesis_milestones": "Milestones"}
+ACT_ORDER = ("company", "strategic", "tactical")
+
+
+def _act_group(triggers):
+    """(Gruppe, [{cat, label}]): Gruppe des fuehrenden Ausloesers, weitere Ausloeser als Zusatz-Tags."""
+    cats = []
+    for x in triggers or []:
+        c = str(x.get("code") or "")
+        g = ACT_GROUP.get(c, "company" if "thesis" in c else "tactical")
+        cats.append((g, ACT_ALSO.get(c, c.replace("_", " ").capitalize()), c))
+    if not cats:
+        return "tactical", []
+    # Gruppe = der fuehrende Ausloeser der hoechsten Stufe (derselbe, der als Begruendung angezeigt wird)
+    top = "decide" if any(x.get("level") == "decide" for x in triggers) else "read"
+    main = next(g for (g, _, _), x in zip(cats, triggers) if x.get("level") == top)
+    also, seen = [], set()
+    for g, lab, c in cats:
+        if c == "overweight_weak_thesis":
+            g, lab = "company", "Thesis weakened"
+        if g != main and lab not in seen:
+            seen.add(lab); also.append({"cat": g, "label": lab})
+    return main, also[:2]
+
+
+
 def _act_status(t, triggers):
     try:
         from .action_state import status
@@ -541,7 +702,9 @@ def brief_payload(news_days=7):
     for p in data.get("positions") or []:
         t = p["ticker"].upper()
         it = items.get(t, {})
+        cat, also = _act_group([x for x in p.get("triggers") or [] if x.get("level") in ("decide", "read")])
         pos.append({"t": t, "name": p.get("name"), "level": p.get("level", "none"), "w": _num(p.get("weight")),
+                    "cat": cat, "also": also,
                     "rc": _num(p.get("risk_contrib")), "chg": _num((q.get(t) or {}).get("chg")),
                     "what": hl(_clean(it.get("what"))), "why": hl(_clean(it.get("why"))), "next": hl(_clean(it.get("next_step"))),
                     "triggers": [{"level": x.get("level"), "text": x.get("text"), "source": x.get("source")} for x in p.get("triggers") or []],

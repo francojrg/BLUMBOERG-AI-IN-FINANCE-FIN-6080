@@ -424,9 +424,18 @@ def expected_returns(r, bench_r, rf=0.02, erp=0.05, shrink=0.5):
 
 
 # =============================================================== Gesamtanalyse
+def effective_cap(cap, n):
+    """Mit wenigen Titeln erzwingt eine enge Grenze gleiche Gewichte (n x cap nahe 1, z. B. 10 Titel bei 10 %): dann
+    unterscheiden sich die Strategien nicht. Grenze in diesem Fall auf 1,5 / n anheben."""
+    if n and cap * n < 1.5:
+        return min(1.0, round(1.5 / n, 4))
+    return cap
+
+
 def analyze(portfolio, years_hist=3, rf=0.02, cap=0.10, sector_cap=0.35, prices=None, curr=None, fund=None, mu_model=None):
     """Analyse des aktuellen Portfolios plus Optimierungsvorschlaege. Alle Betraege in EUR."""
     tickers = [p["ticker"] for p in portfolio]
+    cap_set, cap = cap, effective_cap(cap, len(tickers))
     bench_t = list(BENCHMARKS.values())
     if prices is None:
         prices, curr = download_prices(tickers + bench_t)
@@ -508,7 +517,7 @@ def analyze(portfolio, years_hist=3, rf=0.02, cap=0.10, sector_cap=0.35, prices=
             opt_stats[k].update({"exp_return_model": ero, "sharpe_model": (ero - rf) / vol if vol else None})
     return {"date": date.today().isoformat(), "tickers": tickers, "weights": w, "values": values, "positions": pos,
             "structure": structure, "stats": stats, "bench_stats": bench_stats, "stress": stress, "cov_shrink": shrink,
-            "corr": corr, "mu": mu, "opt": opt, "opt_stats": opt_stats, "frontier": frontier, "rf": rf, "cap": cap,
+            "corr": corr, "mu": mu, "opt": opt, "opt_stats": opt_stats, "frontier": frontier, "rf": rf, "cap": cap, "cap_set": cap_set,
             "sector_cap": sector_cap, "port_curve": (1 + port_r).cumprod(),
             "bench_curve": (1 + bench_r.fillna(0)).cumprod(), "prices": prices, "fund": fund, "years_hist": years_hist,
             "mu_model": {t: float(mu_own[t]) for t in tickers if t in (mu_model or {})} if mu_own is not None else None}
@@ -522,6 +531,7 @@ def backtest(prices, tickers, current_w, lookback_years=3, rebalance="QE", rf=0.
     need = prices.index[-1] - pd.DateOffset(years=lookback_years + 2)
     keep = [i for i, t in enumerate(tickers) if prices[t].first_valid_index() is not None
             and prices[t].first_valid_index() <= need]
+    cap = effective_cap(cap, len(keep))
     excluded = [t for i, t in enumerate(tickers) if i not in keep]
     tickers = [tickers[i] for i in keep]
     current_w = np.asarray(current_w, float)[keep]

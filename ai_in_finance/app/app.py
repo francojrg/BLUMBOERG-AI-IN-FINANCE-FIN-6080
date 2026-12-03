@@ -115,6 +115,7 @@ white-space:normal;background:#1E1B16;color:#fff;font:400 calc(14px*var(--bfs,1)
 box-shadow:0 6px 20px rgba(0,0,0,.2);text-align:left}
 .fm-k{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:6px 0 12px}.fm-k>div{background:rgba(128,128,128,.08);border-radius:8px;padding:9px 12px}.fm-k .l{font-size:calc(13px*var(--bfs,1));opacity:.75}.fm-k .v{font-size:calc(22px*var(--bfs,1));font-weight:600;line-height:1.3}.dl-g{font-weight:600;font-size:calc(14px*var(--bfs,1));margin:8px 0 2px;color:light-dark(#8A6D32,#D9BF84)}
 .wb-chip{display:inline-block;font-size:calc(12.5px*var(--bfs,1));border:1px solid rgba(128,128,128,.3);border-radius:6px;padding:0 6px;margin:0 4px 2px 0;opacity:.8}.wb-act{border:1px solid #B89A5A;border-radius:8px;padding:6px 10px;margin:2px 0}.pill-s{font-size:calc(13px*var(--bfs,1));border-radius:6px;padding:1px 8px;margin-left:6px;font-weight:600}.pill-s.s-broken{background:rgba(226,75,74,.15);color:light-dark(#A32D2D,#F7A1A1)}.pill-s.s-weakened{background:rgba(239,159,39,.18);color:light-dark(#8a5208,#FAC775)}.pill-s.s-intact,.pill-s.s-strengthened{background:rgba(29,158,117,.14);color:light-dark(#0F6E56,#7FD9B8)}.pill-s.s-revised,.pill-s.s-baseline,.pill-s.s-retired,.pill-s.s-new{background:rgba(184,154,90,.16);color:light-dark(#7A5F2C,#D9BF84)}
+.dd-g{font-weight:600;font-size:calc(13px*var(--bfs,1));letter-spacing:.06em;text-transform:uppercase;color:light-dark(#8A6D32,#D9BF84);margin:10px 0 4px}
 .beta-b{display:inline-block;font-size:calc(14px*var(--bfs,1));font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:#B9770E;
 background:rgba(239,159,39,.15);border:1px solid rgba(239,159,39,.35);border-radius:6px;padding:0 6px;margin-left:10px;
 vertical-align:5px;line-height:18px;cursor:help}
@@ -800,7 +801,7 @@ def page_home():
             if rb.act:
                 _set_action(rb.act)
             if rb.open:
-                _home_open({"page": "research", "t": rb.open.get("t")})
+                _home_open({"page": rb.open.get("page") or "research", "t": rb.open.get("t")})
             if rb.news:
                 go("news")
         else:
@@ -1098,31 +1099,21 @@ def etf_section():
 def _portfolio_page(view, title):
     from lib import home_data as hd
     from portfolio_view import render_portfolio
-    years = None
-    if view == "analysis":
-        avail, dflt = hd.portfolio_periods()
-        ui = ab.load_ui()
-        c1, c2, c3 = st.columns([1.3, 2.2, 1.6])
-        c1.markdown("<div class='small' style='margin-top:8px'>History window for risk, optimisation and backtest</div>",
-                    unsafe_allow_html=True)
-        opts = avail or [dflt]
-        pick = c2.segmented_control("Window", opts, default=ui.get("pf_years") if ui.get("pf_years") in opts else dflt,
-                                    format_func=lambda y: f"{y} year" + ("s" if y > 1 else ""), key="pf_years",
-                                    label_visibility="collapsed")
-        if pick and pick != ui.get("pf_years"):
-            ab.save_ui(pf_years=pick)
-        years = pick
-        if c3.button("Recalculate windows" if avail else "Add 1 and 5 years", key="pf_periods",
-                     icon=":material/refresh:", help="Recomputes risk, optimisation and backtest for 1, 3 and 5 years "
-                     "with today's prices and your own price targets (Yahoo, about a minute, no AI costs)."):
-            from lib import portfolio_periods as pp
-            with st.spinner("Loading prices and recomputing 1, 3 and 5 years …"):
-                try:
-                    pp.refresh()
-                    st.rerun()
-                except Exception as ex:
-                    st.error(f"Not recomputed: {ex}")
-    payload = hd.portfolio_payload(years)
+    if view == "analysis":                          # Zeitraeume je Karte; fehlen sie noch, einmal nachrechnen
+        dash = hd._load(hd.RESEARCH / "portfolio_dashboard.json") or {}
+        if dash and (not dash.get("variants") or not (dash.get("performance") or {}).get("attribution_periods")):
+            c1, c2 = st.columns([5, 1.6])
+            c1.caption("Periods per card (contributions since start, 5Y, 3Y, 1Y, YTD; risk and optimisation over 1, 3 "
+                       "and 5 years) appear after one recalculation: prices from Yahoo, 1–2 minutes, no AI costs.")
+            if c2.button("Recalculate", key="pf_prepare", icon=":material/refresh:"):
+                from lib import portfolios as pfs
+                with st.spinner("Recalculating performance, risk, optimisation and backtest …"):
+                    try:
+                        pfs.prepare()
+                        st.rerun()
+                    except Exception as ex:
+                        st.error(f"Not recalculated: {ex}")
+    payload = hd.portfolio_payload()
     if not payload:
         ui_header(title)
         st.info("No portfolio data yet – first start a run under Setup and automation.")
@@ -1843,64 +1834,99 @@ def _chat_message(m, i):
 
 
 def page_chat():
-    from lib import chat
-    ui_header("Ask your research", beta=True, sub="Answers only from your own reports, the weekly brief, the news and the "
-              "portfolio data, with sources. Every number is checked against the sources: green found, red not "
-              "found (hover to see the source). Actions only run after you confirm.")
+    """Deep Dive: links alle Reports, in der Mitte der geoeffnete Report, rechts Fragen zu diesem Report oder zu allem."""
+    from lib import chat, deep_dive as dd
+    ui_header("Deep dive", beta=True, sub="All reports in one place. Open one and ask about it, or ask across all your "
+              "research. Every number in an answer is checked against the sources: green found, red not found.")
     st.markdown(CHAT_CSS, unsafe_allow_html=True)
-    hist = st.session_state.setdefault("chat", [])
+    lib_ = dd.library()
     s = ab.load_settings()
-    if not s["openrouter"]:
-        st.warning("No OpenRouter key – enter it under Settings.")
-    for i, m in enumerate(hist):
-        _chat_message(m, i)
-    q = st.chat_input("Ask a question, e.g. “Why is GOOG on Decide?”")
-    if not hist and not q:
-        st.markdown("**For example:**")
-        cols = st.columns(2)
-        for j, sug in enumerate(chat.suggestions()):
-            if cols[j % 2].button(sug, key=f"sug_{j}", use_container_width=True):
-                q = sug
-    if q:
-        hist.append({"role": "user", "content": q})
-        with st.chat_message("user"):
-            st.markdown(escape(q))
-        with st.chat_message("assistant"):
-            with st.spinner("Searching your reports and writing the answer …"):
-                past = [{"q": hist[k]["content"], "a": hist[k + 1]["res"]["answer"]}
-                        for k in range(len(hist) - 1) if hist[k]["role"] == "user" and k + 1 < len(hist)
-                        and hist[k + 1]["role"] == "assistant"]
+    has_key = bool(s["openrouter"])
+    left, mid, right = st.columns([1.15, 2.45, 1.7])
+    with left:
+        q_ = st.text_input("Search", key="dd_q", placeholder="Search reports", label_visibility="collapsed")
+        kinds = ["All"] + [v for k, v in dd.KINDS.items() if any(i["kind"] == k for i in lib_)]
+        kind = st.pills("Kind", kinds, default="All", key="dd_kind", label_visibility="collapsed") or "All"
+        sel = [i for i in lib_ if (kind == "All" or dd.KINDS.get(i["kind"]) == kind)
+               and (not q_ or q_.lower() in f"{i['group']} {i['title']} {i['date']}".lower())]
+        cur = st.session_state.get("dd_id")
+        with st.container(height=640, border=False):
+            last = None
+            for it in sel:
+                if it["group"] != last:
+                    st.markdown(f"<div class='dd-g'>{escape(it['group'])}</div>", unsafe_allow_html=True)
+                    last = it["group"]
+                if st.button(f"{it['title']} · {it['date']}", key=f"dd_{it['id']}", width="stretch",
+                             type="primary" if it["id"] == cur else "secondary"):
+                    st.session_state["dd_id"] = it["id"]
+                    st.session_state["dd_scope"] = "This report"
+                    st.rerun()
+            if not sel:
+                st.caption("No reports match.")
+    item = next((i for i in lib_ if i["id"] == st.session_state.get("dd_id")), None)
+    with mid:
+        if not item:
+            st.info("Pick a report on the left to read it and ask about it – or ask across all your research on the right.")
+        else:
+            c1, c2 = st.columns([3, 2])
+            c1.markdown(f"**{escape(item['group'])} · {escape(item['title'])}** <span class='small'>· {escape(item['date'])}"
+                        + (f" · fact check {escape(item['fc'])}" if item.get("fc") else "") + "</span>", unsafe_allow_html=True)
+            views = (["PDF"] if item.get("pdf") else []) + (["With fact check"] if item.get("html") else []) + \
+                    (["Text"] if item.get("md") else [])
+            view = c2.segmented_control("View", views, default=views[0] if views else None, key=f"dd_view_{item['id']}",
+                                        label_visibility="collapsed") if views else None
+            with st.container(height=640, border=True):
+                if view == "PDF":
+                    for img in pdf_pages(item["pdf"], os.path.getmtime(item["pdf"])):
+                        st.image(img, width="stretch")
+                elif view == "With fact check":
+                    from lib import company_data as cd
+                    if not (ab.site_dir() / item["html"]).exists():
+                        cd.archive_pages()
+                    embed(item["html"], 3200)
+                elif view == "Text":
+                    st.markdown(Path(item["md"]).read_text(encoding="utf-8", errors="replace"))
+                else:
+                    st.caption("No readable file for this report.")
+    with right:
+        opts = ["This report", "All research"] if item else ["All research"]
+        if st.session_state.get("dd_scope") not in opts:
+            st.session_state["dd_scope"] = opts[0]
+        scope = st.segmented_control("Scope", opts, key="dd_scope", label_visibility="collapsed") or opts[0]
+        scoped = scope == "This report" and item is not None
+        hkey = f"dd_chat_{item['id']}" if scoped else "chat"
+        hist = st.session_state.setdefault(hkey, [])
+        if not has_key:
+            st.warning("No OpenRouter key – enter it under Settings.")
+        q = None
+        with st.container(height=560, border=False):
+            for n, m in enumerate(hist):
+                _chat_message(m, n)
+            if not hist:
+                sugg = (["Summarise the key points", "What are the main risks?", "Which figures matter most for the theses?"]
+                        if scoped else chat.suggestions()[:4])
+                st.caption("For example:")
+                for j, sg in enumerate(sugg):
+                    if st.button(sg, key=f"dd_sug_{hkey}_{j}", width="stretch"):
+                        q = sg
+        q = st.chat_input("Ask about this report" if scoped else "Ask across all research", key="dd_in") or q
+        if q and has_key:
+            past = [{"q": hist[k]["content"], "a": hist[k + 1]["res"]["answer"]} for k in range(len(hist) - 1)
+                    if hist[k]["role"] == "user" and hist[k + 1]["role"] == "assistant"]
+            hist.append({"role": "user", "content": q})
+            with st.spinner("Reading the report and writing the answer …" if scoped else "Searching your research …"):
                 try:
-                    res = chat.answer(q, history=past[-2:], model=(s["models"] or [None])[0])
+                    res = (dd.ask(item, q, history=past[-2:], model=(s["models"] or [None])[0]) if scoped else
+                           chat.answer(q, history=past[-2:], model=(s["models"] or [None])[0]))
                     hist.append({"role": "assistant", "res": res})
                 except Exception as ex:
                     hist.pop()
                     st.error(f"No answer: {ex}")
                     return
-        st.rerun()
-    if hist:
-        def _chat_md():
-            out = [f"# BLUMBOERG chat ({date.today()})", ""]
-            for m in hist:
-                if m["role"] == "user":
-                    out += [f"## {m['content']}", ""]
-                else:
-                    r = m.get("res") or {}
-                    out += [r.get("answer", ""), ""]
-                    fc = r.get("fc") or {}
-                    if fc.get("total"):
-                        out += [f"_Fact check: {fc.get('matched')}/{fc.get('total')} numbers found in the sources._", ""]
-                    srcs = r.get("sources") or []
-                    if srcs:
-                        out += ["Sources:"] + [f"[{i}] {h.get('label', '')}" for i, h in enumerate(srcs, 1)
-                                               if i in (r.get("cited") or range(1, len(srcs) + 1))] + [""]
-            return "\n".join(out).encode("utf-8")
-        st.download_button("Export chat (Markdown)", _chat_md, file_name=f"blumboerg_chat_{date.today()}.md",
-                           mime="text/markdown", key="chat_md", icon=":material/download:")
-    if hist and st.button("Clear history"):
-        st.session_state["chat"] = []
-        st.rerun()
-
+            st.rerun()
+        if hist and st.button("Clear conversation", key=f"dd_clear_{hkey}"):
+            st.session_state[hkey] = []
+            st.rerun()
 
 def _insight_rows(items):
     rows = []
@@ -2521,7 +2547,7 @@ PAGE_DEFS = [("home", "Overview", ":material/space_dashboard:", page_home, "Toda
              ("portfolio", "Portfolio", ":material/donut_large:", page_portfolio, "Analysis"),
              ("analysis", "Portfolio analysis", ":material/query_stats:", page_analysis, "Analysis"),
              ("research", "Company research", ":material/domain:", page_research, "Analysis"),
-             ("chat", "Ask", ":material/forum:", page_chat, "Analysis"),
+             ("chat", "Deep dive", ":material/travel_explore:", page_chat, "Analysis"),
              ("run", "Setup and automation", ":material/tune:", page_run, "System"),
              ("agents", "Agents", ":material/smart_toy:", page_agents, "System"),
              ("log", "Log", ":material/receipt_long:", page_log, "System"),

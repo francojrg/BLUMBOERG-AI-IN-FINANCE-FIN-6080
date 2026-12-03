@@ -72,3 +72,6 @@ ai_in_finance/eval/manual_review_sample.csv
 ai_in_finance/notebooks/_backup_*/
 # Musterdateien gehoeren ins Repository (Demo, Betreuer)
 !ai_in_finance/portfolios/sample_*.csv
+
+# News-Digest des eigenen Depots (nicht oeffentlich)
+ai_in_finance/showcase_2026-11-24/04_NewsDigest_*

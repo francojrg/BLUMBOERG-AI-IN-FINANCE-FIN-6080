@@ -140,7 +140,7 @@ def _build_pdf(ticker, fyear, pdf_path, headline, summary, results, thesis, risk
     from reportlab.lib.units import cm
     from reportlab.platypus import HRFlowable, KeepTogether, Paragraph, SimpleDocTemplate, Spacer, Table, TableStyle
     from finrobot.functional.outlook import estimate_momentum
-    from finrobot.functional.reportlab import (REPORT_BRAND, REPORT_COLOR, _company_name, _heading_font,
+    from finrobot.functional.reportlab import (REPORT_BRAND, REPORT_COLOR, REPORT_GOLD, report_band, _company_name, _heading_font,
                                                _momentum_chart, _paragraphs, _scaled_image, _tint)
 
     NAVY, PANEL, GREY = colors.HexColor(REPORT_COLOR), colors.HexColor(_tint(REPORT_COLOR, 0.93)), colors.HexColor("#5A6472")
@@ -349,10 +349,10 @@ def _build_pdf(ticker, fyear, pdf_path, headline, summary, results, thesis, risk
     def _first(canv, d):
         canv.saveState()
         canv.setFillColor(NAVY)
-        canv.rect(0, page_h - 1.15 * cm, page_w, 1.15 * cm, stroke=0, fill=1)
-        canv.setFillColor(colors.white)
+        _bx = report_band(canv, page_w, page_h, m)
+        canv.setFillColor(colors.HexColor(REPORT_GOLD))
         canv.setFont("Helvetica-Bold", 9)
-        canv.drawString(m, page_h - 0.72 * cm, "EARNINGS & THESIS UPDATE  |  MULTI-QUARTER")
+        canv.drawString(_bx, page_h - 0.72 * cm, "EARNINGS & THESIS UPDATE  |  MULTI-QUARTER")
         canv.setFont("Helvetica", 9)
         canv.drawRightString(page_w - m, page_h - 0.72 * cm, gen)
         _footer(canv, d)

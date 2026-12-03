@@ -398,7 +398,7 @@ def _build_pdf(pdf_path, title, texts, data, fc):
     from reportlab.lib.styles import ParagraphStyle, getSampleStyleSheet
     from reportlab.lib.units import cm
     from reportlab.platypus import HRFlowable, KeepTogether, Paragraph, SimpleDocTemplate, Spacer, Table, TableStyle
-    from finrobot.functional.reportlab import REPORT_BRAND, REPORT_COLOR, _heading_font, _paragraphs, _tint
+    from finrobot.functional.reportlab import (REPORT_BRAND, REPORT_COLOR, REPORT_GOLD, report_band, _heading_font, _paragraphs, _tint)
 
     NAVY, GREY = colors.HexColor(REPORT_COLOR), colors.HexColor("#5A6472")
     LCOL = {"decide": colors.HexColor("#B03A2E"), "read": colors.HexColor("#B9770E"), "none": colors.HexColor("#2D8A4E")}
@@ -500,10 +500,10 @@ def _build_pdf(pdf_path, title, texts, data, fc):
         canv.saveState()
         canv.setFillColor(NAVY)
         if d.page == 1:
-            canv.rect(0, page_h - 1.15 * cm, page_w, 1.15 * cm, stroke=0, fill=1)
-            canv.setFillColor(colors.white)
+            _bx = report_band(canv, page_w, page_h, m)
+            canv.setFillColor(colors.HexColor(REPORT_GOLD))
             canv.setFont("Helvetica-Bold", 9)
-            canv.drawString(m, page_h - 0.72 * cm, "WEEKLY BRIEF")
+            canv.drawString(_bx, page_h - 0.72 * cm, "WEEKLY BRIEF")
             canv.setFont("Helvetica", 9)
             canv.drawRightString(page_w - m, page_h - 0.72 * cm, gen)
         else:

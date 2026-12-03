@@ -477,41 +477,58 @@ def analyze_transactions(tx, market=None):
     trades = [(pd.Timestamp(rr["day"]), rr["type"], rr["ticker"], rr["cash"]) for _, rr in
               tx[tx["type"].isin(["buy", "sell"]) & tx["ticker"].isin(tickers)].iterrows()]
 
-    # --- Letzte 12 Monate: Attribution je Position, Umschlag und Kosten (Vorbild: Fundsmith, Pershing Square)
+    # --- Attribution je Position fuer mehrere Zeitraeume (seit Beginn, 5/3/1 Jahre, YTD); 12 Monate auch fuer Kosten
     end = idx[-1]
+
+    def _attr(p_start):
+        prev = idx[idx < p_start]
+        d0 = prev[-1] if len(prev) else None
+        in_p = (tx["day"] > d0) if d0 is not None else (tx["day"] >= p_start)
+        txp = tx[in_p & (tx["day"] <= end)]
+        avg_value = float(value.loc[p_start:].mean()) if len(value.loc[p_start:]) else float(value.iloc[-1])
+        flow_sign = {"buy": 1, "sell": -1, "dividend": -1, "income": -1}
+        attribution = []
+        for t in tickers:
+            v0 = float(shares.loc[d0, t] * px.loc[d0, t]) if d0 is not None and px.loc[d0, t] == px.loc[d0, t] else 0.0
+            v1 = float(shares.iloc[-1][t] * px.iloc[-1][t]) if px.iloc[-1][t] == px.iloc[-1][t] else 0.0
+            sub = txp[txp["ticker"] == t]
+            net_in = float(sum(flow_sign.get(r["type"], 0) * r["cash"] for _, r in sub.iterrows())
+                           + sum(r["mv"] if r["type"] == "deliver_in" else -r["mv"] for _, r in sub.iterrows()
+                                 if r["type"] in ("deliver_in", "deliver_out") and r["mv"] == r["mv"]))
+            pl = v1 - v0 - net_in
+            if abs(pl) > 0.5 or v0 or v1:
+                attribution.append({"ticker": t, "pl_eur": pl, "contribution": pl / avg_value if avg_value else None,
+                                    "start_value": v0, "end_value": v1})
+        if unpriced:
+            sub = txp[txp["ticker"].str.startswith("NOPRICE:")]
+            pl = float(sum(-flow_sign.get(r["type"], 0) * r["cash"] for _, r in sub.iterrows()))
+            if abs(pl) > 0.5:
+                attribution.append({"ticker": "Unpriced instruments", "pl_eur": pl,
+                                    "contribution": pl / avg_value if avg_value else None, "start_value": 0.0, "end_value": 0.0})
+        v_start = float(value.loc[d0]) if d0 is not None else 0.0
+        total_pl = float(value.iloc[-1] - v_start - ext[ext.index > d0].sum()) if d0 is not None \
+            else float(value.iloc[-1] - ext.sum())
+        rest = total_pl - sum(x["pl_eur"] for x in attribution)
+        if abs(rest) > 0.5:
+            attribution.append({"ticker": "Cash, interest, fees, other", "pl_eur": rest,
+                                "contribution": rest / avg_value if avg_value else None, "start_value": 0.0, "end_value": 0.0})
+        attribution.sort(key=lambda x: x["pl_eur"])
+        return attribution, d0, txp, avg_value
+
     p_start = max(first, end - pd.DateOffset(years=1))
-    prev = idx[idx < p_start]
-    d0 = prev[-1] if len(prev) else None
-    in_p = (tx["day"] > d0) if d0 is not None else (tx["day"] >= p_start)
-    txp = tx[in_p & (tx["day"] <= end)]
-    avg_value = float(value.loc[p_start:].mean()) if len(value.loc[p_start:]) else float(value.iloc[-1])
-    flow_sign = {"buy": 1, "sell": -1, "dividend": -1, "income": -1}
-    attribution = []
-    for t in tickers:
-        v0 = float(shares.loc[d0, t] * px.loc[d0, t]) if d0 is not None and px.loc[d0, t] == px.loc[d0, t] else 0.0
-        v1 = float(shares.iloc[-1][t] * px.iloc[-1][t]) if px.iloc[-1][t] == px.iloc[-1][t] else 0.0
-        sub = txp[txp["ticker"] == t]
-        net_in = float(sum(flow_sign.get(r["type"], 0) * r["cash"] for _, r in sub.iterrows())
-                       + sum(r["mv"] if r["type"] == "deliver_in" else -r["mv"] for _, r in sub.iterrows()
-                             if r["type"] in ("deliver_in", "deliver_out") and r["mv"] == r["mv"]))
-        pl = v1 - v0 - net_in
-        if abs(pl) > 0.5 or v0 or v1:
-            attribution.append({"ticker": t, "pl_eur": pl, "contribution": pl / avg_value if avg_value else None,
-                                "start_value": v0, "end_value": v1})
-    if unpriced:
-        sub = txp[txp["ticker"].str.startswith("NOPRICE:")]
-        pl = float(sum(-flow_sign.get(r["type"], 0) * r["cash"] for _, r in sub.iterrows()))
-        if abs(pl) > 0.5:
-            attribution.append({"ticker": "Unpriced instruments", "pl_eur": pl,
-                                "contribution": pl / avg_value if avg_value else None, "start_value": 0.0, "end_value": 0.0})
-    v_start = float(value.loc[d0]) if d0 is not None else 0.0
-    total_pl = float(value.iloc[-1] - v_start - ext[ext.index > d0].sum()) if d0 is not None \
-        else float(value.iloc[-1] - ext.sum())
-    rest = total_pl - sum(x["pl_eur"] for x in attribution)
-    if abs(rest) > 0.5:
-        attribution.append({"ticker": "Cash, interest, fees, other", "pl_eur": rest,
-                            "contribution": rest / avg_value if avg_value else None, "start_value": 0.0, "end_value": 0.0})
-    attribution.sort(key=lambda x: x["pl_eur"])
+    attribution, d0, txp, avg_value = _attr(p_start)
+    attribution_periods = []
+    for lab, st_ in (("Since start", first), ("5 years", end - pd.DateOffset(years=5)),
+                     ("3 years", end - pd.DateOffset(years=3)), ("1 year", end - pd.DateOffset(years=1)),
+                     ("YTD", pd.Timestamp(end.year, 1, 1))):
+        if lab != "Since start" and st_ <= first:
+            continue
+        try:
+            rows_ = _attr(max(first, st_))[0]
+        except Exception:
+            continue
+        attribution_periods.append({"p": lab, "start": str(max(first, st_).date()), "end": str(end.date()),
+                                    "rows": rows_})
     buys_p = float(txp.loc[txp["type"] == "buy", "cash"].sum())
     sells_p = float(txp.loc[txp["type"] == "sell", "cash"].sum())
     tax_eur = txp.apply(lambda r: _eur(abs(r["tax"] or 0) if r["tax"] == r["tax"] else 0, r["currency"], r["date"], fx), axis=1) \
@@ -560,7 +577,7 @@ def analyze_transactions(tx, market=None):
             "positions": positions, "decisions": decisions, "trades": trades, "current_shares": shares.iloc[-1],
             "max_dd": pe.max_drawdown(ttwror_curve), "n_trades": len(trades), "warnings": warnings,
             "fees_total": float(tx["fee_eur"].sum()), "dividends_total": float(tx.loc[tx["type"] == "dividend", "cash"].sum()),
-            "attribution": attribution, "costs": costs, "exits": exits, "mistakes": mistakes}
+            "attribution": attribution, "attribution_periods": attribution_periods, "costs": costs, "exits": exits, "mistakes": mistakes}
 
 
 def attach_notes(perf, path):

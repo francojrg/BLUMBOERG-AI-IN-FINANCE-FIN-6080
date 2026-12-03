@@ -59,6 +59,10 @@ export default function(component){
  const K=D.kpi||{};
  const ST={escalating:'escalating',developing:'developing',new:'new'};
  const OV=D.mode==='overview';
+ const AGE=D.date?Math.floor((Date.now()-new Date(D.date))/864e5):null;
+ const AG={company:['Company-specific','thesis affected by news or results'],strategic:['Strategic','portfolio structure and risk'],tactical:['Tactical','price and timing']};
+ const GO={company:'research_wb',strategic:'analysis',tactical:'research'};
+ const goLab=p=>p.cat==='company'?(p.level==='decide'?'Resolve':'Discuss'):p.cat==='strategic'?'Open analysis':'Open company';
  let h='';
  if(!OV){h+=`<div class="top"><div><h1>Weekly Brief</h1><div class="sub">As of ${esc(fmtDate(D.date))} · portfolio snapshot ${esc(fmtDate(D.sources.snapshot))} · news ${esc(fmtDate(D.sources.news))} · headlines of the last ${D.news_days} days</div></div>
   <div style="flex:1"></div><button class="btn" id="doc">${svgIco('M4 5h16v14H4zM8 9h8M8 13h5')} As document with fact check</button></div><div class="grid">`;
@@ -71,9 +75,9 @@ export default function(component){
   <div class="sm mut" style="margin-top:10px">Numbers marked green appear in the agents' inputs – hover to see source and passage.</div></div>`;}
  else{h+=`<div class="ov"><div class="grid">`}
  h+=`<div class="c12" style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap"><h3 style="margin:6px 0 0;font-size:calc(19px*var(--bfs,1));font-weight:600">${OV?'Action needed'+ii('Rules of the Brief agent rate every position: Decide (e.g. a thesis broke or a big weight with weakening theses), Read up (e.g. weakened thesis, analyst revisions, unusual news) or Calm. Click a tile for what happened, why it matters and the next step; mark it Done, Seen or Hidden with a note the agents read next time.'):'Positions'}</h3>
-  ${OV?`<div style="display:flex;gap:12px;align-items:center"><span class="lnk" id="shid"></span><div class="seg" id="lf"><button data-l="act" class="on">Action needed</button><button data-l="none">Calm</button><button data-l="all">All</button></div></div>`
+  ${OV?`<div style="display:flex;gap:12px;align-items:center"><span class="sm ${AGE!=null&&AGE>8?'':'mut'}" style="${AGE!=null&&AGE>8?'color:#BA7517':''}" title="Date of the weekly brief these ratings come from. Amber when older than 8 days.">as of ${esc(fmtDate(D.date))}</span><span class="lnk" id="shid"></span><div class="seg" id="lf"><button data-l="act" class="on">Action needed</button><button data-l="none">Calm</button><button data-l="all">All</button></div></div>`
    :`<div class="seg" id="lf"><button data-l="all" class="on">All</button><button data-l="decide">Decide</button><button data-l="read">Read up</button><button data-l="none">Calm</button></div>`}</div>
-  <div class="c12 stack" id="pl"></div>`;
+  ${OV?'<div class="c12 agf" id="gfc" style="margin:-4px 0 0"></div>':''}<div class="c12 stack" id="pl"></div>`;
  if(OV){h+=`<div class="c12"><details class="more"><summary>Portfolio as a whole and data gaps</summary><div class="grid" style="margin-top:12px">`}
  if((D.portfolio||[]).length||D.portfolio_note||D.no_action){h+=`<div class="card c7"><div class="ch"><h3>Portfolio as a whole</h3></div>${D.portfolio_note?`<div class="txt sm">${D.portfolio_note}</div>`:''}
   ${(D.portfolio||[]).map(x=>`<div class="row" style="padding:8px 0"><span class="pill p-${esc(x.level)}" style="min-width:84px;text-align:center">${LV[x.level]||esc(x.level)}</span><div class="grow sm">${esc(x.text)}</div></div>`).join('')}
@@ -85,19 +89,25 @@ export default function(component){
  root.innerHTML=h;
  const $=s=>root.querySelector(s),$$=s=>[...root.querySelectorAll(s)];
  if($('#doc'))$('#doc').onclick=()=>setTriggerValue('doc',Date.now());
- let lf=OV?'act':'all', showHid=false; const opened=new Set();
+ let lf=OV?'act':'all', showHid=false, gf='all'; const opened=new Set();
  let sel=globalThis.__blumSel||null;   // Ueberblick: ausgewaehlte Kachel, deren Details unter den Kacheln stehen
  const DOT={strengthened:'#1D9E75',intact:'#5DCAA5',weakened:'#EF9F27',broken:'#E24B4A'};
  const tile=p=>{const a=p.act;const trig=(p.triggers||[])[0]?.text||'';const th=p.theses||[];
   return `<div class="tl ${esc(p.level)} ${a?'handled':''} ${p.t===sel?'on':''}" data-sel="${esc(p.t)}">
    <div class="tlh"><span class="tk" style="font-size:calc(19px*var(--bfs,1))">${esc(p.t)}</span>${a?`<span class="badge ${a.state==='done'?'done':''}">${ACT[a.state]}</span>`:`<span class="pill p-${esc(p.level)}">${LV[p.level]||esc(p.level)}</span>`}</div>
    <div class="sm mut" style="margin-top:2px">${p.w!=null?pct(p.w,1,false):''}${p.chg!=null?` · today <span class="${cls(p.chg)}">${pct(p.chg,2)}</span>`:''}</div>
-   <div class="sm clamp" style="margin-top:6px;min-height:2.7em">${esc(a&&a.note?'Note: '+a.note:trig)}</div>
+   <div class="sm clamp" style="margin-top:6px;min-height:2.7em">${esc(a&&a.note?'Note: '+a.note:trig)}</div>${p.level!=='none'&&(p.also||[]).length?`<div style="margin-top:4px;display:flex;gap:4px;flex-wrap:wrap">${p.also.map(x=>`<span class="agt ag-${esc(x.cat)}">Also: ${esc(x.label)}</span>`).join('')}</div>`:''}
    <div class="sm mut" style="margin-top:6px;display:flex;align-items:center;gap:3px">${th.map(x=>`<i class="dt" style="background:${DOT[x.status]||'var(--line2)'}" title="${esc(x.thesis||'')}: ${esc(TH[x.status]||x.status)}"></i>`).join('')}<span style="margin-left:${th.length?6:0}px">${p.n_news||0} news</span></div></div>`};
  const ACT={done:'done',seen:'seen',hidden:'hidden'};
  function draw(){const nHid=(D.positions||[]).filter(p=>p.act&&p.act.state==='hidden').length;
   if($('#shid'))$('#shid').textContent=nHid?(showHid?`hide ${nHid} hidden`:`${nHid} hidden · show`):'';
-  const P=(D.positions||[]).filter(p=>(lf==='all'||(lf==='act'?p.level!=='none':p.level===lf))&&(!OV||showHid||!(p.act&&p.act.state==='hidden')));
+  let P=(D.positions||[]).filter(p=>(lf==='all'||(lf==='act'?p.level!=='none':p.level===lf))&&(!OV||showHid||!(p.act&&p.act.state==='hidden')));
+  if($('#gfc')){const n=k=>P.filter(p=>p.cat===k).length; const grouped=lf==='act'&&P.length;
+   $('#gfc').style.display=grouped?'':'none';
+   if(grouped){$('#gfc').innerHTML=`<span class="agc ${gf==='all'?'on':''}" data-c="all">All ${P.length}</span>`+Object.keys(AG).filter(k=>n(k)).map(k=>`<span class="agc ag-${k} ${gf===k?'on':''}" data-c="${k}">${AG[k][0].split('-')[0]} ${n(k)}</span>`).join('');
+    $$('#gfc .agc').forEach(c=>c.onclick=()=>{gf=c.dataset.c;draw()});
+    if(gf!=='all'&&n(gf))P=P.filter(p=>p.cat===gf); else gf='all'}}
+  const grid=T=>lf!=='act'?`<div class="tgrid">${T.map(tile).join('')}</div>`:Object.keys(AG).map(k=>{const L=T.filter(p=>(p.cat||'tactical')===k);return L.length?`<div class="agh"><b>${AG[k][0]}</b> <span class="mut sm">${AG[k][1]}</span></div><div class="tgrid">${L.map(tile).join('')}</div>`:''}).join('');
   if(OV){opened.clear();if(sel)opened.add(sel)}
   const cards=L=>L.map(p=>{const op=!OV||opened.has(p.t); const a=p.act;
    const hd=`<div class="phd" data-tog="${esc(p.t)}"><span class="tk" style="font-size:calc(19px*var(--bfs,1));cursor:pointer" data-t="${esc(p.t)}">${esc(p.t)}</span><span class="mut sm">${esc(p.name||'')}</span>
@@ -105,7 +115,7 @@ export default function(component){
     ${a?`<span class="badge ${a.state==='done'?'done':''}">${ACT[a.state]} ${esc(fmtDate(a.date))}${a.note?' · '+esc(a.note):''}</span>`:''}
     ${op?'':`<span class="sm mut clamp" style="flex:1;min-width:160px">${esc((p.triggers||[])[0]?.text||'')}</span>`}<span class="chev">▾</span></div>`;
    if(OV&&!op)return `<div class="pcard ${esc(p.level)} ${a?'handled':''}">${hd}</div>`;
-   const acts=OV&&p.level!=='none'?`<div class="acts" data-a="${esc(p.t)}">${a?`<span class="sm mut">${ACT[a.state]} on ${esc(fmtDate(a.date))}</span><button class="btn" data-st="open">Undo</button>`
+   const acts=OV&&p.level!=='none'?`<div class="acts" data-a="${esc(p.t)}"><button class="btn pri" data-go="${GO[p.cat]||'research'}" data-gt="${esc(p.t)}">${goLab(p)}</button>${a?`<span class="sm mut">${ACT[a.state]} on ${esc(fmtDate(a.date))}</span><button class="btn" data-st="open">Undo</button>`
      :`<button class="btn" data-st="done">✓ Done</button><button class="btn" data-st="seen">◉ Seen</button><button class="btn" data-st="hidden">✕ Hide</button>`}
      <input placeholder="Note for you and the agents, e.g. holding on purpose" value="${esc(a&&a.note||'')}" maxlength="300"></div>`:'';
    return `<div class="pcard ${esc(p.level)} ${OV?'open':''} ${a?'handled':''}"><div>${OV?hd:''}
@@ -129,12 +139,13 @@ export default function(component){
   else{const rk=p=>p.level==='decide'?0:p.level==='read'?1:2;
    const T=P.slice().sort((a,b)=>(!!a.act-!!b.act)||(rk(a)-rk(b))||((b.w||0)-(a.w||0)));
    if(sel&&!T.find(p=>p.t===sel))sel=null; const sp=T.find(p=>p.t===sel);
-   $('#pl').innerHTML=T.length?`<div class="tgrid">${T.map(tile).join('')}</div>${sp?`<div class="detail">${cards([sp])}</div>`:'<div class="sm mut" style="margin-top:8px">Click a tile for details.</div>'}`:empty;
+   $('#pl').innerHTML=T.length?`${grid(T)}${sp?`<div class="detail">${cards([sp])}</div>`:'<div class="sm mut" style="margin-top:8px">Click a tile for details.</div>'}`:empty;
    $$('#pl .tl').forEach(e=>e.onclick=()=>{sel=globalThis.__blumSel=sel===e.dataset.sel?null:e.dataset.sel;draw()})}
   $$('#pl [data-tog]').forEach(e=>e.onclick=ev=>{if(ev.target.closest('[data-t]'))return;if(OV){sel=globalThis.__blumSel=null;draw();return}const t=e.dataset.tog;opened.has(t)?opened.delete(t):opened.add(t);draw()});
   $$('#pl .acts').forEach(box=>box.querySelectorAll('[data-st]').forEach(b=>b.onclick=()=>{const inp=box.querySelector('input');
    setTriggerValue('act',{t:box.dataset.a,state:b.dataset.st,note:inp?inp.value:'',n:Date.now()})}));
   $$('#pl [data-t]').forEach(e=>e.onclick=()=>setTriggerValue('open',{t:e.dataset.t,n:Date.now()}));
+  $$('#pl [data-go]').forEach(e=>e.onclick=ev=>{ev.stopPropagation();setTriggerValue('open',{t:e.dataset.gt,page:e.dataset.go,n:Date.now()})});
   $$('#pl .nrow').forEach(e=>e.onclick=()=>e.dataset.url&&window.open(e.dataset.url,'_blank','noopener'));
   $$('#pl [data-news]').forEach(e=>e.onclick=()=>setTriggerValue('news',Date.now()));
  }

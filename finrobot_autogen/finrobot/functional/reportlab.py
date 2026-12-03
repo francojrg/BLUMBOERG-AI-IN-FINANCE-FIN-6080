@@ -31,10 +31,35 @@ from typing import Annotated, List
 # build_annual_report erhalten, wird aber nicht mehr aufgerufen.
 # ---------------------------------------------------------------------------
 # >>> Name deines Report-Tools: hier aendern <<<
-REPORT_BRAND = "Franci's FINRobot"
+REPORT_BRAND = "BLUMBÖRG"
 # >>> Akzentfarbe des Reports (Hex). Vorschlaege: "#0B2545" Navy, "#0F4C5C" Petrol,
 #     "#1B4D3E" Tannengruen, "#6D1A36" Bordeaux, "#2F3B45" Anthrazit
-REPORT_COLOR = "#0F4C5C"
+REPORT_COLOR = "#7A5F2C"          # Bronze (dunkles Gold, auf Weiss gut lesbar)
+REPORT_DARK = "#1E1B16"           # Schwarzbraun fuer das Kopfband
+REPORT_GOLD = "#B89A5A"           # Gold fuer Linie und Beschriftung im Kopfband
+REPORT_CREAM = "#F3ECDC"          # Wortmarke
+
+
+def report_band(canv, page_w, page_h, m, height_cm=1.15):
+    """Kopfband der ersten Seite im BLUMBOERG-Design: schwarzbraune Flaeche, Goldlinie, Wortmarke links.
+    Gibt die x-Position zurueck, ab der die Report-Beschriftung beginnen kann."""
+    from reportlab.lib import colors as _c
+    from reportlab.lib.units import cm as _cm
+    h = height_cm * _cm
+    canv.setFillColor(_c.HexColor(REPORT_DARK))
+    canv.rect(0, page_h - h, page_w, h, stroke=0, fill=1)
+    canv.setStrokeColor(_c.HexColor(REPORT_GOLD))
+    canv.setLineWidth(1.4)
+    canv.line(0, page_h - h, page_w, page_h - h)
+    t = canv.beginText(m, page_h - 0.74 * _cm)
+    t.setFont("Times-Bold", 11.5)
+    t.setCharSpace(2.4)
+    t.setFillColor(_c.HexColor(REPORT_CREAM))
+    t.textOut(REPORT_BRAND)
+    t.setCharSpace(0)                      # Zeichenabstand nur fuer die Wortmarke
+    canv.drawText(t)
+    canv.setFillColor(_c.HexColor(REPORT_GOLD))
+    return m + canv.stringWidth(REPORT_BRAND, "Times-Bold", 11.5) + 2.4 * len(REPORT_BRAND) + 0.6 * _cm
 
 # Selbstkorrektur: nach dem ersten PDF bekommt der Agent die nicht belegten Zahlen zurueck (eine Runde).
 # Abschalten fuer Vergleichslaeufe: Umgebungsvariable FINROBOT_SELF_CORRECT=0
@@ -1342,11 +1367,11 @@ def _build_report_v4(ticker_symbol, pdf_path, summary, sections, share_img, val_
 
     def _first(canv, d):
         canv.saveState()
-        canv.setFillColor(NAVY); canv.rect(0, page_h - 1.15 * cm, page_w, 1.15 * cm, stroke=0, fill=1)
-        canv.setFillColor(colors.white); canv.setFont("Helvetica-Bold", 9)
-        canv.drawString(m, page_h - 0.72 * cm, "EQUITY RESEARCH")
+        _bx = report_band(canv, page_w, page_h, m)
+        canv.setFillColor(colors.HexColor(REPORT_GOLD)); canv.setFont("Helvetica-Bold", 9)
+        canv.drawString(_bx, page_h - 0.72 * cm, "EQUITY RESEARCH")
         canv.setFont("Helvetica", 9)
-        canv.drawString(m + 3.3 * cm, page_h - 0.72 * cm, f"|   {sector}")
+        canv.drawString(_bx + 3.3 * cm, page_h - 0.72 * cm, f"|   {sector}")
         canv.drawRightString(page_w - m, page_h - 0.72 * cm, gen_date)
         _footer(canv, d)
         canv.restoreState()

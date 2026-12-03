@@ -230,7 +230,7 @@ def _build_pdf(a, bt, pdf_path, title, texts, fc, portfolio_file, perf=None, tx_
     from reportlab.lib.units import cm
     from reportlab.platypus import (HRFlowable, KeepTogether, PageBreak, Paragraph, SimpleDocTemplate, Spacer, Table,
                                     TableStyle)
-    from finrobot.functional.reportlab import REPORT_BRAND, REPORT_COLOR, _heading_font, _paragraphs, _scaled_image, _tint
+    from finrobot.functional.reportlab import (REPORT_BRAND, REPORT_COLOR, REPORT_GOLD, report_band, _heading_font, _paragraphs, _scaled_image, _tint)
 
     NAVY, PANEL, GREY = colors.HexColor(REPORT_COLOR), colors.HexColor(_tint(REPORT_COLOR, 0.93)), colors.HexColor("#5A6472")
     page_w, page_h = A4
@@ -424,10 +424,10 @@ def _build_pdf(a, bt, pdf_path, title, texts, fc, portfolio_file, perf=None, tx_
     def _first(canv, d):
         canv.saveState()
         canv.setFillColor(NAVY)
-        canv.rect(0, page_h - 1.15 * cm, page_w, 1.15 * cm, stroke=0, fill=1)
-        canv.setFillColor(colors.white)
+        _bx = report_band(canv, page_w, page_h, m)
+        canv.setFillColor(colors.HexColor(REPORT_GOLD))
         canv.setFont("Helvetica-Bold", 9)
-        canv.drawString(m, page_h - 0.72 * cm, "PORTFOLIO REVIEW")
+        canv.drawString(_bx, page_h - 0.72 * cm, "PORTFOLIO REVIEW")
         canv.setFont("Helvetica", 9)
         canv.drawRightString(page_w - m, page_h - 0.72 * cm, gen)
         _footer(canv, d)

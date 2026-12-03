@@ -272,7 +272,7 @@ def task_xml(hhmm="07:00"):
     user = esc(f"{os.environ.get('USERDOMAIN', '')}\\{os.environ.get('USERNAME', '')}".lstrip("\\"))  # Anmeldung nur dieses Nutzers (ohne Adminrechte)
     return f"""<?xml version="1.0" encoding="UTF-16"?>
 <Task version="1.2" xmlns="http://schemas.microsoft.com/windows/2004/02/mit/task">
-  <RegistrationInfo><Description>Franci's FINRobot: prueft taeglich, welche Agenten faellig sind (lokal, eigenes Budget).</Description></RegistrationInfo>
+  <RegistrationInfo><Description>BLUMBÖRG: prueft taeglich, welche Agenten faellig sind (lokal, eigenes Budget).</Description></RegistrationInfo>
   <Triggers>
     <CalendarTrigger><StartBoundary>{start}</StartBoundary><Enabled>true</Enabled>
       <ScheduleByDay><DaysInterval>1</DaysInterval></ScheduleByDay></CalendarTrigger>

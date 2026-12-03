@@ -336,7 +336,7 @@ def call_llm(messages, model=None, max_tokens=900):
     if str(body["model"] or "").startswith("google/"):   # Gemini denkt sonst lange und verbraucht max_tokens
         body["reasoning"] = {"effort": "low"}
     r = requests.post(url, headers={"Authorization": f"Bearer {e['api_key']}", "Content-Type": "application/json",
-                                    "X-Title": "Franci's FINRobot"}, json=body, timeout=120)
+                                    "X-Title": "BLUMBOERG"}, json=body, timeout=120)
     if r.status_code != 200:
         raise RuntimeError(f"OpenRouter antwortete {r.status_code}: {r.text[:200]}")
     d = r.json()
@@ -375,20 +375,34 @@ def _parse_actions(text):
     return "\n".join(keep).strip(), ok[:3]
 
 
-def answer(question, history=None, model=None, llm=None):
-    """Frage beantworten: Suche -> Sprachmodell -> Faktencheck. history: [{"q", "a"}] (letzte Runden)."""
+def answer(question, history=None, model=None, llm=None, corpus=None, scope=None):
+    """Frage beantworten: Suche -> Sprachmodell -> Faktencheck. history: [{"q", "a"}] (letzte Runden).
+    corpus/scope (Deep Dive): Quellen nur aus einem Report, scope = dessen Name."""
     from finrobot.functional.fact_check import SourceIndex, run_fact_check
     history = history or []
-    corpus = build_corpus()
-    focus = tickers_in(question)
-    if not focus and history:  # Rueckfrage ("Und bei Google?" / "Warum?") -> Firmen aus der letzten Frage
+    scoped = corpus is not None
+    corpus = corpus if scoped else build_corpus()
+    focus = [] if scoped else tickers_in(question)
+    if not scoped and not focus and history:  # Rueckfrage ("Und bei Google?" / "Warum?") -> Firmen aus der letzten Frage
         focus = tickers_in(history[-1]["q"])
     hits = retrieve(question + (" " + history[-1]["q"] if history and not tickers_in(question) else ""), corpus,
                     focus=focus)
+    if scoped and len(hits) < 4:  # Uebersichtsfragen ("Fasse zusammen") treffen kaum Woerter: Report von vorne auffuellen
+        seen = {h["label"] + h["text"][:40] for h in hits}
+        used = sum(len(h["text"]) for h in hits)
+        for lab, txt, t in corpus:
+            if used > 9000:
+                break
+            if lab + txt[:40] in seen:
+                continue
+            hits.append({"label": lab, "text": txt, "ticker": t, "score": 0.0})
+            used += len(txt)
     src_txt = "\n\n".join(f"[{i}] {h['label']}\n{h['text']}" for i, h in enumerate(hits, 1)) or "(no sources found)"
     from . import agent_settings as _AS
     model = model or _AS.model("chat")
-    msgs = [{"role": "system", "content": _AS.get("chat.system", SYSTEM)}]
+    msgs = [{"role": "system", "content": _AS.get("chat.system", SYSTEM) + (
+        f"\n\nSCOPE: The investor is reading the report '{scope}'. The sources are sections of this report only. Answer "
+        "about this report; if it does not answer the question, say so plainly." if scope else "")}]
     for h in history[-2:]:
         msgs += [{"role": "user", "content": h["q"]}, {"role": "assistant", "content": h["a"]}]
     msgs.append({"role": "user", "content": f"SOURCES:\n{src_txt}\n\nQUESTION: {question}"})
