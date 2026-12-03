@@ -135,7 +135,7 @@ export default function(component){
  const ne=K.next_earn, NW=K.news||{};
  let h='';
  if(PART!=='side'){
- h+=`<div class="top"><div><h1>${esc(D.name||'Portfolio')}</h1><div class="sub">As of ${esc(D.asof||'–')}${D.quotes_asof?' · quotes '+esc(fmtDate(D.quotes_asof)):''}</div></div>
+ h+=`<div class="top"><div><h1>Agent brief</h1><div class="sub">As of ${esc(D.asof||'–')}${D.quotes_asof?' · quotes '+esc(fmtDate(D.quotes_asof)):''}</div></div>
  <label class="search"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
  <input id="q" placeholder="Ticker or command: GOOG · news · portfolio · brief" autocomplete="off"><kbd>Enter</kbd></label>
  <button class="btn" id="rf">${svgIco('M20 11a8 8 0 10-2.3 5.7M20 4v7h-7')} Refresh</button>
@@ -145,7 +145,7 @@ export default function(component){
  h+=`<div class="grid">`;
  const seg=(n,c)=>tt?`<i style="width:${n/tt*100}%;background:${c};display:inline-block;height:100%"></i>`:'';
  h+=`<div class="kpi c3"><div class="l">${K.value!=null?'Portfolio value':'Model portfolio'}${ii('Current market value of your holdings in EUR, from your transactions and live quotes (Yahoo, refreshed every 15 minutes).')}</div><div class="v">${K.value!=null?eur(K.value):'weights only'}</div>
-   <div class="s">today <span class="${cls(K.day_pct)}">${pct(K.day_pct,2)}</span>${K.day_eur!=null?` (<span class="${cls(K.day_eur)}">${(K.day_eur>0?'+':'')+eur(K.day_eur)}</span>)`:''} · live quotes</div></div>`;
+   <div class="s">today <span class="${cls(K.day_pct)}">${pct(K.day_pct,2)}</span>${K.day_eur!=null?` (<span class="${cls(K.day_eur)}">${(K.day_eur>0?'+':'')+eur(K.day_eur)}</span>)`:''} · quotes: Yahoo Finance</div></div>`;
  const OPEN=C.open??(C.decide+C.read);
  h+=`<div class="kpi c3 click" id="kact" style="cursor:pointer"><div class="l">Action needed${ii('Positions the Brief agent rated Decide or Read up that you have not yet marked as done or seen.')}</div><div class="v">${OPEN} <span style="font-size:calc(17px*var(--bfs,1));font-weight:500;color:${OPEN?'var(--dec)':'var(--mut)'}">open</span></div>
    <div class="s">${C.decide} decide · ${C.read} read up${C.handled?` · ${C.handled} done/seen`:''}</div></div>`;
@@ -188,7 +188,7 @@ export default function(component){
  h+=`</div>`;
  }
  if(PART!=='top'){
- h+=`<div class="${PART==='side'?'c12':'c5'} stack"><div class="card"><div class="ch"><h3>Calendar${ii('Earnings dates, ex-dividend and payment dates of your holdings from Yahoo (estimated dates are marked), plus events announced in the news.')}</h3><span class="meta">next 45 days</span></div>`;
+ h+=`<div class="${PART==='side'?'c12':'c5'} stack"><div class="card"><div class="ch"><h3>Calendar${ii('Earnings dates, ex-dividend and payment dates of your holdings from Yahoo (estimated dates are marked), plus events announced in the news.')}</h3><span class="meta">Yahoo Finance · next 45 days</span></div>`;
  const ups=D.upcoming||[];
  if(!ups.length) h+=`<div class="empty">No dates in the Yahoo calendar. “Refresh” reloads.</div>`;
  ups.forEach(e=>{const dd=daysTo(e.date);h+=`<div class="row click" data-t="${esc(e.t)}"><div class="dt">${fmtDate(e.date)}</div><div class="ico">${svgIco(ICON[e.type]||ICON['Announced'])}</div>

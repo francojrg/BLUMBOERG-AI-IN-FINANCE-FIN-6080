@@ -47,7 +47,7 @@ function lineChart(el,series,{fmt=v=>NF(0).format(v),H=260,norm=false,ranges=tru
  const avail=r=>r==='Max'||!first0||rangeFrom(r,first0,last0)>=new Date(first0.getTime()-10*864e5);
  let range=avail(range0)?range0:'Max';
  const segHtml=ranges?`<div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:8px"><div class="seg">${RANGES.map(r=>`<button data-r="${r}" class="${r===range?'on':''}" ${avail(r)?'':'disabled title="Series shorter than this period" style="opacity:.35;cursor:default"'}>${r}</button>`).join('')}</div><div class="sm rr"></div></div>`:'';
- wrap.innerHTML=segHtml+`<div class="chart"><div class="tip"></div></div><div class="legend">${series.map(s=>`<span><i class="sw" style="background:${s.color}"></i>${esc(s.name)}</span>`).join('')}</div>`;
+ wrap.innerHTML=segHtml+`<div class="chart"><div class="tip"></div></div><div class="legend">${series.map(s=>`<span style="opacity:${s.op==null?1:Math.max(s.op,.45)};${s.hl?'font-weight:600':''}"><i class="sw" style="background:${s.color}"></i>${esc(s.name)}</span>`).join('')}</div>`;
  const box=wrap.querySelector('.chart'),tip=wrap.querySelector('.tip'),rr=wrap.querySelector('.rr');
  function draw(){[...box.querySelectorAll('svg,.empty')].forEach(x=>x.remove());
   const base=series[0];if(!base||!base.d||base.d.length<2){box.insertAdjacentHTML('afterbegin','<div class="empty">No time series.</div>');return}
@@ -67,7 +67,7 @@ function lineChart(el,series,{fmt=v=>NF(0).format(v),H=260,norm=false,ranges=tru
   const short=(new Date(dates[dates.length-1])-new Date(dates[0]))<400*864e5;
   let g='';for(let k=0;k<=4;k++){const y=lo+(hi-lo)*k/4;g+=`<line x1="${pl}" x2="${W-pr}" y1="${Y(y)}" y2="${Y(y)}" stroke="var(--line)"/><text x="${W-pr+6}" y="${Y(y)+4}">${fmt(y)}</text>`}
   const nt=Math.min(6,dates.length);for(let k=0;k<nt;k++){const i=Math.round(k*(dates.length-1)/(nt-1||1));const d=dates[i];g+=`<text x="${X(i)}" y="${H-6}" text-anchor="${k===0?'start':k===nt-1?'end':'middle'}">${short?d.slice(8,10)+'.'+d.slice(5,7)+'.':d.slice(5,7)+'/'+d.slice(2,4)}</text>`}
-  box.insertAdjacentHTML('afterbegin',`<svg width="${W}" height="${H}" style="display:block">${g}${S.slice().reverse().map(s=>`<path d="${path(s.vv)}" fill="none" stroke="${s.color}" stroke-width="${s.w||1.8}" ${s.dash?`stroke-dasharray="${s.dash}"`:''} stroke-linejoin="round"/>`).join('')}
+  box.insertAdjacentHTML('afterbegin',`<svg width="${W}" height="${H}" style="display:block">${g}${S.slice().reverse().map(s=>`<path d="${path(s.vv)}" fill="none" stroke="${s.color}" stroke-width="${s.w||1.8}" stroke-opacity="${s.op??1}" ${s.dash?`stroke-dasharray="${s.dash}"`:''} stroke-linejoin="round"/>`).join('')}
    <line class="vx" y1="${pt}" y2="${H-pb}" stroke="var(--line2)" style="display:none"/><rect x="${pl}" y="0" width="${W-pl-pr}" height="${H}" fill="transparent" class="hv"/></svg>`);
   const sv=box.querySelector('svg'),vx=sv.querySelector('.vx');
   sv.querySelector('.hv').onmousemove=e=>{const bx=sv.getBoundingClientRect();const i=Math.max(0,Math.min(dates.length-1,Math.round((e.clientX-bx.left-pl)/(W-pl-pr)*(dates.length-1))));
@@ -126,13 +126,13 @@ export default function(component){
 
 }
  // Positionskarte + Allokation
- if(DEP){ h+=`<div class="card c6 sect" id="s-alloc"><div class="ch"><div><h3>Positions${ii('Treemap of your holdings: area = weight. Colour by status from the Weekly Brief, by today’s move or by 1-year return. Positions below 1% are grouped as Other.')}</h3><div class="meta">area = weight · click opens the company</div></div>
-   <div class="seg" id="tmode"><button data-m="level" class="on">Status</button><button data-m="chg">Today</button><button data-m="ret1y">1 year</button></div></div>
+ if(DEP){ h+=`<div class="card c6 sect" id="s-alloc"><div class="ch"><div><h3>Positions${ii('Treemap of your holdings: area = weight. Colour by today’s move or by 1-year return (green up, red down). Positions below 1% are grouped as Other.')}</h3><div class="meta">area = weight · click opens the company</div></div>
+   <div class="seg" id="tmode"><button data-m="chg">Today</button><button data-m="ret1y">1 year</button></div></div>
    <div class="tm" id="tm"></div><div class="legend" id="tml"></div><div class="tip" id="ttip"></div></div>
   <div class="card c6"><div class="ch"><h3>Allocation</h3><span class="meta">${(D.positions||[]).length} positions</span></div><div id="dn"></div></div>`;
 
  // Positionen
- var cols=tx?[['t','Holding'],['w','Weight'],['value','Value'],['cost','Cost'],['unreal','Unrealised'],['pl','Total gain'],['div','Dividends received'],['chg','Today'],['ret1y','1 year'],['sector','Sector'],['pe','Fwd P/E'],['upside','Upside']]:[['t','Holding'],['sector','Sector'],['w','Weight'],['value',tx?'Value':'Notional'],['chg','Today'],['ret1y','1 year'],['vol','Vol'],['rc','Risk share'],['pe','Fwd P/E'],['upside','Upside']].concat(tx?[['cost','Cost'],['pl','Total gain'],['div','Dividends'],['irr','IRR']]:[]);
+ var cols=tx?[['t','Holding'],['w','Weight'],['value','Value'],['cost','Cost'],['unreal','Unrealised'],['pl','Total gain'],['div','Dividends received'],['chg','Today'],['ret1y','1 year'],['sector','Sector'],['pe','Fwd P/E'],['upside','Analyst upside']]:[['t','Holding'],['sector','Sector'],['w','Weight'],['value',tx?'Value':'Notional'],['chg','Today'],['ret1y','1 year'],['vol','Vol'],['rc','Risk share'],['pe','Fwd P/E'],['upside','Analyst upside']].concat(tx?[['cost','Cost'],['pl','Total gain'],['div','Dividends'],['irr','IRR']]:[]);
  h+=`<div class="card c12 sect" id="s-pos"><div class="ch"><div><h3>All positions</h3><div class="meta">${tx?'Value = today’s value · Unrealised = value minus cost of shares held · Total gain = unrealised plus realised gains and dividends received · ':''}click a column header to sort · click a row to open the company</div></div></div><div class="scroll"><table class="tbl" id="pt"></table></div></div>`;
 
 }
@@ -266,7 +266,8 @@ export default function(component){
    const rh=s/rc.w;let xx=rc.x;rw.forEach(q=>{const ww=q.a/rh;out.push({...q,rx:xx,ry:rc.y,rw:ww,rh:rh});xx+=ww});return{x:rc.x,y:rc.y+rh,w:rc.w,h:rc.h-rh}};
   let i=0;while(i<items.length){const len=Math.min(rect.w,rect.h),it=items[i];if(!row.length||worst([...row,it],len)<=worst(row,len)){row.push(it);i++}else{rect=place(row,rect);row=[]}}
   if(row.length)place(row,rect);return out}
- const tm=$('#tm'), ttip=$('#ttip'); let tmode='level';
+ const tm=$('#tm'), ttip=$('#ttip'); let tmode=(D.positions||[]).some(p=>p.chg!=null)?'chg':'ret1y';
+ $$('#tmode button').forEach(x=>x.classList.toggle('on',x.dataset.m===tmode));
  const divColor=(v,s)=>{if(v==null)return['var(--soft)','var(--mut)'];const k=Math.min(1,Math.abs(v)/s);const a=(.12+.5*k).toFixed(2);return v>=0?[`rgba(29,158,117,${a})`,k>.6?'#04342C':'var(--ok)']:[`rgba(226,75,74,${a})`,k>.6?'#501313':'var(--dec)']};
  // kleine Positionen (< 1 %) zu einer Kachel zusammenfassen, groesste zuerst (sonst entstehen beim Squarify schmale Streifen)
  function treeItems(src){const P=(src||[]).filter(p=>p.w>0).sort((a,b)=>b.w-a.w);const tot=P.reduce((s,p)=>s+p.w,0);
@@ -325,11 +326,13 @@ export default function(component){
  function drawW(name){const cur=OW['Current weights']||{};const tw=OW[name]||{};const T=Object.keys(cur).sort((a,b)=>(cur[b]||0)-(cur[a]||0));const mx=Math.max(.01,...T.flatMap(t=>[cur[t]||0,tw[t]||0]));
   $('#ow').innerHTML=T.map(t=>`<div style="display:flex;align-items:center;gap:10px;margin:5px 0" class="sm"><span class="tk" style="width:84px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${esc(t)}</span><div class="grow"><div class="bar" style="height:5px;margin-bottom:2px"><i style="width:${(cur[t]||0)/mx*100}%;background:var(--line2)"></i></div><div class="bar" style="height:5px"><i style="width:${(tw[t]||0)/mx*100}%;background:#B89A5A"></i></div></div><span style="width:110px;text-align:right">${pct(cur[t],1,false)} → <b>${pct(tw[t],1,false)}</b></span></div>`).join('')}
  let selS=((D.opt||[]).find(o=>o.k!=='current')||{}).name; if(selS&&$('#ow'))drawW(selS);
- $$('#os button').forEach(b=>b.onclick=()=>{$$('#os button').forEach(x=>x.classList.toggle('on',x===b));selS=b.dataset.k;drawW(selS)});
+ $$('#os button').forEach(b=>b.onclick=()=>{$$('#os button').forEach(x=>x.classList.toggle('on',x===b));selS=b.dataset.k;drawW(selS);drawBT(curBT)});
  // Backtest
  let btDraw=null;
- function drawBT(B_){if(!$('#btc'))return;const BC=((B_||{}).curves||[]).filter(c=>c.d&&c.d.length>1);$('#btc').innerHTML='';if(btDraw){const k=draws.indexOf(btDraw);if(k>=0)draws.splice(k,1);btDraw=null}
-  if(BC.length){btDraw=lineChart($('#btc'),BC.map((c,i)=>({name:c.name,d:c.d,v:c.v,color:c.name.startsWith('MSCI')?'#888780':PAL[i%PAL.length],dash:c.name.startsWith('MSCI')?'5 4':null,w:c.name==='Current weights'?2.4:1.5})),{norm:true,H:240,ranges:false});draws.push(btDraw)}
+ let curBT=D.bt;
+ function drawBT(B_){curBT=B_;if(!$('#btc'))return;const BC=((B_||{}).curves||[]).filter(c=>c.d&&c.d.length>1);$('#btc').innerHTML='';if(btDraw){const k=draws.indexOf(btDraw);if(k>=0)draws.splice(k,1);btDraw=null}
+  if(BC.length){const nk=x=>String(x||'').toLowerCase().replace('minimum','min').replace(/\(.*\)/,'').trim(), isSel=c=>selS&&nk(c.name)===nk(selS), anyS=BC.some(isSel), base=c=>c.name.startsWith('MSCI')||c.name.startsWith('Current weights');
+  btDraw=lineChart($('#btc'),BC.map((c,i)=>({name:c.name,d:c.d,v:c.v,color:c.name.startsWith('MSCI')?'#888780':PAL[i%PAL.length],dash:c.name.startsWith('MSCI')?'5 4':null,w:isSel(c)?3.2:c.name.startsWith('Current weights')?2.2:1.4,op:!anyS||isSel(c)||base(c)?1:.22,hl:isSel(c)})),{norm:true,H:240,ranges:false});draws.push(btDraw)}
   else $('#btc').innerHTML='<div class="empty">No backtest.</div>'}
  drawBT(D.bt);
  $$('#oy button').forEach(b=>b.onclick=()=>{$$('#oy button').forEach(x=>x.classList.toggle('on',x===b));const v=(D.variants||{})[b.dataset.y];if(!v)return;OW=v.opt_w||{};

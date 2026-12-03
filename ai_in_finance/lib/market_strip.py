@@ -97,5 +97,6 @@ def html(items, asof=None):
         return f"<span class='{'up' if c >= 0 else 'dn'}'>{txt.replace('-', '−')}</span>"
 
     cells = "".join(f"<span class='bt-i'><span class='bt-l'>{escape(x['l'])}</span> {val(x)} {chg(x)}</span>" for x in items)
-    tail = f"<span class='bt-a'>delayed{(' · ' + asof) if asof else ''}</span>" if items else ""
+    src = "Yahoo Finance" + (" · Bundesbank" if any(x["l"] == "DE 5Y" for x in items) else "")
+    tail = f"<span class='bt-a'>{src} · delayed{(' · ' + asof) if asof else ''}</span>" if items else ""
     return f"<div class='bt' title='Yahoo Finance, delayed quotes; MSCI World via the iShares URTH ETF; DE 5Y = 5-year Bund yield from the Deutsche Bundesbank'>{cells}{tail}</div>"

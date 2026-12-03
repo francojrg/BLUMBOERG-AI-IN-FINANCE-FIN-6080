@@ -779,7 +779,7 @@ def page_home():
     refresh = st.session_state.pop("home_refresh", False)
     payload = hd.home_payload(current_tickers() or None, refresh=refresh)
     if not payload["positions"]:
-        ui_header("Overview")
+        ui_header("Agent brief")
         st.info("No results yet – first start a run under Setup and automation.")
         return
     res = render_home({**payload, "part": "top"}, key="home_top")
@@ -1689,6 +1689,11 @@ def thesis_workbench_section(t, cs):
                 st.rerun()
         hist = wb["chats"].get(tid) or []
         has_key = bool(ab.load_settings()["openrouter"])
+        err = st.session_state.pop(f"wb_err_{t}", None)
+        if err:
+            st.error("The agent got no answer from the model. " + (
+                "Your OpenRouter budget is used up – raise it on openrouter.ai, then try again. " if
+                any(w in err.lower() for w in ("budget", "limit exceeded", "credits", " 402")) else "") + f"Details: {err[:300]}")
         if not hist:
             st.caption("The agent pulls the data it needs (KPI history, quarter records, earnings review, news, model, "
                        "your research) and starts with a diagnosis. About 20–40 seconds, a few cents at most.")
@@ -1696,8 +1701,8 @@ def thesis_workbench_section(t, cs):
                 with st.spinner("The agent is pulling data and diagnosing the thesis …"):
                     try:
                         tw.ask(t, tid)
-                    except Exception as ex:
-                        st.error(f"No answer: {ex}")
+                    except Exception as ex:                 # Fehler ueber den Neustart der Seite retten
+                        st.session_state[f"wb_err_{t}"] = str(ex)
                 st.rerun()
             if not has_key:
                 st.warning("No OpenRouter key – enter it under Settings first.")
@@ -1740,7 +1745,7 @@ def thesis_workbench_section(t, cs):
                             if a and a.get("run"):
                                 _start_company_run(t, steps=[a["run"]], label=f"{t}: {a['run'].replace('_', ' ')} (thesis workbench)")
                     except Exception as ex:
-                        st.error(f"No answer: {ex}")
+                        st.session_state[f"wb_err_{t}"] = str(ex)
                 st.rerun()
             b1, _ = st.columns([1.3, 5])
             if b1.button("New conversation", key=f"wb_reset_{t}_{tid}", icon=":material/restart_alt:"):
@@ -1860,7 +1865,7 @@ def _chat_message(m, i):
 def page_chat():
     """Deep Dive: links alle Reports, in der Mitte der geoeffnete Report, rechts Fragen zu diesem Report oder zu allem."""
     from lib import chat, deep_dive as dd
-    ui_header("Deep dive", beta=True, sub="All reports in one place. Open one and ask about it, or ask across all your "
+    ui_header("Report archive", beta=True, sub="All reports in one place. Open one and ask about it, or ask across all your "
               "research. Every number in an answer is checked against the sources: green found, red not found.")
     st.markdown(CHAT_CSS, unsafe_allow_html=True)
     lib_ = dd.library()
@@ -2572,12 +2577,12 @@ def tools_section():
             st.rerun()
 
 
-PAGE_DEFS = [("home", "Overview", ":material/space_dashboard:", page_home, "Today"),
+PAGE_DEFS = [("home", "Agent brief", ":material/space_dashboard:", page_home, "Today"),
              ("news", "News", ":material/newspaper:", page_news, "Today"),
              ("portfolio", "Portfolio", ":material/donut_large:", page_portfolio, "Analysis"),
              ("analysis", "Portfolio analysis", ":material/query_stats:", page_analysis, "Analysis"),
              ("research", "Company research", ":material/domain:", page_research, "Analysis"),
-             ("chat", "Deep dive", ":material/travel_explore:", page_chat, "Analysis"),
+             ("chat", "Report archive", ":material/inventory_2:", page_chat, "Analysis"),
              ("run", "Setup and automation", ":material/tune:", page_run, "System"),
              ("agents", "Agents", ":material/smart_toy:", page_agents, "System"),
              ("log", "Log", ":material/receipt_long:", page_log, "System"),
