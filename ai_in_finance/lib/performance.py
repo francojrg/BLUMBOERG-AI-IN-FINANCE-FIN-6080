@@ -518,9 +518,9 @@ def analyze_transactions(tx, market=None):
     p_start = max(first, end - pd.DateOffset(years=1))
     attribution, d0, txp, avg_value = _attr(p_start)
     attribution_periods = []
-    for lab, st_ in (("Since start", first), ("5 years", end - pd.DateOffset(years=5)),
-                     ("3 years", end - pd.DateOffset(years=3)), ("1 year", end - pd.DateOffset(years=1)),
-                     ("YTD", pd.Timestamp(end.year, 1, 1))):
+    for lab, st_ in (("1 month", end - pd.DateOffset(months=1)), ("YTD", pd.Timestamp(end.year, 1, 1)),
+                     ("1 year", end - pd.DateOffset(years=1)), ("3 years", end - pd.DateOffset(years=3)),
+                     ("5 years", end - pd.DateOffset(years=5)), ("Since start", first)):
         if lab != "Since start" and st_ <= first:
             continue
         try:

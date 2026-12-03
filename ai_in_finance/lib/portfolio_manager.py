@@ -120,7 +120,9 @@ def _charts(a, bt, base, color, perf=None):
              "max_sharpe": ("Max Sharpe", "#B7791F", "^"), "hrp": ("HRP", "#6D1A36", "D"),
              "equal_weight": ("Equal weight", "#5A6472", "v")}
     for k, (lab, c, mk) in marks.items():
-        st = a["opt_stats"][k]
+        st = a["opt_stats"].get(k)
+        if not st:
+            continue
         ax.scatter(st["vol"] * 100, st["exp_return"] * 100, color=c, marker=mk, s=40, label=lab, zorder=3)
     ax.set_xlabel("Volatility p.a. (%)", fontsize=7.5)
     ax.set_ylabel("Expected return p.a. (%)", fontsize=7.5)

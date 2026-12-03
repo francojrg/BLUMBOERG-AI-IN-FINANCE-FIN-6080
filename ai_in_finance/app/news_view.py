@@ -38,7 +38,7 @@ export default function(component){
  let h='';
  if(PART==='top'||PART==='full'){
   h+=`<div class="top"><div><h1>News</h1><div class="sub">${D.tickers.length} holdings · signals from ${esc(fmtDate(D.date))}${G?' · news digest from '+esc(fmtDate(G.date)):''}${K.notable!=null?` · ${K.notable} material headlines in 7 days (<span class="pos">${K.pos||0} positive</span>, <span class="neg">${K.neg||0} negative</span>)${K.escalating?`, <span class="neg">${K.escalating} storylines escalating</span>`:''}`:''}</div></div>
-   <div style="flex:1"></div>${G?'<button class="btn" id="dg">'+svgIco('M4 5h16v14H4zM8 9h8M8 13h5')+' Open news digest</button>':''}</div>`;
+   <div style="flex:1"></div>${G?'<button class="btn" id="dg">'+svgIco('M4 5h16v14H4zM8 9h8M8 13h5')+' Week in review</button>':''}</div>`;
   const RISK={concentration:'Concentration risk',opportunity:'Opportunity',contagion:'Contagion'};
   h+=`<div style="display:flex;align-items:baseline;gap:10px;margin:2px 0 10px"><h3 style="margin:0;font-size:calc(19px*var(--bfs,1));font-weight:600">Themes across holdings${ii('From the weekly news digest: topics that affect several of your positions at once (e.g. AI capex, rates, regulation), flagged as concentration risk, opportunity or contagion.')}</h3><span class="meta">where your portfolio depends on a common theme · click a ticker to open the company</span></div>
    <div class="tgrid">${(D.themes||[]).length?D.themes.map(t=>`<div class="tile"><div class="tt">${esc(t.theme)}${t.risk?` <span class="pill ${t.risk==='opportunity'?'p-none':'p-read'}" style="font-size:calc(14px*var(--bfs,1));vertical-align:1px">${esc(RISK[t.risk]||t.risk)}</span>`:''}</div>
@@ -47,11 +47,6 @@ export default function(component){
  }
  if(PART==='main'||PART==='full'){
   h+=`<div class="stack">`;
-  if(G){h+=`<div class="card"><div class="ch"><h3>Week in review${ii('Written by the News Tracker agent once a week: headline, summary and one note per position, based on all classified headlines of the week. Numbers are fact-checked against the collected news.')}</h3><span class="meta">news digest ${esc(fmtDate(G.date))} · covers ${G.covers.map(esc).join(', ')||'–'}</span></div>
-   <div style="font-weight:600;margin-bottom:6px">${esc(G.headline)}</div><div class="sm mut clamp" style="-webkit-line-clamp:5">${esc(G.summary)}</div>
-   ${G.notes.length?`<div style="margin-top:10px">${G.notes.map(n=>`<div class="row" style="padding:8px 0"><span class="tk" style="min-width:64px">${esc(n.t)}</span><div class="grow sm">${esc(n.note)}</div></div>`).join('')}</div>`:''}
-   ${G.market||G.analysts?`<div style="margin-top:10px;padding-top:10px;border-top:1px solid var(--line)">${G.market?`<div class="sm" style="font-weight:600;margin-bottom:2px">Market backdrop <span class="mut" style="font-weight:400">· what moved the overall market</span></div><div class="sm mut">${esc(G.market)}</div>`:''}${G.analysts?`<div class="sm" style="font-weight:600;margin:8px 0 2px">Analyst views <span class="mut" style="font-weight:400">· ratings and price targets on your holdings</span></div><div class="sm mut">${esc(G.analysts)}</div>`:''}</div>`:''}
-   ${G.covers.length<D.tickers.length?`<div class="note" style="margin-top:10px;font-size:calc(15.5px*var(--bfs,1));color:var(--mut);background:var(--soft);border-radius:10px;padding:8px 10px">The latest digest does not cover all positions yet – the next run (“Start analysis”) will add them.</div>`:''}</div>`}
  // Signale (mit Storylines je Titel)
  const RK={escalating:0,developing:1,new:2,ongoing:3}, SB={};
  [...(D.stories||[])].sort((a,b)=>(RK[a.status]??4)-(RK[b.status]??4)).forEach(x=>(SB[x.t]=SB[x.t]||[]).push(x));

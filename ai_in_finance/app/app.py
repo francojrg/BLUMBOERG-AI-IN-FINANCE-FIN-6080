@@ -1123,12 +1123,17 @@ def etf_section():
 def _portfolio_page(view, title):
     from lib import home_data as hd
     from portfolio_view import render_portfolio
-    if view == "analysis":                          # Zeitraeume je Karte; fehlen sie noch, einmal nachrechnen
+    if view in ("analysis", "depot"):               # Zeitraeume je Karte; fehlen sie noch, einmal nachrechnen
         dash = hd._load(hd.RESEARCH / "portfolio_dashboard.json") or {}
-        if dash and (not dash.get("variants") or not (dash.get("performance") or {}).get("attribution_periods")):
+        perf_ = dash.get("performance") or {}
+        miss = (not dash.get("variants") or not perf_.get("attribution_periods")
+                or not any(p_.get("rets") for p_ in dash.get("positions") or [])
+                or (perf_.get("final_value") is not None
+                    and not any(x.get("p") == "1 month" for x in perf_.get("attribution_periods") or [])))
+        if dash and miss:
             c1, c2 = st.columns([5, 1.6])
-            c1.caption("Periods per card (contributions since start, 5Y, 3Y, 1Y, YTD; risk and optimisation over 1, 3 "
-                       "and 5 years) appear after one recalculation: prices from Yahoo, 1–2 minutes, no AI costs.")
+            c1.caption("All periods (1M, YTD, 1Y, 3Y, 5Y, Max for the heatmap and contributions; 1, 3 and 5 years for "
+                       "risk and optimisation) appear after one recalculation: prices from Yahoo, 1–2 minutes, no AI costs.")
             if c2.button("Recalculate", key="pf_prepare", icon=":material/refresh:"):
                 from lib import portfolios as pfs
                 with st.spinner("Recalculating performance, risk, optimisation and backtest …"):
@@ -1142,7 +1147,14 @@ def _portfolio_page(view, title):
         ui_header(title)
         st.info("No portfolio data yet – first start a run under Setup and automation.")
         return False
-    res = render_portfolio({**payload, "view": view, "title": title}, key=f"portfolio_{view}")
+    watch = []
+    if view == "depot":
+        try:
+            from lib import watchlist as wl
+            watch = wl.compact(current_tickers())
+        except Exception:
+            watch = []
+    res = render_portfolio({**payload, "view": view, "title": title, "watch": watch}, key=f"portfolio_{view}")
     _xl_dl(lambda: {k: _flat(v) for k, v in payload.items()
                     if isinstance(v, list) and v and isinstance(v[0], dict)} or {"Data": []},
            f"{view}_{date.today()}.xlsx", f"pf_xl_{view}", label="Data as Excel")
@@ -1495,6 +1507,8 @@ def forecast_model_section(t):
                            key=f"fm_xl_{t}", icon=":material/download:")
         a = o["actuals"]
         cur = a.get("cur") or "USD"
+        if o.get("warn"):
+            st.info(o["warn"], icon=":material/currency_exchange:")
         hist = fm.history(t)
         prev = hist[-2] if len(hist) >= 2 else None
         rcol = {"BUY": "#1D9E75", "SELL": "#E24B4A"}.get(o.get("rating"), "var(--fm-acc,#B89A5A)")
@@ -1504,7 +1518,8 @@ def forecast_model_section(t):
                  ("vs consensus target", _money(a.get("cons_pt"), cur) if a.get("cons_pt") else "–",
                   (f"own target {abs(o['pt'] / a['cons_pt'] - 1) * 100:.0f}% "
                    f"{'below' if o['pt'] < a['cons_pt'] else 'above'}") if a.get("cons_pt") and o.get("pt") else "no consensus"),
-                 ("Last revision", (_money(o["pt"] - prev["pt"], cur) if prev and prev.get("pt") is not None else "–"),
+                 ("Last revision", (_money(o["pt"] - prev["pt"], cur) if prev and prev.get("pt") is not None
+                                    and o.get("pt") is not None else "–"),
                   f"from {_money(prev['pt'], cur)} ({escape(str(prev.get('trigger') or ''))}, {prev.get('date')})" if prev else "first version")]
         st.markdown("<div class='fm-k'>" + "".join(f"<div><div class='l'>{l}</div><div class='v'>{v}</div><div class='l'>{s}</div></div>"
                                                    for l, v, s in tiles) + "</div>", unsafe_allow_html=True)
@@ -1871,7 +1886,7 @@ def page_chat():
     lib_ = dd.library()
     s = ab.load_settings()
     has_key = bool(s["openrouter"])
-    left, mid, right = st.columns([1.15, 2.45, 1.7])
+    left, mid = st.columns([1.1, 3.4])
     with left:
         q_ = st.text_input("Search", key="dd_q", placeholder="Search reports", label_visibility="collapsed")
         kinds = ["All"] + [v for k, v in dd.KINDS.items() if any(i["kind"] == k for i in lib_)]
@@ -1881,7 +1896,7 @@ def page_chat():
         sel = [i for i in lib_ if (kind == "All" or dd.KINDS.get(i["kind"]) == kind)
                and (not q_ or q_.lower() in f"{i['group']} {i['title']} {i['date']}".lower())]
         cur = st.session_state.get("dd_id")
-        with st.container(height=640, border=False):
+        with st.container(height=820, border=False):
             def _dd_btn(it):
                 if st.button(f"{_ttl(it['title'])} · {it['date']}", key=f"dd_{it['id']}", width="stretch",
                              type="primary" if it["id"] == cur else "secondary"):
@@ -1915,7 +1930,7 @@ def page_chat():
             st.markdown(f"**{escape(item['group'])} · {escape(_ttl(item['title']))}** <span class='small'>· {escape(item['date'])}"
                         + (f" · fact check {escape(item['fc'])}" if item.get("fc") else "") + "</span>", unsafe_allow_html=True)
             view = "PDF" if item.get("pdf") else ("Text" if item.get("md") else None)
-            with st.container(height=640, border=True):
+            with st.container(height=860, border=True):
                 if view == "PDF":
                     for img in pdf_pages(item["pdf"], os.path.getmtime(item["pdf"])):
                         st.image(img, width="stretch")
@@ -1923,6 +1938,9 @@ def page_chat():
                     st.markdown(Path(item["md"]).read_text(encoding="utf-8", errors="replace"))
                 else:
                     st.caption("No readable file for this report.")
+    _hk = f"dd_chat_{item['id']}" if item else "chat"
+    right = st.expander("Ask about this report" if item else "Ask across all research",
+                        expanded=bool(st.session_state.get(_hk)), icon=":material/forum:")
     with right:
         opts = ["This report", "All research"] if item else ["All research"]
         if st.session_state.get("dd_scope") not in opts:
@@ -1994,7 +2012,7 @@ def reads_section():
         when = f" · picked on {d['created'][:10]}" if d.get("created") else ""
         c1.markdown(f"**Interesting reads** {BETA_BADGE} <span class='ii' data-tip='Once a week (or on request) the app collects candidates from your sources and a Google News search for interviews, podcasts and deep dives on your holdings, watchlist and interests; the model picks 5–7 and says why in one sentence. It can only pick real candidates. About 1–3 cents per pick.'>i</span><br><span class='small'>picked by AI for your "
                     f"interests, portfolio and watchlist{when}</span>", unsafe_allow_html=True)
-        if c2.button("Pick again" if d.get("picks") else "Create picks", key="reads_go",
+        if c2.button("", icon=":material/autorenew:", key="reads_go",
                      help="Collects candidates from your sources and the search; one model call, about 1–3 cents"):
             with st.spinner("Collecting candidates and picking (about 20–40 seconds) …"):
                 try:
@@ -2025,7 +2043,7 @@ RD_CSS = """<style>.rd-r{display:flex;gap:10px;padding:8px 0;border-top:1px soli
 .rd-r a:hover{text-decoration:underline}.rd-w{font-size:calc(15.5px*var(--bfs,1));margin-top:2px;font-style:italic;opacity:.85}</style>"""
 
 
-def insights_section(compact=False):
+def insights_section(compact=False, cols=None):
     """Insights-Watchlist in zwei Boxen: Research der Banken (neuester Beitrag je Quelle) und Podcasts/Videos
     (neueste Folgen der abonnierten Kanaele)."""
     from lib import insights as ins
@@ -2052,7 +2070,9 @@ def insights_section(compact=False):
                     go("news")
         return
     all_res = [x for x in p["items"] if x.get("cat") == "research"]
-    with st.container(border=True):
+    from contextlib import nullcontext
+    col_r, col_m = cols if cols else (nullcontext(), nullcontext())
+    with col_r, st.container(border=True):
         c1, c2 = st.columns([4, 1])
         c1.markdown(head("Bank research", res) + "<span class='ii' data-tip='Research pages of the banks you follow (and blogs): the app reads each page every few hours and shows the newest post per source with its publication date, looked up on the article page or in the PDF.'>i</span><br><span class='small'>newest post per source</span>",
                     unsafe_allow_html=True)
@@ -2063,7 +2083,7 @@ def insights_section(compact=False):
         st.markdown(_insight_rows(res), unsafe_allow_html=True)
         with st.expander(f"All posts ({len(all_res)})"):
             st.markdown(_insight_rows(all_res), unsafe_allow_html=True)
-    with st.container(border=True):
+    with col_m, st.container(border=True):
         st.markdown(head("Podcasts and videos", media[:8]) + "<span class='ii' data-tip='New episodes and videos of the YouTube channels and podcast feeds you follow, newest first (official RSS feeds).'>i</span><br><span class='small'>new episodes of your channels</span>",
                     unsafe_allow_html=True)
         st.markdown(_insight_rows(media[:8]) if media else "<div class='small'>No channels yet – add a YouTube channel or podcast feed under "
@@ -2126,12 +2146,14 @@ def page_news():
         st.exception(ex)
         return
     rt = render_news({**payload, "part": "top"}, key="news_top")
+    r1, r2, r3 = st.columns(3)                       # Lesestoff oben, Signale und Schlagzeilen darunter
+    with r1:
+        reads_section()
+    insights_section(cols=(r2, r3))
     left, right = st.columns([1.9, 1])
     with left:
         rm = render_news({**payload, "part": "main"}, key="news_main")
     with right:
-        reads_section()
-        insights_section()
         rs = render_news({**payload, "part": "side"}, key="news_side")
     for res in (rt, rm, rs):
         if res.open:

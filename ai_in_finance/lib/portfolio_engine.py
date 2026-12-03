@@ -432,6 +432,29 @@ def effective_cap(cap, n):
     return cap
 
 
+
+PERIODS = ("1M", "YTD", "1Y", "3Y", "5Y", "Max")      # dieselben Stufen wie die Charts der App
+
+
+def period_returns(px):
+    """Kursrendite (EUR, dividendenbereinigt) fuer 1M, YTD, 1Y, 3Y, 5Y und Max (= gesamte geladene Historie)."""
+    px = px.dropna()
+    if len(px) < 2:
+        return {}
+    end, last = px.index[-1], float(px.iloc[-1])
+    starts = {"1M": end - pd.DateOffset(months=1), "YTD": pd.Timestamp(end.year, 1, 1) - pd.Timedelta(days=1),
+              "1Y": end - pd.DateOffset(years=1), "3Y": end - pd.DateOffset(years=3), "5Y": end - pd.DateOffset(years=5),
+              "Max": px.index[0]}
+    out = {}
+    for k, st_ in starts.items():
+        if k != "Max" and st_ < px.index[0] - pd.Timedelta(days=10):
+            out[k] = None                                # Historie zu kurz fuer diesen Zeitraum
+            continue
+        base = px.loc[px.index <= st_]
+        b = float(base.iloc[-1]) if len(base) else float(px.iloc[0])
+        out[k] = last / b - 1 if b else None
+    return out
+
 def analyze(portfolio, years_hist=3, rf=0.02, cap=0.10, sector_cap=0.35, prices=None, curr=None, fund=None, mu_model=None):
     """Analyse des aktuellen Portfolios plus Optimierungsvorschlaege. Alle Betraege in EUR."""
     tickers = [p["ticker"] for p in portfolio]
@@ -474,7 +497,8 @@ def analyze(portfolio, years_hist=3, rf=0.02, cap=0.10, sector_cap=0.35, prices=
         pos.append({"ticker": t, "name": fund[t]["name"], "sector": fund[t]["sector"], "weight": float(w[t]),
                     "value_eur": float(values[t]), "ret_1y": float(prices[t].iloc[-1] / prices[t].loc[prices.index >= prices.index[-1] - pd.DateOffset(years=1)].iloc[0] - 1),
                     "vol": ann_vol(r_t), "risk_contrib": float(rc[t]), "forward_pe": fund[t]["forward_pe"],
-                    "peg": fund[t]["peg"], "revenue_growth": fund[t]["revenue_growth"], "upside": fund[t]["upside"]})
+                    "peg": fund[t]["peg"], "revenue_growth": fund[t]["revenue_growth"], "upside": fund[t]["upside"],
+                    "rets": period_returns(prices[t])})
 
     # Performance und Risiko (3 Jahre, statische heutige Gewichte)
     stats = perf_stats(port_r, bench_r, rf)
@@ -597,7 +621,7 @@ def _x(v, d=2):
 
 
 OPT_NAMES = {"current": "Current", "min_variance": "Min variance", "max_sharpe": "Max Sharpe", "hrp": "HRP",
-             "equal_weight": "Equal weight"}
+             "equal_weight": "Equal weight", "max_sharpe_model": "Max Sharpe (own targets)"}
 
 
 def analysis_text(a):

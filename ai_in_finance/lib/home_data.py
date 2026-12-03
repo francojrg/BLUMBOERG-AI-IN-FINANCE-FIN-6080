@@ -408,6 +408,7 @@ def portfolio_payload(years=None):
         pos.append({"t": t, "name": p.get("name") if p.get("name") != t else None, "sector": p.get("sector"),
                     "w": _num(p.get("weight")), "value": _num(x.get("market_value")) or _num(p.get("value_eur")),
                     "ret1y": _num(p.get("ret_1y")), "vol": _num(p.get("vol")), "rc": _num(p.get("risk_contrib")),
+                    "rets": p.get("rets") or {"1Y": _num(p.get("ret_1y"))},
                     "pe": _num(p.get("forward_pe")), "upside": _num(p.get("upside")), "growth": _num(p.get("revenue_growth")),
                     "cost": _num(x.get("cost_open")), "unreal": _num(x.get("unrealized")), "real": _num(x.get("realized")),
                     "div": _num(x.get("dividends")), "pl": _num(x.get("total_pl")), "irr": _num(x.get("irr")),

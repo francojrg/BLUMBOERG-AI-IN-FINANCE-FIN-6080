@@ -287,13 +287,37 @@ def sensitivity(a, d):
                                             for t in gs]}
 
 
+def fx_problem(a):
+    """Grund, warum kein eigenes Kursziel ausgewiesen wird, oder None.
+    Abschluss in anderer Waehrung als der Kurs (z. B. TSM: TWD gegen USD-ADR, ASML: EUR gegen USD): ohne Wechselkurs
+    und ADR-Verhaeltnis waere das Kursziel falsch (TSM stand bei +1.849 %). Bis das sauber geloest ist: keins zeigen."""
+    cur, fin = (a or {}).get("cur"), (a or {}).get("fin_cur")
+    if cur and fin and cur != fin:
+        return (f"Reported in {fin}, traded in {cur}: currency and ADR ratio are not handled yet, "
+                "so no own price target is shown.")
+    return None
+
+
+def _guard(o):
+    """Kursziel, Rendite und Rating entfernen, wenn die Waehrung nicht passt (Modellwerte bleiben unter pt_model)."""
+    why = fx_problem(o.get("actuals") or o.get("_a"))
+    if why and o.get("pt") is not None:
+        o.update({"pt_model": o.get("pt"), "pt": None, "ret": None, "rating": None, "warn": why})
+    elif why:
+        o["warn"] = why
+    return o
+
+
 def evaluate(a, drivers):
     """Alle Szenarien rechnen, gewichtetes Kursziel und Rating."""
     res = {s: project(a, drivers[s]) for s in SCENARIOS}
     pt = sum(WEIGHTS[s] * res[s]["pt"] for s in SCENARIOS)
     dy = _dy(a)
     ret = (pt / a["price"] - 1 + dy) if a.get("price") else None
-    return {"scen": res, "pt": pt, "ret": ret, "rating": rating(ret), "sens": sensitivity(a, drivers["base"])}
+    out = {"scen": res, "pt": pt, "ret": ret, "rating": rating(ret), "sens": sensitivity(a, drivers["base"]), "_a": a}
+    out = _guard(out)
+    out.pop("_a", None)
+    return out
 
 
 # -------------------------------------------------------------------------------------- KI-Treiber
@@ -418,7 +442,8 @@ def _summary(o):
 
 
 def latest(t):
-    return _load(STORE / f"{t.upper()}.json")
+    o = _load(STORE / f"{t.upper()}.json")
+    return _guard(o) if o else o
 
 
 def history(t):

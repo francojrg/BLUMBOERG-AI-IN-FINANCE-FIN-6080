@@ -94,3 +94,44 @@ def payload(portfolio=(), refresh=False):
              "price": (quotes.get(w["ticker"]) or {}).get("price"), "chg": (quotes.get(w["ticker"]) or {}).get("chg"),
              "earn": events.get(w["ticker"]), "news7": news.get(w["ticker"], 0), "report": w["ticker"] in reports,
              "in_portfolio": w["ticker"] in port} for w in items]
+
+
+FCF_CACHE = AIF / "research" / "watchlist_fcf.json"
+
+
+def fcf_yields(ts, max_age_days=3):
+    """Free-Cashflow-Rendite (FCF der letzten 12 Monate / Marktkapitalisierung) von Yahoo Finance, je Ticker
+    hoechstens alle max_age_days neu geholt. Rueckgabe {ticker: Rendite oder None}."""
+    import time
+    try:
+        cache = json.load(open(FCF_CACHE, encoding="utf-8"))
+    except Exception:
+        cache = {}
+    now, out, changed = time.time(), {}, False
+    for t in ts:
+        c = cache.get(t)
+        if c and now - c.get("ts", 0) < max_age_days * 86400:
+            out[t] = c.get("y")
+            continue
+        y = None
+        try:
+            import yfinance as yf
+            i = yf.Ticker(t).info or {}
+            fcf, mcap = i.get("freeCashflow"), i.get("marketCap")
+            y = float(fcf) / float(mcap) if fcf is not None and mcap else None
+        except Exception:
+            y = (c or {}).get("y")
+        cache[t], out[t], changed = {"y": y, "ts": now}, y, True
+    if changed:
+        try:
+            FCF_CACHE.write_text(json.dumps(cache), encoding="utf-8")
+        except OSError:
+            pass
+    return out
+
+
+def compact(portfolio=()):
+    """Kurze Watchlist fuer die Portfolio-Seite: Ticker, Kurs, Tagesveraenderung, FCF-Rendite."""
+    rows = payload(portfolio)
+    fy = fcf_yields([r["t"] for r in rows]) if rows else {}
+    return [{"t": r["t"], "price": r["price"], "chg": r["chg"], "fcfy": fy.get(r["t"]), "note": r["note"]} for r in rows]
