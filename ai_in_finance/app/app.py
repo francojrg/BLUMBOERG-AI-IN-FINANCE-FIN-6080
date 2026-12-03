@@ -210,6 +210,79 @@ def brand_header():
                 f"{ms.html(items, asof) if items else ''}</div>", unsafe_allow_html=True)
 
 
+def market_refresh_button():
+    """Knopf unter der Kopfzeile: alle Yahoo-Daten und Quellen neu laden, die nichts kosten (kein Sprachmodell)."""
+    st.markdown("<style>.st-key-mkt_ref{margin:-1.15rem 0 .3rem;align-items:flex-end}.st-key-mkt_ref button{min-height:30px;"
+                "padding:2px 12px}.st-key-mkt_ref p{font-size:calc(14px*var(--bfs,1))}</style>", unsafe_allow_html=True)
+    msg = st.session_state.pop("mkt_ref_msg", None)
+    if msg:
+        st.toast(msg, icon=":material/sync:")
+    with st.container(key="mkt_ref"):
+        last = st.session_state.get("mkt_ref_at")
+        go_ = st.button("Update market data" + (f" · {last}" if last else ""), key="mkt_ref_go", icon=":material/sync:",
+                        help="Reloads prices, indices, watchlist (price, FCF yield), analyst data, calendar, bank research "
+                             "and podcasts, and recalculates the portfolio (performance, risk, optimisation). Yahoo Finance "
+                             "and public feeds only, no AI costs; takes about 1–3 minutes.")
+    if go_:
+        _refresh_market_data()
+
+
+def _refresh_market_data():
+    import time as _t
+    from lib import market_strip as ms, watchlist as wl, insights as ins, consensus as cs, portfolios as pfs
+    from lib.events import events as _events
+    tick = current_tickers()
+    wt = wl.tickers()
+
+    def _strip():                                    # Cache als veraltet markieren (bei Fehler bleibt der alte Stand)
+        try:
+            c = json.loads(ms.CACHE.read_text(encoding="utf-8"))
+            c["ts"] = 0
+            ms.CACHE.write_text(json.dumps(c), encoding="utf-8")
+        except Exception:
+            pass
+        ms.quotes()
+
+    def _consensus():                                # Analystendaten: beim naechsten Aufruf frisch von Yahoo
+        for f in cs.STORE.glob("*.json"):
+            if f.name.endswith("_rev_estimates.json"):
+                continue
+            try:
+                d = json.load(open(f, encoding="utf-8"))
+                d["ts"] = 0
+                json.dump(d, open(f, "w", encoding="utf-8"), default=str)
+            except Exception:
+                pass
+
+    steps = [("Indices, rates, currencies", _strip),
+             ("Prices of your holdings", lambda: hd_quotes(tick)),
+             ("Watchlist prices and FCF yields", lambda: (wl.payload(tick, refresh=True), wl.fcf_yields(wt, max_age_days=0))),
+             ("Analyst ratings, price targets, earnings history", _consensus),
+             ("Earnings and dividend calendar", lambda: _events(tick + [t for t in wt if t not in tick], refresh=True)),
+             ("Bank research, podcasts and videos", lambda: ins.refresh(force=True)),
+             ("Portfolio performance, risk and optimisation", lambda: pfs.prepare())]
+    with st.status("Updating market data (Yahoo Finance and public feeds, no AI costs) …", expanded=True) as box:
+        failed = []
+        for lab, fn in steps:
+            box.write(f"{lab} …")
+            try:
+                fn()
+            except Exception as ex:
+                failed.append(lab)
+                box.write(f"{lab}: not updated ({str(ex)[:120]})")
+        box.update(label="Market data updated" + (f" – {len(failed)} step(s) failed" if failed else ""),
+                   state="error" if failed else "complete")
+    st.session_state["mkt_ref_at"] = _t.strftime("%H:%M")
+    st.session_state["mkt_ref_msg"] = ("Market data updated" if not failed else
+                                       "Market data updated, not updated: " + ", ".join(failed))
+    st.rerun()
+
+
+def hd_quotes(tickers):
+    from lib import home_data as hd
+    return hd.quotes(tickers, refresh=True)
+
+
 def portfolio_switcher():
     """Aktives Portfolio in der Seitenleiste waehlen. Wechsel ohne neuen Lauf: Firmen-Reports werden geteilt,
     Brief/Review/Dashboard je Portfolio gesichert; fehlt ein Dashboard, rechnet Python es neu (kein Modellaufruf)."""
@@ -2907,6 +2980,7 @@ for _k, _t, _ic, _fn, _sec in PAGE_DEFS:
     _sections.setdefault(_sec, []).append(PAGE_OBJ[_k])
 _nav = st.navigation(_sections, position="sidebar")
 brand_header()
+market_refresh_button()
 portfolio_switcher()
 status_bar()
 _nav.run()

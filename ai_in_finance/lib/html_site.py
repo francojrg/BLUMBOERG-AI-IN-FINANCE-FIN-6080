@@ -479,7 +479,7 @@ def save_portfolio_data(a, bt=None, perf=None, research=None, name="portfolio", 
             k: perf.get(k) for k in ("mode", "start", "end", "years", "ttwror", "ttwror_pa", "mwr", "bench_tw",
                                      "bench_tw_pa", "bench_mwr", "final_value", "bench_final_value", "net_invested",
                                      "never_sold", "periods", "calendar_years", "positions", "decisions", "max_dd",
-                                     "n_trades", "fees_total", "dividends_total", "attribution", "attribution_periods", "costs", "exits",
+                                     "n_trades", "fees_total", "taxes_total", "weights_at", "dividends_total", "attribution", "attribution_periods", "costs", "exits",
                                      "mistakes", "warnings", "transactions")}
         d["performance"]["curves"] = {"value": _weekly(perf.get("value")), "invested": _weekly(perf.get("invested")),
                                       "ttwror": _weekly(perf.get("ttwror_curve")), "bench": _weekly(perf.get("bench_curve")),

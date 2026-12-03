@@ -409,6 +409,7 @@ def portfolio_payload(years=None):
                     "w": _num(p.get("weight")), "value": _num(x.get("market_value")) or _num(p.get("value_eur")),
                     "ret1y": _num(p.get("ret_1y")), "vol": _num(p.get("vol")), "rc": _num(p.get("risk_contrib")),
                     "rets": p.get("rets") or {"1Y": _num(p.get("ret_1y"))},
+                    "ws": {k: (v or {}).get(t) for k, v in (perf.get("weights_at") or {}).items()},
                     "pe": _num(p.get("forward_pe")), "upside": _num(p.get("upside")), "growth": _num(p.get("revenue_growth")),
                     "cost": _num(x.get("cost_open")), "unreal": _num(x.get("unrealized")), "real": _num(x.get("realized")),
                     "div": _num(x.get("dividends")), "pl": _num(x.get("total_pl")), "irr": _num(x.get("irr")),
@@ -438,7 +439,7 @@ def portfolio_payload(years=None):
         "periods": [{"p": x["period"], "r": _num(x.get("ttwror")), "b": _num(x.get("bench")),
                      "mwr": _num(x.get("mwr")), "pl": _num(x.get("pl_eur")), "ann": bool(x.get("annualized"))}
                     for x in (perf.get("periods") or _index_periods(dash))],
-        "years": [{"p": x["period"], "r": _num(x.get("ttwror")), "b": _num(x.get("bench")), "pl": _num(x.get("pl_eur"))}
+        "years": [{"p": x["period"], "r": _num(x.get("ttwror")), "b": _num(x.get("bench")), "pl": _num(x.get("pl_eur")), "mwr": _num(x.get("mwr")), "div": _num(x.get("div")), "real": _num(x.get("real")), "fees": _num(x.get("fees")), "taxes": _num(x.get("taxes")), "price": _num(x.get("price"))}
                   for x in perf.get("calendar_years") or []],
         "perf": {k: perf.get(k) for k in ("final_value", "net_invested", "mwr", "ttwror", "ttwror_pa", "bench_tw_pa",
                                           "bench_mwr", "max_dd", "n_trades", "fees_total", "dividends_total", "start",

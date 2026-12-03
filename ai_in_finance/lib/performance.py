@@ -373,6 +373,7 @@ def analyze_transactions(tx, market=None):
 
     # Positionen (Durchschnittskosten)
     positions = []
+    real_events = []                                  # (Tag, realisierter Gewinn) fuer die Jahreszerlegung
     last_px = px.iloc[-1]
     for t in tickers:
         sub = tx[tx["ticker"] == t]
@@ -389,6 +390,7 @@ def analyze_transactions(tx, market=None):
                 avg = cost / q
                 pro = rr["cash"] * n / rr["shares"]
                 realized += pro - avg * n
+                real_events.append((rr["day"], pro - avg * n))
                 sold += avg * n
                 cost -= avg * n
                 q -= n
@@ -401,6 +403,7 @@ def analyze_transactions(tx, market=None):
             elif rr["type"] == "deliver_out" and q > 0:     # Abgang zum Marktwert
                 n = min(rr["shares"], q)
                 realized += rr["mv"] * n / rr["shares"] - cost / q * n
+                real_events.append((rr["day"], rr["mv"] * n / rr["shares"] - cost / q * n))
                 sold += cost / q * n
                 cost -= cost / q * n
                 q -= n
@@ -412,12 +415,14 @@ def analyze_transactions(tx, market=None):
                 removed = cost / q * n
                 cost -= removed
                 realized -= removed                      # z. B. Fusion gegen Barabfindung (Erloes als income)
+                real_events.append((rr["day"], -removed))
                 q -= n
             elif rr["type"] == "dividend":
                 divs += rr["cash"]
                 pflows.append((rr["day"], rr["cash"]))
             elif rr["type"] == "income":                 # Barabfindung, Entschaedigung, Praemie
                 realized += rr["cash"]
+                real_events.append((rr["day"], rr["cash"]))
                 pflows.append((rr["day"], rr["cash"]))
         q = q if q > 1e-6 and not (last_px[t] == last_px[t] and q * float(last_px[t]) < 0.5) else 0.0   # Rundungsrest < 0,50 EUR = geschlossen
         mv = q * float(last_px[t]) if q > 0 and last_px[t] == last_px[t] else 0.0
@@ -433,6 +438,31 @@ def analyze_transactions(tx, market=None):
                           "shares": 0.0, "market_value": 0.0, "cost_open": 0.0, "unrealized": 0.0, "realized": net,
                           "dividends": 0.0, "fees": float(sub["fee_eur"].sum()), "total_pl": net, "irr": None,
                           "open": False})
+    # Jahreszerlegung je Kalenderjahr: Dividenden, realisierte Gewinne, Gebuehren, Steuern; Kursgewinne = Rest
+    try:
+        yy = tx["day"].apply(lambda d: d.year)
+        divy = tx[tx["type"] == "dividend"].groupby(yy)["cash"].sum().to_dict()
+        feey = tx.groupby(yy)["fee_eur"].sum().to_dict()
+        realy, taxy = {}, {}
+        for d_, a_ in real_events:
+            realy[d_.year] = realy.get(d_.year, 0.0) + a_
+        for i_, r_ in tx.iterrows():
+            if r_["type"] == "tax":
+                v_ = abs(r_.get("cash") or 0)
+            else:
+                v_ = r_.get("tax")
+                v_ = _eur(abs(v_), r_["currency"], r_["date"], fx) if v_ == v_ and v_ else 0.0
+            if v_:
+                taxy[yy[i_]] = taxy.get(yy[i_], 0.0) + v_
+        for row_ in years_tab:
+            y_ = int(str(row_.get("period"))[:4])
+            dv, rl, fe, tx_ = (float(divy.get(y_, 0)), float(realy.get(y_, 0)), float(feey.get(y_, 0)),
+                               float(taxy.get(y_, 0)))
+            row_.update({"div": dv, "real": rl, "fees": fe, "taxes": tx_})
+            if row_.get("pl_eur") is not None:
+                row_["price"] = float(row_["pl_eur"]) - dv - rl + fe + tx_
+    except Exception as e_:
+        warnings.append(f"breakdown per year not available: {e_}")
     total_pl = sum(p["total_pl"] for p in positions)
     for p in positions:
         p["contribution"] = p["total_pl"] / total_pl if total_pl else None
@@ -559,6 +589,23 @@ def analyze_transactions(tx, market=None):
              "taxes": float(tax_eur.sum()) if len(tax_eur) else 0.0, "total_pl": total_pl,
              "total_contribution": total_pl / avg_value if avg_value else None}
 
+    # Gewichte zu Beginn der Heatmap-Zeitraeume (Kachelgroesse "wie das Depot damals aussah")
+    weights_at = {}
+    try:
+        vals_ = shares * px.fillna(0.0)
+        for lab_, s_ in (("1M", end - pd.DateOffset(months=1)), ("YTD", pd.Timestamp(end.year, 1, 1)),
+                         ("1Y", end - pd.DateOffset(years=1)), ("3Y", end - pd.DateOffset(years=3)),
+                         ("5Y", end - pd.DateOffset(years=5)), ("Max", first)):
+            sub_ = vals_[vals_.index <= max(pd.Timestamp(s_), first)]
+            if not len(sub_):
+                continue
+            r_ = sub_.iloc[-1]
+            tot_ = float(r_.sum())
+            if tot_ > 0:
+                weights_at[lab_] = {t_: float(v_ / tot_) for t_, v_ in r_.items() if v_ / tot_ > 0.0005}
+    except Exception:
+        pass
+
     # --- Ausstiege: vollstaendig verkaufte Positionen mit Nachschau (Vorbild: Pershing Square, Greenlight)
     exits = []
     for p_ in [x for x in positions if not x["open"] and x["ticker"] in tickers]:
@@ -595,7 +642,7 @@ def analyze_transactions(tx, market=None):
             "calendar_years": years_tab,
             "positions": positions, "decisions": decisions, "trades": trades, "current_shares": shares.iloc[-1],
             "max_dd": pe.max_drawdown(ttwror_curve), "n_trades": len(trades), "warnings": warnings,
-            "fees_total": float(tx["fee_eur"].sum()), "taxes_total": _taxes_total(tx, fx), "dividends_total": float(tx.loc[tx["type"] == "dividend", "cash"].sum()),
+            "fees_total": float(tx["fee_eur"].sum()), "taxes_total": _taxes_total(tx, fx), "weights_at": weights_at, "dividends_total": float(tx.loc[tx["type"] == "dividend", "cash"].sum()),
             "attribution": attribution, "attribution_periods": attribution_periods, "costs": costs, "exits": exits, "mistakes": mistakes}
 
 

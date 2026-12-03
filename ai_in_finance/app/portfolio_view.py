@@ -87,7 +87,7 @@ export default function(component){
  const V=D.view||'full', DEP=V!=='analysis', ANA=V!=='depot';
  let h=`<div class="top"><div><h1>${esc(D.title)}</h1><div class="sub">As of ${esc(D.date||'–')} · ${tx?'from your transaction history':'from weights (no transactions, so no portfolio value in EUR)'}${ANA?` · position limit ${pct(D.cap,0,false)}, sector limit ${pct(D.sector_cap,0,false)}`:''}</div></div></div>
  <div class="nav"><div class="seg" id="nv">${(DEP&&!ANA?[['perf','Performance'],['alloc','Positions'],['pos','Table'],['txl','Transactions']]
-    :!DEP?[['aperf','Performance'],['attr','Contributions'],['risk','Risk'],['opt','Optimisation<span class="beta">Beta</span>'],['dec','Decisions']]
+    :!DEP?[['tp','Performance and decisions'],['tr','Risk and optimisation<span class="beta">Beta</span>']]
     :[['perf','Performance'],['alloc','Allocation'],['pos','Table'],['attr','Contributions'],['risk','Risk'],['opt','Optimisation<span class="beta">Beta</span>'],['dec','Decisions'],['txl','Transactions']]).filter(([k])=>(k!=='attr'&&k!=='dec'&&k!=='txl')||(tx&&(k!=='txl'||(D.tx||[]).length))).map(([k,l],i)=>`<button data-s="${k}" class="${i?'':'on'}">${l}</button>`).join('')}</div></div>`;
  h+=`<div class="grid">`;
  const k=(l,v,s,c='')=>`<div class="kpi c2 sm"><div class="l">${l}</div><div class="v ${c}">${v}</div><div class="s">${s}</div></div>`;
@@ -109,6 +109,7 @@ export default function(component){
  h+=k('Sharpe · Sortino'+ii('Return per unit of risk: Sharpe uses total volatility, Sortino only downside volatility. Above 1 is good.'),num(S.sharpe)+' · '+num(S.sortino),'risk-adjusted')+k('Max drawdown'+ii('Largest peak-to-trough fall of the portfolio over the history window.'),pct(S.max_dd),'volatility '+pct(S.vol,0,false),'neg')+k('Beta · tracking error'+ii('Beta: how strongly the portfolio moves with the benchmark (1 = same). Tracking error: how much it deviates from it per year.'),num(S.beta)+' · '+pct(S.tracking_error,0,false),'Info Ratio '+num(S.info_ratio));}
 
  // Struktur
+ var NS='';
  const st=D.struct||{};
  const strHtml=`<div class="card" style="grid-column:span ${tx&&(D.attribution||[]).length?6:12}"><div class="ch"><h3>Structure${ii('Weights by sector, country and currency; the effective number of positions (1/HHI) shows how diversified the portfolio really is.')}</h3><div class="seg" id="sm">${['sector','country','currency'].filter(x=>st[x]).map((x,i)=>`<button data-k="${x}" class="${i?'':'on'}">${{sector:'Sector',country:'Country',currency:'Currency'}[x]}</button>`).join('')}</div></div><div id="sv"></div>
   <div class="sm mut" style="margin-top:10px">Effective ${num(st.effective_n,1)} positions · top 5 ${pct(st.top5,0,false)} · HHI ${num(st.hhi,3)}</div></div>`;
@@ -122,30 +123,15 @@ export default function(component){
    ${W.length?`<table class="tbl wl" style="width:100%"><tr><th style="text-align:left">Ticker</th><th>Price</th><th>Today</th><th title="Free cash flow yield">FCF yld</th></tr>${W.map(w=>`<tr class="click" data-t="${esc(w.t)}" title="${esc(w.note||'')}" style="cursor:pointer"><td style="text-align:left"><span class="tk">${esc(w.t)}</span></td><td>${w.price==null?'–':num(w.price,2)}</td><td class="${cls(w.chg)}">${w.chg==null?'–':pct(w.chg,1)}</td><td>${w.fcfy==null?'–':pct(w.fcfy,1,false)}</td></tr>`).join('')}</table>`
     :'<div class="empty">No stocks yet. Add tickers in the watchlist section at the bottom of this page.</div>'}
    <div class="sm mut" style="margin-top:8px">Yahoo Finance · click opens the company</div></div>`}
- if(SIDE){h+=`<div class="c4 stack" style="grid-row:span 2">`;let NS='';
- if((D.years||[]).length||D.brk){const B=D.brk;
-  h+=`<div class="card"><div class="ch"><h3>Performance${ii('Bars: time-weighted return per calendar year, portfolio (green/red) vs. benchmark (grey). Below: where your total return comes from – price gains on the shares you hold, dividends, realised gains from sales – minus fees and taxes.')}</h3><span class="meta">from your transactions</span></div><div id="yc"></div>`;
-  if(B){const ar=p=>p==null?'':`<b class="${cls(p)}" style="margin-right:14px">${p>=0?'↗':'↘'} ${pct(Math.abs(p),2,false)}</b>`;
-   const row=(l,v,p,tip,st='')=>`<div style="display:flex;justify-content:space-between;align-items:baseline;padding:5px 0;${st}"><span>${l}${tip?ii(tip):''}</span><span style="white-space:nowrap">${ar(p)}<b>${v}</b></span></div>`;
-   const hd=t=>`<div style="font-weight:700;margin:14px 0 2px">${t}</div>`;
-   h+=`<div class="sm">`+hd('Capital')+row('Invested capital',eur(B.invested),null,'Purchase cost of the shares you hold today (average-cost method).')
-    +hd('Performance breakdown')+row('Price gains',eurS(B.unreal),B.invested?B.unreal/B.invested:null,'Unrealised gains on the shares you hold; % of invested capital.')
-    +row('Dividends',eurS(B.div),B.invested?B.div/B.invested:null,'All dividends received (net, as booked); % of invested capital.')
-    +row('Realised gains',eurS(B.real),B.sold_cost?B.real/B.sold_cost:null,'Gains and losses from sales; % of the purchase cost of the shares sold.')
-    +(Math.abs(B.other||0)>=1?row('Other',eurS(B.other),null,'Interest, cash, transfers without purchase cost and rounding: the rest up to the total gain (portfolio value minus net invested).'):'')
-    +hd('Costs')+row('Trading fees',B.fees!=null?eurS(-B.fees):'–',null)+row('Taxes',B.taxes!=null?eurS(-B.taxes):'– (recalculate)',null)
-    +`<div style="border-top:1px solid var(--line);margin-top:12px;padding-top:6px">`
-    +row('Total return',`<span class="${cls(B.total)}" style="font-size:calc(19px*var(--bfs,1))">${B.total>=0?'↗ ':''}${eurS(B.total)}</span>`,null,'Portfolio value minus net invested = price gains + dividends + realised gains + other − fees − taxes.')
-    +row('Internal rate of return p.a.',`<span class="${cls(B.mwr)}">${pct(B.mwr,2)}</span>`,null,'Money-weighted: accounts for when and how much you invested.')
-    +row('Time-weighted return',`<span class="${cls(B.twr)}">${pct(B.twr,1)}</span>${B.twr_pa!=null?` <span class="mut">(${pct(B.twr_pa,1)} p.a.)</span>`:''}`,null,'Return of the strategy independent of deposits and withdrawals, comparable with the benchmark.')
-    +`</div></div>`}
-  h+=`</div>`}
- if(D.never_sold){const N=D.never_sold;const diff=N.value-N.actual_sec_value-N.proceeds_and_income;   // unter dem Chart statt in der Seitenspalte
-  const chip=(l,v,sub,c='')=>`<div class="chip"><span class="mut">${l}</span><b class="${c}">${v}</b><span class="mut">${sub}</span></div>`;
-  NS=`<div class="card c8"><div class="ch"><div><h3>What if you had never sold?${ii('Simulates keeping every share you ever bought (no sales) and compares that value with your actual holdings plus the cash from sales and income.')}</h3><div class="meta">every share ever bought kept, no sales</div></div></div>
-   <div class="chips">${chip('Never sold',eur(N.value),'IRR '+pct(N.mwr))}${chip('Actual',eur(N.actual_sec_value+N.proceeds_and_income),'holdings '+eur(N.actual_sec_value)+' + sales and income '+eur(N.proceeds_and_income)+' · IRR '+pct(N.actual_mwr))}${chip('Effect of your sales',eurS(-diff),diff>0?'selling cost money':'selling added value',cls(-diff))}</div></div>`}
+ if(SIDE){h+=`<div class="c4 stack">`;
+ if((D.years||[]).length||D.brk){
+  h+=`<div class="card"><div class="ch"><h3>Performance${ii('Bars: time-weighted return per calendar year, portfolio (green/red) vs. benchmark (grey) – click a year for its breakdown. Below: where your return comes from – price gains, dividends, realised gains – minus fees and taxes.')}</h3><span class="meta" id="pbm">all years · pick a year</span></div><div id="yc"></div><div id="pbk"></div></div>`}
+ if(D.never_sold){const N=D.never_sold;const diff=N.value-N.actual_sec_value-N.proceeds_and_income;   // steht ueber Structure, neben Contributions
+  const nr=(l,v,sub,c='')=>`<div style="display:flex;justify-content:space-between;align-items:baseline;padding:6px 0;border-top:1px solid var(--line)"><span>${l}<div class="mut" style="font-size:calc(14px*var(--bfs,1))">${sub}</div></span><b class="${c}" style="white-space:nowrap">${v}</b></div>`;
+  NS=`<div class="card"><div class="ch"><div><h3>What if you had never sold?${ii('Simulates keeping every share you ever bought (no sales) and compares that value with your actual holdings plus the cash from sales and income.')}</h3><div class="meta">every share ever bought kept, no sales</div></div></div><div class="sm">
+   ${nr('Never sold',eur(N.value),'IRR '+pct(N.mwr))}${nr('Actual',eur(N.actual_sec_value+N.proceeds_and_income),'holdings '+eur(N.actual_sec_value)+' + sales and income '+eur(N.proceeds_and_income)+' · IRR '+pct(N.actual_mwr))}${nr('Effect of your sales',eurS(-diff),diff>0?'selling cost money':'selling added value',cls(-diff))}</div></div>`}
  if(!tx){h+=strHtml.replace(/style="grid-column:span \d+"/,'');h+=`<div class="card"><div class="ch"><h3>More with transactions</h3></div><div class="sm mut">With a transaction file (e.g. sample_transactions.csv) this page also shows the portfolio value in EUR, calendar years, contributions per holding, your buy and sell decisions with their impact, and costs.</div></div>`}
- h+=`</div>`+NS;
+ h+=`</div>`;
 
 }
  // Heatmap-Zeitraeume: dieselben Stufen wie die Charts
@@ -168,7 +154,7 @@ export default function(component){
  if(ANA){
  if(tx&&(D.attribution||[]).length){h+=`<div class="card c6 sect" id="s-attr" style="grid-column:span 6"><div class="ch"><div><h3>Contributions${ii('Profit or loss per holding in EUR over the chosen period, including realised gains and dividends.')}</h3><div class="meta" id="atm">gain/loss per holding, last 12 months</div></div>${(D.attr_periods||[]).length>1?`<div class="seg" id="aty">${D.attr_periods.slice().sort((a,b)=>APO.indexOf(a.p)-APO.indexOf(b.p)).map(p=>`<button data-p="${esc(p.p)}" class="${p.p==='1 year'?'on':''}">${esc(APL[p.p]||p.p)}</button>`).join('')}</div>`:''}</div><div id="ab"></div>
    ${D.costs&&D.costs.n_trades!=null?`<div class="note" style="margin-top:12px">Costs (12 months): ${D.costs.n_trades} trades, turnover ${pct(D.costs.turnover,1,false)}, fees ${eur(D.costs.fees)}, taxes ${eur(D.costs.taxes)} · total result ${eurS(D.costs.total_pl)}</div>`:''}</div>`}
- if(tx)h+=strHtml;
+ if(tx)h+=NS?`<div class="c6 stack">`+NS+strHtml.replace(/ style="grid-column:span \d+"/,'')+`</div>`:strHtml;
  // Risiko
  const BS=D.bench_stats||{}; const bn=Object.keys(BS);
  var rk=[['cagr','Return p.a.',1],['vol','Volatility',0],['sharpe','Sharpe',-2],['sortino','Sortino',-2],['max_dd','Max drawdown',1],['var95_1d','VaR 95% (1 day)',1],['cvar95_1d','CVaR 95% (1 day)',1]];
@@ -211,29 +197,65 @@ export default function(component){
  h+=`</div>`;
  root.innerHTML=h;
  const $=s=>root.querySelector(s),$$=s=>[...root.querySelectorAll(s)];
- $$('#nv button').forEach(b=>b.onclick=()=>{$$('#nv button').forEach(x=>x.classList.toggle('on',x===b));const el=root.querySelector('#s-'+b.dataset.s);if(el)el.scrollIntoView({behavior:'smooth',block:'start'})});
+ $$('#nv button').forEach(b=>b.onclick=()=>{if(!DEP&&(b.dataset.s==='tp'||b.dataset.s==='tr')){setTab(b.dataset.s);return}$$('#nv button').forEach(x=>x.classList.toggle('on',x===b));const el=root.querySelector('#s-'+b.dataset.s);if(el)el.scrollIntoView({behavior:'smooth',block:'start'})});
 
  // Performance-Chart
- const SR=D.series; const draws=[];
+ const SR=D.series; const draws=[]; let PCH=280;
+ function mkPC(){if(!$('#pc'))return;$('#pc').innerHTML='';
  if(!DEP&&SR&&SR.twr&&SR.btwr){const ser=[{name:'Portfolio',d:SR.twr.d,v:SR.twr.v,color:'#B89A5A',w:2.2},{name:'Benchmark',d:SR.btwr.d,v:SR.btwr.v,color:'#888780',dash:'5 4'}];
-  draws.push(lineChart($('#pc'),ser,{fmt:v=>NF(0).format(v),norm:true,H:280,range0:'Max'}))}
+  draws[0]=(lineChart($('#pc'),ser,{fmt:v=>NF(0).format(v),norm:true,H:PCH,range0:'Max'}))}
  else if(SR&&SR.value){const ser=[{name:'Portfolio',d:SR.value.d,v:SR.value.v,color:'#B89A5A',w:2.2}];
   if(SR.bench)ser.push({name:'Benchmark',d:SR.bench.d,v:SR.bench.v,color:'#888780',dash:'5 4'});if(SR.invested)ser.push({name:'Net invested',d:SR.invested.d,v:SR.invested.v,color:'#BA7517',dash:'2 3',w:1.4});
   const RET=SR.kind==='eur'?[SR.twr&&{name:'Portfolio',...SR.twr},SR.btwr&&{name:'Benchmark',...SR.btwr}].filter(Boolean):ser.filter(s=>s.name!=='Net invested');
-  draws.push(lineChart($('#pc'),ser,{fmt:SR.kind==='eur'?(v=>'€'+NF(0).format(v/1000)+'k'):(v=>NF(0).format(v)),norm:SR.kind!=='eur',H:280,range0:'Max',ret:RET}))}
- else $('#pc').innerHTML='<div class="empty">No price history.</div>';
+  draws[0]=(lineChart($('#pc'),ser,{fmt:SR.kind==='eur'?(v=>'€'+NF(0).format(v/1000)+'k'):(v=>NF(0).format(v)),norm:SR.kind!=='eur',H:PCH,range0:'Max',ret:RET}))}
+ else $('#pc').innerHTML='<div class="empty">No price history.</div>';}
+ mkPC();
+ function fitPC(){const pc=$('#pc');if(!pc||!SIDE)return;const card=pc.closest('.card'),side=card&&card.nextElementSibling;if(!side||!side.classList.contains('stack')||!card.offsetParent)return;PCH=280;mkPC();const free=card.getBoundingClientRect().bottom-card.lastElementChild.getBoundingClientRect().bottom-20;if(free>30){PCH=Math.min(720,280+free);mkPC()}}
 
  // Kalenderjahre
- if($('#yc')){const Y=D.years||[];   // Jahresbalken: Portfolio gruen/rot, Benchmark grau
-  if(!Y.length){$('#yc').innerHTML=''}else{const W=330,H=180,T=8,Bt=26,n=Y.length,gw=(W-8)/n,bw=Math.max(5,Math.min(20,gw*.3));
+ function PBK(y){const B=D.brk;   // Zerlegung: gesamt (y = null) oder fuer ein Kalenderjahr
+  const ar=p=>p==null?'':`<b class="${cls(p)}" style="margin-right:14px">${p>=0?'↗':'↘'} ${pct(Math.abs(p),2,false)}</b>`;
+  const row=(l,v,p,tip)=>`<div style="display:flex;justify-content:space-between;align-items:baseline;padding:5px 0"><span>${l}${tip?ii(tip):''}</span><span style="white-space:nowrap">${ar(p)}<b>${v}</b></span></div>`;
+  const hd=t=>`<div style="font-weight:700;margin:14px 0 2px">${t}</div>`;
+  const big=v=>`<span class="${cls(v)}" style="font-size:calc(19px*var(--bfs,1))">${v>=0?'↗ ':''}${eurS(v)}</span>`;
+  const E=v=>v==null?'–':eurS(v), sep=`<div style="border-top:1px solid var(--line);margin-top:12px;padding-top:6px">`;
+  if(y){const has=y.div!=null;
+   return `<div class="sm">`+hd('Return '+esc(y.p))+row('Portfolio (time-weighted)',`<span class="${cls(y.r)}">${pct(y.r,1)}</span>`)+row('Benchmark',pct(y.b,1))
+    +row('Difference',y.r!=null&&y.b!=null?`<span class="${cls(y.r-y.b)}">${pct(y.r-y.b,1)}</span>`:'–')
+    +(has?hd('Performance breakdown')+row('Price gains',E(y.price),null,'Change in value of the shares held during the year: the result minus dividends and realised gains, before fees and taxes.')
+      +row('Dividends',E(y.div))+row('Realised gains',E(y.real),null,'Gains and losses from sales in this year.')
+      +hd('Costs')+row('Trading fees',y.fees!=null?eurS(-y.fees):'–')+row('Taxes',y.taxes!=null?eurS(-y.taxes):'–')
+      :`<div class="mut" style="margin-top:10px">Press Recalculate once for the breakdown per year.</div>`)
+    +sep+row('Result '+esc(y.p),y.pl!=null?big(y.pl):'–',null,'Change in portfolio value minus deposits plus withdrawals in this year.')
+    +(y.mwr!=null?row('Internal rate of return',`<span class="${cls(y.mwr)}">${pct(y.mwr,1)}</span>`):'')+`</div></div>`}
+  if(!B)return '';
+  return `<div class="sm">`+hd('Capital')+row('Invested capital',eur(B.invested),null,'Purchase cost of the shares you hold today (average-cost method).')
+   +hd('Performance breakdown')+row('Price gains',eurS(B.unreal),B.invested?B.unreal/B.invested:null,'Unrealised gains on the shares you hold; % of invested capital.')
+   +row('Dividends',eurS(B.div),B.invested?B.div/B.invested:null,'All dividends received (net, as booked); % of invested capital.')
+   +row('Realised gains',eurS(B.real),B.sold_cost?B.real/B.sold_cost:null,'Gains and losses from sales; % of the purchase cost of the shares sold.')
+   +(Math.abs(B.other||0)>=1?row('Other',eurS(B.other),null,'Interest, cash, transfers without purchase cost and rounding: the rest up to the total gain (portfolio value minus net invested).'):'')
+   +hd('Costs')+row('Trading fees',B.fees!=null?eurS(-B.fees):'–')+row('Taxes',B.taxes!=null?eurS(-B.taxes):'– (recalculate)')
+   +sep+row('Total return',big(B.total),null,'Portfolio value minus net invested = price gains + dividends + realised gains + other − fees − taxes.')
+   +row('Internal rate of return p.a.',`<span class="${cls(B.mwr)}">${pct(B.mwr,2)}</span>`,null,'Money-weighted: accounts for when and how much you invested.')
+   +row('Time-weighted return',`<span class="${cls(B.twr)}">${pct(B.twr,1)}</span>${B.twr_pa!=null?` <span class="mut">(${pct(B.twr_pa,1)} p.a.)</span>`:''}`,null,'Return of the strategy independent of deposits and withdrawals, comparable with the benchmark.')
+   +`</div></div>`}
+ if($('#yc')){const Y=D.years||[];let ysel=null;   // Jahresbalken: Portfolio gruen/rot, Benchmark grau; Klick = Jahr
+  const showY=()=>{$('#pbk').innerHTML=PBK(ysel==null?null:Y[ysel]);
+   $('#pbm').innerHTML=ysel==null?'all years · pick a year':`${esc(Y[ysel].p)} · <a href="#" id="pba">all years</a>`;
+   if($('#pba'))$('#pba').onclick=e=>{e.preventDefault();ysel=null;drawY();showY();fitPC()}};
+  const drawY=()=>{if(!Y.length){$('#yc').innerHTML='';return}const W=330,H=170,T=8,Bt=8,n=Y.length,gw=(W-8)/n,bw=Math.max(5,Math.min(20,gw*.3));
    const vals=Y.flatMap(y=>[y.r,y.b]).filter(v=>v!=null),hi=Math.max(.02,...vals),lo=Math.min(-.02,...vals);
    const yv=v=>T+(hi-v)/(hi-lo)*(H-T-Bt),z=yv(0);
-   const bar=(x,v,c,tip)=>v==null?'':`<rect x="${x.toFixed(1)}" y="${Math.min(z,yv(v)).toFixed(1)}" width="${bw.toFixed(1)}" height="${Math.max(1,Math.abs(yv(v)-z)).toFixed(1)}" rx="2" fill="${c}"><title>${esc(tip)}</title></rect>`;
+   const bar=(x,v,c,op)=>v==null?'':`<rect x="${x.toFixed(1)}" y="${Math.min(z,yv(v)).toFixed(1)}" width="${bw.toFixed(1)}" height="${Math.max(1,Math.abs(yv(v)-z)).toFixed(1)}" rx="2" fill="${c}" opacity="${op}"/>`;
    let g=`<line x1="0" x2="${W}" y1="${z.toFixed(1)}" y2="${z.toFixed(1)}" stroke="var(--line2)" stroke-dasharray="2 3"/>`;
-   Y.forEach((y,i)=>{const cx=4+gw*(i+.5),tip=`${y.p}: portfolio ${pct(y.r)} · benchmark ${pct(y.b)}${y.pl!=null?' · '+eurS(y.pl):''}`;
-    g+=bar(cx-bw-1,y.r,(y.r||0)>=0?'#1D9E75':'#E24B4A',tip)+bar(cx+1,y.b,'var(--line2)',tip)
-     +`<text x="${cx.toFixed(1)}" y="${H-8}" text-anchor="middle" style="font-size:13px;fill:var(--mut)">${esc(String(y.p).slice(0,4))}${/YTD/.test(y.p)?'*':''}</text>`});
-   $('#yc').innerHTML=`<svg viewBox="0 0 ${W} ${H}" width="100%">${g}</svg><div class="legend"><span><i class="sw" style="background:#1D9E75;width:10px;height:10px;border-radius:2px"></i>Portfolio</span><span><i class="sw" style="background:var(--line2);width:10px;height:10px;border-radius:2px"></i>Benchmark</span>${Y.some(y=>/YTD/.test(y.p))?'<span class="mut">* year to date</span>':''}</div>`}}
+   Y.forEach((y,i)=>{const cx=4+gw*(i+.5),op=ysel==null||ysel===i?1:.3,tip=`${y.p}: portfolio ${pct(y.r)} · benchmark ${pct(y.b)}${y.pl!=null?' · '+eurS(y.pl):''} – click for details`;
+    g+=bar(cx-bw-1,y.r,(y.r||0)>=0?'#1D9E75':'#E24B4A',op)+bar(cx+1,y.b,'var(--line2)',op)
+     +`<rect class="yh" data-i="${i}" x="${(cx-gw/2).toFixed(1)}" y="0" width="${gw.toFixed(1)}" height="${H}" fill="transparent" style="cursor:pointer"><title>${esc(tip)}</title></rect>`});
+   const yb=(y,i)=>`<button data-i="${i}" title="Show ${esc(y.p)}" style="font:inherit;font-size:calc(12.5px*var(--bfs,1));padding:4px 0;border-radius:7px;cursor:pointer;border:1px solid ${ysel===i?'transparent':'var(--line2)'};background:${ysel===i?'light-dark(#2B2620,#EDE4D3)':'var(--soft)'};color:${ysel===i?'light-dark(#F5EFE4,#2B2620)':'inherit'};font-weight:${ysel===i?700:500}">${esc(String(y.p).slice(0,4))}${/YTD/.test(y.p)?'*':''}</button>`;
+   $('#yc').innerHTML=`<svg viewBox="0 0 ${W} ${H}" width="100%">${g}</svg><div class="ybt" style="display:grid;grid-template-columns:repeat(${n},1fr);gap:3px;margin:4px 1.2% 2px">${Y.map(yb).join('')}</div><div class="legend"><span><i class="sw" style="background:#1D9E75;width:10px;height:10px;border-radius:2px"></i>Portfolio</span><span><i class="sw" style="background:var(--line2);width:10px;height:10px;border-radius:2px"></i>Benchmark</span>${Y.some(y=>/YTD/.test(y.p))?'<span class="mut">* year to date</span>':''}</div>`;
+   $$('#yc .yh, #yc .ybt button').forEach(r=>r.onclick=()=>{const i=+r.dataset.i;ysel=ysel===i?null:i;drawY();showY();fitPC()})};
+  drawY();showY()}
+ else if($('#pbk'))$('#pbk').innerHTML=PBK(null);
 
  // Positionstabelle
  let sortK='w',sortD=-1;
@@ -299,7 +321,7 @@ export default function(component){
    const rh=s/rc.w;let xx=rc.x;rw.forEach(q=>{const ww=q.a/rh;out.push({...q,rx:xx,ry:rc.y,rw:ww,rh:rh});xx+=ww});return{x:rc.x,y:rc.y+rh,w:rc.w,h:rc.h-rh}};
   let i=0;while(i<items.length){const len=Math.min(rect.w,rect.h),it=items[i];if(!row.length||worst([...row,it],len)<=worst(row,len)){row.push(it);i++}else{rect=place(row,rect);row=[]}}
   if(row.length)place(row,rect);return out}
- const tm=$('#tm'), ttip=$('#ttip'); let tmode=TAVAIL('chg')?'chg':(TAVAIL('1Y')?'1Y':'Max');
+ const tm=$('#tm'), ttip=$('#ttip'); let tmode=TAVAIL('chg')?'chg':(TAVAIL('1Y')?'1Y':'Max'); let tsize='start',HW=false;
  $$('#tmode button').forEach(x=>x.classList.toggle('on',x.dataset.m===tmode));
  const divColor=(v,s)=>{if(v==null)return['var(--soft)','var(--mut)'];const k=Math.min(1,Math.abs(v)/s);const a=(.12+.5*k).toFixed(2);return v>=0?[`rgba(29,158,117,${a})`,k>.6?'#04342C':'var(--ok)']:[`rgba(226,75,74,${a})`,k>.6?'#501313':'var(--dec)']};
  // kleine Positionen (< 1 %) zu einer Kachel zusammenfassen, groesste zuerst (sonst entstehen beim Squarify schmale Streifen)
@@ -307,7 +329,8 @@ export default function(component){
   const big=P.filter(p=>p.w/tot>=.01),sm=P.filter(p=>p.w/tot<.01);
   if(sm.length<2)return P;return[...big,{t:'Other',others:sm,w:sm.reduce((s,p)=>s+p.w,0)}]}
  function drawTree(){
-  const P=treeItems(D.positions); if(!P.length){tm.innerHTML='<div class="empty">No positions.</div>';return}
+  HW=tmode!=='chg'&&tmode!=='level'&&tsize==='start'&&(D.positions||[]).some(p=>p.ws&&p.ws[tmode]!=null);
+  const P=treeItems((D.positions||[]).map(p=>({...p,w_now:p.w,w:HW?((p.ws||{})[tmode]||0):p.w}))); if(!P.length){tm.innerHTML='<div class="empty">No positions.</div>';return}
   const card=tm.parentElement,free=card.getBoundingClientRect().bottom-tm.getBoundingClientRect().top-($('#tml').offsetHeight||0)-26;
   const H=free>300?Math.min(Math.round(free),560):300; tm.style.height=H+'px';   // Kachelflaeche fuellt die Karte neben der Allokation
   const W=tm.clientWidth||600,tot=P.reduce((s,p)=>s+p.w,0); const rects=squarify(P.map(p=>({...p,a:p.w/tot*W*H})),0,0,W,H);
@@ -319,7 +342,8 @@ export default function(component){
    return `<div class="tile" data-i="${i}" style="left:${q.rx}px;top:${q.ry}px;width:${q.rw}px;height:${q.rh}px;background:${bg};color:${fg};${small?'padding:5px 6px':''}">
     ${tiny?'':`<div class="n tk" style="${small?'font-size:calc(14px*var(--bfs,1))':''}">${esc(q.others?'Other':q.t)}</div>`}${small?'':`<div class="x">${pct(q.w,1,false)}</div><div class="x">${esc(sub)}</div>`}</div>`}).join('');
   $('#tml').innerHTML=tmode==='level'?'<span><span class="pill p-decide">Decide</span></span><span><span class="pill p-read">Read up</span></span><span><span class="pill p-none">Calm</span></span>':
-   `<span>Green = up, red = down · full intensity at ±${Math.round(TFULL[tmode]*100)}% · price return in EUR</span>`;
+   `<span>${tmode==='chg'?'Size = today’s weight':HW?'Size = weight at the start of the period (positions bought later not shown) · <a href="#" id="tsw">use today’s weights</a>':(D.positions||[]).some(p=>p.ws&&p.ws[tmode]!=null)?'Size = today’s weight · <a href="#" id="tsw">use weights at period start</a>':'Size = today’s weight (press Recalculate for weights at period start)'} · Green = up, red = down · full intensity at ±${Math.round(TFULL[tmode]*100)}% · price return in EUR</span>`;
+  if($('#tsw'))$('#tsw').onclick=e=>{e.preventDefault();tsize=tsize==='start'?'now':'start';drawTree()};
   tm.querySelectorAll('.tile').forEach(el=>{const q=rects[+el.dataset.i];
    if(q.others){el.style.cursor='default';el.onmousemove=e=>{const card=tm.parentElement.getBoundingClientRect();
      ttip.innerHTML=`<div><b>${q.others.length} small positions</b> · together ${pct(q.w,1,false)}</div>`+q.others.map(o=>`<div><span class="tk">${esc(o.t)}</span> <span class="mut">${pct(o.w,1,false)}</span></div>`).join('');
@@ -327,7 +351,7 @@ export default function(component){
     el.onmouseleave=()=>{ttip.style.display='none'};return}
    el.onclick=()=>setTriggerValue('open',{t:q.t,n:Date.now()});
    el.onmousemove=e=>{const card=tm.parentElement.getBoundingClientRect();ttip.innerHTML=`<div><span class="tk">${esc(q.t)}</span> <span class="mut">${esc(q.name&&q.name!==q.t?q.name:'')}</span></div>
-    <div>Weight ${pct(q.w,1,false)}${q.value!=null?' · '+eur(q.value):''}</div><div>${LV[q.level]}${q.thesis?' · thesis '+TH[q.thesis]:''}</div>
+    <div>${HW?'Weight at start '+pct(q.w,1,false)+' · today '+pct(q.w_now,1,false):'Weight '+pct(q.w,1,false)}${q.value!=null?' · '+eur(q.value):''}</div><div>${LV[q.level]}${q.thesis?' · thesis '+TH[q.thesis]:''}</div>
     <div class="mut">Today ${pct(q.chg,2)} · 1 year ${pct(q.ret1y,0)}${q.rc!=null?' · risk share '+pct(q.rc,1,false):''}</div>${q.sector?`<div class="mut">${esc(q.sector)}</div>`:''}`;
     ttip.style.display='block';let lx=e.clientX-card.left+14;if(lx+ttip.offsetWidth>card.width)lx=e.clientX-card.left-ttip.offsetWidth-14;ttip.style.left=lx+'px';ttip.style.top=(e.clientY-card.top+14)+'px'};
    el.onmouseleave=()=>{ttip.style.display='none'}});
@@ -344,7 +368,7 @@ export default function(component){
  if($('#ab')){drawAttr('1 year');$$('#aty button').forEach(b=>b.onclick=()=>{$$('#aty button').forEach(x=>x.classList.toggle('on',x===b));drawAttr(b.dataset.p)})}
 
  // Struktur
- function drawS(k){const L=Object.entries(st[k]||{}).sort((a,b)=>b[1]-a[1]);const mx=Math.max(...L.map(x=>x[1]),.01);
+ function drawS(k){let L=Object.entries(st[k]||{}).sort((a,b)=>b[1]-a[1]);if(L.length>5){const rest=L.slice(4);L=[...L.slice(0,4),[`Other (${rest.length})`,rest.reduce((t,x)=>t+x[1],0)]]}const mx=Math.max(...L.map(x=>x[1]),.01);
   $('#sv').innerHTML=L.map(([n,v],i)=>`<div style="margin:8px 0"><div style="display:flex;justify-content:space-between" class="sm"><span>${esc(n)}</span><span>${pct(v,1,false)}${k==='sector'&&D.sector_cap&&v>D.sector_cap?' <span class="pill p-read" style="font-size:calc(13.5px*var(--bfs,1))">above limit</span>':''}</span></div><div class="bar" style="margin-top:4px"><i style="width:${v/mx*100}%;background:${PAL[i%PAL.length]}"></i></div></div>`).join('')}
  const fk=['sector','country','currency'].find(x=>st[x]); if(fk&&$('#sv'))drawS(fk); $$('#sm button').forEach(b=>b.onclick=()=>{$$('#sm button').forEach(x=>x.classList.toggle('on',x===b));drawS(b.dataset.k)});
 
@@ -372,6 +396,12 @@ export default function(component){
   $('#otw').innerHTML=otHtml(v.opt||[]);$('#bts').innerHTML=btsHtml(v.bt);$('#btt').textContent='Backtest '+((v.bt||{}).start||'')+' to '+((v.bt||{}).end||'');$('#om').textContent=omText(b.dataset.y);
   if(selS)drawW(selS);drawBT(v.bt)});
 
+ // Portfolio analysis: Reiter "Performance and decisions" / "Risk and optimisation" (Kennzahl-Kacheln in beiden)
+ function setTab(t){if(DEP)return;let mode='tp';
+  root.querySelectorAll('.grid > *').forEach(el=>{if(el.id==='s-risk')mode='tr';if(el.id==='s-dec')mode='tp';
+   if(!el.classList.contains('kpi'))el.style.display=mode===t?'':'none'});
+  window.__pfTab=t;$$('#nv button').forEach(x=>x.classList.toggle('on',x.dataset.s===t));draws.forEach(f=>f&&f());fitPC()}
+ if(!DEP)setTab(window.__pfTab||'tp');else fitPC();
  if(root._ro)root._ro.disconnect();let lw=root.clientWidth;root._ro=new ResizeObserver(()=>{if(Math.abs(root.clientWidth-lw)>8){lw=root.clientWidth;draws.forEach(f=>f&&f())}});root._ro.observe(root);
 }
 """
