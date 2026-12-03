@@ -485,7 +485,7 @@ def _page_analysis():
         ui_header("Analysis running", "The agents keep working in the background, even if you switch or close the page.")
         progress(lr)
         return
-    ui_header("Start analysis", "Choose a portfolio, check the plan, start – annual reports, earnings reviews, forecasts, "
+    ui_header("Start analysis", "Choose a portfolio, check the plan, start – annual reports, earnings reviews, "
                                  "news, portfolio review and weekly brief run one after another in the background.")
     with st.container(border=True):
         st.markdown("<div class='ui-step'><span class='ui-num'>1</span><b>Choose portfolio</b></div>", unsafe_allow_html=True)
@@ -1846,7 +1846,9 @@ def page_chat():
     with left:
         q_ = st.text_input("Search", key="dd_q", placeholder="Search reports", label_visibility="collapsed")
         kinds = ["All"] + [v for k, v in dd.KINDS.items() if any(i["kind"] == k for i in lib_)]
-        kind = st.pills("Kind", kinds, default="All", key="dd_kind", label_visibility="collapsed") or "All"
+        kind = st.selectbox("Kind", kinds, key="dd_kind", label_visibility="collapsed",
+                            format_func=lambda k: "All report types" if k == "All" else k) or "All"
+        _ttl = lambda x: str(x).replace(" bis ", " to ")
         sel = [i for i in lib_ if (kind == "All" or dd.KINDS.get(i["kind"]) == kind)
                and (not q_ or q_.lower() in f"{i['group']} {i['title']} {i['date']}".lower())]
         cur = st.session_state.get("dd_id")
@@ -1856,7 +1858,7 @@ def page_chat():
                 if it["group"] != last:
                     st.markdown(f"<div class='dd-g'>{escape(it['group'])}</div>", unsafe_allow_html=True)
                     last = it["group"]
-                if st.button(f"{it['title']} · {it['date']}", key=f"dd_{it['id']}", width="stretch",
+                if st.button(f"{_ttl(it['title'])} · {it['date']}", key=f"dd_{it['id']}", width="stretch",
                              type="primary" if it["id"] == cur else "secondary"):
                     st.session_state["dd_id"] = it["id"]
                     st.session_state["dd_scope"] = "This report"
@@ -1868,22 +1870,13 @@ def page_chat():
         if not item:
             st.info("Pick a report on the left to read it and ask about it – or ask across all your research on the right.")
         else:
-            c1, c2 = st.columns([3, 2])
-            c1.markdown(f"**{escape(item['group'])} · {escape(item['title'])}** <span class='small'>· {escape(item['date'])}"
+            st.markdown(f"**{escape(item['group'])} · {escape(_ttl(item['title']))}** <span class='small'>· {escape(item['date'])}"
                         + (f" · fact check {escape(item['fc'])}" if item.get("fc") else "") + "</span>", unsafe_allow_html=True)
-            views = (["PDF"] if item.get("pdf") else []) + (["With fact check"] if item.get("html") else []) + \
-                    (["Text"] if item.get("md") else [])
-            view = c2.segmented_control("View", views, default=views[0] if views else None, key=f"dd_view_{item['id']}",
-                                        label_visibility="collapsed") if views else None
+            view = "PDF" if item.get("pdf") else ("Text" if item.get("md") else None)
             with st.container(height=640, border=True):
                 if view == "PDF":
                     for img in pdf_pages(item["pdf"], os.path.getmtime(item["pdf"])):
                         st.image(img, width="stretch")
-                elif view == "With fact check":
-                    from lib import company_data as cd
-                    if not (ab.site_dir() / item["html"]).exists():
-                        cd.archive_pages()
-                    embed(item["html"], 3200)
                 elif view == "Text":
                     st.markdown(Path(item["md"]).read_text(encoding="utf-8", errors="replace"))
                 else:

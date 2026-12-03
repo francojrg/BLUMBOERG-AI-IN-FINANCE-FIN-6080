@@ -12,8 +12,8 @@ Englisch. Nur für akademische Zwecke, keine Anlageberatung.
 
 1. **Python 3.11 installieren** – [Windows-Installer 64-bit](https://www.python.org/downloads/release/python-3119/).
    Beim Installieren **„Add python.exe to PATH“** anhaken. (Nicht 3.12 oder neuer.)
-2. **Code herunterladen** – [ZIP von GitHub](https://github.com/francojrg/FinRobot/archive/refs/heads/master.zip)
-   entpacken, oder mit Git: `git clone https://github.com/francojrg/FinRobot.git`
+2. **Code herunterladen** – [ZIP von GitHub](https://github.com/francojrg/BLUMB-RG---AI-IN-FINANCE-FIN-6080/archive/refs/heads/master.zip)
+   entpacken, oder mit Git: `git clone https://github.com/francojrg/BLUMB-RG---AI-IN-FINANCE-FIN-6080.git`
 3. **`setup.bat`** im Ordner `ai_in_finance` doppelklicken (einmalig, 5–10 Minuten: legt die Python-Umgebung an und
    installiert die Pakete).
 4. **`Desktop-Verknuepfung erstellen.bat`** doppelklicken (optional) – danach startet BLUMBÖRG über das Logo auf dem

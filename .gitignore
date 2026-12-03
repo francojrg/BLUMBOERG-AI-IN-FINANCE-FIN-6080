@@ -78,3 +78,6 @@ ai_in_finance/showcase_2026-11-24/04_NewsDigest_*
 
 # Zwischenspeicher der SEC-Pressemitteilungen (wird bei Bedarf neu geladen)
 ai_in_finance/reports/earnings_cache/
+
+# Screenshots fuer die README gehoeren ins Repository
+!ai_in_finance/docs/img/*.png
