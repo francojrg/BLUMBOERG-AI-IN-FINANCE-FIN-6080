@@ -46,12 +46,14 @@ def library():
         pass
     for kind, pat, title in (("brief", "brief_*/brief_*.pdf", "Weekly brief"),
                              ("news", "news_*/*_news_digest.pdf", "News digest"),
-                             ("portfolio", "portfolio_*/*_portfolio_review.pdf", "Portfolio review")):
+                             ("portfolio", "portfolio_app_*/*_portfolio_review.pdf", "Portfolio review")):   # nur aktives Portfolio
         for p in sorted(glob.glob(str(REPORTS / pat)), key=os.path.getmtime, reverse=True)[:4]:
             args = p[:-4] + "_build_args.json"
             fcj = _load(p[:-4] + "_factcheck.json") or {}
             items.append({"id": f"{kind}:{Path(p).parent.name}/{Path(p).stem}", "group": "Portfolio", "kind": kind,
-                          "title": title, "date": time.strftime("%Y-%m-%d", time.localtime(os.path.getmtime(p))),
+                          "title": title, "date": (re.search(r"\d{4}-\d{2}-\d{2}", Path(p).stem) or [None])[0]
+                          or time.strftime("%Y-%m-%d", time.localtime(os.path.getmtime(p))),
+                          "input": kind != "brief",        # News digest und Portfolio review sind Vorarbeit des Briefs
                           "pdf": p, "args": args if os.path.exists(args) else None,
                           "fc": f"{fcj['matched']}/{fcj['total_claims']}" if fcj.get("total_claims") else None})
     for p in sorted(glob.glob(str(REPORTS / "committee" / "*_committee.md")), reverse=True):

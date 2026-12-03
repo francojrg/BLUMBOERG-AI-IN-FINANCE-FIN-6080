@@ -124,12 +124,14 @@ def inspect_portfolio(path):
 
 
 # =============================================================== Plan
-def make_plan(tickers, include_committee=False):
+def make_plan(tickers, include_committee=False, only=None):
     """Faellige Schritte (fragt EDGAR ab) und Schaetzung. Ohne Committee, ausser include_committee."""
     from . import pipeline as pl
     register_keys()
     steps, states = pl.plan(list(tickers))
     allowed = set(DEFAULT_STEPS) | ({"committee"} if include_committee else set())
+    if only is not None:                      # nur die in der App ausgewaehlten Agenten
+        allowed &= set(only) | ({"committee"} if include_committee else set())
     todo = [s for s in steps if s["step"] in allowed]
     skipped = [s for s in steps if s["step"] == "skip"]
     held = [s for s in steps if s["step"] == "committee" and not include_committee]

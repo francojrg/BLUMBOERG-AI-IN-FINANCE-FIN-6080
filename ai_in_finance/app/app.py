@@ -556,15 +556,21 @@ def _page_analysis():
             st.write("")
             comm = st.toggle("Include Investment Committee", value=False,
                              help="Slow and expensive: up to 90 minutes and about $1–2 per stock, often no price target.")
+        all_agents = [k for k in ab.DEFAULT_STEPS if k != "forecast"]
+        agents = st.multiselect("Agents to run", all_agents, default=all_agents, format_func=lambda k: STEP_ICON.get(k, k),
+                                help="Deselect agents you do not need: they are left out of the plan and cost nothing. "
+                                     "Agents whose results are still current are skipped anyway. The Weekly Brief uses "
+                                     "the latest news digest and portfolio review it finds.")
+        only = None if set(agents) == set(all_agents) else list(agents)
     with st.container(border=True):
         st.markdown("<div class='ui-step'><span class='ui-num'>3</span><b>Check plan and start</b></div>",
                     unsafe_allow_html=True)
         if st.button("Create plan", icon=":material/checklist:"):
             with st.spinner("Checking SEC filings and existing reports …"):
-                st.session_state["plan"] = ab.make_plan(tickers, include_committee=comm)
-                st.session_state["plan_for"] = (str(path), tuple(tickers), comm)
+                st.session_state["plan"] = ab.make_plan(tickers, include_committee=comm, only=only)
+                st.session_state["plan_for"] = (str(path), tuple(tickers), comm, tuple(agents))
         plan = st.session_state.get("plan")
-        if plan and st.session_state.get("plan_for") == (str(path), tuple(tickers), comm):
+        if plan and st.session_state.get("plan_for") == (str(path), tuple(tickers), comm, tuple(agents)):
             groups = {}
             for x in plan["steps"]:
                 groups.setdefault(x["step"], []).append(x)
@@ -609,7 +615,8 @@ def _page_analysis():
                 except Exception as ex:
                     st.error(f"Could not switch to this portfolio: {ex}")
                     return
-                stamp = ab.start_run(info, tickers, include_committee=comm, model=model, extra={"portfolio_id": pid})
+                stamp = ab.start_run(info, tickers, include_committee=comm, model=model, extra={"portfolio_id": pid},
+                                     steps=(only + (["committee"] if comm else [])) if only is not None else None)
                 pf.mark_run(pid, stamp)
                 st.session_state.pop("plan", None)
                 st.toast(f"Analysis started ({stamp})")
@@ -1853,16 +1860,29 @@ def page_chat():
                and (not q_ or q_.lower() in f"{i['group']} {i['title']} {i['date']}".lower())]
         cur = st.session_state.get("dd_id")
         with st.container(height=640, border=False):
-            last = None
-            for it in sel:
-                if it["group"] != last:
-                    st.markdown(f"<div class='dd-g'>{escape(it['group'])}</div>", unsafe_allow_html=True)
-                    last = it["group"]
+            def _dd_btn(it):
                 if st.button(f"{_ttl(it['title'])} · {it['date']}", key=f"dd_{it['id']}", width="stretch",
                              type="primary" if it["id"] == cur else "secondary"):
                     st.session_state["dd_id"] = it["id"]
                     st.session_state["dd_scope"] = "This report"
                     st.rerun()
+            inputs = [i for i in sel if i.get("input")]
+            main = [i for i in sel if not i.get("input")]
+            pf_main = [i for i in main if i["group"] == "Portfolio"]
+            if pf_main or inputs:
+                st.markdown("<div class='dd-g'>Portfolio</div>", unsafe_allow_html=True)
+                for it in pf_main:
+                    _dd_btn(it)
+                if inputs:                           # News digest und Portfolio review: Vorarbeit des Briefs
+                    with st.expander(f"Brief inputs ({len(inputs)})", expanded=any(i["id"] == cur for i in inputs)):
+                        for it in inputs:
+                            _dd_btn(it)
+            last = "Portfolio"
+            for it in [i for i in main if i["group"] != "Portfolio"]:
+                if it["group"] != last:
+                    st.markdown(f"<div class='dd-g'>{escape(it['group'])}</div>", unsafe_allow_html=True)
+                    last = it["group"]
+                _dd_btn(it)
             if not sel:
                 st.caption("No reports match.")
     item = next((i for i in lib_ if i["id"] == st.session_state.get("dd_id")), None)
