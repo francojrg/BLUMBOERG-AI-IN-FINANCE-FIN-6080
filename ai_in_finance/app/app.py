@@ -147,6 +147,11 @@ STEP_ICON = {"annual_report": "Annual Report", "quarter_review": "Quarter Record
              "forecast": "Forecast (Beta)", "preview": "Earnings Preview (Beta)", "news": "News Tracker", "portfolio": "Portfolio Manager", "brief": "Weekly Brief"}
 
 
+def model_options():
+    """Modelle fuer die Auswahlfelder: die unter Settings gespeicherten, Claude Haiku immer dabei (Standard der Evaluation)."""
+    return list(dict.fromkeys([m for m in ab.load_settings()["models"] if m] + ["anthropic/claude-haiku-5.5"]))
+
+
 def html_table(head, rows):
     h = "".join(f"<th>{c}</th>" for c in head)
     b = "".join("<tr>" + "".join(f"<td>{c}</td>" for c in r) + "</tr>" for r in rows)
@@ -418,8 +423,11 @@ def page_automation():
         tm = c1.time_input("Daily check at", value=dtime(hh, mm), step=900)
         bud = c2.number_input("Monthly budget (USD)", min_value=0.0, value=float(cfg["budget_usd"] or 0), step=1.0,
                               help="0 = no limit. Counts all app runs and chat questions of the current month.")
-        models = ab.load_settings()["models"] or ["anthropic/claude-haiku-5.5"]
-        mdl = c3.selectbox("Model", models, index=models.index(cfg["model"]) if cfg.get("model") in models else 0)
+        models = model_options()
+        if cfg.get("model") and cfg["model"] not in models:
+            models.append(cfg["model"])
+        mdl = c3.selectbox("Model", models, index=models.index(cfg["model"]) if cfg.get("model") in models else 0,
+                           accept_new_options=True)
         b1, b2, _ = st.columns([1.3, 1, 3])
         save = b1.form_submit_button("Save" if on else "Save and switch on", type="primary")
         off = b2.form_submit_button("Switch off") if on else False
@@ -557,8 +565,10 @@ def _page_analysis():
         tickers = st.multiselect("Stocks for the research agents", info["tickers"], default=info["tickers"][:15])
         o1, o2 = st.columns([1, 1.4])
         with o1:
-            models = ab.load_settings()["models"] or ["anthropic/claude-haiku-5.5"]
-            model = st.selectbox("Model", models)
+            models = model_options()
+            model = st.selectbox("Model", models, key="run_model", accept_new_options=True,
+                                 help="Pick a model or type any OpenRouter model ID. The list comes from Settings → "
+                                      "Advanced; the cost estimate below is based on Claude Haiku.")
         with o2:
             st.write("")
             comm = st.toggle("Include Investment Committee", value=False,
@@ -2423,7 +2433,7 @@ def page_agents():
             for lab, k in (("What it does", "what"), ("Sources", "sources"), ("Result", "output"), ("When it runs", "when")))
             + "</div>", unsafe_allow_html=True)
         if sel != "style":
-            models = ab.load_settings()["models"] or ["anthropic/claude-haiku-5.5"]
+            models = model_options()
             cur = AS.model(sel)
             opts = ["(default model)"] + [m for m in models if m]
             if cur and cur not in opts:
