@@ -60,6 +60,22 @@ def _ttw_curve(value, flows, first):
     return (1 + r.loc[first:].clip(-0.9, 3)).cumprod()
 
 
+def _taxes_total(tx, fx):
+    """Alle gezahlten Steuern in EUR: Steuerspalte der Buchungen plus eigene Steuerbuchungen."""
+    try:
+        t = 0.0
+        for _, r in tx.iterrows():
+            if r["type"] == "tax":                   # eigene Steuerbuchung (Betrag bereits in EUR)
+                t += abs(r.get("cash") or 0)
+                continue
+            v = r.get("tax")
+            if v == v and v:
+                t += _eur(abs(v), r["currency"], r["date"], fx)
+        return float(t)
+    except Exception:
+        return None
+
+
 def _period_row(label, s, value, ext, curve, bcurve, end, annualize):
     """Kennzahlen fuer einen Zeitraum ab Handelstag s (Bewertung am Vortag als Start)."""
     idx = curve.index
@@ -361,6 +377,7 @@ def analyze_transactions(tx, market=None):
     for t in tickers:
         sub = tx[tx["ticker"] == t]
         q, cost, realized, divs, fees, pflows = 0.0, 0.0, 0.0, 0.0, 0.0, []
+        sold = 0.0                                   # Einstand der verkauften Stuecke
         for _, rr in sub.iterrows():
             if rr["type"] == "buy":
                 q += rr["shares"]
@@ -372,6 +389,7 @@ def analyze_transactions(tx, market=None):
                 avg = cost / q
                 pro = rr["cash"] * n / rr["shares"]
                 realized += pro - avg * n
+                sold += avg * n
                 cost -= avg * n
                 q -= n
                 fees += rr["fee_eur"]
@@ -383,6 +401,7 @@ def analyze_transactions(tx, market=None):
             elif rr["type"] == "deliver_out" and q > 0:     # Abgang zum Marktwert
                 n = min(rr["shares"], q)
                 realized += rr["mv"] * n / rr["shares"] - cost / q * n
+                sold += cost / q * n
                 cost -= cost / q * n
                 q -= n
                 pflows.append((rr["day"], rr["mv"] * n / rr["shares"]))
@@ -404,7 +423,7 @@ def analyze_transactions(tx, market=None):
         mv = q * float(last_px[t]) if q > 0 and last_px[t] == last_px[t] else 0.0
         positions.append({"ticker": t, "name": str(sub["name"].iloc[-1] or t), "shares": q, "market_value": mv,
                           "cost_open": cost, "unrealized": mv - cost if q > 0 else 0.0, "realized": realized,
-                          "dividends": divs, "fees": fees, "total_pl": mv - cost + realized + divs if q > 0 else realized + divs,
+                          "dividends": divs, "fees": fees, "sold_cost": sold, "total_pl": mv - cost + realized + divs if q > 0 else realized + divs,
                           "irr": _xirr(pflows + ([(idx[-1], mv)] if mv > 0 else [])), "open": q > 1e-9})
     if unpriced:
         sub = tx[tx["ticker"].str.startswith("NOPRICE:")]
@@ -576,7 +595,7 @@ def analyze_transactions(tx, market=None):
             "calendar_years": years_tab,
             "positions": positions, "decisions": decisions, "trades": trades, "current_shares": shares.iloc[-1],
             "max_dd": pe.max_drawdown(ttwror_curve), "n_trades": len(trades), "warnings": warnings,
-            "fees_total": float(tx["fee_eur"].sum()), "dividends_total": float(tx.loc[tx["type"] == "dividend", "cash"].sum()),
+            "fees_total": float(tx["fee_eur"].sum()), "taxes_total": _taxes_total(tx, fx), "dividends_total": float(tx.loc[tx["type"] == "dividend", "cash"].sum()),
             "attribution": attribution, "attribution_periods": attribution_periods, "costs": costs, "exits": exits, "mistakes": mistakes}
 
 

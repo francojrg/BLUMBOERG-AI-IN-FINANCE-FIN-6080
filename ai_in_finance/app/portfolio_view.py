@@ -122,13 +122,30 @@ export default function(component){
    ${W.length?`<table class="tbl wl" style="width:100%"><tr><th style="text-align:left">Ticker</th><th>Price</th><th>Today</th><th title="Free cash flow yield">FCF yld</th></tr>${W.map(w=>`<tr class="click" data-t="${esc(w.t)}" title="${esc(w.note||'')}" style="cursor:pointer"><td style="text-align:left"><span class="tk">${esc(w.t)}</span></td><td>${w.price==null?'–':num(w.price,2)}</td><td class="${cls(w.chg)}">${w.chg==null?'–':pct(w.chg,1)}</td><td>${w.fcfy==null?'–':pct(w.fcfy,1,false)}</td></tr>`).join('')}</table>`
     :'<div class="empty">No stocks yet. Add tickers in the watchlist section at the bottom of this page.</div>'}
    <div class="sm mut" style="margin-top:8px">Yahoo Finance · click opens the company</div></div>`}
- if(SIDE){h+=`<div class="c4 stack">`;
- if((D.years||[]).length){h+=`<div class="card"><div class="ch"><h3>Calendar years</h3><span class="meta">portfolio vs. benchmark</span></div><div id="yc"></div></div>`}
- if(D.never_sold){const N=D.never_sold;const diff=N.value-N.actual_sec_value-N.proceeds_and_income;
-  h+=`<div class="card"><div class="ch"><h3>What if you had never sold?${ii('Simulates keeping every share you ever bought (no sales) and compares that value with your actual holdings plus the cash from sales and income.')}</h3></div><div class="sm">Had you never sold, the portfolio would be worth <b>${eur(N.value)}</b> today, instead of ${eur(N.actual_sec_value)} plus ${eur(N.proceeds_and_income)} from sales and income.</div>
-   <div class="sm ${cls(-diff)}" style="margin-top:8px">Sales have ${diff>0?'cost':'earned'} ${eur(Math.abs(diff))} · IRR ${pct(N.actual_mwr)} instead of ${pct(N.mwr)}</div></div>`}
+ if(SIDE){h+=`<div class="c4 stack" style="grid-row:span 2">`;let NS='';
+ if((D.years||[]).length||D.brk){const B=D.brk;
+  h+=`<div class="card"><div class="ch"><h3>Performance${ii('Bars: time-weighted return per calendar year, portfolio (green/red) vs. benchmark (grey). Below: where your total return comes from – price gains on the shares you hold, dividends, realised gains from sales – minus fees and taxes.')}</h3><span class="meta">from your transactions</span></div><div id="yc"></div>`;
+  if(B){const ar=p=>p==null?'':`<b class="${cls(p)}" style="margin-right:14px">${p>=0?'↗':'↘'} ${pct(Math.abs(p),2,false)}</b>`;
+   const row=(l,v,p,tip,st='')=>`<div style="display:flex;justify-content:space-between;align-items:baseline;padding:5px 0;${st}"><span>${l}${tip?ii(tip):''}</span><span style="white-space:nowrap">${ar(p)}<b>${v}</b></span></div>`;
+   const hd=t=>`<div style="font-weight:700;margin:14px 0 2px">${t}</div>`;
+   h+=`<div class="sm">`+hd('Capital')+row('Invested capital',eur(B.invested),null,'Purchase cost of the shares you hold today (average-cost method).')
+    +hd('Performance breakdown')+row('Price gains',eurS(B.unreal),B.invested?B.unreal/B.invested:null,'Unrealised gains on the shares you hold; % of invested capital.')
+    +row('Dividends',eurS(B.div),B.invested?B.div/B.invested:null,'All dividends received (net, as booked); % of invested capital.')
+    +row('Realised gains',eurS(B.real),B.sold_cost?B.real/B.sold_cost:null,'Gains and losses from sales; % of the purchase cost of the shares sold.')
+    +(Math.abs(B.other||0)>=1?row('Other',eurS(B.other),null,'Interest, cash, transfers without purchase cost and rounding: the rest up to the total gain (portfolio value minus net invested).'):'')
+    +hd('Costs')+row('Trading fees',B.fees!=null?eurS(-B.fees):'–',null)+row('Taxes',B.taxes!=null?eurS(-B.taxes):'– (recalculate)',null)
+    +`<div style="border-top:1px solid var(--line);margin-top:12px;padding-top:6px">`
+    +row('Total return',`<span class="${cls(B.total)}" style="font-size:calc(19px*var(--bfs,1))">${B.total>=0?'↗ ':''}${eurS(B.total)}</span>`,null,'Portfolio value minus net invested = price gains + dividends + realised gains + other − fees − taxes.')
+    +row('Internal rate of return p.a.',`<span class="${cls(B.mwr)}">${pct(B.mwr,2)}</span>`,null,'Money-weighted: accounts for when and how much you invested.')
+    +row('Time-weighted return',`<span class="${cls(B.twr)}">${pct(B.twr,1)}</span>${B.twr_pa!=null?` <span class="mut">(${pct(B.twr_pa,1)} p.a.)</span>`:''}`,null,'Return of the strategy independent of deposits and withdrawals, comparable with the benchmark.')
+    +`</div></div>`}
+  h+=`</div>`}
+ if(D.never_sold){const N=D.never_sold;const diff=N.value-N.actual_sec_value-N.proceeds_and_income;   // unter dem Chart statt in der Seitenspalte
+  const chip=(l,v,sub,c='')=>`<div class="chip"><span class="mut">${l}</span><b class="${c}">${v}</b><span class="mut">${sub}</span></div>`;
+  NS=`<div class="card c8"><div class="ch"><div><h3>What if you had never sold?${ii('Simulates keeping every share you ever bought (no sales) and compares that value with your actual holdings plus the cash from sales and income.')}</h3><div class="meta">every share ever bought kept, no sales</div></div></div>
+   <div class="chips">${chip('Never sold',eur(N.value),'IRR '+pct(N.mwr))}${chip('Actual',eur(N.actual_sec_value+N.proceeds_and_income),'holdings '+eur(N.actual_sec_value)+' + sales and income '+eur(N.proceeds_and_income)+' · IRR '+pct(N.actual_mwr))}${chip('Effect of your sales',eurS(-diff),diff>0?'selling cost money':'selling added value',cls(-diff))}</div></div>`}
  if(!tx){h+=strHtml.replace(/style="grid-column:span \d+"/,'');h+=`<div class="card"><div class="ch"><h3>More with transactions</h3></div><div class="sm mut">With a transaction file (e.g. sample_transactions.csv) this page also shows the portfolio value in EUR, calendar years, contributions per holding, your buy and sell decisions with their impact, and costs.</div></div>`}
- h+=`</div>`;
+ h+=`</div>`+NS;
 
 }
  // Heatmap-Zeitraeume: dieselben Stufen wie die Charts
@@ -176,12 +193,11 @@ export default function(component){
 
  // Entscheidungen
  if(tx){const dec=(D.decisions||[]).slice().sort((a,b)=>(b.impact_eur||0)-(a.impact_eur||0));
-  const row=x=>`<tr class="click" data-t="${esc(x.ticker)}"><td>${esc(fmtDate(x.date))}</td><td>${x.type==='buy'?'Buy':'Sell'} <span class="tk">${esc(x.ticker)}</span></td><td>${eur(x.eur)}</td><td class="${cls(x.ret_stock)}">${pct(x.ret_stock,0)} <span class="mut">/ ${pct(x.ret_bench,0)}</span></td><td class="${cls(x.excess)}">${pct(x.excess,0)}</td><td class="${cls(x.impact_eur)}"><b>${eurS(x.impact_eur)}</b></td></tr>`;
-  const head='<tr><th>Date</th><th>Decision</th><th>Amount</th><th>Stock / bench since</th><th>Excess</th><th>Impact</th></tr>';
-  h+=`<div class="card c7 sect" id="s-dec"><div class="ch"><div><h3>Your decisions${ii('Every buy and sell compared with the alternative of buying the benchmark instead: how the stock did since vs. the index, and the effect in EUR. Shows the best and the weakest decisions.')}</h3><div class="meta">every transaction vs. “bought the benchmark instead” · best and weakest</div></div></div>
-   <div class="scroll"><table class="tbl">${head}${dec.slice(0,5).map(row).join('')}<tr><td colspan="6" class="mut" style="text-align:center">…</td></tr>${dec.slice(-4).map(row).join('')}</table></div></div>`;
-  h+=`<div class="card c5"><div class="ch"><h3>Learning curve${ii('The decisions with the largest negative effect: buys that lagged the index, sales before a further rise.')}</h3><span class="meta">largest deviations</span></div>${(D.mistakes||[]).map(m=>`<div class="row" style="padding:9px 0"><div class="grow sm"><span class="tk">${esc(m.ticker)}</span> ${m.type==='buy'?'Buy':'Sell'} on ${esc(fmtDate(m.date))}<div class="mut">${esc(m.kind||'')}</div></div><span class="sm neg">${eurS(m.impact_eur)}</span></div>`).join('')||'<div class="empty">No notable mistakes.</div>'}
-</div>`;
+  const row=x=>`<tr class="click" data-t="${esc(x.ticker)}"><td>${esc(fmtDate(x.date))}</td><td>${x.type==='buy'?'Buy':'Sell'} <span class="tk">${esc(x.ticker)}</span></td><td>${eur(x.eur)}</td><td class="${cls(x.ret_stock)}">${pct(x.ret_stock,0)} <span class="mut">/ ${pct(x.ret_bench,0)}</span></td><td class="${cls(x.excess)}">${pct(x.excess,0)}</td><td class="${cls(x.impact_eur)}"><b>${eurS(x.impact_eur)}</b></td><td class="mut" style="text-align:left">${x.type==='buy'?((x.impact_eur||0)>=0?'beat the index':'lagged the index'):((x.impact_eur||0)>=0?'sold before it lagged':'sold before a further rise')}</td></tr>`;
+  const head='<tr><th>Date</th><th>Decision</th><th>Amount</th><th>Stock / bench since</th><th>Excess</th><th>Impact</th><th style="text-align:left">Assessment</th></tr>';
+  h+=`<div class="card c12 sect" id="s-dec"><div class="ch"><div><h3>Your decisions${ii('Every buy and sell compared with the alternative of buying the benchmark instead: how the stock did since vs. the index, and the effect in EUR. Shows the best and the weakest decisions.')}</h3><div class="meta">every transaction vs. “bought the benchmark instead” · best and weakest</div></div></div>
+   <div class="scroll"><table class="tbl">${head}${dec.slice(0,5).map(row).join('')}<tr><td colspan="7" class="mut" style="text-align:center">…</td></tr>${dec.slice(-4).map(row).join('')}</table></div></div>`;
+
   if((D.warnings||[]).length)h+=`<div class="card c12"><details><summary style="cursor:pointer;font-weight:600">Notes on your data (${D.warnings.length}) <span class="sm mut" style="font-weight:400">· plausibility check of transactions and prices</span></summary>
    <ul class="sm" style="margin:10px 0 0 18px;padding:0;line-height:1.6">${D.warnings.map(w=>`<li>${esc(w)}</li>`).join('')}</ul></details></div>`}
 }
@@ -208,10 +224,16 @@ export default function(component){
  else $('#pc').innerHTML='<div class="empty">No price history.</div>';
 
  // Kalenderjahre
- if($('#yc')){const Y=D.years;const mx=Math.max(.05,...Y.flatMap(y=>[Math.abs(y.r||0),Math.abs(y.b||0)]));
-  $('#yc').innerHTML=Y.map(y=>`<div class="hb"><span class="lab">${esc(y.p)}</span><div class="trk"><div class="mid"></div>
-   ${[[y.r,'#B89A5A',0],[y.b,'var(--line2)',9]].map(([v,c,o])=>v==null?'':`<div style="position:absolute;top:${o}px;height:7px;border-radius:3px;background:${c};${v>=0?`left:50%;width:${v/mx*50}%`:`right:50%;width:${-v/mx*50}%`}"></div>`).join('')}</div>
-   <span class="v"><b class="${cls(y.r)}">${pct(y.r)}</b> <span class="mut">${pct(y.b)}</span></span></div>`).join('')+'<div class="legend"><span><i class="sw" style="background:#B89A5A"></i>Portfolio</span><span><i class="sw" style="background:var(--line2)"></i>Benchmark</span></div>'}
+ if($('#yc')){const Y=D.years||[];   // Jahresbalken: Portfolio gruen/rot, Benchmark grau
+  if(!Y.length){$('#yc').innerHTML=''}else{const W=330,H=180,T=8,Bt=26,n=Y.length,gw=(W-8)/n,bw=Math.max(5,Math.min(20,gw*.3));
+   const vals=Y.flatMap(y=>[y.r,y.b]).filter(v=>v!=null),hi=Math.max(.02,...vals),lo=Math.min(-.02,...vals);
+   const yv=v=>T+(hi-v)/(hi-lo)*(H-T-Bt),z=yv(0);
+   const bar=(x,v,c,tip)=>v==null?'':`<rect x="${x.toFixed(1)}" y="${Math.min(z,yv(v)).toFixed(1)}" width="${bw.toFixed(1)}" height="${Math.max(1,Math.abs(yv(v)-z)).toFixed(1)}" rx="2" fill="${c}"><title>${esc(tip)}</title></rect>`;
+   let g=`<line x1="0" x2="${W}" y1="${z.toFixed(1)}" y2="${z.toFixed(1)}" stroke="var(--line2)" stroke-dasharray="2 3"/>`;
+   Y.forEach((y,i)=>{const cx=4+gw*(i+.5),tip=`${y.p}: portfolio ${pct(y.r)} · benchmark ${pct(y.b)}${y.pl!=null?' · '+eurS(y.pl):''}`;
+    g+=bar(cx-bw-1,y.r,(y.r||0)>=0?'#1D9E75':'#E24B4A',tip)+bar(cx+1,y.b,'var(--line2)',tip)
+     +`<text x="${cx.toFixed(1)}" y="${H-8}" text-anchor="middle" style="font-size:13px;fill:var(--mut)">${esc(String(y.p).slice(0,4))}${/YTD/.test(y.p)?'*':''}</text>`});
+   $('#yc').innerHTML=`<svg viewBox="0 0 ${W} ${H}" width="100%">${g}</svg><div class="legend"><span><i class="sw" style="background:#1D9E75;width:10px;height:10px;border-radius:2px"></i>Portfolio</span><span><i class="sw" style="background:var(--line2);width:10px;height:10px;border-radius:2px"></i>Benchmark</span>${Y.some(y=>/YTD/.test(y.p))?'<span class="mut">* year to date</span>':''}</div>`}}
 
  // Positionstabelle
  let sortK='w',sortD=-1;

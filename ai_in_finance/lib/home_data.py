@@ -433,6 +433,7 @@ def portfolio_payload(years=None):
         "stats": dash.get("stats") or {}, "bench_stats": dash.get("bench_stats") or {},
         "stress": dash.get("stress") or [], "struct": dash.get("structure") or {},
         "positions": pos,
+        "brk": _breakdown(perf) if has_tx else None,
         "series": _value_series(dash),
         "periods": [{"p": x["period"], "r": _num(x.get("ttwror")), "b": _num(x.get("bench")),
                      "mwr": _num(x.get("mwr")), "pl": _num(x.get("pl_eur")), "ann": bool(x.get("annualized"))}
@@ -455,7 +456,26 @@ def portfolio_payload(years=None):
     }
 
 
-# ------------------------------------------------------------------ News-Seite
+def _breakdown(perf):
+    """Woher die Gesamtrendite kommt: Kursgewinne der gehaltenen Stuecke, Dividenden, realisierte Gewinne, Kosten."""
+    P = perf.get("positions") or []
+    if not P:
+        return None
+    op = [p for p in P if p.get("open")]
+    inv = sum(p.get("cost_open") or 0 for p in op)
+    unreal = sum(p.get("unrealized") or 0 for p in op)
+    real = sum(p.get("realized") or 0 for p in P)
+    div = sum(p.get("dividends") or 0 for p in P)
+    sold = sum(p.get("sold_cost") or 0 for p in P) if any("sold_cost" in p for p in P) else None
+    fees, tax = _num(perf.get("fees_total")), _num(perf.get("taxes_total"))
+    parts = unreal + real + div - (fees or 0) - (tax or 0)
+    fv, ni = _num(perf.get("final_value")), _num(perf.get("net_invested"))
+    total = fv - ni if fv is not None and ni is not None else parts      # wie die Kachel "Total gain"
+    return {"invested": inv, "unreal": unreal, "real": real, "div": div, "sold_cost": sold, "fees": fees, "taxes": tax,
+            "other": total - parts, "total": total, "mwr": _num(perf.get("mwr")),
+            "twr": _num(perf.get("ttwror")), "twr_pa": _num(perf.get("ttwror_pa")), "years": _num(perf.get("years"))}
+
+
 def news_payload(tickers, days=21):
     """News-Seite: nur Titel des aktuellen Portfolios (andere Watchlist-Titel aus frueheren Laeufen bleiben aussen vor)."""
     tick = {t.upper() for t in tickers}

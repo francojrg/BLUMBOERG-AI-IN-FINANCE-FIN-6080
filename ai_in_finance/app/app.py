@@ -846,6 +846,7 @@ def _home_open(o):
             iss = tw.open_issues(o["t"].upper())
             if iss:
                 st.session_state[f"wb_tid_{o['t'].upper()}"] = iss[0]["id"]
+            st.session_state[f"co_tab_next_{o['t']}"] = "theses"
         except Exception:
             pass
         target = "research"
@@ -1374,17 +1375,87 @@ def page_research():
                 st.rerun()
     payload = cd.company_payload(t)
     payload, wb_cards = _wb_enrich(t, payload)
+    tab_key = f"co_tab_{t}"
+    nxt = st.session_state.pop(f"co_tab_next_{t}", None)        # Sprungziel aus dem letzten Durchlauf
+    if nxt in CO_TABS:
+        st.session_state[tab_key] = nxt
     res = render_company({**payload, "part": "top"}, key=f"company_{t}")
-    if res.committee:
+    _co_triggers(t, res)
+    n_open = sum(1 for c in wb_cards if c["open"])
+    if st.session_state.get(tab_key) not in CO_TABS:
+        st.session_state[tab_key] = "overview"
+    st.markdown(CO_TAB_CSS, unsafe_allow_html=True)
+    lab = {**CO_TAB_LABEL, "theses": CO_TAB_LABEL["theses"] + (f" · {n_open} open" if n_open else "")}
+    with st.container(key="co_tabs"):
+        tab = st.segmented_control("Section", CO_TABS, key=tab_key, label_visibility="collapsed",
+                                   format_func=lambda x: lab[x]) or "overview"
+    if tab == "overview":
+        rid = st.session_state.get("report_id")
+        if rid:
+            report_viewer(t, rid)
+        preview_section(t)
+        _co_triggers(t, render_company({**payload, "part": "overview"}, key=f"company_ov_{t}"))
+    elif tab == "theses":
+        thesis_workbench_section(t, wb_cards)
+        _co_triggers(t, render_company({**payload, "part": "theses"}, key=f"company_th_{t}"))
+    elif tab == "earnings":
+        earnings_history_section(t)
+    elif tab == "kpis":
+        _co_triggers(t, render_company({**payload, "part": "numbers"}, key=f"company_num_{t}"))
+    elif tab == "ratings":
+        consensus_section(t)
+        committee_section(t)
+        forecast_model_section(t)
+        valuation_section(t)
+    else:
+        downloads_section(t)
+        with st.expander("Rebuild reports"):
+            st.caption("Rewrite the annual report and earnings review with the current agents, even if no "
+                       "new filing exists (e.g. after a fix). Takes about 12 minutes, costs about $0.15.")
+            what = st.segmented_control("Scope", ["Both", "Annual Report", "Earnings Review"], default="Both",
+                                        key=f"rebuild_{t}", label_visibility="collapsed")
+            if st.button("Rebuild", key=f"rebuild_go_{t}", icon=":material/refresh:"):
+                steps = {"Annual Report": ["annual_report"], "Earnings Review": ["earnings_review"]}.get(
+                    what or "Both", ["annual_report", "earnings_review"])
+                _start_company_run(t, steps=steps, label=f"{t}: rebuild reports",
+                                   extra={"plan_args": {"force": steps}})
+
+
+CO_TABS = ["overview", "theses", "earnings", "kpis", "ratings", "downloads"]
+CO_TAB_LABEL = {"overview": ":material/dashboard: Overview", "theses": ":material/fact_check: Theses",
+                "earnings": ":material/scatter_plot: Earnings",
+                "kpis": ":material/monitoring: KPIs", "ratings": ":material/query_stats: Ratings & Forecast",
+                "downloads": ":material/download: Downloads"}
+CO_TAB_CSS = """<style>
+.st-key-co_tabs{margin:8px 0 14px}
+.st-key-co_tabs [data-testid="stElementContainer"],.st-key-co_tabs [data-testid="stButtonGroup"]{width:100%!important}
+.st-key-co_tabs [role="radiogroup"]{width:100%!important;max-width:none!important;display:flex;gap:6px;padding:5px;
+ border-radius:16px;background:light-dark(rgba(120,100,60,.07),rgba(255,255,255,.05));border:1px solid rgba(128,128,128,.2)}
+.st-key-co_tabs button{flex:1 1 auto;min-height:50px;padding:8px 10px;max-width:none;border:0!important;border-radius:12px!important;
+ background:transparent!important;box-shadow:none!important;transition:background .12s}
+.st-key-co_tabs button:hover{background:light-dark(rgba(120,100,60,.12),rgba(255,255,255,.09))!important}
+.st-key-co_tabs button[aria-checked="true"]{background:light-dark(#2B2620,#EDE4D3)!important}
+.st-key-co_tabs button[aria-checked="true"] *{color:light-dark(#F5EFE4,#2B2620)!important}
+.st-key-co_tabs button *{max-width:none!important;overflow:visible!important;text-overflow:clip!important;white-space:nowrap}
+.st-key-co_tabs button p{font-size:calc(16px*var(--bfs,1));font-weight:600;letter-spacing:.2px}
+.st-key-co_tabs button [data-testid="stIconMaterial"]{font-size:calc(20px*var(--bfs,1));opacity:.8;margin-right:2px}
+</style>"""
+
+
+def _co_triggers(t, res):
+    """Ausloeser der Firmenseite (aus jedem Teil): zurueck, neue Zahlen, Committee, Thesenbuch, Report, These."""
+    if res is None:
+        return
+    if getattr(res, "committee", None):
         st.session_state["confirm_committee"] = t
         st.rerun()
-    if res.back:
+    if getattr(res, "back", None):
         st.session_state.pop("company", None)
         st.session_state.pop("report_id", None)
         st.rerun()
-    if res.check:
+    if getattr(res, "check", None):
         _start_company_run(t)
-    trk = getattr(res, "tracker", None)          # aeltere Sitzungen kennen den Ausloeser noch nicht
+    trk = getattr(res, "tracker", None)
     if trk:
         if not ab.load_settings()["openrouter"]:
             st.warning("No OpenRouter key – enter it under Settings first.")
@@ -1401,33 +1472,247 @@ def page_research():
                 st.rerun()
         else:
             _start_company_run(t, steps=["quarter_review"], label=f"{t}: quarter records")
-    if res.report:
+    if getattr(res, "report", None):
         st.session_state["report_id"] = res.report["v"]
         st.session_state.pop("report_closing", None)
+        st.session_state[f"co_tab_next_{t}"] = "overview"
         st.rerun()
-    rid = st.session_state.get("report_id")
-    if rid:
-        report_viewer(t, rid)
-    preview_section(t)
-    committee_section(t)
-    thesis_workbench_section(t, wb_cards)
-    res_main = render_company({**payload, "part": "main"}, key=f"company_main_{t}")
-    if getattr(res_main, "thesis", None):
-        st.session_state[f"wb_tid_{t}"] = res_main.thesis["v"]
+    if getattr(res, "thesis", None):
+        st.session_state[f"wb_tid_{t}"] = res.thesis["v"]
+        st.session_state[f"co_tab_next_{t}"] = "theses"
         st.rerun()
-    valuation_section(t)
-    forecast_model_section(t)
-    downloads_section(t)
-    with st.expander("Rebuild reports"):
-        st.caption("Rewrite the annual report and earnings review with the current agents, even if no "
-                   "new filing exists (e.g. after a fix). Takes about 12 minutes, costs about $0.15.")
-        what = st.segmented_control("Scope", ["Both", "Annual Report", "Earnings Review"], default="Both",
-                                    key=f"rebuild_{t}", label_visibility="collapsed")
-        if st.button("Rebuild", key=f"rebuild_go_{t}", icon=":material/refresh:"):
-            steps = {"Annual Report": ["annual_report"], "Earnings Review": ["earnings_review"]}.get(
-                what or "Both", ["annual_report", "earnings_review"])
-            _start_company_run(t, steps=steps, label=f"{t}: rebuild reports",
-                               extra={"plan_args": {"force": steps}})
+
+
+def _co_money(v, cur=None, d=2):
+    if v is None:
+        return "–"
+    sym = {"USD": "$", "EUR": "€", "GBP": "£"}.get(cur or "USD", "")
+    return f"{sym}{v:,.{d}f}" if sym else f"{v:,.{d}f} {cur}"
+
+
+def consensus_section(t):
+    """Analystenkonsens: Empfehlungen und Kursziele (Yahoo Finance), dazu das eigene Kursziel, falls vorhanden."""
+    from lib import consensus as cs
+    d = None
+    try:
+        with st.spinner("Loading analyst data (Yahoo Finance) …"):
+            d = cs.payload(t)
+    except Exception as ex:
+        st.caption(f"Analyst data not available: {ex}")
+    rec, pt = (d or {}).get("rec"), (d or {}).get("pt")
+    if not rec and not pt:
+        with st.container(border=True):
+            st.markdown("**Analyst consensus** <span class='small'>· Yahoo Finance</span>", unsafe_allow_html=True)
+            st.caption("No analyst data for this stock on Yahoo Finance right now.")
+        return
+    own = None
+    try:
+        from lib import forward_model as fm
+        o = fm.latest(t)
+        own = o.get("pt") if o else None
+    except Exception:
+        pass
+    green, red, grey = "#1D9E75", "#E24B4A", "rgba(128,128,128,.55)"
+    h = ["<div class='cs-card'><div class='cs-h'><b>Analyst consensus</b><span class='small'>Yahoo Finance"
+         + (f" · {rec['n']} analysts" if rec else "") + "</span></div>"]
+    if rec:
+        col = green if rec["score"] <= 2.5 else (red if rec["score"] > 3.5 else grey)
+        h.append(f"<span class='cs-pill' style='color:{col};border-color:{col}'>{escape(rec['label'])}</span>"
+                 f"<div class='cs-cnt'><span><b style='color:{red}'>{rec['bear']}</b> Bearish</span>"
+                 f"<span><b>{rec['neutral']}</b> Neutral</span><span><b style='color:{green}'>{rec['bull']}</b> Bullish</span></div>")
+        n = rec["n"]
+        k = min(n, 40)                                   # hoechstens 40 Felder, sonst anteilig
+        nb, nn = round(rec["bear"] / n * k), round(rec["neutral"] / n * k)
+        segs = [red] * nb + [grey] * nn + [green] * max(0, k - nb - nn)
+        h.append("<div class='cs-bar'>" + "".join(f"<i style='background:{c}'></i>" for c in segs) + "</div>")
+        h.append("<div class='small' style='margin-top:4px'>"
+                 + " · ".join(f"{k_} {v}" for k_, v in rec["detail"].items() if v) + "</div>")
+    if pt and pt.get("low") is not None and pt.get("high") is not None and pt["high"] > pt["low"]:
+        cur, lo, hi = pt.get("cur"), pt["low"], pt["high"]
+
+        def pos(v):
+            return max(0.0, min(1.0, (v - lo) / (hi - lo))) * 100
+        pc, pm = pos(pt["current"]), pos(pt["mean"])
+        up = pt["mean"] / pt["current"] - 1
+        mid = sorted([(pt["mean"], f"Average ({up * 100:+.0f}%)", f"border:2px solid {red}"),
+                      (pt["current"], "Current", "border:2px solid currentColor")], key=lambda c: c[0])
+        cells = [(lo, "Low", f"background:{red}"), *mid, (hi, "High", f"background:{green}")]
+        h.append("<div class='cs-pt'>" + "".join(
+            f"<div><div class='v'>{_co_money(v, cur)}</div><div class='small'><span class='dot' style='{sty}'></span>{lb}</div></div>"
+            for v, lb, sty in cells) + "</div>")
+        own_m = (f"<span class='cs-own' style='left:{pos(own)}%' title='Own target {_co_money(own, cur)}'></span>"
+                 if own and lo <= own <= hi else "")
+        h.append(f"<div class='cs-track'><span class='l' style='width:{pc}%;background:{red}'></span>"
+                 f"<span class='l' style='left:{pc}%;width:{100 - pc}%;background:{green}'></span>"
+                 f"<span class='m' style='left:{pm}%;border-color:{red}' title='Average target'></span>"
+                 f"<span class='m c' style='left:{pc}%' title='Current price'></span>{own_m}</div>")
+        if own:
+            note = "" if lo <= own <= hi else " – outside the analyst range"
+            h.append(f"<div class='small' style='margin-top:6px'>Own target (forecast model, gold diamond): "
+                     f"<b>{_co_money(own, cur)}</b> ({own / pt['current'] - 1:+.0%} vs. current){note}</div>")
+    h.append("</div>")
+    st.markdown(CS_CSS + "".join(h), unsafe_allow_html=True)
+
+
+def earnings_history_section(t):
+    """Gewinn je Aktie (Schaetzung gegen Ist, Beat / Miss) und Umsatz je Quartal (Yahoo Finance)."""
+    from lib import consensus as cs
+    try:
+        d = cs.payload(t) or {}
+    except Exception:
+        d = {}
+    eps, rev = d.get("eps") or [], d.get("rev") or []
+    with st.container(border=True):
+        c1, c2 = st.columns([3, 1.3])
+        c1.markdown("**Earnings history** <span class='small'>· Yahoo Finance</span>", unsafe_allow_html=True)
+        view = c2.segmented_control("View", ["EPS", "Revenue"], default="EPS", key=f"eh_{t}",
+                                    label_visibility="collapsed") or "EPS"
+        if view == "EPS":
+            if not eps:
+                st.caption("No EPS history on Yahoo Finance for this stock.")
+                return
+            st.markdown(_eps_svg(eps), unsafe_allow_html=True)
+            past = [r for r in eps if r.get("res")]
+            nb = sum(1 for r in past if r["res"] == "beat")
+            sur = [r["surprise"] for r in past if r.get("surprise") is not None]
+            st.caption(f"Beat in {nb} of the last {len(past)} quarters"
+                       + (f" · average surprise {sum(sur) / len(sur):+.1%}" if sur else "")
+                       + " · open circle = analyst estimate, filled = reported EPS; quarter labels approximated "
+                         "from the report date")
+        else:
+            if not rev:
+                st.caption("No quarterly revenue on Yahoo Finance for this stock.")
+                return
+            st.markdown(_rev_svg(rev), unsafe_allow_html=True)
+            past = [r for r in rev if r.get("res")]
+            nb = sum(1 for r in past if r["res"] == "beat")
+            st.caption((f"Revenue beat in {nb} of {len(past)} quarters with a saved estimate · " if past else "")
+                       + "Revenue per quarter in billions (reporting currency); dashed = analyst estimate. Yahoo does "
+                         "not keep past revenue estimates, so BLUMBÖRG saves the consensus for the running quarter "
+                         "itself – beat or miss appears from the next report on.")
+
+
+def _axis(lo, hi, n=4):
+    import math
+    if hi == lo:
+        hi = lo + 1
+    raw = (hi - lo) / n
+    mag = 10 ** math.floor(math.log10(raw))
+    step = next(m * mag for m in (1, 2, 2.5, 5, 10) if m * mag >= raw)
+    a = math.floor(lo / step) * step
+    ticks = []
+    while True:
+        ticks.append(round(a, 10))
+        if a >= hi - step * 0.01:
+            return ticks
+        a += step
+
+
+def _eps_svg(rows):
+    W, H, pl, pr, pt_, pb = 720, 250, 60, 16, 14, 34
+    vals = [v for r in rows for v in (r.get("est"), r.get("act")) if v is not None]
+    vlo, vhi = min(vals), max(vals)
+    pad = (vhi - vlo) * 0.15 or abs(vhi) * 0.1 or 1
+    ticks = _axis(min(vlo - pad, 0) if vlo < 0 else vlo - pad, vhi + pad * 0.5)
+    lo, hi = ticks[0], ticks[-1]
+    n = len(rows)
+
+    def X(i):
+        return pl + (W - pl - pr) * (i + 0.5) / n
+
+    def Y(v):
+        return pt_ + (H - pt_ - pb) * (1 - (v - lo) / ((hi - lo) or 1))
+    col = {"beat": "#1D9E75", "miss": "#E24B4A", "match": "#888780"}
+    g = []
+    for v in ticks:
+        op, dash = (".45", "") if v == 0 else (".18", " stroke-dasharray='4 4'")
+        sign = "" if v >= 0 else "-"
+        g.append(f"<line x1='{pl}' x2='{W - pr}' y1='{Y(v):.1f}' y2='{Y(v):.1f}' stroke='rgba(128,128,128,{op})'{dash}/>"
+                 f"<text x='{pl - 8}' y='{Y(v) + 4:.1f}' text-anchor='end'>{sign}${abs(v):.2f}</text>")
+    pts, lab = [], []
+    step = max(1, n // 8)
+    for i, r in enumerate(rows):
+        e, a = r.get("est"), r.get("act")
+        tip = f"{r['q']} ({r['date']}) · estimate {e if e is not None else '–'}"
+        if a is not None:
+            sp = f", {r['surprise']:+.1%}" if r.get("surprise") is not None else ""
+            tip += f" · reported {a} ({r.get('res') or '–'}{sp})"
+        else:
+            tip += " · not reported yet"
+        if e is not None and a is not None:
+            pts.append(f"<line x1='{X(i):.1f}' x2='{X(i):.1f}' y1='{Y(e):.1f}' y2='{Y(a):.1f}' "
+                       f"stroke='rgba(128,128,128,.35)' stroke-dasharray='2 3'/>")
+        if e is not None:
+            pts.append(f"<circle cx='{X(i):.1f}' cy='{Y(e):.1f}' r='7' fill='none' stroke='#888780' stroke-width='2'>"
+                       f"<title>{escape(tip)}</title></circle>")
+        if a is not None:
+            pts.append(f"<circle cx='{X(i):.1f}' cy='{Y(a):.1f}' r='6.5' fill='{col.get(r.get('res'), '#888780')}'>"
+                       f"<title>{escape(tip)}</title></circle>")
+        if i % step == 0 or i == n - 1:
+            lab.append(f"<text x='{X(i):.1f}' y='{H - 10}' text-anchor='middle'>{escape(r['q'])}</text>")
+    leg = ("<div class='eh-leg'><span><i style='border:2px solid #888780;background:none'></i>Estimate</span>"
+           "<span><i style='background:#1D9E75'></i>Beat</span><span><i style='background:#E24B4A'></i>Miss</span>"
+           "<span><i style='background:#888780'></i>Match</span></div>")
+    return (EH_CSS + leg + f"<svg class='eh' viewBox='0 0 {W} {H}' width='100%'>"
+            + "".join(g) + "".join(pts) + "".join(lab) + "</svg>")
+
+
+def _rev_svg(rows):
+    W, H, pl, pr, pt_, pb = 720, 250, 60, 16, 14, 34
+    vals = [v for r in rows for v in (r.get("act"), r.get("est")) if v]
+    ticks = _axis(0, max(vals or [1]))
+    hi = ticks[-1]
+    n = len(rows)
+    bw = (W - pl - pr) / n * 0.3
+
+    def X(i):
+        return pl + (W - pl - pr) * (i + 0.5) / n
+
+    def Y(v):
+        return pt_ + (H - pt_ - pb) * (1 - v / (hi or 1))
+    col = {"beat": "#1D9E75", "miss": "#E24B4A", "match": "#888780"}
+    g = "".join(f"<line x1='{pl}' x2='{W - pr}' y1='{Y(v):.1f}' y2='{Y(v):.1f}' stroke='rgba(128,128,128,.18)'/>"
+                f"<text x='{pl - 8}' y='{Y(v) + 4:.1f}' text-anchor='end'>{v:g}bn</text>" for v in ticks)
+    bars = []
+    for i, r in enumerate(rows):
+        v, est = r.get("act"), r.get("est")
+        prev = rows[i - 4].get("act") if i >= 4 else None
+        tip = f"{r['q']}: " + (f"reported {v:.2f}bn" if v is not None else "not reported yet") + (
+            f" · estimate {est:.2f}bn" if est else "") + (f" ({r['res']}, {r['surprise']:+.1%})" if r.get("res") else "") + (
+            f" · {v / prev - 1:+.1%} vs. a year ago" if v and prev else "")
+        if est:
+            bars.append(f"<rect x='{X(i) - bw - 1:.1f}' y='{Y(est):.1f}' width='{bw:.1f}' height='{Y(0) - Y(est):.1f}' rx='3' "
+                        f"fill='none' stroke='#888780' stroke-width='2' stroke-dasharray='5 4'><title>{escape(tip)}</title></rect>")
+        if v is not None:
+            x0 = X(i) + 1 if est else X(i) - bw / 2
+            bars.append(f"<rect x='{x0:.1f}' y='{Y(v):.1f}' width='{bw:.1f}' height='{Y(0) - Y(v):.1f}' rx='3' "
+                        f"fill='{col.get(r.get('res'), '#B89A5A')}'><title>{escape(tip)}</title></rect>")
+        bars.append(f"<text x='{X(i):.1f}' y='{H - 10}' text-anchor='middle'>{escape(r['q'])}</text>")
+    leg = ("<div class='eh-leg'><span><i style='border:2px dashed #888780;background:none;border-radius:2px'></i>Estimate</span>"
+           "<span><i style='background:#1D9E75;border-radius:2px'></i>Beat</span><span><i style='background:#E24B4A;border-radius:2px'>"
+           "</i>Miss</span><span><i style='background:#B89A5A;border-radius:2px'></i>Reported (no estimate saved)</span></div>")
+    return EH_CSS + leg + f"<svg class='eh' viewBox='0 0 {W} {H}' width='100%'>{g}{''.join(bars)}</svg>"
+
+
+CS_CSS = """<style>
+.cs-card{border:1px solid rgba(128,128,128,.25);border-radius:14px;padding:14px 16px;margin-bottom:12px}
+.cs-h{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:10px}
+.cs-pill{display:inline-block;border:1px solid;border-radius:8px;padding:3px 10px;font-weight:600;font-size:calc(15px*var(--bfs,1))}
+.cs-cnt{display:flex;justify-content:space-between;margin:12px 0 6px}
+.cs-bar{display:flex;gap:3px}.cs-bar i{flex:1;height:8px;border-radius:2px}
+.cs-pt{display:flex;justify-content:space-between;margin:18px 0 8px}.cs-pt .v{font-weight:600;font-size:calc(18px*var(--bfs,1))}
+.cs-pt .dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:5px;vertical-align:0}
+.cs-track{position:relative;height:16px;margin:4px 6px 2px}
+.cs-track .l{position:absolute;top:7px;height:3px;border-radius:2px}
+.cs-track .m{position:absolute;top:1px;width:14px;height:14px;margin-left:-7px;border-radius:50%;border:3px solid;background:transparent}
+.cs-track .m.c{border-color:currentColor;width:16px;height:16px;margin-left:-8px;top:0}
+.cs-track .cs-own{position:absolute;top:1px;width:12px;height:12px;margin-left:-6px;transform:rotate(45deg);background:#B89A5A}
+</style>"""
+EH_CSS = """<style>
+svg.eh text{font-size:12px;fill:currentColor;opacity:.7}
+.eh-leg{display:flex;gap:16px;font-size:calc(14px*var(--bfs,1));margin:2px 0 4px;opacity:.85}
+.eh-leg i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+</style>"""
 
 
 def valuation_section(t):
@@ -1632,7 +1917,7 @@ def downloads_section(t):
             st.markdown(f"<div class='dl-g'>{escape(g)}</div>", unsafe_allow_html=True)
             for i, it in enumerate(its[:6]):
                 c1, c2 = st.columns([5, 1.6])
-                c1.markdown(f"<span class='small'>{escape(it['label'])}</span>", unsafe_allow_html=True)
+                c1.markdown(f"<span class='small'>{escape(it['label'].replace(' bis ', ' to '))}</span>", unsafe_allow_html=True)
                 c2.download_button(it["fmt"], it["get"], file_name=it["name"], mime=it["mime"],
                                    key=f"dl_{t}_{g}_{i}_{it['fmt']}", icon=":material/download:", width="stretch")
 
@@ -1982,6 +2267,7 @@ def page_chat():
             st.rerun()
 
 def _insight_rows(items):
+    """Eine Zeile je Beitrag wie bei Interesting reads: Symbol, Titel (Link), darunter Quelle und Datum."""
     rows = []
     for x in items:
         d = (x.get("date") or "")[:10]          # nur das Datum des Beitrags, nicht das des Abrufs
@@ -1989,28 +2275,31 @@ def _insight_rows(items):
         dd = (f"{d[5:7]}/{d[2:4]}" if month else f"{d[8:10]}.{d[5:7]}.{d[2:4]}") if len(d) == 10 else ""
         url = x.get("url", "")
         safe = url if url.startswith(("http://", "https://")) else "#"
-        rows.append(f"<div class='ins-r'><span class='ins-d'>{dd}</span><span class='ui-pill' title='{escape(x.get('source', ''))}'>{escape(x.get('source', ''))}</span>"
+        ico = "📄" if x.get("cat") != "media" else ("▶️" if "youtu" in url else "🎧")
+        meta = " · ".join(v for v in (x.get("source"), dd) if v)
+        rows.append(f"<div class='ins-r'><span class='ins-i'>{ico}</span><div class='ins-b'>"
                     f"<a href='{escape(safe)}' target='_blank' rel='noopener'>{escape(x.get('title', ''))}</a>"
-                    + ("<span class='ins-new'>new</span>" if x.get("new") else "") + "</div>")
+                    f"<div class='small'>{escape(meta)}" + (" <span class='ins-new'>new</span>" if x.get("new") else "")
+                    + "</div></div></div>")
     return "".join(rows) or "<div class='small'>No posts yet – sources are read on the first fetch.</div>"
 
 
-INS_CSS = """<style>.ins-r .ui-pill{flex:none;width:9.5em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-align:center;
-box-sizing:border-box;padding-left:6px;padding-right:6px}
-.ins-r{display:flex;gap:10px;align-items:baseline;padding:6px 0;border-top:1px solid rgba(128,128,128,.18);font-size:calc(17px*var(--bfs,1))}
-.ins-r:first-child{border-top:0}.ins-d{color:rgba(128,128,128,1);font-size:calc(15.5px*var(--bfs,1));min-width:70px}.ins-r a{text-decoration:none}
-.ins-r a:hover{text-decoration:underline}.ins-new{font-size:calc(14px*var(--bfs,1));font-weight:700;color:light-dark(#7A5F2C,#D9BF84);background:rgba(184,154,90,.13);
-border-radius:6px;padding:0 6px}</style>"""
+INS_CSS = """<style>.ins-r{display:flex;gap:10px;padding:8px 0;border-top:1px solid rgba(128,128,128,.18)}
+.ins-r:first-of-type{border-top:0}.ins-i{font-size:calc(17px*var(--bfs,1));line-height:1.4;flex:none}.ins-b{min-width:0}
+.ins-r a{text-decoration:none;font-weight:600;line-height:1.35;overflow-wrap:anywhere}.ins-r a:hover{text-decoration:underline}
+.ins-new{font-size:calc(13px*var(--bfs,1));font-weight:700;color:light-dark(#7A5F2C,#D9BF84);background:rgba(184,154,90,.13);
+border-radius:6px;padding:0 6px;margin-left:4px}</style>"""
+NEWS_BOX_H = 660                                  # gleiche Hoehe fuer die drei Kaesten oben auf der News-Seite
 
 
 def reads_section():
     """Interesting Reads: von der KI ausgewaehlte Beitraege, Podcasts und Videos zu Interessen, Depot und Watchlist."""
     from lib import reads as rd
     d = rd.latest()
-    with st.container(border=True):
-        c1, c2 = st.columns([3.2, 1.4])
+    with st.container(border=True, height=NEWS_BOX_H):
+        c1, c2 = st.columns([5, 1])
         when = f" · picked on {d['created'][:10]}" if d.get("created") else ""
-        c1.markdown(f"**Interesting reads** {BETA_BADGE} <span class='ii' data-tip='Once a week (or on request) the app collects candidates from your sources and a Google News search for interviews, podcasts and deep dives on your holdings, watchlist and interests; the model picks 5–7 and says why in one sentence. It can only pick real candidates. About 1–3 cents per pick.'>i</span><br><span class='small'>picked by AI for your "
+        c1.markdown(f"**Interesting reads** <span class='ii' data-tip='Once a week (or on request) the app collects candidates from your sources and a Google News search for interviews, podcasts and deep dives on your holdings, watchlist and interests; the model picks 5–7 and says why in one sentence. It can only pick real candidates. About 1–3 cents per pick.'>i</span> {BETA_BADGE}<br><span class='small'>picked by AI for your "
                     f"interests, portfolio and watchlist{when}</span>", unsafe_allow_html=True)
         if c2.button("", icon=":material/autorenew:", key="reads_go",
                      help="Collects candidates from your sources and the search; one model call, about 1–3 cents"):
@@ -2072,7 +2361,7 @@ def insights_section(compact=False, cols=None):
     all_res = [x for x in p["items"] if x.get("cat") == "research"]
     from contextlib import nullcontext
     col_r, col_m = cols if cols else (nullcontext(), nullcontext())
-    with col_r, st.container(border=True):
+    with col_r, st.container(border=True, height=NEWS_BOX_H):
         c1, c2 = st.columns([4, 1])
         c1.markdown(head("Bank research", res) + "<span class='ii' data-tip='Research pages of the banks you follow (and blogs): the app reads each page every few hours and shows the newest post per source with its publication date, looked up on the article page or in the PDF.'>i</span><br><span class='small'>newest post per source</span>",
                     unsafe_allow_html=True)
@@ -2083,7 +2372,7 @@ def insights_section(compact=False, cols=None):
         st.markdown(_insight_rows(res), unsafe_allow_html=True)
         with st.expander(f"All posts ({len(all_res)})"):
             st.markdown(_insight_rows(all_res), unsafe_allow_html=True)
-    with col_m, st.container(border=True):
+    with col_m, st.container(border=True, height=NEWS_BOX_H):
         st.markdown(head("Podcasts and videos", media[:8]) + "<span class='ii' data-tip='New episodes and videos of the YouTube channels and podcast feeds you follow, newest first (official RSS feeds).'>i</span><br><span class='small'>new episodes of your channels</span>",
                     unsafe_allow_html=True)
         st.markdown(_insight_rows(media[:8]) if media else "<div class='small'>No channels yet – add a YouTube channel or podcast feed under "

@@ -28,6 +28,8 @@ CSS = HOME_CSS + r"""
 .rtile{border:1px solid var(--line);border-radius:12px;padding:12px 14px;min-width:0;display:flex;flex-direction:column;gap:6px}
 .rtile.sel{border-color:var(--acc2);box-shadow:0 0 0 3px var(--accbg)}
 .rgrid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px}
+.rmini .rgrid2{grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}.rmini .rtile{padding:10px 12px;gap:4px}
+.rmini .clamp,.rmini .rtile .bar{display:none}
 .cmp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
 .cmp table{width:100%;border-collapse:collapse;font-size:calc(16px*var(--bfs,1))}.cmp td,.cmp th{padding:6px 4px;border-top:1px solid var(--line);text-align:left;vertical-align:top}
 .cmp th{color:var(--mut);font-weight:500}
@@ -89,7 +91,7 @@ COMPANY_JS = COMMON_JS + r"""
 export default function(component){
  const {data,parentElement,setTriggerValue}=component; const D=data||{}; const root=mount(parentElement); darkMode(root,parentElement);
  const go=(name,v)=>setTriggerValue(name,{v:v||null,n:Date.now()});
- const PART=D.part||'full', TOP=PART!=='main', MAIN=PART!=='top';
+ const PART=D.part||'full', TOP=PART==='top'||PART==='full', MAIN=!['top','reports'].includes(PART);
  const KH=(D.kpi_hist||[]).length?D.kpi_hist:null;
  let h='';
  if(TOP){h+=`<div class="toolbar"><button class="back" id="bk">${svgIco('M15 18l-6-6 6-6')} All companies</button></div>
@@ -103,18 +105,19 @@ export default function(component){
  const k=(l,v,s,c='')=>`<div class="kpi sm c2"><div class="l">${l}</div><div class="v ${c}">${v}</div><div class="s">${s}</div></div>`;
  h+=k('Today',pct(D.chg,2),'price move',cls(D.chg))+k('1 year',pct(D.ret1y,0),'price return',cls(D.ret1y))+k('Risk share',D.rc!=null?pct(D.rc,1,false):'–',D.w!=null?'at '+pct(D.w,1,false)+' weight':'–')
    +k('Forward P/E',D.pe!=null?NF(1).format(D.pe):'–','next 12 months')+k('Analyst upside',pct(D.upside,0),'to price target',cls(D.upside))+k('Revenue growth',pct(D.growth,0),'expected',cls(D.growth));
- h+=REPORTS_HTML();
+ if(PART==='full')h+=REPORTS_HTML();
  h+=`</div>`}
+ if(PART==='reports'){h+=`<div class="grid">`+REPORTS_HTML()+`</div>`}
  if(MAIN){h+=`<div class="grid">`;
 
  // Neueste Zahlen + Kernaussagen (links), Handlungsbedarf + Termine + News (rechts)
- h+=`<div class="c8 stack"><div class="card"><div class="ch"><h3>Latest results${ii('From the Earnings Review agent: all quarters since the last 10-K, read from the 8-K press releases and 10-Q filings at SEC EDGAR, with results vs. consensus.')}</h3><span class="meta">${D.quarters&&D.quarters.length?esc(D.quarters[0]+' to '+D.quarters[D.quarters.length-1]):''}${D.earnings_date?' · review from '+fmtDate(D.earnings_date):''}</span></div>
+ h+=`<div class="c8 stack"><div class="card" data-sec="ov"><div class="ch"><h3>Latest results${ii('From the Earnings Review agent: all quarters since the last 10-K, read from the 8-K press releases and 10-Q filings at SEC EDGAR, with results vs. consensus.')}</h3><span class="meta">${D.quarters&&D.quarters.length?esc(D.quarters[0]+' to '+D.quarters[D.quarters.length-1]):''}${D.earnings_date?' · review from '+fmtDate(D.earnings_date):''}</span></div>
   ${D.headline?`<div style="font-weight:600;margin-bottom:6px">${esc(D.headline)}</div><div class="sm mut clamp" id="sum" style="-webkit-line-clamp:4">${esc(D.summary)}</div>
   ${D.outlook||D.risk_update?`<details style="margin-top:8px"><summary class="sm" style="cursor:pointer;color:var(--acc)">Outlook and risks</summary>${D.outlook?`<p class="sm"><b>Outlook:</b> ${esc(D.outlook)}</p>`:''}${D.risk_update?`<p class="sm"><b>Risks:</b> ${esc(D.risk_update)}</p>`:''}</details>`:''}`
   :`<div class="empty">No earnings review yet. “Check for new results” starts the Earnings Reviewer.</div>`}</div>`;
  // Thesen
  const allQ=[...new Set((D.theses||[]).flatMap(t=>Object.keys(t.statuses||{})))].sort((a,b)=>{const p=x=>{const m=x.match(/Q(\d)\s*FY(\d{4})/);return m?+m[2]*10+ +m[1]:0};return p(a)-p(b)});
- h+=`<div class="card"><div class="ch"><div><h3>Investment theses${ii('Written by the Annual Report agent from the 10-K (3–4 theses, each with a signpost to watch). Every Earnings Review rates each thesis per quarter: strengthened, intact, weakened or broken.')}</h3><div class="meta">status per quarter from the earnings reviews · click shows evidence and signpost</div></div>
+ h+=`<div class="card" data-sec="th"><div class="ch"><div><h3>Investment theses${ii('Written by the Annual Report agent from the 10-K (3–4 theses, each with a signpost to watch). Every Earnings Review rates each thesis per quarter: strengthened, intact, weakened or broken.')}</h3><div class="meta">status per quarter from the earnings reviews · click shows evidence and signpost</div></div>
   <div class="legend" style="margin:0">${['strengthened','intact','weakened','broken'].map(s=>`<span class="qc s-${s}">${TH[s]}</span>`).join('')}</div></div>`;
  if(!(D.theses||[]).length) h+=`<div class="empty">No theses yet – run the Annual Report agent first.</div>`;
  (D.theses||[]).forEach((t,i)=>{h+=`<div class="th-row${t.wb_open?' wbo':''}" data-i="${i}"><div><div style="font-weight:500">${esc(t.thesis)}</div>${t.signpost?`<div class="sm mut clamp" style="-webkit-line-clamp:1">Signpost: ${esc(t.signpost)}</div>`:''}${t.wb_last?`<div class="sm mut">Decision ${esc(t.wb_last)}</div>`:''}</div>
@@ -123,10 +126,10 @@ export default function(component){
    <div class="th-det">${t.evidence?`<p><b>Current evidence:</b> ${esc(t.evidence)}</p>`:''}${t.baseline?`<p><b>Starting point (annual report):</b> ${esc(t.baseline)}</p>`:''}${t.signpost?`<p><b>Signpost:</b> ${esc(t.signpost)}</p>`:''}</div></div>`});
  h+=`</div>`;
 
- h+=`<div class="card"><div class="ch"><h3>Key takeaways${ii('The main conclusions of the latest Annual Report written by the agent; every number in it is fact-checked against the 10-K and market data.')}</h3><span class="meta">${D.annual_fy?'Annual Report FY'+esc(D.annual_fy):''}</span></div>
-  ${(D.takeaways||[]).length?D.takeaways.map(x=>`<div class="row" style="padding:8px 0"><i style="width:6px;height:6px;border-radius:50%;background:var(--acc2);margin-top:8px;flex:none"></i><div class="grow sm">${esc(x)}</div></div>`).join(''):'<div class="empty">No annual report yet.</div>'}</div></div>`;
+ h+=`<div class="card" data-sec="ov"><div class="ch"><h3>Key takeaways${ii('The main conclusions of the latest Annual Report written by the agent; every number in it is fact-checked against the 10-K and market data.')}</h3><span class="meta">${D.annual_fy?'Annual Report FY'+esc(D.annual_fy):''}</span></div>
+  ${(D.takeaways||[]).length?D.takeaways.map(x=>`<div class="row" style="padding:8px 0"><i style="width:6px;height:6px;border-radius:50%;background:var(--acc2);margin-top:8px;flex:none"></i><div class="grow sm">${esc(x)}</div></div>`).join(''):'<div class="empty">No annual report yet.</div>'}</div>${PART==='overview'?REPORTS_HTML(true):''}</div>`;
 
- h+=`<div class="c4 stack"><div class="card"><div class="ch"><h3>${D.level==='none'||!D.level?'Why no action':'Why '+LV[D.level].toLowerCase()}${ii('Rule-based triggers from the Weekly Brief, e.g. a broken thesis, weight above the position limit, analyst revisions or unusual news.')}</h3><span class="meta">Weekly Brief</span></div>
+ h+=`<div class="c4 stack" data-sec="ov"><div class="card"><div class="ch"><h3>${D.level==='none'||!D.level?'Why no action':'Why '+LV[D.level].toLowerCase()}${ii('Rule-based triggers from the Weekly Brief, e.g. a broken thesis, weight above the position limit, analyst revisions or unusual news.')}</h3><span class="meta">Weekly Brief</span></div>
   ${(D.triggers||[]).length?D.triggers.map(x=>`<div class="row" style="padding:8px 0"><span class="pill p-${x.level}" style="min-width:76px;text-align:center">${LV[x.level]||esc(x.level)}</span><div class="grow sm">${esc(x.text)}<div class="mut" style="font-size:calc(14.5px*var(--bfs,1))">${esc(x.source)}</div></div></div>`).join(''):'<div class="empty">No rule-based triggers.</div>'}</div>
   <div class="card"><div class="ch"><h3>Calendar</h3></div>${(D.events||[]).length?D.events.map(e=>`<div class="row" style="padding:7px 0"><div class="dt">${esc(fmtDate(e.date).slice(0,6))}</div><div class="grow sm">${esc({'Quarterly results':'Earnings','Ex-dividend':'Ex-dividend','Dividend payment':'Dividend payment'}[e.type]||e.type)}${e.detail==='estimated'?' <span class="mut">(estimated)</span>':''}</div></div>`).join(''):'<div class="empty">No dates in the calendar.</div>'}
   ${D.forecast?`<div class="sm mut" style="margin-top:8px">Weekly forecast ${esc(D.forecast.date||'')}: ${esc(D.forecast.direction||'')} ${esc(D.forecast.low??'')}–${esc(D.forecast.high??'')}%<span style="display:inline-block;font-size:calc(13px*var(--bfs,1));font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:#B9770E;background:rgba(239,159,39,.15);border:1px solid rgba(239,159,39,.35);border-radius:6px;padding:0 5px;margin-left:6px;line-height:15px" title="Beta: short-term forecast from news and key figures, hit rate not yet evaluated">Beta</span></div>`:''}</div><div class="card"><div class="ch"><h3>News</h3><span class="meta">30 days</span></div>
@@ -134,14 +137,14 @@ export default function(component){
   ${(D.news||[]).length?D.news.slice(0,6).map(n=>{const dc=n.dir==='positive'?'var(--pos)':n.dir==='negative'?'var(--neg)':'var(--faint)';return `<div class="row click" data-url="${esc(n.url)}"><div class="dt">${esc(fmtDate(n.date).slice(0,6))}</div><i style="width:7px;height:7px;border-radius:50%;background:${dc};margin-top:7px;flex:none"></i><div class="grow sm clamp">${esc(n.title)}</div><span class="sm ${cls(n.car)}">${n.car!=null?pct(n.car):''}</span></div>`}).join(''):'<div class="empty">No material headlines.</div>'}</div></div>`;
 
  // KPIs je Quartal
- h+=`<div class="card c12"><div class="ch"><div><h3>KPIs by quarter${ii('Company-specific KPIs (e.g. payment volume, cloud revenue, subscribers) that the Earnings Review agent extracts each quarter; merged across all reviews into a time series. The change is vs. the same quarter last year.')}</h3><div class="meta">${KH?'company-specific KPIs from all earnings reviews · last 8 quarters · growth vs. prior-year quarter (YoY) and prior quarter (QoQ)':'from the earnings review · dark bar = this year, light = prior-year quarter · growth YoY and QoQ'}</div></div><div class="seg" id="kmode"><button data-km="bars" class="on">Bars</button><button data-km="line">Line</button><button data-km="yoy">YoY growth</button></div></div>`;
+ h+=`<div class="card c12" data-sec="num"><div class="ch"><div><h3>KPIs by quarter${ii('Company-specific KPIs (e.g. payment volume, cloud revenue, subscribers) that the Earnings Review agent extracts each quarter; merged across all reviews into a time series. The change is vs. the same quarter last year.')}</h3><div class="meta">${KH?'company-specific KPIs from all earnings reviews · last 8 quarters · growth vs. prior-year quarter (YoY) and prior quarter (QoQ)':'from the earnings review · dark bar = this year, light = prior-year quarter · growth YoY and QoQ'}</div></div><div class="seg" id="kmode"><button data-km="bars" class="on">Bars</button><button data-km="line">Line</button><button data-km="yoy">YoY growth</button></div></div>`;
  if(!(KH||D.kpis||[]).length) h+=`<div class="empty">No quarterly KPIs yet.</div>`; else h+=`<div class="kgrid" id="kg"></div>`;
  h+=`</div>`;
  // Thesis Tracker
  {const TR=D.tracker||{};const Q=TR.quarters||[];
   const stc=s=>s?`<span class="qc s-${s}">${esc(TH[s]||s)}</span>`:'<span class="qc s-baseline">no record</span>';
   const dot=s=>({strengthened:'#1D9E75',intact:'#5DCAA5',weakened:'#EF9F27',broken:'#E24B4A'})[s]||'var(--line2)';
-  h+=`<div class="card c12"><div class="ch"><div><h3>Thesis tracker${ii('Each thesis from the annual report gets 1–3 measurable milestones (the thesis book). Every quarter – including Q4 – is reviewed separately from its own 8-K press release and 10-Q: KPIs with the same names each quarter, guidance, management messages and a status per thesis, all fact-checked. Python checks the milestones; a note appears when the model’s status and the milestones disagree. Early warnings are negative news since the last quarter.')}</h3>
+  h+=`<div class="card c12" data-sec="th"><div class="ch"><div><h3>Thesis tracker${ii('Each thesis from the annual report gets 1–3 measurable milestones (the thesis book). Every quarter – including Q4 – is reviewed separately from its own 8-K press release and 10-Q: KPIs with the same names each quarter, guidance, management messages and a status per thesis, all fact-checked. Python checks the milestones; a note appears when the model’s status and the milestones disagree. Early warnings are negative news since the last quarter.')}</h3>
    <div class="meta">${TR.book?`thesis book FY${esc(TR.fyear||'')} · ${Q.length} quarter record${Q.length===1?'':'s'}${Q.length?' ('+esc(Q[0])+' → '+esc(Q[Q.length-1])+')':''}`:'no thesis book yet'}</div></div>
    <div style="display:flex;gap:8px;flex-wrap:wrap">${TR.book?'':'<button class="btn" id="trb">Create thesis book</button>'}<button class="btn" id="trr">Review missing quarters</button></div></div>`;
   if(!TR.book) h+=`<div class="empty">The thesis book turns the annual report’s theses into measurable milestones (one model call, about 0.3 cents). After that, every quarter since the 10-K is reviewed separately.</div>`;
@@ -174,14 +177,17 @@ export default function(component){
   }
   h+=`</div>`}
  h+=`</div>`}
- function REPORTS_HTML(){return `<div class="card c12"><div class="ch"><div><h3>Reports${ii('Every Annual Report and Earnings Review run is archived with its date. Open shows the PDF or the text with fact-check colours; tick two reports of the same kind to compare theses and KPIs.')}</h3><div class="meta">every run is archived with its date · tick two reports of the same kind to compare</div></div></div>
+ function REPORTS_HTML(mini){return `<div class="card c12${mini?' rmini':''}"${mini?' data-sec="ov"':''}><div class="ch"><div><h3>Reports${ii('Every Annual Report and Earnings Review run is archived with its date. Open shows the PDF or the text with fact-check colours; tick two reports of the same kind to compare theses and KPIs.')}</h3><div class="meta">every run is archived with its date · tick two reports of the same kind to compare</div></div></div>
   <div class="rgrid2">${(D.reports||[]).map((r,i)=>{const fc=r.fc_total?r.fc_matched/r.fc_total:null;return `<div class="rtile" data-i="${i}">
    <div style="display:flex;justify-content:space-between;align-items:center"><span class="pill" style="background:${r.kind==='annual'?'var(--accbg)':'var(--soft)'};color:${r.kind==='annual'?'var(--acc)':'var(--mut)'}">${r.kind==='annual'?'Annual Report':'Earnings Review'}</span><span class="sm mut">${fmtDate(r.date)}</span></div>
-   <div style="font-weight:500">${esc(r.title)}</div><div class="sm mut clamp">${esc(r.headline)}</div>
+   <div style="font-weight:500">${esc(String(r.title||'').replace(' bis ',' to '))}</div><div class="sm mut clamp">${esc(r.headline)}</div>
    ${fc!=null?`<div class="sm mut" style="display:flex;align-items:center;gap:8px"><div class="bar" style="width:80px;height:6px"><i style="width:${fc*100}%;background:var(--ok)"></i></div>${r.fc_matched}/${r.fc_total} numbers found in sources</div>`:''}
    <div style="display:flex;justify-content:space-between;align-items:center;margin-top:2px"><label class="chk"><input type="checkbox" data-c="${i}"> compare</label><button class="btn" data-o="${esc(r.id)}" style="height:30px;font-size:calc(15px*var(--bfs,1))">Open</button></div></div>`}).join('')||'<div class="empty">No reports yet.</div>'}</div>
   <div id="cmp" style="margin-top:14px"></div></div>`}
  root.innerHTML=h;
+ {const keep={overview:'ov',theses:'th',numbers:'num'}[PART];      // Reiter: nur die eigenen Abschnitte
+  if(keep){root.querySelectorAll('[data-sec]').forEach(el=>{if(el.dataset.sec!==keep)el.remove()});
+   if(keep!=='ov')root.querySelectorAll('.c8').forEach(el=>{el.classList.remove('c8');el.classList.add('c12')})}}
  const $=s=>root.querySelector(s),$$=s=>[...root.querySelectorAll(s)];
  if($('#bk'))$('#bk').onclick=()=>go('back'); if($('#upd'))$('#upd').onclick=()=>go('check',D.t); if($('#com'))$('#com').onclick=()=>go('committee',D.t); if($('#ord'))$('#ord').onclick=()=>go('report',D.reports[0].id);
  $$('.th-row').forEach(r=>r.onclick=()=>r.classList.toggle('open'));

@@ -148,10 +148,11 @@ Write in English, be concrete, keep each field short."""
 
 
 def _parse_json(raw):
-    m = re.search(r"\{.*\}", raw, re.S)
-    if not m:
+    from .chat import parse_json_loose
+    try:
+        return parse_json_loose(raw)
+    except RuntimeError:
         raise ValueError("no JSON in the answer")
-    return json.loads(m.group(0))
 
 
 def run(t, when, model=None, llm=None):
@@ -163,7 +164,7 @@ def run(t, when, model=None, llm=None):
         raise RuntimeError("not enough material for a preview (no consensus and no thesis log)")
     msgs = [{"role": "system", "content": "You are a sell-side equity analyst. Precise, sourced, no hype."},
             {"role": "user", "content": _AS.get("preview.prompt", PROMPT).format(t=t.upper(), when=when) + "\n\nSOURCES:\n" + ctx}]
-    raw, cost = (llm or call_llm)(msgs, model=model, max_tokens=1800)
+    raw, cost = (llm or call_llm)(msgs, model=model, max_tokens=3000)
     d = _parse_json(raw)
     texts = [("Headline", d.get("headline", "")), ("Consensus", d.get("consensus_note", ""))]
     texts += [(f"Watch {i}", " ".join(str(w.get(k, "")) for k in ("item", "why", "threshold")))

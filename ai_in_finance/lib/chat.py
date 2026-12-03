@@ -348,12 +348,40 @@ def call_llm(messages, model=None, max_tokens=900):
     content = (content or "").strip()
     cost = (d.get("usage") or {}).get("cost")
     if not content:
-        if max_tokens < 2000:  # einmal mit mehr Platz wiederholen (z. B. wenn interne Ueberlegungen das Limit aufbrauchen)
-            c2, cost2 = call_llm(messages, model=model, max_tokens=2400)
+        if max_tokens < 6000:  # einmal mit mehr Platz wiederholen (z. B. wenn interne Ueberlegungen das Limit aufbrauchen)
+            c2, cost2 = call_llm(messages, model=model, max_tokens=max(2400, min(8000, max_tokens * 2)))
             return c2, (cost or 0) + (cost2 or 0)
         raise RuntimeError(f"Leere Antwort vom Modell (finish_reason={ch.get('finish_reason')}, "
                            f"Felder={sorted(msg.keys())}, usage={d.get('usage')})")
     return content, cost
+
+
+def parse_json_loose(raw):
+    """JSON aus einer Modellantwort, auch wenn Kommas fehlen, Tausenderpunkte oder %-Zeichen in Zahlen stehen
+    oder ein Codeblock drumherum ist (haeufigster Grund fuer gescheiterte Quarter Records)."""
+    txt = re.sub(r"```(?:json)?", "", str(raw or ""))
+    m = re.search(r"\{.*\}", txt, re.S)
+    if not m:
+        raise RuntimeError("the model returned no JSON")
+    txt = m.group(0)
+    try:
+        return json.loads(txt)
+    except ValueError:
+        pass
+    t = re.sub(r",\s*([}\]])", r"\1", txt)                                    # Komma vor schliessender Klammer
+    t = re.sub(r"(:\s*-?)(\d{1,3}(?:,\d{3})+)(\.\d+)?(?=\s*[,}\]\n])",
+               lambda x: x.group(1) + x.group(2).replace(",", "") + (x.group(3) or ""), t)   # 2,079 -> 2079
+    t = re.sub(r"(:\s*-?\d+(?:\.\d+)?)\s*%", r"\1", t)                         # 44.3% -> 44.3
+    t = re.sub(r'([}\]"]|\d|true|false|null)(\s*\n\s*)(["{\[])', r"\1,\2\3", t)   # fehlendes Komma am Zeilenende
+    t = re.sub(r"}\s*{", "},{", t)
+    try:
+        return json.loads(t, strict=False)
+    except ValueError:
+        try:
+            import json_repair                                                 # falls installiert
+            return json_repair.loads(txt)
+        except ImportError:
+            raise
 
 
 def _parse_actions(text):

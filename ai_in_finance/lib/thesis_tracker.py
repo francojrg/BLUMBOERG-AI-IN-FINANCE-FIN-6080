@@ -47,10 +47,8 @@ def _num(x):
 
 
 def _json(raw):
-    m = re.search(r"\{.*\}", raw or "", re.S)
-    if not m:
-        raise RuntimeError("the model returned no JSON")
-    return json.loads(m.group(0))
+    from .chat import parse_json_loose
+    return parse_json_loose(raw)
 
 
 def _log_cost(what, cost, model):
@@ -307,7 +305,7 @@ def review_quarter(t, release_date, fyear, model=None, llm=None):
     prompt = _AS.get("thesis.quarter", QPROMPT).format(t=t, label=label, end=end.date(), book=btxt, prev=prev_txt, metrics=mtxt or "(not available)",
                             rel_date=rel.get("filing_date") or release_date, release=rtext[:16000] or "(not available)",
                             tenq=qtext[:11000] or "(no 10-Q for this quarter, e.g. the fourth quarter is covered by the 10-K)")
-    raw, cost = (llm or call_llm)([{"role": "user", "content": prompt + "\n\n" + QSCHEMA}], model=model, max_tokens=2200)
+    raw, cost = (llm or call_llm)([{"role": "user", "content": prompt + "\n\n" + QSCHEMA}], model=model, max_tokens=4000)
     j = _json(raw)
     # KPIs: nur Namen aus dem Thesis Book, Werte gegen die Quellen pruefen
     names = {_norm(k["name"]): k["name"] for k in book["kpis"]}

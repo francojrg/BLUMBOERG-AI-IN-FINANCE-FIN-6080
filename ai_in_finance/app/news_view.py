@@ -21,8 +21,8 @@ CSS = HOME_CSS + r"""
 .tbl td.l{text-align:left;white-space:normal;color:var(--mut);font-size:calc(15.5px*var(--bfs,1))}
 .feed .row{align-items:flex-start}
 .tgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
-.tile{border:1px solid var(--line);border-radius:14px;padding:12px 14px;min-width:0;background:var(--bg)}
-.tile .tt{font-weight:600;font-size:calc(17px*var(--bfs,1));line-height:1.35}.tile .tx{font-size:calc(15.5px*var(--bfs,1));color:var(--mut);margin:5px 0 7px;
+.ttile{border:1px solid var(--line);border-radius:14px;padding:12px 14px;min-width:0;background:var(--bg)}
+.ttile .tt{font-weight:600;font-size:calc(17px*var(--bfs,1));line-height:1.35}.ttile .tx{font-size:calc(15.5px*var(--bfs,1));color:var(--mut);margin:5px 0 7px;
  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .feed.side .row{gap:8px;padding:8px 2px}.feed.side .dt{min-width:42px!important;font-size:calc(15px*var(--bfs,1))}
 .feed.side .search{max-width:none!important;width:100%;margin-top:8px}.feed.side .ch{display:block}
@@ -41,7 +41,7 @@ export default function(component){
    <div style="flex:1"></div>${G?'<button class="btn" id="dg">'+svgIco('M4 5h16v14H4zM8 9h8M8 13h5')+' Week in review</button>':''}</div>`;
   const RISK={concentration:'Concentration risk',opportunity:'Opportunity',contagion:'Contagion'};
   h+=`<div style="display:flex;align-items:baseline;gap:10px;margin:2px 0 10px"><h3 style="margin:0;font-size:calc(19px*var(--bfs,1));font-weight:600">Themes across holdings${ii('From the weekly news digest: topics that affect several of your positions at once (e.g. AI capex, rates, regulation), flagged as concentration risk, opportunity or contagion.')}</h3><span class="meta">where your portfolio depends on a common theme · click a ticker to open the company</span></div>
-   <div class="tgrid">${(D.themes||[]).length?D.themes.map(t=>`<div class="tile"><div class="tt">${esc(t.theme)}${t.risk?` <span class="pill ${t.risk==='opportunity'?'p-none':'p-read'}" style="font-size:calc(14px*var(--bfs,1));vertical-align:1px">${esc(RISK[t.risk]||t.risk)}</span>`:''}</div>
+   <div class="tgrid">${(D.themes||[]).length?D.themes.map(t=>`<div class="ttile"><div class="tt">${esc(t.theme)}${t.risk?` <span class="pill ${t.risk==='opportunity'?'p-none':'p-read'}" style="font-size:calc(14px*var(--bfs,1));vertical-align:1px">${esc(RISK[t.risk]||t.risk)}</span>`:''}</div>
     <div class="tx" title="${esc(t.explanation)}">${esc(t.explanation)}</div>${t.tickers.map(x=>`<span class="pill tf" data-t="${esc(x)}" style="background:var(--soft);color:var(--mut);margin:0 4px 3px 0;cursor:pointer">${esc(x)}</span>`).join('')}</div>`).join('')
     :'<div class="empty">No cross-holding themes in the latest news digest.</div>'}</div>`;
  }
