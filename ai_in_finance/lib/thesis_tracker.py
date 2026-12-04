@@ -141,8 +141,9 @@ def build_book(t, model=None, llm=None):
     prompt = _AS.get("thesis.book", BOOK_PROMPT).format(t=t, fy=fy, theses="\n".join(f"T{i}: {x['thesis']}\n   Signpost: {x['signpost'] or '-'}"
                                                              for i, x in enumerate(th, 1)),
                                 kpis="\n".join(f"- {n} ({u or 'number'})" for n, u in avail.items()))
-    raw, cost = (llm or call_llm)([{"role": "user", "content": prompt + "\n\n" + BOOK_SCHEMA}], model=model, max_tokens=1600)
-    j = _json(raw)
+    from .chat import ask_json
+    j, cost = ask_json([{"role": "user", "content": prompt + "\n\n" + BOOK_SCHEMA}], model=model, max_tokens=2400,
+                       llm=llm, tag=f"thesis_book_{t}")
     names = {_norm(n): n for n in avail}
     theses = []
     for i, x in enumerate(th, 1):
@@ -305,8 +306,9 @@ def review_quarter(t, release_date, fyear, model=None, llm=None):
     prompt = _AS.get("thesis.quarter", QPROMPT).format(t=t, label=label, end=end.date(), book=btxt, prev=prev_txt, metrics=mtxt or "(not available)",
                             rel_date=rel.get("filing_date") or release_date, release=rtext[:16000] or "(not available)",
                             tenq=qtext[:11000] or "(no 10-Q for this quarter, e.g. the fourth quarter is covered by the 10-K)")
-    raw, cost = (llm or call_llm)([{"role": "user", "content": prompt + "\n\n" + QSCHEMA}], model=model, max_tokens=4000)
-    j = _json(raw)
+    from .chat import ask_json
+    j, cost = ask_json([{"role": "user", "content": prompt + "\n\n" + QSCHEMA}], model=model, max_tokens=4000,
+                       llm=llm, tag=f"quarter_{t}_{release_date}")
     # KPIs: nur Namen aus dem Thesis Book, Werte gegen die Quellen pruefen
     names = {_norm(k["name"]): k["name"] for k in book["kpis"]}
     raw_vals = []

@@ -18,7 +18,8 @@ from pathlib import Path
 AIF = Path(__file__).resolve().parents[1]
 REPORTS = AIF / "reports"
 KINDS = {"annual": "Annual report", "earnings": "Earnings review", "brief": "Weekly brief", "news": "News digest",
-         "portfolio": "Portfolio review", "committee": "Committee"}
+         "portfolio": "Portfolio review", "committee": "Committee",
+         "letter": "Investor letter"}
 
 
 def _load(p):
@@ -60,6 +61,11 @@ def library():
         n = Path(p).stem.split("_")
         items.append({"id": f"committee:{Path(p).stem}", "group": n[0], "kind": "committee", "title": "Investment committee",
                       "date": n[1] if len(n) > 1 else "", "md": p})
+    try:
+        from .funds import library_items
+        items += library_items()
+    except Exception:
+        pass
     items.sort(key=lambda x: x["date"], reverse=True)
     items.sort(key=lambda x: (x["group"] != "Portfolio", x["group"]))
     return items

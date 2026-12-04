@@ -164,8 +164,8 @@ def run(t, when, model=None, llm=None):
         raise RuntimeError("not enough material for a preview (no consensus and no thesis log)")
     msgs = [{"role": "system", "content": "You are a sell-side equity analyst. Precise, sourced, no hype."},
             {"role": "user", "content": _AS.get("preview.prompt", PROMPT).format(t=t.upper(), when=when) + "\n\nSOURCES:\n" + ctx}]
-    raw, cost = (llm or call_llm)(msgs, model=model, max_tokens=3000)
-    d = _parse_json(raw)
+    from .chat import ask_json
+    d, cost = ask_json(msgs, model=model, max_tokens=3000, llm=llm, tag=f"preview_{t}")
     texts = [("Headline", d.get("headline", "")), ("Consensus", d.get("consensus_note", ""))]
     texts += [(f"Watch {i}", " ".join(str(w.get(k, "")) for k in ("item", "why", "threshold")))
               for i, w in enumerate(d.get("watch") or [], 1)]

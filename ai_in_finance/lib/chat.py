@@ -356,13 +356,137 @@ def call_llm(messages, model=None, max_tokens=900):
     return content, cost
 
 
+def _loose_json(s):
+    """Nachsichtiger Leser fuer fast-JSON aus Modellantworten: fehlende oder ueberzaehlige Kommas, Anfuehrungszeichen
+    im Text, Zahlen mit Tausenderkomma, Einheit oder %, einfache Anfuehrungszeichen, abgeschnittenes Ende."""
+    n = len(s)
+    i = 0
+
+    def ws():
+        nonlocal i
+        while i < n and s[i] in " \t\r\n,":
+            i += 1
+
+    def ends_string(j):
+        """Steht das Anfuehrungszeichen bei j am Ende des Textwerts (und nicht mitten im Satz)?"""
+        k = j + 1
+        while k < n and s[k] in " \t\r\n":
+            k += 1
+        if k >= n or s[k] in "}]:":
+            return True
+        if s[k] != ",":
+            return False
+        k += 1
+        while k < n and s[k] in " \t\r\n":
+            k += 1
+        return k >= n or s[k] in "\"'{[}]-0123456789" or s.startswith(("true", "false", "null"), k)
+
+    def string():
+        nonlocal i
+        q = s[i]
+        i += 1
+        out = []
+        while i < n:
+            c = s[i]
+            if c == "\\" and i + 1 < n:
+                e = s[i + 1]
+                if e == "u" and i + 5 < n:
+                    try:
+                        out.append(chr(int(s[i + 2:i + 6], 16)))
+                        i += 6
+                        continue
+                    except ValueError:
+                        pass
+                out.append({"n": "\n", "t": "\t", "r": "\r", "b": "", "f": ""}.get(e, e))
+                i += 2
+                continue
+            if c == q and ends_string(i):
+                i += 1
+                return "".join(out)
+            out.append(c)
+            i += 1
+        return "".join(out)
+
+    def bare():
+        nonlocal i
+        p0 = i + 1 if s[i] in "$\u20ac\u00a3~" else i                        # Waehrungszeichen vor der Zahl
+        m = re.compile(r"-?\d{1,3}(?:,\d{3})+(?:\.\d+)?|-?\d+(?:\.\d+)?(?:[eE][-+]?\d+)?").match(s, p0)
+        j = m.end() if m else i
+        while j < n and s[j] not in ",}]\n":
+            j += 1
+        tok = s[i:j].strip()
+        if m and not re.search(r"[A-Za-z]{4,}", s[m.end():j]):      # Zahl, evtl. mit %, Waehrung oder Einheit dahinter
+            i = j
+            v = float(m.group(0).replace(",", ""))
+            return int(v) if v == int(v) and "." not in m.group(0) and "e" not in m.group(0).lower() else v
+        i = j
+        low = tok.lower()
+        if low in ("true", "false"):
+            return low == "true"
+        if low in ("null", "none", "n/a", "na", "-", ""):
+            return None
+        return tok
+
+    def value():
+        nonlocal i
+        ws()
+        if i >= n:
+            return None
+        c = s[i]
+        if c == "{":
+            i += 1
+            d = {}
+            while True:
+                ws()
+                if i >= n:
+                    return d
+                if s[i] == "}":
+                    i += 1
+                    return d
+                if s[i] in "\"'":
+                    k = string()
+                else:
+                    j = i
+                    while j < n and s[j] not in ":}\n":
+                        j += 1
+                    k = s[i:j].strip()
+                    i = j
+                ws()
+                if i < n and s[i] == ":":
+                    i += 1
+                    d[str(k)] = value()
+                elif i < n and s[i] not in "}":
+                    i += 1                                   # unlesbares Zeichen ueberspringen
+        if c == "[":
+            i += 1
+            a = []
+            while True:
+                ws()
+                if i >= n:
+                    return a
+                if s[i] == "]":
+                    i += 1
+                    return a
+                if s[i] in "}:":
+                    i += 1
+                    continue
+                a.append(value())
+        if c in "\"'":
+            return string()
+        return bare()
+
+    return value()
+
+
 def parse_json_loose(raw):
     """JSON aus einer Modellantwort, auch wenn Kommas fehlen, Tausenderpunkte oder %-Zeichen in Zahlen stehen
     oder ein Codeblock drumherum ist (haeufigster Grund fuer gescheiterte Quarter Records)."""
     txt = re.sub(r"```(?:json)?", "", str(raw or ""))
     m = re.search(r"\{.*\}", txt, re.S)
     if not m:
-        raise RuntimeError("the model returned no JSON")
+        if "{" not in txt:
+            raise RuntimeError("the model returned no JSON")
+        m = re.search(r"\{.*", txt, re.S)                                     # abgeschnitten: bis zum Ende lesen
     txt = m.group(0)
     try:
         return json.loads(txt)
@@ -377,11 +501,41 @@ def parse_json_loose(raw):
     try:
         return json.loads(t, strict=False)
     except ValueError:
+        pass
+    start = re.search(r"\{", re.sub(r"```(?:json)?", "", str(raw or "")))      # auch abgeschnittene Antworten (ohne })
+    j = _loose_json(re.sub(r"```(?:json)?", "", str(raw or ""))[start.start():]) if start else None
+    if not isinstance(j, dict) or not j:
+        raise RuntimeError("the model returned no readable JSON")
+    return j
+
+
+def ask_json(messages, model=None, max_tokens=2000, llm=None, tag="llm"):
+    """Modell aufrufen und JSON lesen; ist die Antwort unlesbar, einmal um gueltiges JSON bitten.
+    Scheitert auch das, wird die Rohantwort unter research/_tmp/llm_failed abgelegt. Rueckgabe: (dict, Kosten)."""
+    call = llm or call_llm
+    raw, cost = call(messages, model=model, max_tokens=max_tokens)
+    try:
+        return parse_json_loose(raw), cost
+    except Exception:
+        pass
+    fix = messages + [{"role": "assistant", "content": raw},
+                      {"role": "user", "content": "Your answer could not be parsed as JSON. Return the same content again "
+                       "as ONE valid JSON object and nothing else: double quotes around every key and text, a comma "
+                       "between all fields and list items, numbers as plain digits without units, thousands separators "
+                       "or % signs, and no line breaks or unescaped double quotes inside text values."}]
+    raw2, cost2 = call(fix, model=model, max_tokens=max_tokens)
+    cost = (cost or 0) + (cost2 or 0)
+    try:
+        return parse_json_loose(raw2), cost
+    except Exception as ex:
         try:
-            import json_repair                                                 # falls installiert
-            return json_repair.loads(txt)
-        except ImportError:
-            raise
+            d = Path(__file__).resolve().parents[1] / "research" / "_tmp" / "llm_failed"
+            d.mkdir(parents=True, exist_ok=True)
+            (d / f"{re.sub(r'[^A-Za-z0-9_.-]', '_', tag)}_{time.strftime('%Y%m%d_%H%M%S')}.txt").write_text(
+                f"--- first answer ---\n{raw}\n\n--- second answer ---\n{raw2}\n", encoding="utf-8")
+        except Exception:
+            pass
+        raise RuntimeError(f"the model returned no readable JSON twice ({ex}); raw answers saved in research/_tmp/llm_failed")
 
 
 def _parse_actions(text):

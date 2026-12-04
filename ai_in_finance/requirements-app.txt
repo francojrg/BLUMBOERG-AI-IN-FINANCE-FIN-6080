@@ -19,3 +19,4 @@ finnhub-python
 sec_api
 requests
 streamlit
+pyarrow==21.0.0

@@ -280,6 +280,15 @@ def plan_table(steps):
 
 
 # =============================================================== Research-Sicht (fuer Portfolio Manager und Committee)
+def _funds_line(sym):
+    """13F-Positionen und Brief-Erwaehnungen der verfolgten Fonds zu einem Titel (leer, wenn nichts vorliegt)."""
+    try:
+        from .funds import research_line
+        return research_line(sym)
+    except Exception:
+        return ""
+
+
 def research_views(tickers, news=None):
     """Je Position: Thesen-Status (Thesen-Protokoll), letztes Committee-Votum (mit Upside zum Kurs), letzter Forecast,
     News-Signale und aktive Stories."""
@@ -291,7 +300,7 @@ def research_views(tickers, news=None):
         sig = (news.get("signals") or {}).get(t, {})
         v = {"ticker": t, "report_fy": rep["fyear"] if rep else None,
              "theses": None, "thesis_status": None, "committee": None, "forecast": None, "model": last_model(sym),
-             "news_flags": sig.get("flags", []), "sentiment": sig.get("sentiment"),
+             "funds": _funds_line(sym), "news_flags": sig.get("flags", []), "sentiment": sig.get("sentiment"),
              "sentiment_4w": sig.get("sentiment_4w"), "active_stories": sig.get("active_stories")}
         if rev:
             v["thesis_status"] = rev["status_counts"]
@@ -333,6 +342,8 @@ def research_text(views):
             parts.append("news flags: " + "; ".join(v["news_flags"][:3]))
         if v.get("sentiment") is not None:
             parts.append(f"news sentiment {v['sentiment']:+.0f}")
+        if v.get("funds"):
+            parts.append(v["funds"])
         lines.append(f"- {t}: " + " | ".join(parts))
     return "\n".join(lines)
 

@@ -152,6 +152,17 @@ def model_options():
     return list(dict.fromkeys([m for m in ab.load_settings()["models"] if m] + ["anthropic/claude-haiku-5.5"]))
 
 
+def _arrow_ok():
+    """Tabellen-Editor und Charts von Streamlit brauchen pyarrow. Passt es nicht zur NumPy-Version, weicht die App aus."""
+    if "_arrow_ok" not in st.session_state:
+        try:
+            import pyarrow  # noqa: F401
+            st.session_state["_arrow_ok"] = True
+        except Exception:
+            st.session_state["_arrow_ok"] = False
+    return st.session_state["_arrow_ok"]
+
+
 def html_table(head, rows):
     h = "".join(f"<th>{c}</th>" for c in head)
     b = "".join("<tr>" + "".join(f"<td>{c}</td>" for c in r) + "</tr>" for r in rows)
@@ -220,8 +231,8 @@ def market_refresh_button():
     with st.container(key="mkt_ref"):
         last = st.session_state.get("mkt_ref_at")
         go_ = st.button("Update market data" + (f" · {last}" if last else ""), key="mkt_ref_go", icon=":material/sync:",
-                        help="Reloads prices, indices, watchlist (price, FCF yield), analyst data, calendar, bank research "
-                             "and podcasts, and recalculates the portfolio (performance, risk, optimisation). Yahoo Finance "
+                        help="Reloads prices, indices, watchlist (price, FCF yield), analyst data, calendar, bank research, "
+                             "podcasts and fund filings, and recalculates the portfolio (performance, risk, optimisation). Yahoo Finance "
                              "and public feeds only, no AI costs; takes about 1–3 minutes.")
     if go_:
         _refresh_market_data()
@@ -260,6 +271,7 @@ def _refresh_market_data():
              ("Analyst ratings, price targets, earnings history", _consensus),
              ("Earnings and dividend calendar", lambda: _events(tick + [t for t in wt if t not in tick], refresh=True)),
              ("Bank research, podcasts and videos", lambda: ins.refresh(force=True)),
+             ("13F filings and letters of your funds", lambda: __import__("lib.funds", fromlist=["x"]).refresh_all()),
              ("Portfolio performance, risk and optimisation", lambda: pfs.prepare())]
     with st.status("Updating market data (Yahoo Finance and public feeds, no AI costs) …", expanded=True) as box:
         failed = []
@@ -1477,6 +1489,7 @@ def page_research():
         _co_triggers(t, render_company({**payload, "part": "numbers"}, key=f"company_num_{t}"))
     elif tab == "ratings":
         consensus_section(t)
+        funds_section(t)
         committee_section(t)
         forecast_model_section(t)
         valuation_section(t)
@@ -1915,7 +1928,8 @@ def forecast_model_section(t):
         with st.expander(f"Revisions ({len(hist)})"):
             if len(hist) >= 2:
                 df = pd.DataFrame([{"date": h["date"], "Price target": h.get("pt"), "Share price": h.get("price")} for h in hist])
-                st.line_chart(df.groupby("date").last(), height=220, color=["#B89A5A", "#888780"])
+                if _arrow_ok():
+                    st.line_chart(df.groupby("date").last(), height=220, color=["#B89A5A", "#888780"])
             yrs = sorted({y for h in hist for y in (h.get("eps") or {})})[:3]
             html_table(["Date", "Trigger", "Price", "Target", "Rating"] + [f"EPS FY{y}" for y in yrs],
                        [[h.get("date"), escape(str(h.get("trigger") or "")), _money(h.get("price"), cur, 2), _money(h.get("pt"), cur),
@@ -1933,7 +1947,20 @@ def forecast_model_section(t):
             ed = pd.DataFrame({"Driver": ["Revenue growth %", "EBIT margin %", "D&A % revenue", "Capex % revenue"],
                                **{y: [round(d0[k][i] * 100, 2) for k in ("growth", "margin", "da_pct", "capex_pct")]
                                   for i, y in enumerate(yrs)}})
-            new = st.data_editor(ed, hide_index=True, disabled=["Driver"], key=f"fm_ed_{t}", width="stretch")
+            if _arrow_ok():
+                new = st.data_editor(ed, hide_index=True, disabled=["Driver"], key=f"fm_ed_{t}", width="stretch")
+            else:                                         # ohne pyarrow: Zahlenfelder statt Tabellen-Editor
+                hc = st.columns([1.7] + [1] * len(yrs))
+                for i_, y_ in enumerate(yrs):
+                    hc[i_ + 1].caption(y_)
+                vals = {y_: [] for y_ in yrs}
+                for j_, drv_ in enumerate(ed["Driver"]):
+                    cc = st.columns([1.7] + [1] * len(yrs))
+                    cc[0].markdown(f"<span class='small'>{escape(drv_)}</span>", unsafe_allow_html=True)
+                    for i_, y_ in enumerate(yrs):
+                        vals[y_].append(cc[i_ + 1].number_input(f"{drv_} {y_}", value=float(ed[y_][j_]), step=0.25,
+                                                                 key=f"fm_n_{t}_{j_}_{i_}", label_visibility="collapsed"))
+                new = pd.DataFrame({"Driver": list(ed["Driver"]), **vals})
             e1, e2, e3, e4 = st.columns(4)
             pe = e1.number_input("Target P/E", 4.0, 80.0, float(d0["exit_pe"]), 0.5, key=f"fm_pe_{t}")
             wacc = e2.number_input("WACC %", 5.0, 16.0, round(d0["wacc"] * 100, 2), 0.25, key=f"fm_w_{t}")
@@ -2540,6 +2567,465 @@ def page_news():
         embed("news_digest.html", 2600)
 
 
+# =============================================================== Funds (13F und Investor Letters)
+def _fd_yours(x):
+    return "portfolio" if x.get("mine") else ("watchlist" if x.get("watch") else "")
+
+
+def _fd_change(r):
+    if r["status"] in ("new", "sold"):
+        return "new" if r["status"] == "new" else "sold out"
+    if r.get("note"):
+        return "split"
+    if r.get("chg") is None:
+        return "–"
+    return "unchanged" if r["status"] == "unchanged" else f"{r['chg'] * 100:+.0f}%"
+
+
+def _fd_pick(rows, key):
+    """Auswahlfeld zu Tabellenzeilen; Rueckgabe: ausgewaehlte Zeile oder None."""
+    opts = {}
+    for r in rows:
+        t = r.get("Ticker")
+        if t and t != "–":
+            opts.setdefault(f"{t} · {r.get('Company') or ''}".strip(" ·"), r)
+    if not opts:
+        return None
+    pick = st.selectbox("Stock", list(opts), index=None, key=key, placeholder="Select a stock to open it or add it to your watchlist",
+                        label_visibility="collapsed")
+    return opts.get(pick) if pick else None
+
+
+def _fd_table(rows, cols, key, height=None, select=True):
+    """Tabelle als HTML (ohne pyarrow); darunter ein Auswahlfeld. Rueckgabe: ausgewaehlte Zeile (dict) oder None."""
+    num = [c for c in cols if c.startswith("Weight") or c.endswith("weight") or c in ("Value ($m)", "Funds")]
+
+    def cell(c, v):
+        if v is None or v == "":
+            return ""
+        if c == "Value ($m)":
+            return f"{v:,.0f}"
+        if c in num and c != "Funds":
+            return f"{v:.1f}%"
+        if c == "Yours":
+            return f"<span class='fd-y'>{escape(str(v))}</span>"
+        if c == "Ticker":
+            return f"<b>{escape(str(v))}</b>"
+        return escape(str(v))
+    head = "".join(f"<th class='{'r' if c in num else ''}'>{escape(c)}</th>" for c in cols)
+    body = "".join("<tr>" + "".join(f"<td class='{'r' if c in num else ''}'>{cell(c, r.get(c))}</td>" for c in cols) + "</tr>"
+                   for r in rows)
+    box = f"max-height:{height}px;overflow:auto" if height and len(rows) > 10 else ""
+    st.markdown(FD_CSS + f"<div class='fd-w' style='{box}'><table class='fd-t'><thead><tr>{head}</tr></thead><tbody>{body}"
+                "</tbody></table></div>", unsafe_allow_html=True)
+    return _fd_pick(rows, key) if select else None
+
+
+FD_CSS = """<style>
+.fd-w{border:1px solid rgba(128,128,128,.22);border-radius:10px;margin:4px 0 8px}
+.fd-t{width:100%;border-collapse:collapse;font-size:calc(15.5px*var(--bfs,1))}
+.fd-t th{text-align:left;font-weight:600;color:rgba(128,128,128,1);padding:7px 10px;border-bottom:1px solid rgba(128,128,128,.3);
+ white-space:nowrap}
+.fd-t td{padding:6px 10px;border-bottom:1px solid rgba(128,128,128,.14);vertical-align:top}
+.fd-t tr:last-child td{border-bottom:0}.fd-t tbody tr:hover{background:rgba(128,128,128,.07)}
+.fd-t .r{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.fd-y{font-size:calc(13px*var(--bfs,1));font-weight:600;color:light-dark(#7A5F2C,#D9BF84);background:rgba(184,154,90,.14);
+ border-radius:6px;padding:1px 7px;white-space:nowrap}
+</style>"""
+
+
+def _fd_actions(row, key):
+    """Aktionen zur ausgewaehlten Zeile: Firmenseite oeffnen (wenn im Depot) oder auf die Watchlist setzen."""
+    t = (row or {}).get("Ticker")
+    if not row or not t or t == "–":
+        return
+    from lib import watchlist as wl
+    c1, c2, c3 = st.columns([2.2, 1.4, 1.6])
+    c1.markdown(f"**{escape(t)}** <span class='small'>· {escape(str(row.get('Company') or ''))}</span>", unsafe_allow_html=True)
+    base = {x.upper().split(".")[0]: x for x in current_tickers()}
+    if t.upper() in base:
+        if c2.button("Open company", key=f"{key}_open", icon=":material/domain:"):
+            st.session_state["company"] = base[t.upper()]
+            st.session_state.pop("report_id", None)
+            go("research")
+    if c3.button("Add to watchlist", key=f"{key}_wl", icon=":material/visibility:"):
+        ok, msg = wl.add(t, "from the Funds page")
+        (st.success if ok else st.info)(msg)
+
+
+def page_funds():
+    from lib import funds as fd
+    from lib import watchlist as wl
+    ui_header("Funds", "The funds you follow: holdings and quarterly changes from their 13F filings, and their investor "
+              "letters – summarised and matched to your portfolio.", beta=True)
+    my, watch = current_tickers(), wl.tickers()
+    pend = fd.pending()
+    c1, c2, c3 = st.columns([3.6, 1.3, 1.9])
+    c1.caption("13F filings: quarterly, filed up to 45 days after the quarter ends, US-listed long positions only (no "
+               "shorts, no European listings, options not counted). Source: SEC EDGAR. Letters: the funds’ own websites.")
+    if c2.button("Update funds", key="fd_upd", icon=":material/sync:",
+                 help="Loads new 13F filings from SEC EDGAR and looks for new letters. No AI costs; about a minute."):
+        with st.status("Loading 13F filings and letters …", expanded=True) as box:
+            try:
+                fd.refresh_all(force=True, log=box.write)
+                box.update(label="Funds updated", state="complete")
+            except Exception as ex:
+                box.update(label=f"Update failed: {ex}", state="error")
+        st.rerun()
+    if c3.button(f"Summarise {len(pend)} new letter{'' if len(pend) == 1 else 's'}", key="fd_sum", disabled=not pend,
+                 icon=":material/auto_awesome:", help="One model call per letter, about 1–3 cents each"):
+        if not ab.load_settings()["openrouter"]:
+            st.warning("No OpenRouter key – enter it under Settings first.")
+        else:
+            with st.status("Summarising letters …", expanded=True) as box:
+                for x in pend[:8]:
+                    try:
+                        r = fd.summarise(x["id"])
+                        box.write(f"{x['fund_name']}: {x['title']} – {len(r['positions'])} companies")
+                    except Exception as ex:
+                        box.write(f"{x['fund_name']}: {x['title']} – not summarised ({str(ex)[:140]})")
+                box.update(label="Letters summarised", state="complete")
+            st.rerun()
+    ov = fd.overview(my, watch)
+    have = [f for f in ov["funds"] if f["snap"] and f["snap"].get("period")]
+    tab = st.segmented_control("Section", ["Ideas", "Holdings", "Letters", "Manage"], key="fd_tab", default="Ideas",
+                               label_visibility="collapsed") or "Ideas"
+    if tab == "Ideas":
+        _fd_ideas(fd, ov, have, my)
+    elif tab == "Holdings":
+        _fd_holdings(fd, ov, have)
+    elif tab == "Letters":
+        _fd_letters(fd, ov, my, watch)
+    else:
+        _fd_manage(fd, ov)
+
+
+def _fd_trades(fd, moves, key, big=True, select=True):
+    """Bewegungen eines Fonds, gruppiert: neu, aufgestockt, reduziert, verkauft."""
+    mv = [m for m in moves if not big or max(m["w"], m["w_prev"]) >= 0.01]
+    if not mv:
+        st.caption("No changes of 10% or more in the share count." if not moves else
+                   "Only small positions changed (below 1% of the fund).")
+        return [] if not select else None
+    rows = [{"Move": fd.STATUS_LABEL[m["status"]], "Ticker": m["t"] or "–", "Company": m["name"].title(),
+             "Shares": _fd_change(m), "Weight now": m["w"] * 100, "Weight before": m["w_prev"] * 100,
+             "Yours": _fd_yours(m)} for m in mv]
+    got = _fd_table(rows, ["Move", "Ticker", "Company", "Shares", "Weight now", "Weight before", "Yours"], key, select=select)
+    return got if select else rows
+
+
+def _fd_ideas(fd, ov, have, my):
+    if not have:
+        st.info("No 13F data yet. Press “Update funds”: the app loads the filings of your funds from "
+                "SEC EDGAR (free, about a minute).")
+        return
+    cur = [f for f in have if not f["snap"].get("stale")]
+    newp = [m for m in ov["moves"] if m["status"] == "new"]
+    ui_kpis([("Funds with current 13F", str(len(cur)), f"quarter {ov['period']}"),
+             ("New positions", str(len(newp)), "bought last quarter"),
+             ("Sold out", str(sum(1 for m in ov["moves"] if m["status"] == "sold")), "positions closed"),
+             ("Your holdings", f"{len(ov['overlap'])} of {len(my)}", "also held by these funds")])
+    stale = [f for f in have if f["snap"].get("stale")]
+    if stale:
+        st.caption("Not included because their latest 13F is older: " + ", ".join(
+            f"{f['name']} ({f['snap']['period']})" for f in stale) + ". The manager may file under another name – see Manage.")
+    with st.container(border=True):
+        st.markdown("**Trades last quarter, by fund** <span class='small'>· new positions, exits and changes of 10% or more "
+                    "in the share count</span>", unsafe_allow_html=True)
+        a, b = st.columns([2.2, 3])
+        names = [f["name"] for f in cur if any(m["fund_id"] == f["id"] for m in ov["moves"])]
+        pick = a.selectbox("Fund", ["All funds"] + names, key="fd_mv_f", label_visibility="collapsed")
+        big = b.checkbox("Only positions of at least 1% of the fund", value=True, key="fd_big")
+        allrows = []
+        for n in (names if pick == "All funds" else [pick]):
+            mv = [m for m in ov["moves"] if m["fund"] == n]
+            f = next(x for x in cur if x["name"] == n)
+            cnt = {k: sum(1 for m in mv if m["status"] == k) for k in ("new", "added", "reduced", "sold")}
+            st.markdown(f"**{escape(n)}** <span class='small'>· {escape(f['manager'])} · {cnt['new']} new · {cnt['added']} added · "
+                        f"{cnt['reduced']} reduced · {cnt['sold']} sold</span>", unsafe_allow_html=True)
+            allrows += _fd_trades(fd, mv, f"fd_t_mv_{f['id']}", big, select=False)
+        _fd_actions(_fd_pick(allrows, "fd_p_mv"), "fd_a_mv")
+    with st.container(border=True):
+        st.markdown("**Your stocks: which funds own them** <span class='small'>· a check on what you already hold</span>",
+                    unsafe_allow_html=True)
+        if ov["overlap"]:
+            rows = [{"Ticker": x["t"], "Company": x["name"].title(), "Funds": x["n"],
+                     "Who": " · ".join(f"{y['fund']} {y['w'] * 100:.1f}%" + (f" ({_fd_change(y)})" if y["status"] != "unchanged" else "")
+                                       for y in sorted(x["funds"], key=lambda y: -y["w"]))} for x in ov["overlap"]]
+            _fd_actions(_fd_table(rows, ["Ticker", "Company", "Funds", "Who"], "fd_t_ov"), "fd_a_ov")
+        else:
+            st.caption("None of your holdings appears in the latest 13F filings of these funds.")
+    with st.container(border=True):
+        a, b = st.columns([3.4, 2])
+        a.markdown("**Fund favourites you do not own** <span class='small'>· new ideas: stocks that several of your funds "
+                   "hold</span>", unsafe_allow_html=True)
+        incl = b.checkbox("Also show stocks I own", value=False, key="fd_own")
+        pool = [x for x in ov["shared"] if incl or not x["mine"]]
+        multi = [x for x in pool if x["n"] >= 2]
+        src = multi or pool[:25]
+        if not multi:
+            st.caption("No such stock is held by two or more funds; showing the largest single positions.")
+        rows = [{"Ticker": x["t"] or "–", "Company": x["name"].title(), "Funds": x["n"],
+                 "Who": ", ".join(y["fund"] for y in sorted(x["funds"], key=lambda y: -y["w"])),
+                 "Average weight": x["avg_w"] * 100, "Highest weight": x["max_w"] * 100, "Yours": _fd_yours(x)} for x in src[:60]]
+        if rows:
+            _fd_actions(_fd_table(rows, ["Ticker", "Company", "Funds", "Who", "Average weight", "Highest weight", "Yours"],
+                                  "fd_t_sh", height=420), "fd_a_sh")
+    st.caption("Pick a stock under a table to open the company or put it on your watchlist. 13F data shows positions at the "
+               "end of the quarter, not today’s portfolio.")
+
+
+def _fd_holdings(fd, ov, have):
+    with13 = [f for f in ov["funds"] if f["cik"]]
+    if not with13:
+        st.info("No fund with a 13F filing on the list.")
+        return
+    names = [f["name"] for f in with13]
+    pick = st.selectbox("Fund", names, key="fd_fund", label_visibility="collapsed")
+    f = with13[names.index(pick)] if pick in names else with13[0]
+    s = f["snap"]
+    if not s:
+        st.info("No data yet – press “Update funds”.")
+        return
+    if s.get("error"):
+        st.warning(f"Last update failed: {s['error']}")
+    if not s.get("period"):
+        return
+    ui_kpis([("Positions", str(s["n"]), f"{s['n_options']} option line{'' if s['n_options'] == 1 else 's'} not counted" if s.get("n_options") else "stocks only"),
+             ("Top 5", f"{s['top5'] * 100:.0f}%", f"top 10: {s['top10'] * 100:.0f}%"),
+             ("Reported value", f"${s['total_usd'] / 1e9:,.1f}bn", "US-listed long positions"),
+             ("Quarter", s["period"], f"filed {s['filed']}")])
+    st.markdown(f"<span class='small'>{escape(f['manager'])} · SEC name: {escape(s.get('sec_name') or '–')} · compared "
+                f"with {escape(s.get('prev_period') or 'no earlier quarter')} · <a href='{escape(s['url'])}' target='_blank' "
+                f"rel='noopener'>filing on SEC EDGAR</a></span>", unsafe_allow_html=True)
+    if s.get("stale"):
+        st.warning(f"The latest 13F of this filer is for {s['period']}, older than the other funds. The manager may have "
+                   "stopped filing or files under another name; search for the current filer under Manage.")
+    my = {x.upper().split(".")[0] for x in current_tickers()}
+    mine_ = lambda t_: bool(t_) and t_.replace("-", "") in my
+    with st.container(border=True):
+        st.markdown(f"**Trades in the quarter to {escape(s['period'])}** <span class='small'>· compared with "
+                    f"{escape(s.get('prev_period') or 'no earlier quarter')}; new positions, exits and changes of 10% or more</span>",
+                    unsafe_allow_html=True)
+        tr = [{**r, "mine": mine_(r["t"]), "watch": False} for r in s["rows"]
+              if r["status"] in ("new", "sold") or (r["chg"] is not None and abs(r["chg"]) >= 0.10)]
+        rank = {"new": 0, "added": 1, "reduced": 2, "sold": 3}
+        tr.sort(key=lambda m: (rank.get(m["status"], 9), -max(m["w"], m["w_prev"])))
+        big = st.checkbox("Only positions of at least 1% of the fund", value=False, key="fd_hbig")
+        _fd_actions(_fd_trades(fd, tr, f"fd_t_ht_{f['id']}", big), "fd_a_ht")
+    st.markdown("**All positions**")
+    rows = [{"Ticker": r["t"] or "–", "Company": r["name"].title(), "Weight": r["w"] * 100,
+             "Value ($m)": r["value"] * s["scale"] / 1e6, "Shares vs. last quarter": _fd_change(r),
+             "Weight before": r["w_prev"] * 100, "Yours": "portfolio" if r["t"] and r["t"].replace("-", "") in my else ""}
+            for r in s["rows"]]
+    _fd_actions(_fd_table(rows, ["Ticker", "Company", "Weight", "Value ($m)", "Shares vs. last quarter", "Weight before",
+                                 "Yours"], f"fd_t_h_{f['id']}", height=560), "fd_a_h")
+    last = next((x for x in ov["letters"] if x["fund"] == f["id"] and x.get("summary")), None)
+    if last:
+        with st.container(border=True):
+            st.markdown(f"**Latest letter** <span class='small'>· {escape(last['title'])} · {escape(last['date'])}</span>",
+                        unsafe_allow_html=True)
+            st.markdown("\n".join(f"- {s_}" for s_ in last["summary"]))
+
+
+def _fd_age(d):
+    try:
+        m = (date.today() - date.fromisoformat(d[:10])).days // 30
+    except Exception:
+        return ""
+    return "this month" if m <= 0 else f"{m} month{'' if m == 1 else 's'} ago" if m < 24 else f"{m // 12} years ago"
+
+
+def _fd_letter(fd, x, mine, wl_):
+    with st.container(border=True):
+        a, b, c = st.columns([6, 1.3, 0.6])
+        link = (f" · <a href='{escape(x['url'])}' target='_blank' rel='noopener'>source</a>" if x.get("url") else " · uploaded file")
+        a.markdown(f"**{escape(x['fund_name'])}** · {escape(x['title'])}<br><span class='small'>{escape(x.get('period') or '')}"
+                   f"{' · ' if x.get('period') else ''}"
+                   + (f"added {escape(x['date'])}, publication date not found" if x.get("dated") is False
+                      else f"{escape(x['date'])} ({_fd_age(x['date'])})") +
+                   f"{' · ' + str(x['pages']) + (' page' if x['pages'] == 1 else ' pages') if x.get('pages') else ''}"
+                   f"{link}</span>", unsafe_allow_html=True)
+        if not x.get("summary"):
+            if b.button("Summarise", key=f"fd_s_{x['id']}", icon=":material/auto_awesome:", help="One model call, about 1–3 cents"):
+                try:
+                    with st.spinner("Summarising (about 20 seconds) …"):
+                        fd.summarise(x["id"])
+                    st.rerun()
+                except Exception as ex:
+                    st.error(f"Not summarised: {ex}")
+        if c.button("", key=f"fd_d_{x['id']}", icon=":material/delete:", help="Remove this letter from the list"):
+            fd.remove_letter(x["id"])
+            st.rerun()
+        if not x.get("summary"):
+            st.caption("Not summarised yet.")
+            return
+        st.markdown("\n".join(f"- {s_}" for s_ in x["summary"]))
+        if x.get("themes"):
+            st.markdown(" ".join(f"<span class='ui-pill'>{escape(t_)}</span>" for t_ in x["themes"]), unsafe_allow_html=True)
+        if x.get("positions"):
+            rows = [{"Company": p["company"], "Ticker": p.get("ticker") or "–", "Action": p["action"], "Manager’s view": p["view"],
+                     "Yours": "portfolio" if (p.get("ticker") or "").replace("-", "") in mine else
+                     ("watchlist" if (p.get("ticker") or "").replace("-", "") in wl_ else "")} for p in x["positions"]]
+            _fd_actions(_fd_table(rows, ["Company", "Ticker", "Action", "Manager’s view", "Yours"], f"fd_t_l_{x['id']}"),
+                        f"fd_a_l_{x['id']}")
+        notes = []
+        if x.get("dropped"):
+            notes.append(f"{x['dropped']} named compan{'y was' if x['dropped'] == 1 else 'ies were'} dropped because "
+                         f"the name does not appear in the letter")
+        if x.get("truncated"):
+            notes.append("long document: only the first part was read")
+        notes.append("ask questions about this letter in the Report archive")
+        st.caption(" · ".join(notes))
+
+
+def _fd_letters(fd, ov, my, watch):
+    L = ov["letters"]
+    mine = {x.upper().split(".")[0] for x in my}
+    wl_ = {x.upper().split(".")[0] for x in watch}
+    try:
+        news = fd.newer_reports()
+    except Exception:
+        news = []
+    if news:
+        with st.container(border=True):
+            st.markdown("**Newer letters reported in the news** <span class='small'>· Google News, last 5 months; newer than "
+                        "the latest letter the app has for the fund</span>", unsafe_allow_html=True)
+            st.markdown("".join(
+                f"<div style='display:flex;justify-content:space-between;gap:12px;padding:5px 0;border-top:1px solid rgba(128,128,128,.16)'>"
+                f"<span><b>{escape(h['fund'])}</b> · <a href='{escape(h['url'])}' target='_blank' rel='noopener'>{escape(h['title'])}</a>"
+                f"</span><span class='small' style='white-space:nowrap'>{escape(h['source'])} · {escape(h['date'])}</span></div>"
+                for h in news[:12]), unsafe_allow_html=True)
+            st.caption("The app could not fetch these letters itself. Open the report, copy the link to the letter (PDF) and "
+                       "add it under Manage → Add a letter; or enter the fund’s letters page there once.")
+    if not L:
+        st.info("No letters yet. Press “Update funds”, or add a letter by link or file under Manage.")
+        return
+    names = ["All funds"] + sorted({x["fund_name"] for x in L})
+    pick = st.selectbox("Fund", names, key="fd_lf", label_visibility="collapsed")
+    st.caption("Newest first. Summaries are written by the model in its own words; companies it names are kept only if "
+               "they appear in the letter text. A letter is the manager’s opinion, not a verified fact.")
+    sel = [x for x in L if pick == "All funds" or x["fund_name"] == pick]
+    cut = date.fromordinal(date.today().toordinal() - 365).isoformat()
+    new, old = [x for x in sel if x["date"] >= cut], [x for x in sel if x["date"] < cut]
+    for x in new[:30]:
+        _fd_letter(fd, x, mine, wl_)
+    if not new:
+        st.caption("No letter from the last 12 months.")
+    if old:
+        with st.expander(f"Older than 12 months ({len(old)})"):
+            for x in old[:30]:
+                _fd_letter(fd, x, mine, wl_)
+
+
+def _fd_manage(fd, ov):
+    st.markdown("**Funds on your list**")
+    for f in ov["funds"]:
+        s = f["snap"]
+        a, b, c = st.columns([3.2, 4, 0.6])
+        status = ("no 13F (not a US filer): letters only" if not f["cik"] else
+                  f"13F failed: {s['error']}" if s and s.get("error") and not s.get("period") else
+                  f"13F {s['period']}, {s['n']} positions" + (" – OLD, check the filer" if s.get("stale") else "")
+                  if s and s.get("period") else "13F not loaded yet")
+        lst = f"<br><span class='small'>Letters: {escape(str(f['letter_status'])[:200])}</span>" if f.get("letter_status") else ""
+        a.markdown(f"**{escape(f['name'])}** <span class='small'>· {escape(f['manager'])}</span><br><span class='small'>"
+                   f"{'CIK ' + str(f['cik']) + ' · ' if f['cik'] else ''}{escape(status)} · {f['n_letters']} letter"
+                   f"{'' if f['n_letters'] == 1 else 's'}</span>{lst}", unsafe_allow_html=True)
+        url = b.text_input("Letters page", value=f.get("letters_url") or "", key=f"fd_u_{f['id']}",
+                           placeholder="Page that lists the fund’s letters (optional)", label_visibility="collapsed")
+        if (url or "").strip() != (f.get("letters_url") or ""):
+            fd.edit_fund(f["id"], letters_url=(url or "").strip())
+            st.rerun()
+        if c.button("", key=f"fd_r_{f['id']}", icon=":material/delete:", help="Remove this fund from your list"):
+            fd.remove_fund(f["id"])
+            st.rerun()
+    if st.button("Restore the default list", key="fd_restore", type="tertiary"):
+        fd.restore_defaults()
+        st.rerun()
+    c1, c2 = st.columns(2)
+    with c1, st.container(border=True):
+        st.markdown("**Add a fund** <span class='small'>· by name (searches SEC EDGAR for 13F filers) or by CIK</span>",
+                    unsafe_allow_html=True)
+        with st.form("fd_add", clear_on_submit=False, border=False):
+            name = st.text_input("Name", placeholder="e.g. Akre Capital", label_visibility="collapsed")
+            cik = st.text_input("CIK", placeholder="CIK number (optional)", label_visibility="collapsed")
+            lurl = st.text_input("Letters page", placeholder="Letters page (optional)", label_visibility="collapsed")
+            if st.form_submit_button("Add fund", icon=":material/add:") and name.strip():
+                try:
+                    if cik.strip().isdigit():
+                        fd.add_fund(name, int(cik), lurl)
+                        st.session_state.pop("fd_matches", None)
+                        st.rerun()
+                    hits = fd.find_cik(name)
+                    if len(hits) == 1:
+                        fd.add_fund(name, hits[0][0], lurl)
+                        st.rerun()
+                    elif hits:
+                        st.session_state["fd_matches"] = {"name": name, "url": lurl, "hits": hits}
+                    else:
+                        fd.add_fund(name, None, lurl)
+                        st.info("No 13F filer with this name on SEC EDGAR – added for letters only.")
+                except Exception as ex:
+                    st.error(str(ex))
+        m = st.session_state.get("fd_matches")
+        if m:
+            opt = [f"{n} (CIK {c})" for c, n in m["hits"]]
+            ch = st.selectbox("Several filers match – choose one", opt, key="fd_match_pick")
+            if st.button("Add selected", key="fd_match_go"):
+                try:
+                    fd.add_fund(m["name"], m["hits"][opt.index(ch)][0], m["url"])
+                    st.session_state.pop("fd_matches", None)
+                    st.rerun()
+                except Exception as ex:
+                    st.error(str(ex))
+    with c2, st.container(border=True):
+        st.markdown("**Add a letter** <span class='small'>· by link (PDF or web page) or as a file</span>",
+                    unsafe_allow_html=True)
+        names = [f["name"] for f in ov["funds"]]
+        with st.form("fd_let", clear_on_submit=True, border=False):
+            fn = st.selectbox("Fund", names, label_visibility="collapsed") if names else None
+            title = st.text_input("Title", placeholder="Title, e.g. Letter Q3 2026", label_visibility="collapsed")
+            lurl = st.text_input("Link", placeholder="Link to the letter (PDF or page)", label_visibility="collapsed")
+            up = st.file_uploader("File", type=["pdf"], label_visibility="collapsed")
+            if st.form_submit_button("Add letter", icon=":material/add:") and fn and (lurl.strip() or up):
+                f = fd.get(ov["funds"][names.index(fn)]["id"])
+                try:
+                    if up is not None:
+                        fd.store_letter(f, title or up.name, data=up.getvalue(), ctype="application/pdf", filename=up.name)
+                    else:
+                        fd.store_letter(f, title or lurl.rsplit("/", 1)[-1], url=lurl.strip())
+                    st.success("Letter added – summarise it on the Letters tab.")
+                except Exception as ex:
+                    st.error(f"Not added: {ex}")
+    st.caption("Letters and filings are stored on this computer only (research/funds, outside git). The app shows its "
+               "own summary and the link, not the letter text.")
+
+
+def funds_section(t):
+    """Firmenseite: welche der verfolgten Fonds die Aktie halten und was ihre Briefe dazu sagen."""
+    from lib import funds as fd
+    try:
+        h = fd.holders(t)
+    except Exception:
+        return
+    if not h["holders"] and not h["mentions"]:
+        return
+    with st.container(border=True):
+        st.markdown("**Funds on this stock** <span class='small'>· 13F filings (SEC EDGAR) and investor letters of the "
+                    "funds you follow</span>", unsafe_allow_html=True)
+        for r in h["holders"][:8]:
+            st.markdown(f"<div style='display:flex;justify-content:space-between;padding:4px 0'><span><b>{escape(r['fund'])}"
+                        f"</b></span><span>{escape(fd.describe(r))} <span class='small'>· quarter {escape(r['period'])}"
+                        f"</span></span></div>", unsafe_allow_html=True)
+        for m in h["mentions"][:3]:
+            src = f" <a href='{escape(m['url'])}' target='_blank' rel='noopener'>source</a>" if m.get("url") else ""
+            st.markdown(f"<div style='padding:6px 0;border-top:1px solid rgba(128,128,128,.18)'><span class='small'>Letter · "
+                        f"{escape(m['fund'])} · {escape(m['date'])} · {escape(m.get('action') or 'mentioned')}</span><br>"
+                        f"{escape(m.get('view') or '')}{src}</div>", unsafe_allow_html=True)
+        st.caption("13F positions are as of quarter end and filed up to 45 days later. Letter remarks are the manager’s "
+                   "opinion, paraphrased by the model.")
+
+
 # =============================================================== Protokoll / Einstellungen
 def page_log():
     import glob as _glob
@@ -2966,6 +3452,7 @@ PAGE_DEFS = [("home", "Agent brief", ":material/space_dashboard:", page_home, "T
              ("portfolio", "Portfolio", ":material/donut_large:", page_portfolio, "Analysis"),
              ("analysis", "Portfolio analysis", ":material/query_stats:", page_analysis, "Analysis"),
              ("research", "Company research", ":material/domain:", page_research, "Analysis"),
+             ("funds", "Funds", ":material/account_balance:", page_funds, "Analysis"),
              ("chat", "Report archive", ":material/inventory_2:", page_chat, "Analysis"),
              ("run", "Setup and automation", ":material/tune:", page_run, "System"),
              ("agents", "Agents", ":material/smart_toy:", page_agents, "System"),
