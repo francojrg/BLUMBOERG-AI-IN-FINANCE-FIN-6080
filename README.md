@@ -24,7 +24,7 @@ The design rule: **Python fetches and computes every number, the language model 
 1. Install [Python 3.11](https://www.python.org/downloads/release/python-3119/) and tick "Add python.exe to PATH". Python 3.12 or newer does not work.
 2. Get the code:
    ```
-   git clone https://github.com/francojrg/BLUMB-RG---AI-IN-FINANCE-FIN-6080.git
+   git clone https://github.com/francojrg/BLUMBOERG-AI-IN-FINANCE-FIN-6080.git
    ```
 3. Double-click `ai_in_finance\setup.bat`. It creates the Python environment and installs the packages (once, 5 to 10 minutes).
 4. Double-click `ai_in_finance\Start BLUMBÖRG.bat`. The app opens in the browser at http://localhost:8501.
