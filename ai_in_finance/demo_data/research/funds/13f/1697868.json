@@ -1,0 +1,390 @@
+{
+ "cik": 1697868,
+ "sec_name": "Valley Forge Capital Management, LP",
+ "quarters": [
+  {
+   "form": "13F-HR",
+   "filed": "2025-11-14",
+   "period": "2025-09-30",
+   "acc": "0001697868-25-000006",
+   "rows": [
+    {
+     "cusip": "303250104",
+     "name": "FAIR ISAAC CORP",
+     "value": 1149966576.0,
+     "shares": 768422.0,
+     "w": 0.27663444256762915,
+     "t": "FICO"
+    },
+    {
+     "cusip": "78409V104",
+     "name": "S&P GLOBAL INC",
+     "value": 854223748.0,
+     "shares": 1755098.0,
+     "w": 0.20549093798706278,
+     "t": "SPGI"
+    },
+    {
+     "cusip": "57636Q104",
+     "name": "MASTERCARD INCORPORATED",
+     "value": 844553161.0,
+     "shares": 1484772.0,
+     "w": 0.20316459433510017,
+     "t": "MA"
+    },
+    {
+     "cusip": "615369105",
+     "name": "MOODYS CORP",
+     "value": 626163333.0,
+     "shares": 1314144.0,
+     "w": 0.15062902539590312,
+     "t": "MCO"
+    },
+    {
+     "cusip": "92826C839",
+     "name": "VISA INC",
+     "value": 311344363.0,
+     "shares": 912017.0,
+     "w": 0.07489658925972,
+     "t": "V"
+    },
+    {
+     "cusip": "461202103",
+     "name": "INTUIT",
+     "value": 178305752.0,
+     "shares": 261097.0,
+     "w": 0.04289299649272756,
+     "t": "INTU"
+    },
+    {
+     "cusip": "N07059210",
+     "name": "ASML HOLDING N V",
+     "value": 121618242.0,
+     "shares": 125627.0,
+     "w": 0.029256323865299038,
+     "t": "ASML"
+    },
+    {
+     "cusip": "294429105",
+     "name": "EQUIFAX INC",
+     "value": 36940320.0,
+     "shares": 144000.0,
+     "w": 0.00888631465013105,
+     "t": "EFX"
+    },
+    {
+     "cusip": "55354G100",
+     "name": "MSCI INC",
+     "value": 33874377.0,
+     "shares": 59700.0,
+     "w": 0.008148775446427165,
+     "t": "MSCI"
+    }
+   ],
+   "n_options": 0
+  },
+  {
+   "form": "13F-HR",
+   "filed": "2026-02-17",
+   "period": "2025-12-31",
+   "acc": "0001697868-26-000001",
+   "rows": [
+    {
+     "cusip": "303250104",
+     "name": "FAIR ISAAC CORP",
+     "value": 1300803603.0,
+     "shares": 769424.0,
+     "w": 0.2948793003427288,
+     "t": "FICO"
+    },
+    {
+     "cusip": "78409V104",
+     "name": "S&P GLOBAL INC",
+     "value": 918806764.0,
+     "shares": 1758179.0,
+     "w": 0.20828439827014125,
+     "t": "SPGI"
+    },
+    {
+     "cusip": "57636Q104",
+     "name": "MASTERCARD INCORPORATED",
+     "value": 849132050.0,
+     "shares": 1487409.0,
+     "w": 0.19248983030575675,
+     "t": "MA"
+    },
+    {
+     "cusip": "615369105",
+     "name": "MOODYS CORP",
+     "value": 672938618.0,
+     "shares": 1317292.0,
+     "w": 0.1525485233833895,
+     "t": "MCO"
+    },
+    {
+     "cusip": "92826C839",
+     "name": "VISA INC",
+     "value": 321394151.0,
+     "shares": 916410.0,
+     "w": 0.07285687259979501,
+     "t": "V"
+    },
+    {
+     "cusip": "461202103",
+     "name": "INTUIT",
+     "value": 146551151.0,
+     "shares": 221236.0,
+     "w": 0.03322169524410642,
+     "t": "INTU"
+    },
+    {
+     "cusip": "N07059210",
+     "name": "ASML HOLDING N V",
+     "value": 135061266.0,
+     "shares": 126242.0,
+     "w": 0.030617052051233582,
+     "t": "ASML"
+    },
+    {
+     "cusip": "55354G100",
+     "name": "MSCI INC",
+     "value": 34865572.0,
+     "shares": 60770.0,
+     "w": 0.007903680043396246,
+     "t": "MSCI"
+    },
+    {
+     "cusip": "294429105",
+     "name": "EQUIFAX INC",
+     "value": 31755457.0,
+     "shares": 146352.0,
+     "w": 0.007198647759452438,
+     "t": "EFX"
+    }
+   ],
+   "n_options": 0
+  },
+  {
+   "form": "13F-HR",
+   "filed": "2026-05-15",
+   "period": "2026-03-31",
+   "acc": "0001697868-26-000003",
+   "rows": [
+    {
+     "cusip": "303250104",
+     "name": "FAIR ISAAC CORP",
+     "value": 821303359.0,
+     "shares": 769342.0,
+     "w": 0.24330317266066237,
+     "t": "FICO"
+    },
+    {
+     "cusip": "78409V104",
+     "name": "S&P GLOBAL INC",
+     "value": 747779195.0,
+     "shares": 1758074.0,
+     "w": 0.221522350541289,
+     "t": "SPGI"
+    },
+    {
+     "cusip": "57636Q104",
+     "name": "MASTERCARD INCORPORATED",
+     "value": 743242251.0,
+     "shares": 1487496.0,
+     "w": 0.2201783247835863,
+     "t": "MA"
+    },
+    {
+     "cusip": "615369105",
+     "name": "MOODYS CORP",
+     "value": 574623265.0,
+     "shares": 1317188.0,
+     "w": 0.17022658184346784,
+     "t": "MCO"
+    },
+    {
+     "cusip": "N07059210",
+     "name": "ASML HOLDING N V",
+     "value": 225971559.0,
+     "shares": 171083.0,
+     "w": 0.06694188771213348,
+     "t": "ASML"
+    },
+    {
+     "cusip": "92826C839",
+     "name": "VISA INC",
+     "value": 180967107.0,
+     "shares": 598753.0,
+     "w": 0.053609754298255055,
+     "t": "V"
+    },
+    {
+     "cusip": "461202103",
+     "name": "INTUIT",
+     "value": 81750951.0,
+     "shares": 189072.0,
+     "w": 0.02421792816060594,
+     "t": "INTU"
+    }
+   ],
+   "n_options": 0
+  },
+  {
+   "form": "13F-HR",
+   "filed": "2026-08-14",
+   "period": "2026-06-30",
+   "acc": "0001697868-26-000005",
+   "rows": [
+    {
+     "cusip": "303250104",
+     "name": "FAIR ISAAC CORP",
+     "value": 803114389.0,
+     "shares": 672186.0,
+     "w": 0.25770679831757115,
+     "t": "FICO"
+    },
+    {
+     "cusip": "78409V104",
+     "name": "S&P GLOBAL INC",
+     "value": 620678901.0,
+     "shares": 1524036.0,
+     "w": 0.1991661145047405,
+     "t": "SPGI"
+    },
+    {
+     "cusip": "615369105",
+     "name": "MOODYS CORP",
+     "value": 596580789.0,
+     "shares": 1317188.0,
+     "w": 0.1914334087107988,
+     "t": "MCO"
+    },
+    {
+     "cusip": "57636Q104",
+     "name": "MASTERCARD INCORPORATED",
+     "value": 547463702.0,
+     "shares": 1065934.0,
+     "w": 0.1756725066440129,
+     "t": "MA"
+    },
+    {
+     "cusip": "N07059210",
+     "name": "ASML HLDG NV",
+     "value": 340359364.0,
+     "shares": 171083.0,
+     "w": 0.10921597617378112,
+     "t": "ASML"
+    },
+    {
+     "cusip": "92826C839",
+     "name": "VISA INC",
+     "value": 158843122.0,
+     "shares": 462978.0,
+     "w": 0.05097026396994034,
+     "t": "V"
+    },
+    {
+     "cusip": "461202103",
+     "name": "INTUIT",
+     "value": 49347792.0,
+     "shares": 189072.0,
+     "w": 0.015834931679155173,
+     "t": "INTU"
+    }
+   ],
+   "n_options": 0
+  },
+  {
+   "form": "13F-HR",
+   "filed": "2026-11-16",
+   "period": "2026-09-30",
+   "acc": "0001697868-26-000007",
+   "rows": [
+    {
+     "cusip": "78409V104",
+     "name": "S&P GLOBAL INC",
+     "value": 549441484.0,
+     "shares": 1392860.0,
+     "w": 0.21739595140700824,
+     "t": "SPGI"
+    },
+    {
+     "cusip": "615369105",
+     "name": "MOODYS CORP",
+     "value": 413841403.0,
+     "shares": 911284.0,
+     "w": 0.16374345249984093,
+     "t": "MCO"
+    },
+    {
+     "cusip": "303250104",
+     "name": "FAIR ISAAC CORP",
+     "value": 379300479.0,
+     "shares": 640202.0,
+     "w": 0.15007674320663228,
+     "t": "FICO"
+    },
+    {
+     "cusip": "N07059210",
+     "name": "ASML HLDG NV",
+     "value": 377720513.0,
+     "shares": 208493.0,
+     "w": 0.149451602546957,
+     "t": "ASML"
+    },
+    {
+     "cusip": "023135106",
+     "name": "AMAZON COM INC",
+     "value": 177157609.0,
+     "shares": 711048.0,
+     "w": 0.0700954479759409,
+     "t": "AMZN"
+    },
+    {
+     "cusip": "11135F101",
+     "name": "BROADCOM INC",
+     "value": 166926928.0,
+     "shares": 475318.0,
+     "w": 0.06604750348266233,
+     "t": "AVGO"
+    },
+    {
+     "cusip": "67066G104",
+     "name": "NVIDIA CORPORATION",
+     "value": 147559287.0,
+     "shares": 646113.0,
+     "w": 0.0583843639777021,
+     "t": "NVDA"
+    },
+    {
+     "cusip": "874039100",
+     "name": "TAIWAN SEMICONDUCTOR MANUFAC",
+     "value": 136354279.0,
+     "shares": 298898.0,
+     "w": 0.05395091028769434,
+     "t": "TSM"
+    },
+    {
+     "cusip": "57636Q104",
+     "name": "MASTERCARD INCORPORATED",
+     "value": 93481334.0,
+     "shares": 169513.0,
+     "w": 0.036987493910682415,
+     "t": "MA"
+    },
+    {
+     "cusip": "92826C839",
+     "name": "VISA INC",
+     "value": 85593484.0,
+     "shares": 238203.0,
+     "w": 0.03386653070487946,
+     "t": "V"
+    }
+   ],
+   "n_options": 0
+  }
+ ],
+ "checked": 1796377439.406387,
+ "updated": "2026-12-04T10:43",
+ "error": null
+}

@@ -1,0 +1,1085 @@
+[
+ {
+  "id": "2f990ecad77bc1c7",
+  "ticker": "AMZN",
+  "title": "NYC delivery fee and regulation dispute",
+  "first_seen": "2026-11-21",
+  "timeline": [
+   {
+    "date": "2026-11-22",
+    "item_ids": [
+     "8f3cd35908576fd0",
+     "8a07b4a7622b59f2",
+     "1d5bfefd0322a210"
+    ],
+    "update": "Amazon warns it could exit NYC deliveries and tells shoppers a Mamdani-backed delivery bill could cost up to $664 a year per household. Mamdani criticized a new $5 fee hike.",
+    "status": "new",
+    "direction": "negative"
+   },
+   {
+    "date": "2026-11-23",
+    "item_ids": [
+     "37e09f2cb7df0701"
+    ],
+    "update": "Amazon is urging customers to join its campaign against the NYC delivery worker bill, adding to its warning about possible exit from NYC deliveries.",
+    "status": "escalating",
+    "direction": "negative"
+   }
+  ],
+  "status": "escalating",
+  "direction": "negative",
+  "last_update": "2026-11-23"
+ },
+ {
+  "id": "bd21d870b40d9821",
+  "ticker": "AMZN",
+  "title": "Reported $7.5B acquisition of Decart",
+  "first_seen": "2026-11-21",
+  "timeline": [
+   {
+    "date": "2026-11-21",
+    "item_ids": [
+     "d29ed100fe64cb4a"
+    ],
+    "update": "FT reports Amazon is nearing a $7.5B deal to buy AI start-up Decart. The deal has not been confirmed in these items.",
+    "status": "new",
+    "direction": "mixed"
+   },
+   {
+    "date": "2026-11-24",
+    "item_ids": [
+     "4edd85df96c843bf",
+     "74fb454e4d7c8bb6",
+     "4a7152b1a45c1afd",
+     "590cd3a227469b2b"
+    ],
+    "update": "Multiple outlets report Amazon acquiring Decart's AI optimization technology for a reported $7.5B, aimed at improving Trainium chip performance and cutting AI costs.",
+    "status": "escalating",
+    "direction": "positive"
+   }
+  ],
+  "status": "escalating",
+  "direction": "positive",
+  "last_update": "2026-11-24"
+ },
+ {
+  "id": "aaa3509d266e9aa9",
+  "ticker": "AMZN",
+  "title": "ULA Vulcan launch failure hits Kuiper",
+  "first_seen": "2026-11-22",
+  "timeline": [
+   {
+    "date": "2026-11-22",
+    "item_ids": [
+     "ff93807882c61d8d"
+    ],
+    "update": "A ULA Vulcan launch ended in disaster, setting back Amazon's satellite internet ambitions. Details of the mission and impact are not given in the item.",
+    "status": "new",
+    "direction": "negative"
+   },
+   {
+    "date": "2026-11-24",
+    "item_ids": [
+     "1eaa7035bc01b3fd"
+    ],
+    "update": "WSJ reports Amazon's Starlink rival Kuiper is struggling to catch up with SpaceX, adding to setbacks from the Vulcan launch failure.",
+    "status": "ongoing",
+    "direction": "negative"
+   },
+   {
+    "date": "2026-11-24",
+    "item_ids": [
+     "2f08bc82917ac066"
+    ],
+    "update": "Bloomberg reports a European rocket launched satellites for Kuiper, Amazon's Starlink rival, as it works to deploy after the Vulcan launch failure.",
+    "status": "ongoing",
+    "direction": "positive"
+   }
+  ],
+  "status": "ongoing",
+  "direction": "positive",
+  "last_update": "2026-11-24"
+ },
+ {
+  "id": "6025bda68aaef52f",
+  "ticker": "AMZN",
+  "title": "South Korea $5.2B data center investment",
+  "first_seen": "2026-11-21",
+  "timeline": [
+   {
+    "date": "2026-11-21",
+    "item_ids": [
+     "49158e61f3c94bdf"
+    ],
+    "update": "South Korea's Lee urged faster AI investment during a visit to Amazon's $5.2bn data center project.",
+    "status": "new",
+    "direction": "positive"
+   }
+  ],
+  "status": "new",
+  "direction": "positive",
+  "last_update": "2026-11-21"
+ },
+ {
+  "id": "0225b168908d768d",
+  "ticker": "MA",
+  "title": "Cyberattack on third-party vendors exposes customer data",
+  "first_seen": "2026-11-19",
+  "timeline": [
+   {
+    "date": "2026-11-20",
+    "item_ids": [
+     "24c9c2ef7131d9b9",
+     "506afb5b269b5239"
+    ],
+    "update": "JPMorgan, Visa and Mastercard disclosed a cyberattack on third-party vendors that led to customer data leaking out.",
+    "status": "new",
+    "direction": "negative"
+   },
+   {
+    "date": "2026-11-24",
+    "item_ids": [
+     "e2e16483fc639083"
+    ],
+    "update": "Reports say Chase, Visa and Mastercard have disclosed vendor cyber incidents, adding coverage of the third-party vendor breach.",
+    "status": "ongoing",
+    "direction": "negative"
+   }
+  ],
+  "status": "ongoing",
+  "direction": "negative",
+  "last_update": "2026-11-24"
+ },
+ {
+  "id": "b4882f77c9bbd929",
+  "ticker": "MA",
+  "title": "Card interchange fee settlement under court review",
+  "first_seen": "2026-11-20",
+  "timeline": [
+   {
+    "date": "2026-11-21",
+    "item_ids": [
+     "9d1ea4865c11f8b9",
+     "c45c95f8cd1fd086"
+    ],
+    "update": "A court is reviewing the settlement over card fees. Visa's $38 billion swipe fee ruling has been delayed.",
+    "status": "new",
+    "direction": "negative"
+   },
+   {
+    "date": "2026-11-24",
+    "item_ids": [
+     "aa2d622ef007f6d5"
+    ],
+    "update": "Merchants are fighting the Visa and Mastercard swipe fee settlement, while the Common Cents Act has become law. Court review continues.",
+    "status": "ongoing",
+    "direction": "mixed"
+   },
+   {
+    "date": "2026-11-24",
+    "item_ids": [
+     "ee4e79538fd79c43"
+    ],
+    "update": "Coverage says the Visa-Mastercard settlement could change checkout code. Court review of the settlement continues.",
+    "status": "ongoing",
+    "direction": "mixed"
+   },
+   {
+    "date": "2026-11-25",
+    "item_ids": [
+     "48c32cc0f06124b9"
+    ],
+    "update": "A £1.3bn UK claim alleges Visa and Mastercard passed on fees to British shoppers, adding to the pending interchange fee litigation.",
+    "status": "escalating",
+    "direction": "negative"
+   }
+  ],
+  "status": "escalating",
+  "direction": "negative",
+  "last_update": "2026-11-25"
+ },
+ {
+  "id": "5918c035e08f2df6",
+  "ticker": "NVDA",
+  "title": "SEC accounting probe and CEO transition",
+  "first_seen": "2026-11-22",
+  "timeline": [
+   {
+    "date": "2026-11-22",
+    "item_ids": [
+     "9a8ce998c7e396d4",
+     "42651da7414dca1a"
+    ],
+    "update": "Reports say Jensen Huang resigned as the SEC opened an accounting probe. Interim CEO, formerly CFO, said over 99% of Singapore billings were for U.S. customers.",
+    "status": "new",
+    "direction": "negative"
+   },
+   {
+    "date": "2026-11-25",
+    "item_ids": [
+     "28ce6c6123980da0",
+     "245003c88d341450",
+     "4b78e40ce261c5b1"
+    ],
+    "update": "An 8-K reported a management change. An AI Chips update says Nvidia reinstated Huang amid compliance and leadership focus. CBS reports on Trump's effort to reinstate Huang as CEO.",
+    "status": "ongoing",
+    "direction": "mixed"
+   }
+  ],
+  "status": "ongoing",
+  "direction": "mixed",
+  "last_update": "2026-11-25"
+ },
+ {
+  "id": "c678be7133842b4d",
+  "ticker": "NVDA",
+  "title": "Lawmaker and California scrutiny of Nvidia",
+  "first_seen": "2026-11-22",
+  "timeline": [
+   {
+    "date": "2026-11-22",
+    "item_ids": [
+     "8dceeb8413683d8d",
+     "0e1aad4f9d6a1400"
+    ],
+    "update": "US lawmakers are scrutinizing Nvidia. California is reviewing possible criminal offenses. Reports cite no formal charges in the items.",
+    "status": "new",
+    "direction": "negative"
+   },
+   {
+    "date": "2026-11-25",
+    "item_ids": [
+     "8d349777d7772336"
+    ],
+    "update": "Trump said pardoning Jensen Huang is 'always an option.' No formal charges are cited in the items.",
+    "status": "escalating",
+    "direction": "negative"
+   }
+  ],
+  "status": "escalating",
+  "direction": "negative",
+  "last_update": "2026-11-25"
+ },
+ {
+  "id": "2d08338b3bbf600e",
+  "ticker": "NVDA",
+  "title": "Rising GPU prices for older Nvidia chips",
+  "first_seen": "2026-11-22",
+  "timeline": [
+   {
+    "date": "2026-11-22",
+    "item_ids": [
+     "2ae1365a0052694a"
+    ],
+    "update": "GPU prices for Nvidia's older chips are rising, even as the stock continues to decline, per a chart-of-the-day item.",
+    "status": "new",
+    "direction": "positive"
+   }
+  ],
+  "status": "new",
+  "direction": "positive",
+  "last_update": "2026-11-22"
+ },
+ {
+  "id": "e45a3f5c995da7de",
+  "ticker": "NVDA",
+  "title": "China shifts to domestic chip production",
+  "first_seen": "2026-11-22",
+  "timeline": [
+   {
+    "date": "2026-11-22",
+    "item_ids": [
+     "7fda32afaf004c9f"
+    ],
+    "update": "China is switching to making its own chips 'at all costs,' which reduces Nvidia's China upside according to the report.",
+    "status": "new",
+    "direction": "negative"
+   }
+  ],
+  "status": "new",
+  "direction": "negative",
+  "last_update": "2026-11-22"
+ },
+ {
+  "id": "1ec5c59169f0da9b",
+  "ticker": "AMZN",
+  "title": "Amazon agrees $309.5M settlement over missing refunds",
+  "first_seen": "2026-11-23",
+  "timeline": [
+   {
+    "date": "2026-11-23",
+    "item_ids": [
+     "552eeea368fd0ef2"
+    ],
+    "update": "Amazon agreed to pay $309.5 million over missing return refunds; some shoppers have until Dec. 1 to claim.",
+    "status": "new",
+    "direction": "negative"
+   },
+   {
+    "date": "2026-11-25",
+    "item_ids": [
+     "6b341ce50bf19e79"
+    ],
+    "update": "Coverage explains how shoppers missing return refunds can claim a share of the $309.5M settlement; claims must be filed by Dec. 1.",
+    "status": "ongoing",
+    "direction": "negative"
+   }
+  ],
+  "status": "ongoing",
+  "direction": "negative",
+  "last_update": "2026-11-25"
+ },
+ {
+  "id": "52807fa066a527b0",
+  "ticker": "AMZN",
+  "title": "Trump threatens tax on overseas data centers",
+  "first_seen": "2026-11-24",
+  "timeline": [
+   {
+    "date": "2026-11-24",
+    "item_ids": [
+     "761e5c7acd0cb019"
+    ],
+    "update": "Trump threatened a 'tremendous tax' on overseas data centers, a potential risk for Amazon, Microsoft and Alphabet.",
+    "status": "new",
+    "direction": "negative"
+   }
+  ],
+  "status": "new",
+  "direction": "negative",
+  "last_update": "2026-11-24"
+ },
+ {
+  "id": "fe7b069a46f331d0",
+  "ticker": "AMZN",
+  "title": "FAA probe into Michigan drone crash",
+  "first_seen": "2026-11-24",
+  "timeline": [
+   {
+    "date": "2026-11-24",
+    "item_ids": [
+     "23dfc2ef582f2666"
+    ],
+    "update": "The FAA is investigating Amazon following a drone crash in Michigan.",
+    "status": "new",
+    "direction": "negative"
+   }
+  ],
+  "status": "new",
+  "direction": "negative",
+  "last_update": "2026-11-24"
+ },
+ {
+  "id": "51eb172964fb102d",
+  "ticker": "ASML",
+  "title": "US Congress weighs tougher chip export curbs",
+  "first_seen": "2026-11-25",
+  "timeline": [
+   {
+    "date": "2026-11-25",
+    "item_ids": [
+     "aa19736f14a7a5b6"
+    ],
+    "update": "Commentary says Congress could pass tougher chip curbs with veto-proof majorities, and ASML has the most to lose.",
+    "status": "new",
+    "direction": "negative"
+   },
+   {
+    "date": "2026-12-03",
+    "item_ids": [
+     "2ed6f729f5385840",
+     "9c2849e45addd2ae"
+    ],
+    "update": "JPMorgan warns ASML could lose 10% of projected 2028 revenue under new US export curbs, while Dutch lawmakers oppose the US bill as ASML's China exports remain at risk.",
+    "status": "escalating",
+    "direction": "negative"
+   }
+  ],
+  "status": "escalating",
+  "direction": "negative",
+  "last_update": "2026-12-03"
+ },
+ {
+  "id": "0c876df16e0847eb",
+  "ticker": "AVGO",
+  "title": "Google TPU order report pressures Broadcom shares",
+  "first_seen": "2026-11-24",
+  "timeline": [
+   {
+    "date": "2026-11-24",
+    "item_ids": [
+     "3cc84c9fa8f1d025"
+    ],
+    "update": "Broadcom shares fell 3.98% on 2026-11-24 after a report on a Google TPU order clouded the AI outlook.",
+    "status": "new",
+    "direction": "negative"
+   }
+  ],
+  "status": "new",
+  "direction": "negative",
+  "last_update": "2026-11-24"
+ },
+ {
+  "id": "d098a7eb7c527ea6",
+  "ticker": "AVGO",
+  "title": "Anthropic IPO investment and lease commitment",
+  "first_seen": "2026-11-25",
+  "timeline": [
+   {
+    "date": "2026-11-25",
+    "item_ids": [
+     "19faf007f16cfd7f"
+    ],
+    "update": "Broadcom plans to put $1 billion into Anthropic's IPO, as a $161.2 billion lease commitment comes into view.",
+    "status": "new",
+    "direction": "mixed"
+   }
+  ],
+  "status": "new",
+  "direction": "mixed",
+  "last_update": "2026-11-25"
+ },
+ {
+  "id": "32fd3723c7c60d8f",
+  "ticker": "FICO",
+  "title": "FICO Preferred Program expands across mortgage data platforms",
+  "first_seen": "2026-11-20",
+  "timeline": [
+   {
+    "date": "2026-11-25",
+    "item_ids": [
+     "80ae3683085921f6",
+     "5bbe9c538aab0f24",
+     "bece36c6d264d5e4",
+     "821ccf2fb8e1eec1"
+    ],
+    "update": "FICO® Preferred Program is now available through Xactus and XedaLink, opened to all Xactus customers, and added to Factual Data's mortgage credit platform.",
+    "status": "new",
+    "direction": "positive"
+   },
+   {
+    "date": "2026-12-01",
+    "item_ids": [
+     "12f56ac051f69438",
+     "118520f52b65154a",
+     "bd196a3d79d4a220"
+    ],
+    "update": "SoFi Bank joined the FICO Preferred Program lender roster, Informative Research began offering a FICO package, and Börse Express reported on Factual Data's adoption.",
+    "status": "ongoing",
+    "direction": "positive"
+   }
+  ],
+  "status": "ongoing",
+  "direction": "positive",
+  "last_update": "2026-12-01"
+ },
+ {
+  "id": "698767e9722cca9c",
+  "ticker": "FICO",
+  "title": "Hawley calls for Justice Department action on FICO",
+  "first_seen": "2026-11-24",
+  "timeline": [
+   {
+    "date": "2026-11-24",
+    "item_ids": [
+     "1500993bd3f837eb"
+    ],
+    "update": "Senator Hawley reportedly called on the Justice Department to act, per a Börse Express report. Details of the demand are not in the item.",
+    "status": "new",
+    "direction": "negative"
+   }
+  ],
+  "status": "new",
+  "direction": "negative",
+  "last_update": "2026-11-24"
+ },
+ {
+  "id": "78c07aba25f9c305",
+  "ticker": "FICO",
+  "title": "Fannie Mae and Freddie Mac plan to replace FICO mortgage scoring",
+  "first_seen": "2026-11-25",
+  "timeline": [
+   {
+    "date": "2026-11-25",
+    "item_ids": [
+     "9efe6e105dc339de"
+    ],
+    "update": "Fannie Mae and Freddie Mac plan a new credit model for home loans, with a target date to replace the traditional FICO mortgage scoring method.",
+    "status": "new",
+    "direction": "negative"
+   }
+  ],
+  "status": "new",
+  "direction": "negative",
+  "last_update": "2026-11-25"
+ },
+ {
+  "id": "cfaa6b316487b0f3",
+  "ticker": "FICO",
+  "title": "CEO sells $7.1M in FICO stock; trust proposes sale",
+  "first_seen": "2026-11-24",
+  "timeline": [
+   {
+    "date": "2026-11-24",
+    "item_ids": [
+     "361d350381bf8fc8"
+    ],
+    "update": "The CEO sold $7.1M of Fair Isaac stock. A trust he oversees has proposed its own sale of shares.",
+    "status": "new",
+    "direction": "negative"
+   }
+  ],
+  "status": "new",
+  "direction": "negative",
+  "last_update": "2026-11-24"
+ },
+ {
+  "id": "4d99648fc40dd626",
+  "ticker": "MA",
+  "title": "Mastercard reports 14% revenue growth",
+  "first_seen": "2026-11-24",
+  "timeline": [
+   {
+    "date": "2026-11-24",
+    "item_ids": [
+     "aef5bfa1ed116633"
+    ],
+    "update": "Revenue grew 14% to $9.8 billion. The CFO says Q4 will see \"a similar offset.\"",
+    "status": "new",
+    "direction": "positive"
+   }
+  ],
+  "status": "new",
+  "direction": "positive",
+  "last_update": "2026-11-24"
+ },
+ {
+  "id": "2058d66bb4748be6",
+  "ticker": "MCO",
+  "title": "AI infrastructure and private credit driving ratings demand",
+  "first_seen": "2026-11-19",
+  "timeline": [
+   {
+    "date": "2026-11-20",
+    "item_ids": [
+     "5e979e44f69d4228",
+     "17677596893eb636"
+    ],
+    "update": "Moody's says AI infrastructure and private credit are fueling growth as private markets demand more ratings. Coverage was reported on 19 and 20 November.",
+    "status": "new",
+    "direction": "positive"
+   }
+  ],
+  "status": "new",
+  "direction": "positive",
+  "last_update": "2026-11-20"
+ },
+ {
+  "id": "0df4b261ed77a058",
+  "ticker": "NVDA",
+  "title": "Nvidia general counsel sold stock before plunge",
+  "first_seen": "2026-11-25",
+  "timeline": [
+   {
+    "date": "2026-11-25",
+    "item_ids": [
+     "5c5e93d74b331060"
+    ],
+    "update": "Nvidia's top lawyer reportedly sold $4.5 million of Nvidia stock the day before its 14% plunge.",
+    "status": "new",
+    "direction": "negative"
+   }
+  ],
+  "status": "new",
+  "direction": "negative",
+  "last_update": "2026-11-25"
+ },
+ {
+  "id": "57bf9ec351c69c69",
+  "ticker": "SPGI",
+  "title": "Talks to transfer Capital IQ operations to Cognizant",
+  "first_seen": "2026-11-25",
+  "timeline": [
+   {
+    "date": "2026-11-25",
+    "item_ids": [
+     "e4f1a241b55d1e8e",
+     "f63140769ecae4da",
+     "a042c5abd30908f7",
+     "bfe111d6367e4326"
+    ],
+    "update": "Reports say Cognizant is in talks to take over parts of S&P Global's Capital IQ operations, including about 1,500 data staff in India. No deal is confirmed.",
+    "status": "new",
+    "direction": "mixed"
+   }
+  ],
+  "status": "new",
+  "direction": "mixed",
+  "last_update": "2026-11-25"
+ },
+ {
+  "id": "98d618243cb34de3",
+  "ticker": "SPGI",
+  "title": "Board adds BlackRock veteran as director",
+  "first_seen": "2026-11-21",
+  "timeline": [
+   {
+    "date": "2026-11-21",
+    "item_ids": [
+     "eeecd10b439f26c1"
+    ],
+    "update": "S&P Global's board added a former BlackRock executive. The item is a valuation article that mentions the appointment.",
+    "status": "new",
+    "direction": "neutral"
+   }
+  ],
+  "status": "new",
+  "direction": "neutral",
+  "last_update": "2026-11-21"
+ },
+ {
+  "id": "8c325d148911f85b",
+  "ticker": "TSM",
+  "title": "Pauses advanced chip shipments to China",
+  "first_seen": "2026-11-21",
+  "timeline": [
+   {
+    "date": "2026-11-21",
+    "item_ids": [
+     "541370e886102398"
+    ],
+    "update": "Reported that TSMC has paused shipments of advanced chips to China, a legal/regulatory development.",
+    "status": "new",
+    "direction": "negative"
+   }
+  ],
+  "status": "new",
+  "direction": "negative",
+  "last_update": "2026-11-21"
+ },
+ {
+  "id": "df0c4df02e84714c",
+  "ticker": "TSM",
+  "title": "Shares jump on Nvidia CEO AI foundry comments",
+  "first_seen": "2026-11-23",
+  "timeline": [
+   {
+    "date": "2026-11-23",
+    "item_ids": [
+     "7cc5813132737870"
+    ],
+    "update": "Taiwan Semiconductor shares rose 13.84% as the Nvidia CEO's return revived bets on AI foundry demand.",
+    "status": "new",
+    "direction": "positive"
+   }
+  ],
+  "status": "new",
+  "direction": "positive",
+  "last_update": "2026-11-23"
+ },
+ {
+  "id": "920f8fffbb9b28e3",
+  "ticker": "TSM",
+  "title": "Texas chip plant depends on two tax breaks",
+  "first_seen": "2026-11-24",
+  "timeline": [
+   {
+    "date": "2026-11-24",
+    "item_ids": [
+     "745b0baabf614535"
+    ],
+    "update": "The $22.6 billion Texas chip plant reportedly hinges on two tax breaks.",
+    "status": "new",
+    "direction": "mixed"
+   }
+  ],
+  "status": "new",
+  "direction": "mixed",
+  "last_update": "2026-11-24"
+ },
+ {
+  "id": "9a5d7227e4309268",
+  "ticker": "TSM",
+  "title": "Taiwan added to US tariff list; shares slide",
+  "first_seen": "2026-11-25",
+  "timeline": [
+   {
+    "date": "2026-11-25",
+    "item_ids": [
+     "33ec57e8e035dce5"
+    ],
+    "update": "Shares fell 6.65% after Taiwan was added to the US tariff list.",
+    "status": "new",
+    "direction": "negative"
+   },
+   {
+    "date": "2026-11-27",
+    "item_ids": [
+     "8b041b328b2f0111"
+    ],
+    "update": "New US tariffs hit Taiwan but spare its chips, providing relief for TSMC.",
+    "status": "calming",
+    "direction": "positive"
+   }
+  ],
+  "status": "calming",
+  "direction": "positive",
+  "last_update": "2026-11-27"
+ },
+ {
+  "id": "c170a7fc26135e67",
+  "ticker": "TSM",
+  "title": "Cash dividend per share adjusted",
+  "first_seen": "2026-11-25",
+  "timeline": [
+   {
+    "date": "2026-11-25",
+    "item_ids": [
+     "c1086b1883fc856d"
+    ],
+    "update": "The company announced an adjustment to its cash dividend per share.",
+    "status": "new",
+    "direction": "mixed"
+   }
+  ],
+  "status": "new",
+  "direction": "mixed",
+  "last_update": "2026-11-25"
+ },
+ {
+  "id": "8f4ec0720f6dc089",
+  "ticker": "V",
+  "title": "Visa management change disclosed in 8-K",
+  "first_seen": "2026-11-23",
+  "timeline": [
+   {
+    "date": "2026-11-23",
+    "item_ids": [
+     "f3a55439e7f91461"
+    ],
+    "update": "Visa filed an 8-K Item 5.02 disclosure of a management change on 2026-11-23. Details are not given in the item.",
+    "status": "new",
+    "direction": "mixed"
+   }
+  ],
+  "status": "new",
+  "direction": "mixed",
+  "last_update": "2026-11-23"
+ },
+ {
+  "id": "533b122a55ceb95b",
+  "ticker": "V",
+  "title": "Visa expands partnerships and launches new products",
+  "first_seen": "2026-11-23",
+  "timeline": [
+   {
+    "date": "2026-11-25",
+    "item_ids": [
+     "6432d7f09e7760b4",
+     "dc43d6743f2b3296",
+     "dc31bafe9d6b2fe1"
+    ],
+    "update": "Klarna expanded its collaboration with Visa to bring flexible payments to merchants using Visa Acceptance Platform. Visa launched a new A.I. Agent Wallet. iwoca and Visa launched an SME credit card.",
+    "status": "new",
+    "direction": "positive"
+   },
+   {
+    "date": "2026-12-03",
+    "item_ids": [
+     "16abd54a07b24a26",
+     "18980f68296d662c",
+     "3cd670f82e241577"
+    ],
+    "update": "Arvest Bank selected Visa DPS for credit processing, barq expanded its Saudi digital payments collaboration with Visa, and Everli announced an exclusive marketplace payments partnership with Visa.",
+    "status": "ongoing",
+    "direction": "positive"
+   }
+  ],
+  "status": "ongoing",
+  "direction": "positive",
+  "last_update": "2026-12-03"
+ },
+ {
+  "id": "aad6d936584a4fc5",
+  "ticker": "V",
+  "title": "UBS sees tokenized payments benefiting Visa",
+  "first_seen": "2026-11-24",
+  "timeline": [
+   {
+    "date": "2026-11-24",
+    "item_ids": [
+     "6601f07929ae8088"
+    ],
+    "update": "UBS says Visa and Mastercard are seen gaining from the expansion of tokenized payments.",
+    "status": "new",
+    "direction": "positive"
+   }
+  ],
+  "status": "new",
+  "direction": "positive",
+  "last_update": "2026-11-24"
+ },
+ {
+  "id": "4a83b645fb742026",
+  "ticker": "AMZN",
+  "title": "FCC approves SpaceX AI satellites over Amazon objection",
+  "first_seen": "2026-11-26",
+  "timeline": [
+   {
+    "date": "2026-11-26",
+    "item_ids": [
+     "49b0429659a60f42"
+    ],
+    "update": "The FCC chair scolded Amazon and approved SpaceX's plan for 1 million AI satellites after Amazon tried to block it.",
+    "status": "new",
+    "direction": "negative"
+   }
+  ],
+  "status": "new",
+  "direction": "negative",
+  "last_update": "2026-11-26"
+ },
+ {
+  "id": "3a011588c31ae7a2",
+  "ticker": "AMZN",
+  "title": "Amazon in talks over Meta Muse shopping access",
+  "first_seen": "2026-11-27",
+  "timeline": [
+   {
+    "date": "2026-11-27",
+    "item_ids": [
+     "e28d5d4ce70d9267",
+     "6413745622a25559"
+    ],
+    "update": "Amazon is negotiating to let Meta's Muse AI access its shopping platform, two months after blocking it, while Walmart has already granted access.",
+    "status": "new",
+    "direction": "mixed"
+   }
+  ],
+  "status": "new",
+  "direction": "mixed",
+  "last_update": "2026-11-27"
+ },
+ {
+  "id": "9d599c1bb53a7a5e",
+  "ticker": "AMZN",
+  "title": "Hackers breach US Air Force cloud platform",
+  "first_seen": "2026-11-27",
+  "timeline": [
+   {
+    "date": "2026-11-27",
+    "item_ids": [
+     "e7f0d87243388cfe"
+    ],
+    "update": "Market chatter reports hackers breached a US Air Force cloud platform powered by Amazon, Microsoft, Oracle, and Alphabet.",
+    "status": "new",
+    "direction": "negative"
+   }
+  ],
+  "status": "new",
+  "direction": "negative",
+  "last_update": "2026-11-27"
+ },
+ {
+  "id": "fabb4440f677dcdb",
+  "ticker": "AMZN",
+  "title": "Amazon orders 120 Blue Origin satellite launches",
+  "first_seen": "2026-12-03",
+  "timeline": [
+   {
+    "date": "2026-12-03",
+    "item_ids": [
+     "098ec0a6ff7cb8ed",
+     "fa7d3c1210bc45f7"
+    ],
+    "update": "Amazon ordered 120 additional rocket launches from Blue Origin to support its satellite network.",
+    "status": "new",
+    "direction": "mixed"
+   }
+  ],
+  "status": "new",
+  "direction": "mixed",
+  "last_update": "2026-12-03"
+ },
+ {
+  "id": "c101fa353da7ebbf",
+  "ticker": "AMZN",
+  "title": "Amazon and OpenAI expand AI partnership",
+  "first_seen": "2026-12-03",
+  "timeline": [
+   {
+    "date": "2026-12-03",
+    "item_ids": [
+     "fa627aa461666b45"
+    ],
+    "update": "Amazon and OpenAI expanded their AI partnership with cyber models and $25 million in AWS credits, with Greg Brockman citing faster growth on Bedrock than any other provider.",
+    "status": "new",
+    "direction": "positive"
+   }
+  ],
+  "status": "new",
+  "direction": "positive",
+  "last_update": "2026-12-03"
+ },
+ {
+  "id": "99e6cc6ec7b0b4a4",
+  "ticker": "AMZN",
+  "title": "Amazon cuts jobs across Kindle, books, HR",
+  "first_seen": "2026-12-03",
+  "timeline": [
+   {
+    "date": "2026-12-03",
+    "item_ids": [
+     "8dd53fad114f0d2a"
+    ],
+    "update": "Amazon cut white-collar jobs across its Kindle, books, and HR units during its annual cloud conference.",
+    "status": "new",
+    "direction": "mixed"
+   }
+  ],
+  "status": "new",
+  "direction": "mixed",
+  "last_update": "2026-12-03"
+ },
+ {
+  "id": "d3dbd4e8b1106483",
+  "ticker": "AMZN",
+  "title": "Amazon equity raising deal",
+  "first_seen": "2026-12-03",
+  "timeline": [
+   {
+    "date": "2026-12-03",
+    "item_ids": [
+     "6f7575d54c641007"
+    ],
+    "update": "An Amazon deal added to Big Tech's $486 billion equity raising spree.",
+    "status": "new",
+    "direction": "mixed"
+   }
+  ],
+  "status": "new",
+  "direction": "mixed",
+  "last_update": "2026-12-03"
+ },
+ {
+  "id": "db335c6d25aaa718",
+  "ticker": "AVGO",
+  "title": "Financing terms for Broadcom's OpenAI chips",
+  "first_seen": "2026-12-02",
+  "timeline": [
+   {
+    "date": "2026-12-02",
+    "item_ids": [
+     "86339777f231b513"
+    ],
+    "update": "Broadcom's OpenAI chips are reportedly being financed in the high teens, drawing focus to how much rides on the arrangement.",
+    "status": "new",
+    "direction": "negative"
+   }
+  ],
+  "status": "new",
+  "direction": "negative",
+  "last_update": "2026-12-02"
+ },
+ {
+  "id": "24c57d0293b0f120",
+  "ticker": "FICO",
+  "title": "FICO 10T approved for government-backed mortgages",
+  "first_seen": "2026-11-30",
+  "timeline": [
+   {
+    "date": "2026-11-30",
+    "item_ids": [
+     "116c02e5cac19571"
+    ],
+    "update": "FICO received approval for its FICO 10T credit scoring model to be used for government-backed mortgages, according to Simply Wall St.",
+    "status": "new",
+    "direction": "positive"
+   }
+  ],
+  "status": "new",
+  "direction": "positive",
+  "last_update": "2026-11-30"
+ },
+ {
+  "id": "1ce337e849caa17d",
+  "ticker": "TSM",
+  "title": "A14 process kit reaches version 0.9",
+  "first_seen": "2026-11-29",
+  "timeline": [
+   {
+    "date": "2026-11-29",
+    "item_ids": [
+     "cdb5d9684d7dfba0"
+    ],
+    "update": "TSMC reached version 0.9 of its A14 process kit.",
+    "status": "new",
+    "direction": "positive"
+   }
+  ],
+  "status": "new",
+  "direction": "positive",
+  "last_update": "2026-11-29"
+ },
+ {
+  "id": "028e74ae08d98814",
+  "ticker": "TSM",
+  "title": "Ayar Labs, MediaTek tape out on COUPE platform",
+  "first_seen": "2026-12-02",
+  "timeline": [
+   {
+    "date": "2026-12-02",
+    "item_ids": [
+     "7c4a99151866793b"
+    ],
+    "update": "Ayar Labs and MediaTek collaborated to tape out a portfolio of optical engines on TSMC's COUPE platform.",
+    "status": "new",
+    "direction": "positive"
+   }
+  ],
+  "status": "new",
+  "direction": "positive",
+  "last_update": "2026-12-02"
+ },
+ {
+  "id": "70a2ac7e89d7daba",
+  "ticker": "V",
+  "title": "UK PSR tightens oversight of Visa",
+  "first_seen": "2026-12-01",
+  "timeline": [
+   {
+    "date": "2026-12-02",
+    "item_ids": [
+     "69a48dd350a53428",
+     "4ea11d944f666916"
+    ],
+    "update": "The UK Payment Systems Regulator tightened oversight of Visa and Mastercard's UK card operations, requiring both companies to provide detailed financial reports.",
+    "status": "new",
+    "direction": "negative"
+   }
+  ],
+  "status": "new",
+  "direction": "negative",
+  "last_update": "2026-12-02"
+ },
+ {
+  "id": "103d67375cf68ada",
+  "ticker": "V",
+  "title": "Visa completes $2.4bn BioCatch acquisition",
+  "first_seen": "2026-12-02",
+  "timeline": [
+   {
+    "date": "2026-12-02",
+    "item_ids": [
+     "c21c189540407de1"
+    ],
+    "update": "Visa completed its $2.4bn acquisition of fraud intelligence firm BioCatch.",
+    "status": "resolved",
+    "direction": "positive"
+   }
+  ],
+  "status": "resolved",
+  "direction": "positive",
+  "last_update": "2026-12-02"
+ }
+]

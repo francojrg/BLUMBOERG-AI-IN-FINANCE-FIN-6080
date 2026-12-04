@@ -1,0 +1,172 @@
+{
+ "t": "ASML",
+ "asof": "2026-12-03T22:52",
+ "fy": "2025",
+ "errors": {},
+ "rdcf": {
+  "error": "enterprise value or free cash flow not available"
+ },
+ "irr": {
+  "error": "enterprise value or free cash flow not available"
+ },
+ "quality": {
+  "error": null,
+  "piotroski": {
+   "score": 8,
+   "available": 9,
+   "criteria": [
+    {
+     "criterion": "Return on assets > 0",
+     "pass": true
+    },
+    {
+     "criterion": "Operating cash flow > 0",
+     "pass": true
+    },
+    {
+     "criterion": "Return on assets improved",
+     "pass": true
+    },
+    {
+     "criterion": "Operating cash flow > net income",
+     "pass": true
+    },
+    {
+     "criterion": "Leverage (long-term debt / assets) lower",
+     "pass": true
+    },
+    {
+     "criterion": "Current ratio improved",
+     "pass": false
+    },
+    {
+     "criterion": "No increase in share count",
+     "pass": true
+    },
+    {
+     "criterion": "Gross margin improved",
+     "pass": true
+    },
+    {
+     "criterion": "Asset turnover improved",
+     "pass": true
+    }
+   ]
+  },
+  "altman": null,
+  "beneish": {
+   "m": -3.0137104198959004,
+   "flag": false
+  },
+  "fy": 2025
+ },
+ "consensus": {
+  "years": [
+   {
+    "fy": 2026,
+    "rev": null,
+    "rev_low": null,
+    "rev_high": null,
+    "rev_n": 35.0,
+    "growth": null,
+    "eps": 41.37124,
+    "eps_low": 37.12,
+    "eps_high": 43.77,
+    "eps_n": 25.0,
+    "pe": null,
+    "ev_sales": null
+   },
+   {
+    "fy": 2027,
+    "rev": null,
+    "rev_low": null,
+    "rev_high": null,
+    "rev_n": 37.0,
+    "growth": null,
+    "eps": 56.9816,
+    "eps_low": 37.43,
+    "eps_high": 63.89124,
+    "eps_n": 27.0,
+    "pe": 24.011610765580468,
+    "ev_sales": null
+   }
+  ],
+  "methodology": "normalized",
+  "price": 1368.22,
+  "error": null,
+  "currency_note": "reporting currency EUR, shares quoted in USD. Revenue estimates omitted (unit could not be matched to reported revenue); EPS estimates are per traded share/ADR and Yahoo does not state their currency, so do not compare them with reported EPS in EUR and do not attach a currency symbol to them.",
+  "rev_currency": "EUR",
+  "eps_currency": "USD",
+  "eps_comparable": false
+ },
+ "market": {
+  "mcap": 527336.2432,
+  "price": 1368.22,
+  "cur": "USD",
+  "fin_cur": "EUR",
+  "shares": 385417742.0
+ },
+ "peer_note": "We chose Applied Materials (AMAT), Lam Research (LRCX) and KLA (KLAC) as peers. The filing names Applied Materials and KLA as competitors, and all three are US-listed wafer-equipment makers with similar capital-spending exposure. Lam Research is the closest process-equipment peer, KLA is the closest on the process-control and inspection side of ASML's metrology business, and the three are the most comparable US-listed names by business model and size, with revenue between 0.4x and 0.9x of ASML's [1][4]. ASML was the largest company in the group by 2025 revenue [4].\n\nOn growth, ASML's 15.6% in 2025 trailed Lam Research (23.7%) and KLA (23.9%) and was well ahead of Applied Materials (4.4%) [4]. Its profitability was second only to KLA: EBITDA margin was 38.4%, against 35.2% at Applied Materials, 35.4% at Lam Research and 43.9% at KLA, and ROIC was 39.5%, against 26.7%, 38.5% and 40.9% respectively [4]. Free cash flow conversion, measured as free cash flow to EBITDA, was 1.15 in 2025, the highest in the group [4]. ASML's gross margin of 52.8% sat between the peers' 48.7% and KLA's 60.9% [4].\n\nThe valuation gap is the main issue. ASML traded at 27.29x EV/EBITDA and 10.48x EV/Sales in 2025, against 18.51x and 6.51x at Applied Materials, 18.64x and 6.60x at Lam Research, and 22.89x and 10.06x at KLA [4]. Its trailing P/E of 36.53 compared with 26.92, 23.46 and 29.49 for the three pee",
+ "peers": [
+  {
+   "t": "ASML",
+   "name": "ASML Holding N.V. - New York Re",
+   "mcap": 527.3362432,
+   "cur": "USD",
+   "growth": 0.552,
+   "gm": 0.54337,
+   "om": 0.38551998,
+   "fcfm": 0.2628123805071762,
+   "roe": 0.65636003,
+   "evs": 706.835,
+   "eve": 1724.322,
+   "fpe": 21.373672,
+   "nde": -0.6657252155108312
+  },
+  {
+   "t": "AMAT",
+   "name": "Applied Materials, Inc.",
+   "mcap": 273.061003264,
+   "cur": "USD",
+   "growth": 0.531,
+   "gm": 0.49988,
+   "om": 0.32944,
+   "fcfm": 0.07316524712985102,
+   "roe": 0.4337,
+   "evs": 7.544,
+   "eve": 21.802,
+   "fpe": 13.893992,
+   "nde": -0.23550634864559478
+  },
+  {
+   "t": "LRCX",
+   "name": "Lam Research Corporation",
+   "mcap": 263.500120064,
+   "cur": "USD",
+   "growth": 0.544,
+   "gm": 0.51054,
+   "om": 0.36951,
+   "fcfm": 0.17409563622388563,
+   "roe": 0.7012,
+   "evs": 9.378,
+   "eve": 24.22,
+   "fpe": 17.218046,
+   "nde": -0.36593472487704587
+  },
+  {
+   "t": "KLAC",
+   "name": "KLA Corporation",
+   "mcap": 201.034072064,
+   "cur": "USD",
+   "growth": 0.289,
+   "gm": 0.61465,
+   "om": 0.4264,
+   "fcfm": 0.194187238785767,
+   "roe": 0.91382,
+   "evs": 13.287,
+   "eve": 29.293,
+   "fpe": 21.699965,
+   "nde": 0.19020027864204955
+  }
+ ]
+}

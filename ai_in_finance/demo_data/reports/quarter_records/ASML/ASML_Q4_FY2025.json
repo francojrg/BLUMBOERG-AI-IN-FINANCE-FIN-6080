@@ -1,0 +1,192 @@
+{
+ "ticker": "ASML",
+ "label": "Q4 FY2025",
+ "end": "2025-12-31",
+ "release_date": "2026-01-28",
+ "fyear": "2025",
+ "book_fy": "2025",
+ "created": "2026-12-04T00:01",
+ "model": "anthropic/claude-haiku-5.5",
+ "cost": 0.0026691,
+ "headline": "Q4 2025: record €9.7bn sales, 52.2% gross margin and €13.2bn bookings support 2026 growth outlook.",
+ "summary": "Q4 FY2025 total net sales were 9,718.1 (€m), gross margin 52.2% and net income 2,840 (€m). Net bookings were a record 13,158 (Q3: 5,399) and backlog reached 38,797. FY2025 net sales of 32,667 were up 15.6% on FY2024's 28,263 (derived). No year-ago quarterly revenue was disclosed, so quarterly y/y growth is not computed. The 112.6% free cash flow margin comes from Yahoo computed metrics, not the release, and is unusually high; I have not verified it. 2026 guidance of €34–39bn implies 4% to 19% growth (derived).",
+ "guidance": "New 2026 guidance: total net sales €34–39bn and gross margin 51–53%. Q1 2026 guidance: net sales €8.2–8.9bn, gross margin 51–53%, R&D ~€1.2bn and SG&A ~€0.3bn.",
+ "narrative": [
+  "Customers have a notably more positive medium-term view, driven by more robust expectations for sustained AI-related demand.",
+  "2026 is expected to be another growth year, led by a significant increase in EUV sales and growth in installed base business.",
+  "Record order intake and a step-up in customer medium-term capacity plans support the outlook.",
+  "A new buyback of up to €12bn runs to end-2028, and the dividend for 2025 rises 17% to €7.50 per share."
+ ],
+ "risks": [
+  "Q1 2026 guidance of €8.2–8.9bn is a sequential decline from Q4's €9.7bn, which included revenue for two High NA systems.",
+  "FY2025 new lithography system units fell to 300 from 380 in 2024, even as net sales rose."
+ ],
+ "theses": [
+  {
+   "id": "T1",
+   "status": "strengthened",
+   "evidence": "Q4 net bookings were 13,158 (Q3: 5,399) and backlog rose to 38,797 from 35,938 (Q3). The 2026 guide of €34–39bn is 4% to 19% above FY2025's 32,667 (derived), with midpoint growth of about 11.7% (derived), so the 15% milestone is not yet confirmed."
+  },
+  {
+   "id": "T2",
+   "status": "intact",
+   "evidence": "Gross margin was 52.2% in Q4 and 52.8% for FY2025, above the 50% threshold. The 2026 gross margin guide of 51–53% keeps the milestone in view, though the low end is only one point above 50%."
+  },
+  {
+   "id": "T3",
+   "status": "intact",
+   "evidence": "The release does not disclose largest-customer share, so this signpost cannot be assessed this quarter; it will be checked in the FY2026 20-F. Q4 new system units were 94 (Q3: 66), but FY2025 units fell to 300 from 380 in 2024."
+  },
+  {
+   "id": "T4",
+   "status": "weakened",
+   "evidence": "Neither bear milestone is met: FY2025 revenue growth of 15.6% (derived) is above 15%, and the 112.6% free cash flow margin is far above 20%. No share price or consensus FY2027 revenue was provided, so the valuation signpost could not be tested."
+  }
+ ],
+ "kpis": [
+  {
+   "name": "Gross margin",
+   "unit": "%",
+   "value": 52.2,
+   "prior": null,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "release"
+  },
+  {
+   "name": "Free cash flow margin",
+   "unit": "%",
+   "value": 112.6,
+   "prior": null,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "release"
+  }
+ ],
+ "metrics": {
+  "Revenue": {
+   "value": 9718.1,
+   "year_ago": null,
+   "unit": "mn"
+  },
+  "Revenue growth y/y": {
+   "value": null,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Gross margin": {
+   "value": 0.5215628569370556,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Operating margin": {
+   "value": 0.3530628415019397,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Opex in % of revenue": {
+   "value": 0.16850001543511592,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Net margin": {
+   "value": 0.29219703439972833,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Free cash flow margin": {
+   "value": 1.125724164188473,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Days sales outstanding": {
+   "value": 28.30728228768998,
+   "year_ago": null,
+   "unit": "days"
+  },
+  "Diluted EPS": {
+   "value": null,
+   "year_ago": null,
+   "unit": "usd"
+  },
+  "Cash and short-term investments": {
+   "value": 13321.9,
+   "year_ago": null,
+   "unit": "mn"
+  },
+  "Net cash (debt)": {
+   "value": 8931.0,
+   "year_ago": null,
+   "unit": "mn"
+  },
+  "Current ratio": {
+   "value": 1.2617963311751201,
+   "year_ago": null,
+   "unit": "x"
+  },
+  "Share count": {
+   "value": 385.417665,
+   "year_ago": null,
+   "unit": "mn"
+  }
+ },
+ "fc": {
+  "matched": 36,
+  "total": 48,
+  "unmatched": [
+   {
+    "section": "Summary",
+    "text": "15.6%"
+   },
+   {
+    "section": "Summary",
+    "text": "4%"
+   },
+   {
+    "section": "Summary",
+    "text": "19%"
+   },
+   {
+    "section": "Theses",
+    "text": "4%"
+   },
+   {
+    "section": "Theses",
+    "text": "19%"
+   },
+   {
+    "section": "Theses",
+    "text": "11.7%"
+   },
+   {
+    "section": "Theses",
+    "text": "15%"
+   },
+   {
+    "section": "Theses",
+    "text": "50%"
+   },
+   {
+    "section": "Theses",
+    "text": "50%"
+   },
+   {
+    "section": "Theses",
+    "text": "15.6%"
+   },
+   {
+    "section": "Theses",
+    "text": "15%"
+   },
+   {
+    "section": "Theses",
+    "text": "20%"
+   }
+  ]
+ },
+ "sources": {
+  "release": "https://www.sec.gov/Archives/edgar/data/937966/000162828026003701/pressreleasefinancialresul.htm",
+  "release_filed": "2026-01-28",
+  "tenq": null
+ }
+}

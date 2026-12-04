@@ -1,0 +1,1750 @@
+{
+  "context_kinds": [
+    "pct",
+    "plain",
+    "multiple"
+  ],
+  "context_matched": 71,
+  "context_match_rate": 0.947,
+  "number_only": [
+    {
+      "kind": "plain",
+      "text": "5",
+      "value": 5.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...reactions frequently contradicted the news (11 disagreements vs. 5 agreements)  : FICO posted six positive...",
+      "section": "Summary",
+      "source": "[1] Collected news data",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "hl": "5",
+        "snippet": "- Market reaction vs. classified direction (notable items with a move above 1%): agrees 5, disagrees 11, no reaction 17."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "50.9%",
+      "value": 50.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...at Nvidia (+58.8%), TSMC (+56.9%), ASML (+51.3%), and Broadcom (+50.9%)  .",
+      "section": "Analyst commentary",
+      "source": "[1] Collected news data",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "hl": "50.9%",
+        "snippet": "...raises 2, target cuts 3, average target change -6.5%; consensus mean target 519.17 vs price 344.08 (upside +50.9%)"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "0.4%",
+      "value": 0.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...questions  . Shares still outperformed MSCI ACWI by +10.9% (+0.4% CAR[0,+1])  .",
+      "section": "Note AVGO",
+      "source": "[1] Collected news data",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "hl": "0.4%",
+        "snippet": "- AVGO (Broadcom Inc.): 17 relevant (6 / 3 / 8), average CAR[0,+1] of notable items +0.4%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "-1.6%",
+      "value": 1.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...jobs, and joined Big Tech's $486 billion equity raising spree (-1.6% CAR[0,+1])  .",
+      "section": "Note AMZN",
+      "source": "[1] Collected news data",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "hl": "1.6%",
+        "snippet": "- AMZN (Amazon.com): 16 relevant (3 / 1 / 12), average CAR[0,+1] of notable items -1.6%"
+      }
+    }
+  ],
+  "total_claims": 75,
+  "matched": 75,
+  "match_rate": 1.0,
+  "by_kind": {
+    "pct": {
+      "total": 38,
+      "matched": 38,
+      "context_matched": 35
+    },
+    "plain": {
+      "total": 22,
+      "matched": 22,
+      "context_matched": 21
+    },
+    "money": {
+      "total": 15,
+      "matched": 15,
+      "context_matched": 15
+    }
+  },
+  "by_source": {
+    "[1] Collected news data": 75
+  },
+  "unmatched": [],
+  "name_issues": [],
+  "claims": [
+    {
+      "kind": "pct",
+      "text": "10%",
+      "value": 10.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...threat that JPMorgan warns could cut projected 2028 revenue by 10%, alongside a Tesla Terafab tool delivery delay...",
+      "section": "Summary",
+      "source": "[1] Collected news data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "context_words": [
+          "warn",
+          "projected",
+          "jpmorgan",
+          "revenue"
+        ],
+        "hl": "10%",
+        "snippet": "...chip export curbs | escalating, negative | since 2026-11-25 (2 updates) | JPMorgan warns ASML could lose 10% of projected 2028 revenue under new US export curbs, while Dutch lawmakers oppose the US bill as ASML's..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "-9.0%",
+      "value": 9.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...FICO 10T approval for government-backed mortgages—yet fell -9.0% versus MSCI ACWI (-3.9% average CAR[0,+1]),...",
+      "section": "Summary",
+      "source": "[1] Collected news data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "context_words": [
+          "msci",
+          "acwi"
+        ],
+        "hl": "9.0%",
+        "snippet": "- FICO: notable news 6 (history n/a); sentiment +6; stock vs MSCI ACWI in the period -9.0%; active stories 5; FLAGS: divergence: positive news, stock underperformed (overhang?) | negative analyst..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "-3.9%",
+      "value": 3.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...for government-backed mortgages—yet fell -9.0% versus MSCI ACWI (-3.9% average CAR[0,+1]), while ASML rose +2.4%...",
+      "section": "Summary",
+      "source": "[1] Collected news data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "context_words": [
+          "msci",
+          "acwi"
+        ],
+        "hl": "4.0%",
+        "snippet": "- MCO: notable news 1 (history n/a); sentiment +1; stock vs MSCI ACWI in the period -4.0%; active stories 1"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "2.4%",
+      "value": 2.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...-9.0% versus MSCI ACWI (-3.9% average CAR[0,+1]), while ASML rose +2.4% average CAR[0,+1] despite three negative alerts...",
+      "section": "Summary",
+      "source": "[1] Collected news data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "context_words": [
+          "msci",
+          "acwi"
+        ],
+        "hl": "2.3%",
+        "snippet": "- AMZN: notable news 10 (history n/a); sentiment +0; stock vs MSCI ACWI in the period +2.3%; active stories 14; FLAGS: escalating story: NYC delivery fee and regulation dispute; Reported $7.5B..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "4.2%",
+      "value": 4.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": ".... TSMC stood out positively as US tariffs on Taiwan spared chips (+4.2% CAR[0,+1]) and its A14 process kit hit version...",
+      "section": "Summary",
+      "source": "[1] Collected news data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "context_words": [
+          "tariff",
+          "car"
+        ],
+        "hl": "4.2%",
+        "snippet": "...That’s Good News for TSMC and Apple | legal/regulatory, positive, materiality 2 | AR day 0 +1.5%, CAR[0,+1] +4.2%, volume x0.6 | Proposed U.S. tariffs of up to 15-25% on Taiwan exempt chips, smartphones, PCs, and servers."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "38",
+      "value": 38.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...risks dominated the week from            to            across 38 notable news items  . ASML faces an escalating...",
+      "section": "Summary",
+      "source": "[1] Collected news data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "context_words": [
+          "news",
+          "notable"
+        ],
+        "hl": "38",
+        "snippet": "...cap of 30 per position (18 new); 127 relevant news items (analyst actions excluded, see ANALYST ACTIONS), 38 notable or material (materiality 2-3). Sources: yahoo 100, finnhub 1142, edgar 0, google 307."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "11",
+      "value": 11.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": ".... Market reactions frequently contradicted the news (11 disagreements vs. 5 agreements)  : FICO posted...",
+      "section": "Summary",
+      "source": "[1] Collected news data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "context_words": [
+          "reaction"
+        ],
+        "hl": "11",
+        "snippet": "- Market reaction vs. classified direction (notable items with a move above 1%): agrees 5, disagrees 11, no reaction 17."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "5",
+      "value": 5.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...reactions frequently contradicted the news (11 disagreements vs. 5 agreements)  : FICO posted six positive...",
+      "section": "Summary",
+      "source": "[1] Collected news data",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "hl": "5",
+        "snippet": "- Market reaction vs. classified direction (notable items with a move above 1%): agrees 5, disagrees 11, no reaction 17."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "0.9",
+      "value": 0.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...spared chips (+4.2% CAR[0,+1]) and its A14 process kit hit version 0.9  .",
+      "section": "Summary",
+      "source": "[1] Collected news data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "context_words": [
+          "version",
+          "process",
+          "kit"
+        ],
+        "hl": "0.9",
+        "snippet": "* 2026-11-29 [finnhub/Yahoo] Taiwan Semiconductor Manufacturing (TSM) Reached Version 0.9 Of Its A14 Process Kit | product/business, positive, materiality 2 | AR day 0 +2.8%, CAR[0,+1] +5.4%, volume..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$486 billion",
+      "value": 486.0,
+      "unit": "billion",
+      "money_mn": 486000.0,
+      "decimals": 0,
+      "context": "...is drawing scrutiny, with an Amazon deal adding to Big Tech's $486 billion equity raising spree and SB Energy facing...",
+      "section": "Market context",
+      "source": "[1] Collected news data",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "hl": "486 Billion",
+        "snippet": "* 2026-12-03 [google/Bloomberg.com] Amazon Deal Adds to Big Tech’s $486 Billion Equity Raising Spree - Bloomberg.com | capital markets, neutral, materiality 2 | AR day 0 -1.6%, CAR[0,+1]..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "10%",
+      "value": 10.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...tougher chip export curbs that JPMorgan warns could cost ASML 10% of projected 2028 revenue, whereas new US...",
+      "section": "Market context",
+      "source": "[1] Collected news data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "context_words": [
+          "tougher",
+          "projected",
+          "curb",
+          "cost",
+          "export",
+          "chip",
+          "asml",
+          "revenue"
+        ],
+        "hl": "10%",
+        "snippet": "...and Export Curbs: ASML, TSM (mixed) - US Congress is weighing tougher chip export curbs that could cost ASML 10% of projected 2028 revenue, while new US tariffs hit Taiwan but spared TSMC's chips."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "-25%",
+      "value": 25.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...projected 2028 revenue, whereas new US tariffs on Taiwan of up to 15-25% spared TSMC's chips  . Second, Big Tech AI capex...",
+      "section": "Market context",
+      "source": "[1] Collected news data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "context_words": [
+          "tariff",
+          "taiwan",
+          "chip"
+        ],
+        "hl": "25%",
+        "snippet": "...positive, materiality 2 | AR day 0 +1.5%, CAR[0,+1] +4.2%, volume x0.6 | Proposed U.S. tariffs of up to 15-25% on Taiwan exempt chips, smartphones, PCs, and servers."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "15",
+      "value": 15.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...projected 2028 revenue, whereas new US tariffs on Taiwan of up to 15-25% spared TSMC's chips  . Second, Big Tech AI...",
+      "section": "Market context",
+      "source": "[1] Collected news data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "context_words": [
+          "tariff",
+          "taiwan",
+          "chip"
+        ],
+        "hl": "15",
+        "snippet": "...positive, materiality 2 | AR day 0 +1.5%, CAR[0,+1] +4.2%, volume x0.6 | Proposed U.S. tariffs of up to 15-25% on Taiwan exempt chips, smartphones, PCs, and servers."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$795.00",
+      "value": 795.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...portfolio  . Mastercard received a Buy initiation from Guggenheim ($795.00 target) and target raises from KBW ($780.00,...",
+      "section": "Analyst commentary",
+      "source": "[1] Collected news data",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "hl": "795.00",
+        "snippet": "- 2026-12-01 MA: Guggenheim initiate (Buy), target 795.00, implied upside +19.2% [yahoo]"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$780.00",
+      "value": 780.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...from Guggenheim ($795.00 target) and target raises from KBW ($780.00, +4.0%) and Seaport Global ($724.00, +13.3%),...",
+      "section": "Analyst commentary",
+      "source": "[1] Collected news data",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "hl": "780.00",
+        "snippet": "- 2026-12-03 MA: Keefe, Bruyette & Woods target raise (Outperform), target 780.00 (from 750.00, +4.0%), implied upside +17.0% [yahoo]"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$724.00",
+      "value": 724.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...and target raises from KBW ($780.00, +4.0%) and Seaport Global ($724.00, +13.3%), extending its 90-day streak of 23...",
+      "section": "Analyst commentary",
+      "source": "[1] Collected news data",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "hl": "724.00",
+        "snippet": "- 2026-12-03 MA: Seaport Global target raise (Buy), target 724.00 (from 639.00, +13.3%), implied upside +8.6% [yahoo]"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$500.00",
+      "value": 500.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...raises and 0 cuts (+8.5% average change)  . Visa similarly saw KBW ($500.00, +6.4%) and Seaport ($462.00, +12.4%) lift...",
+      "section": "Analyst commentary",
+      "source": "[1] Collected news data",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "hl": "500.00",
+        "snippet": "- 2026-12-03 V: Keefe, Bruyette & Woods target raise (Outperform), target 500.00 (from 470.00, +6.4%), implied upside +16.2% [yahoo]"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$462.00",
+      "value": 462.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...change)  . Visa similarly saw KBW ($500.00, +6.4%) and Seaport ($462.00, +12.4%) lift targets, bringing 90-day revisions...",
+      "section": "Analyst commentary",
+      "source": "[1] Collected news data",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "hl": "462.00",
+        "snippet": "- 2026-12-03 V: Seaport Global target raise (Buy), target 462.00 (from 411.00, +12.4%), implied upside +7.4% [yahoo]"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$600.00)",
+      "value": 600.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...raises and 0 cuts (+7.6% average)  . Truist initiated both Moody's ($600.00) and S&P Global ($550.00) at Buy, while Morgan...",
+      "section": "Analyst commentary",
+      "source": "[1] Collected news data",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "hl": "600.00",
+        "snippet": "- 2026-12-01 MCO: Truist Securities initiate (Buy), target 600.00, implied upside +23.9% [yahoo]"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$550.00)",
+      "value": 550.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...average)  . Truist initiated both Moody's ($600.00) and S&P Global ($550.00) at Buy, while Morgan Stanley raised targets on...",
+      "section": "Analyst commentary",
+      "source": "[1] Collected news data",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "hl": "550.00",
+        "snippet": "- 2026-12-01 SPGI: Truist Securities initiate (Buy), target 550.00, implied upside +19.3% [yahoo]"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$475.00",
+      "value": 475.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...on both  . Conversely, Mizuho cut Broadcom's target 10.4% to $475.00 (still +38.0% implied upside)  . Over 90 days,...",
+      "section": "Analyst commentary",
+      "source": "[1] Collected news data",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "hl": "475.00",
+        "snippet": "- 2026-12-02 AVGO: Mizuho target cut (Outperform), target 475.00 (from 530.00, -10.4%), implied upside +38.0% [yahoo]"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "4.0%",
+      "value": 4.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...Guggenheim ($795.00 target) and target raises from KBW ($780.00, +4.0%) and Seaport Global ($724.00, +13.3%), extending...",
+      "section": "Analyst commentary",
+      "source": "[1] Collected news data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "context_words": [
+          "target"
+        ],
+        "hl": "4.0%",
+        "snippet": "- 2026-12-03 MA: Keefe, Bruyette & Woods target raise (Outperform), target 780.00 (from 750.00, +4.0%), implied upside +17.0% [yahoo]"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "13.3%",
+      "value": 13.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...raises from KBW ($780.00, +4.0%) and Seaport Global ($724.00, +13.3%), extending its 90-day streak of 23 target...",
+      "section": "Analyst commentary",
+      "source": "[1] Collected news data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "context_words": [
+          "seaport",
+          "global",
+          "target"
+        ],
+        "hl": "13.3%",
+        "snippet": "- 2026-12-03 MA: Seaport Global target raise (Buy), target 724.00 (from 639.00, +13.3%), implied upside +8.6% [yahoo]"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "8.5%",
+      "value": 8.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...extending its 90-day streak of 23 target raises and 0 cuts (+8.5% average change)  . Visa similarly saw KBW...",
+      "section": "Analyst commentary",
+      "source": "[1] Collected news data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "context_words": [
+          "rais",
+          "cuts",
+          "average",
+          "target"
+        ],
+        "hl": "8.5%",
+        "snippet": "- MA: 25 actions, upgrades 0, downgrades 1, target raises 23, target cuts 0, average target change +8.5%; consensus mean target 727.41 vs price 666.83 (upside +9.1%)"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "6.4%",
+      "value": 6.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...0 cuts (+8.5% average change)  . Visa similarly saw KBW ($500.00, +6.4%) and Seaport ($462.00, +12.4%) lift targets,...",
+      "section": "Analyst commentary",
+      "source": "[1] Collected news data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "context_words": [
+          "seaport",
+          "target"
+        ],
+        "hl": "6.4%",
+        "snippet": "- 2026-12-03 V: Keefe, Bruyette & Woods target raise (Outperform), target 500.00 (from 470.00, +6.4%), implied upside +16.2% [yahoo]"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "12.4%",
+      "value": 12.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": ".... Visa similarly saw KBW ($500.00, +6.4%) and Seaport ($462.00, +12.4%) lift targets, bringing 90-day revisions to 19...",
+      "section": "Analyst commentary",
+      "source": "[1] Collected news data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "context_words": [
+          "seaport",
+          "target"
+        ],
+        "hl": "12.4%",
+        "snippet": "- 2026-12-03 V: Seaport Global target raise (Buy), target 462.00 (from 411.00, +12.4%), implied upside +7.4% [yahoo]"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "7.6%",
+      "value": 7.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...lift targets, bringing 90-day revisions to 19 raises and 0 cuts (+7.6% average)  . Truist initiated both Moody's...",
+      "section": "Analyst commentary",
+      "source": "[1] Collected news data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "context_words": [
+          "rais",
+          "cuts",
+          "average",
+          "target"
+        ],
+        "hl": "7.6%",
+        "snippet": "- V: 22 actions, upgrades 0, downgrades 0, target raises 19, target cuts 0, average target change +7.6%; consensus mean target 454.89 vs price 430.33 (upside +5.7%)"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "10.4%",
+      "value": 10.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...raised targets on both  . Conversely, Mizuho cut Broadcom's target 10.4% to $475.00 (still +38.0% implied upside)  . Over...",
+      "section": "Analyst commentary",
+      "source": "[1] Collected news data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "context_words": [
+          "mizuho",
+          "cut",
+          "implied",
+          "upside",
+          "target"
+        ],
+        "hl": "10.4%",
+        "snippet": "- 2026-12-02 AVGO: Mizuho target cut (Outperform), target 475.00 (from 530.00, -10.4%), implied upside +38.0% [yahoo]"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "38.0%",
+      "value": 38.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": ".... Conversely, Mizuho cut Broadcom's target 10.4% to $475.00 (still +38.0% implied upside)  . Over 90 days, negative...",
+      "section": "Analyst commentary",
+      "source": "[1] Collected news data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "context_words": [
+          "mizuho",
+          "cut",
+          "implied",
+          "upside",
+          "target"
+        ],
+        "hl": "38.0%",
+        "snippet": "- 2026-12-02 AVGO: Mizuho target cut (Outperform), target 475.00 (from 530.00, -10.4%), implied upside +38.0% [yahoo]"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "-23.6%",
+      "value": 23.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...negative revision momentum is steepest at FICO (23 target cuts, -23.6% average) and Nvidia (30 cuts, 10 downgrades,...",
+      "section": "Analyst commentary",
+      "source": "[1] Collected news data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "context_words": [
+          "cuts",
+          "downgrad",
+          "average",
+          "target"
+        ],
+        "hl": "23.6%",
+        "snippet": "- FICO: 23 actions, upgrades 0, downgrades 3, target raises 0, target cuts 23, average target change -23.6%; consensus mean target 814.31 vs price 663.20 (upside +22.8%)"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "-14.1%",
+      "value": 14.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...target cuts, -23.6% average) and Nvidia (30 cuts, 10 downgrades, -14.1% average), though consensus implied upside...",
+      "section": "Analyst commentary",
+      "source": "[1] Collected news data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "context_words": [
+          "cuts",
+          "downgrad",
+          "consensu",
+          "average",
+          "target"
+        ],
+        "hl": "14.1%",
+        "snippet": "- NVDA: 61 actions, upgrades 2, downgrades 10, target raises 3, target cuts 30, average target change -14.1%; consensus mean target 239.11 vs price 150.57 (upside +58.8%)"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "58.8%",
+      "value": 58.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...average), though consensus implied upside remains wide at Nvidia (+58.8%), TSMC (+56.9%), ASML (+51.3%), and Broadcom...",
+      "section": "Analyst commentary",
+      "source": "[1] Collected news data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "context_words": [
+          "consensu",
+          "upside"
+        ],
+        "hl": "58.8%",
+        "snippet": "...3, target cuts 30, average target change -14.1%; consensus mean target 239.11 vs price 150.57 (upside +58.8%)"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "56.9%",
+      "value": 56.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...consensus implied upside remains wide at Nvidia (+58.8%), TSMC (+56.9%), ASML (+51.3%), and Broadcom (+50.9%)  .",
+      "section": "Analyst commentary",
+      "source": "[1] Collected news data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "context_words": [
+          "consensu",
+          "upside"
+        ],
+        "hl": "56.9%",
+        "snippet": "...raises 4, target cuts 0, average target change +3.4%; consensus mean target 590.09 vs price 376.05 (upside +56.9%)"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "51.3%",
+      "value": 51.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...upside remains wide at Nvidia (+58.8%), TSMC (+56.9%), ASML (+51.3%), and Broadcom (+50.9%)  .",
+      "section": "Analyst commentary",
+      "source": "[1] Collected news data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "context_words": [
+          "upside"
+        ],
+        "hl": "51.3%",
+        "snippet": "...0, target cuts 1, average target change -2.1%; consensus mean target 2,070.06 vs price 1,368.22 (upside +51.3%)"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "50.9%",
+      "value": 50.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...at Nvidia (+58.8%), TSMC (+56.9%), ASML (+51.3%), and Broadcom (+50.9%)  .",
+      "section": "Analyst commentary",
+      "source": "[1] Collected news data",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "hl": "50.9%",
+        "snippet": "...raises 2, target cuts 3, average target change -6.5%; consensus mean target 519.17 vs price 344.08 (upside +50.9%)"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "23",
+      "value": 23.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...Seaport Global ($724.00, +13.3%), extending its 90-day streak of 23 target raises and 0 cuts (+8.5% average change)...",
+      "section": "Analyst commentary",
+      "source": "[1] Collected news data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "context_words": [
+          "rais",
+          "cuts",
+          "average",
+          "target"
+        ],
+        "hl": "23",
+        "snippet": "- FICO: 23 actions, upgrades 0, downgrades 3, target raises 0, target cuts 23, average target change -23.6%; consensus mean target 814.31 vs price 663.20 (upside +22.8%)"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "19",
+      "value": 19.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...($462.00, +12.4%) lift targets, bringing 90-day revisions to 19 raises and 0 cuts (+7.6% average)  . Truist...",
+      "section": "Analyst commentary",
+      "source": "[1] Collected news data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "context_words": [
+          "rais",
+          "cuts",
+          "average",
+          "target"
+        ],
+        "hl": "19",
+        "snippet": "- V: 22 actions, upgrades 0, downgrades 0, target raises 19, target cuts 0, average target change +7.6%; consensus mean target 454.89 vs price 430.33 (upside +5.7%)"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "90",
+      "value": 90.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...target 10.4% to $475.00 (still +38.0% implied upside)  . Over 90 days, negative revision momentum is steepest at...",
+      "section": "Analyst commentary",
+      "source": "[1] Collected news data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "context_words": [
+          "revision",
+          "days",
+          "negative"
+        ],
+        "hl": "90",
+        "snippet": "...sentiment -1; stock vs MSCI ACWI in the period +10.9%; active stories 3; FLAGS: negative analyst revisions (90 days)"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "23",
+      "value": 23.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": ".... Over 90 days, negative revision momentum is steepest at FICO (23 target cuts, -23.6% average) and Nvidia (30...",
+      "section": "Analyst commentary",
+      "source": "[1] Collected news data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "context_words": [
+          "fico",
+          "cuts",
+          "average",
+          "target"
+        ],
+        "hl": "23",
+        "snippet": "- FICO: 23 actions, upgrades 0, downgrades 3, target raises 0, target cuts 23, average target change -23.6%; consensus mean target 814.31 vs price 663.20 (upside +22.8%)"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "30",
+      "value": 30.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...is steepest at FICO (23 target cuts, -23.6% average) and Nvidia (30 cuts, 10 downgrades, -14.1% average), though...",
+      "section": "Analyst commentary",
+      "source": "[1] Collected news data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "context_words": [
+          "cuts",
+          "downgrad",
+          "average",
+          "target"
+        ],
+        "hl": "30",
+        "snippet": "- NVDA: 61 actions, upgrades 2, downgrades 10, target raises 3, target cuts 30, average target change -14.1%; consensus mean target 239.11 vs price 150.57 (upside +58.8%)"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "10",
+      "value": 10.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...at FICO (23 target cuts, -23.6% average) and Nvidia (30 cuts, 10 downgrades, -14.1% average), though consensus...",
+      "section": "Analyst commentary",
+      "source": "[1] Collected news data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "context_words": [
+          "cuts",
+          "downgrad",
+          "target"
+        ],
+        "hl": "10",
+        "snippet": "- NVDA: 61 actions, upgrades 2, downgrades 10, target raises 3, target cuts 30, average target change -14.1%; consensus mean target 239.11 vs price 150.57..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$7.5B",
+      "value": 7.5,
+      "unit": "billion",
+      "money_mn": 7500.0,
+      "decimals": 1,
+      "context": "...review), and Amazon (NYC delivery regulation and a reported $7.5B Decart deal)  .",
+      "section": "Signals",
+      "source": "[1] Collected news data",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "hl": "7.5B",
+        "snippet": "...period +2.3%; active stories 14; FLAGS: escalating story: NYC delivery fee and regulation dispute; Reported $7.5B acquisition of Decart"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "-9.0%",
+      "value": 9.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...across 6 notable items, yet the stock underperformed MSCI ACWI by -9.0% in the period alongside negative 90-day analyst...",
+      "section": "Signals",
+      "source": "[1] Collected news data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "context_words": [
+          "msci",
+          "acwi",
+          "stock"
+        ],
+        "hl": "9.0%",
+        "snippet": "- FICO: notable news 6 (history n/a); sentiment +6; stock vs MSCI ACWI in the period -9.0%; active stories 5; FLAGS: divergence: positive news, stock underperformed (overhang?) | negative analyst..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "1.4%",
+      "value": 1.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...an escalating US export-curb story but outperformed MSCI ACWI by +1.4%, and Broadcom outperformed by +10.9% despite...",
+      "section": "Signals",
+      "source": "[1] Collected news data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "context_words": [
+          "escalating",
+          "msci",
+          "acwi",
+          "story"
+        ],
+        "hl": "1.4%",
+        "snippet": "- ASML: notable news 3 (history n/a); sentiment -3; stock vs MSCI ACWI in the period +1.4%; active stories 1; FLAGS: escalating story: US Congress weighs tougher chip export curbs"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "10.9%",
+      "value": 10.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...but outperformed MSCI ACWI by +1.4%, and Broadcom outperformed by +10.9% despite negative financing news and negative...",
+      "section": "Signals",
+      "source": "[1] Collected news data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "context_words": [
+          "msci",
+          "acwi",
+          "negative"
+        ],
+        "hl": "10.9%",
+        "snippet": "- AVGO: notable news 1 (history n/a); sentiment -1; stock vs MSCI ACWI in the period +10.9%; active stories 3; FLAGS: negative analyst revisions (90 days)"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "10",
+      "value": 10.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...cannot yet be judged against historical averages  . Across the 10 tracked positions, market reactions disagreed...",
+      "section": "Signals",
+      "source": "[1] Collected news data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "context_words": [
+          "tracked",
+          "position"
+        ],
+        "hl": "10",
+        "snippet": "NEWS OVERVIEW 2026-11-26 to 2026-12-03 (cite as [1]): 10 positions tracked; 1544 items collected, 926 passed the name filter, 293 after de-duplication and the cap of..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "11",
+      "value": 11.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...market reactions disagreed with classified news direction on 11 notable items versus 5 agreements (17 showed no...",
+      "section": "Signals",
+      "source": "[1] Collected news data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "context_words": [
+          "direction",
+          "reaction",
+          "notable"
+        ],
+        "hl": "11",
+        "snippet": "- Market reaction vs. classified direction (notable items with a move above 1%): agrees 5, disagrees 11, no reaction 17."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "5",
+      "value": 5.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...disagreed with classified news direction on 11 notable items versus 5 agreements (17 showed no reaction)  . The...",
+      "section": "Signals",
+      "source": "[1] Collected news data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "context_words": [
+          "direction",
+          "classified",
+          "reaction",
+          "notable"
+        ],
+        "hl": "5",
+        "snippet": "- Market reaction vs. classified direction (notable items with a move above 1%): agrees 5, disagrees 11, no reaction 17."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "17",
+      "value": 17.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...classified news direction on 11 notable items versus 5 agreements (17 showed no reaction)  . The sharpest divergence...",
+      "section": "Signals",
+      "source": "[1] Collected news data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "context_words": [
+          "reaction"
+        ],
+        "hl": "17",
+        "snippet": "...reaction vs. classified direction (notable items with a move above 1%): agrees 5, disagrees 11, no reaction 17."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "6",
+      "value": 6.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...reaction)  . The sharpest divergence is at FICO: sentiment scored +6 across 6 notable items, yet the stock...",
+      "section": "Signals",
+      "source": "[1] Collected news data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "context_words": [
+          "sentiment",
+          "stock",
+          "fico",
+          "notable"
+        ],
+        "hl": "6",
+        "snippet": "- FICO: notable news 6 (history n/a); sentiment +6; stock vs MSCI ACWI in the period -9.0%; active stories 5; FLAGS: divergence:..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "6",
+      "value": 6.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": ".... The sharpest divergence is at FICO: sentiment scored +6 across 6 notable items, yet the stock underperformed MSCI...",
+      "section": "Signals",
+      "source": "[1] Collected news data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "context_words": [
+          "msci",
+          "sentiment",
+          "stock",
+          "fico",
+          "notable"
+        ],
+        "hl": "6",
+        "snippet": "- FICO: notable news 6 (history n/a); sentiment +6; stock vs MSCI ACWI in the period -9.0%; active stories 5; FLAGS: divergence: positive news, stock..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "-3",
+      "value": 3.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...valuation or competitive overhang  . Conversely, ASML logged -3 sentiment on an escalating US export-curb story...",
+      "section": "Signals",
+      "source": "[1] Collected news data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "context_words": [
+          "story",
+          "sentiment"
+        ],
+        "hl": "3",
+        "snippet": "- TSM: notable news 3 (history n/a); sentiment +3; stock vs MSCI ACWI in the period +6.3%; active stories 7"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "10%",
+      "value": 10.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...warned proposed US export curbs could cut projected 2028 revenue by 10%, and a tool delivery for Tesla's Terafab slipped...",
+      "section": "Note ASML",
+      "source": "[1] Collected news data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "context_words": [
+          "projected",
+          "curb",
+          "export",
+          "cut",
+          "revenue"
+        ],
+        "hl": "10%",
+        "snippet": "...volume x0.9 | JPMorgan warns proposed US China export curbs could cut ASML's projected 2028 revenue by 10%.; thesis [0] 'EUV and service growth can sustain revenue expansion above 15% a year as AI capacity spending..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "2.4%",
+      "value": 2.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...for Tesla's Terafab slipped to early 2027  . Shares still posted +2.4% average CAR[0,+1] on notable news, contradicting...",
+      "section": "Note ASML",
+      "source": "[1] Collected news data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "context_words": [
+          "notable",
+          "average",
+          "car"
+        ],
+        "hl": "2.4%",
+        "snippet": "- ASML (ASML Holding N.V. - New York Re): 13 relevant (3 / 6 / 4), average CAR[0,+1] of notable items +2.4%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "-0.9%",
+      "value": 0.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...affair continued despite the Megaspeed probe  . Shares dipped -0.9% CAR[0,+1] on the day  .",
+      "section": "Note NVDA",
+      "source": "[1] Collected news data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "context_words": [
+          "day",
+          "car"
+        ],
+        "hl": "1.0%",
+        "snippet": "...U.S. Export Curbs, JPMorgan Warns | legal/regulatory, negative, materiality 2 | AR day 0 -1.4%, CAR[0,+1] -1.0%, volume x0.9 | JPMorgan warns proposed US China export curbs could cut ASML's projected 2028 revenue by..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "-9.0%",
+      "value": 9.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...fraud and AI-agent tools  . Yet shares underperformed MSCI ACWI by -9.0% (-3.9% average CAR[0,+1])  .",
+      "section": "Note FICO",
+      "source": "[1] Collected news data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "context_words": [
+          "msci",
+          "acwi"
+        ],
+        "hl": "9.0%",
+        "snippet": "- FICO: notable news 6 (history n/a); sentiment +6; stock vs MSCI ACWI in the period -9.0%; active stories 5; FLAGS: divergence: positive news, stock underperformed (overhang?) | negative analyst..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "-3.9%",
+      "value": 3.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...and AI-agent tools  . Yet shares underperformed MSCI ACWI by -9.0% (-3.9% average CAR[0,+1])  .",
+      "section": "Note FICO",
+      "source": "[1] Collected news data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "context_words": [
+          "msci",
+          "acwi"
+        ],
+        "hl": "4.0%",
+        "snippet": "- MCO: notable news 1 (history n/a); sentiment +1; stock vs MSCI ACWI in the period -4.0%; active stories 1"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$16 billion",
+      "value": 16.0,
+      "unit": "billion",
+      "money_mn": 16000.0,
+      "decimals": 0,
+      "context": "...headwind despite healthy spending  . Mastercard also authorized a $16 billion buyback and $1.00 quarterly dividend  .",
+      "section": "Note MA",
+      "source": "[1] Collected news data",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "hl": "16 Billion",
+        "snippet": "* 2026-12-01 [finnhub/Yahoo] Mastercard Board of Directors Announces Quarterly Dividend and $16 Billion Share Repurchase Program | capital markets, positive, materiality 2 | AR day 0 -1.3%, CAR[0,+1] +0.3%,..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$1.00",
+      "value": 1.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...spending  . Mastercard also authorized a $16 billion buyback and $1.00 quarterly dividend  .",
+      "section": "Note MA",
+      "source": "[1] Collected news data",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "hl": "1",
+        "snippet": "NEWS OVERVIEW 2026-11-26 to 2026-12-03 (cite as [1]): 10 positions tracked; 1544 items collected, 926 passed the name filter, 293 after de-duplication and the..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$2.4 billion",
+      "value": 2.4,
+      "unit": "billion",
+      "money_mn": 2400.0,
+      "decimals": 1,
+      "context": "Visa completed its $2.4 billion BioCatch acquisition and won processing deals...",
+      "section": "Note V",
+      "source": "[1] Collected news data",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "hl": "2.4bn",
+        "snippet": "* 2026-12-02 [finnhub/Yahoo] Visa completes $2.4bn acquisition of fraud intelligence firm BioCatch | m&a, positive, materiality 2 | AR day 0 +1.8%, CAR[0,+1]..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "10.9%",
+      "value": 10.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...financing questions  . Shares still outperformed MSCI ACWI by +10.9% (+0.4% CAR[0,+1])  .",
+      "section": "Note AVGO",
+      "source": "[1] Collected news data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "context_words": [
+          "msci",
+          "acwi"
+        ],
+        "hl": "10.9%",
+        "snippet": "- AVGO: notable news 1 (history n/a); sentiment -1; stock vs MSCI ACWI in the period +10.9%; active stories 3; FLAGS: negative analyst revisions (90 days)"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "0.4%",
+      "value": 0.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...questions  . Shares still outperformed MSCI ACWI by +10.9% (+0.4% CAR[0,+1])  .",
+      "section": "Note AVGO",
+      "source": "[1] Collected news data",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "hl": "0.4%",
+        "snippet": "- AVGO (Broadcom Inc.): 17 relevant (6 / 3 / 8), average CAR[0,+1] of notable items +0.4%"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$25 million",
+      "value": 25.0,
+      "unit": "million",
+      "money_mn": 25.0,
+      "decimals": 0,
+      "context": "Amazon expanded its OpenAI partnership on Bedrock ($25 million credits), launched the free Ergo AI model,...",
+      "section": "Note AMZN",
+      "source": "[1] Collected news data",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "hl": "25 Million",
+        "snippet": "* 2026-12-03 [finnhub/Yahoo] OpenAI, Amazon Expand AI Partnership With Cyber Models and $25 Million in AWS Credits: Greg Brockman Hails Faster Growth on Bedrock Than Any Other Provider | product/business,..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$486 billion",
+      "value": 486.0,
+      "unit": "billion",
+      "money_mn": 486000.0,
+      "decimals": 0,
+      "context": "...Blue Origin launches, cut white-collar jobs, and joined Big Tech's $486 billion equity raising spree (-1.6% CAR[0,+1])  .",
+      "section": "Note AMZN",
+      "source": "[1] Collected news data",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "hl": "486 Billion",
+        "snippet": "* 2026-12-03 [google/Bloomberg.com] Amazon Deal Adds to Big Tech’s $486 Billion Equity Raising Spree - Bloomberg.com | capital markets, neutral, materiality 2 | AR day 0 -1.6%, CAR[0,+1]..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "-1.6%",
+      "value": 1.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...jobs, and joined Big Tech's $486 billion equity raising spree (-1.6% CAR[0,+1])  .",
+      "section": "Note AMZN",
+      "source": "[1] Collected news data",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "hl": "1.6%",
+        "snippet": "- AMZN (Amazon.com): 16 relevant (3 / 1 / 12), average CAR[0,+1] of notable items -1.6%"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "120",
+      "value": 120.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...($25 million credits), launched the free Ergo AI model, ordered 120 Blue Origin launches, cut white-collar jobs, and...",
+      "section": "Note AMZN",
+      "source": "[1] Collected news data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "context_words": [
+          "origin",
+          "blue",
+          "launch"
+        ],
+        "hl": "120",
+        "snippet": "* 2026-12-03 [finnhub/Yahoo] Amazon orders 120 more Blue Origin launches for satellite network | product/business, neutral, materiality 2 | AR day 0 -1.6%,..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "-25%",
+      "value": 25.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "Proposed US tariffs on Taiwan (15-25%) spared chips, lifting shares +4.2% CAR[0,+1]  ....",
+      "section": "Note TSM",
+      "source": "[1] Collected news data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "context_words": [
+          "tariff",
+          "proposed",
+          "taiwan",
+          "chip",
+          "car"
+        ],
+        "hl": "25%",
+        "snippet": "...positive, materiality 2 | AR day 0 +1.5%, CAR[0,+1] +4.2%, volume x0.6 | Proposed U.S. tariffs of up to 15-25% on Taiwan exempt chips, smartphones, PCs, and servers."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "4.2%",
+      "value": 4.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "Proposed US tariffs on Taiwan (15-25%) spared chips, lifting shares +4.2% CAR[0,+1]  . TSMC also reached version 0.9 of...",
+      "section": "Note TSM",
+      "source": "[1] Collected news data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "context_words": [
+          "tariff",
+          "proposed",
+          "car"
+        ],
+        "hl": "4.2%",
+        "snippet": "...That’s Good News for TSMC and Apple | legal/regulatory, positive, materiality 2 | AR day 0 +1.5%, CAR[0,+1] +4.2%, volume x0.6 | Proposed U.S. tariffs of up to 15-25% on Taiwan exempt chips, smartphones, PCs, and servers."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "5.4%",
+      "value": 5.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...CAR[0,+1]  . TSMC also reached version 0.9 of its A14 process kit (+5.4% CAR[0,+1]) and saw Ayar Labs and MediaTek tape...",
+      "section": "Note TSM",
+      "source": "[1] Collected news data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "context_words": [
+          "version",
+          "kit",
+          "tsmc",
+          "car"
+        ],
+        "hl": "5.4%",
+        "snippet": "...Version 0.9 Of Its A14 Process Kit | product/business, positive, materiality 2 | AR day 0 +2.8%, CAR[0,+1] +5.4%, volume x1.1 | TSMC released version 0.9 of its A14 1.4nm-class Process Design Kit for customers.; thesis..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "15",
+      "value": 15.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "Proposed US tariffs on Taiwan (15-25%) spared chips, lifting shares +4.2%...",
+      "section": "Note TSM",
+      "source": "[1] Collected news data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "context_words": [
+          "tariff",
+          "proposed",
+          "taiwan",
+          "chip"
+        ],
+        "hl": "15",
+        "snippet": "...positive, materiality 2 | AR day 0 +1.5%, CAR[0,+1] +4.2%, volume x0.6 | Proposed U.S. tariffs of up to 15-25% on Taiwan exempt chips, smartphones, PCs, and servers."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "0.9",
+      "value": 0.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...chips, lifting shares +4.2% CAR[0,+1]  . TSMC also reached version 0.9 of its A14 process kit (+5.4% CAR[0,+1]) and saw...",
+      "section": "Note TSM",
+      "source": "[1] Collected news data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "context_words": [
+          "reached",
+          "version",
+          "process",
+          "kit",
+          "tsmc"
+        ],
+        "hl": "0.9",
+        "snippet": "...A14 process kit reaches version 0.9 | new, positive | since 2026-11-29 (1 updates) | TSMC reached version 0.9 of its A14 process kit."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "0.1%",
+      "value": 0.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...ratings coverage across Latin America's six largest economies (+0.1% CAR[0,+1])  .",
+      "section": "Note MCO",
+      "source": "[1] Collected news data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "context_words": [
+          "economy",
+          "car"
+        ],
+        "hl": "0.1%",
+        "snippet": "...Latin America’s Largest Economies | product/business, positive, materiality 2 | AR day 0 -1.5%, CAR[0,+1] +0.1%, volume x1.1 | Moody's Local expanded into Colombia, extending domestic ratings coverage across Latin..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "0.3%",
+      "value": 0.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...daily price assessments, entering compute pricing transparency (+0.3% CAR[0,+1])  .",
+      "section": "Note SPGI",
+      "source": "[1] Collected news data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "context_words": [
+          "transparency",
+          "car"
+        ],
+        "hl": "0.3%",
+        "snippet": "...to improve market transparency | product/business, positive, materiality 2 | AR day 0 -1.3%, CAR[0,+1] +0.3%, volume x1.1 | S&P Global Energy launched Platts US GPU Compute daily price assessments, entering compute..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "10%",
+      "value": 10.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "JPMorgan warns proposed US export curbs could cut 2028 revenue by 10%, and a Tesla Terafab tool delivery slipped to...",
+      "section": "Alert ASML",
+      "source": "[1] Collected news data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "context_words": [
+          "curb",
+          "export",
+          "cut",
+          "revenue"
+        ],
+        "hl": "10%",
+        "snippet": "...volume x0.9 | JPMorgan warns proposed US China export curbs could cut ASML's projected 2028 revenue by 10%.; thesis [0] 'EUV and service growth can sustain revenue expansion above 15% a year as AI capacity spending..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "0.9",
+      "value": 0.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "TSMC reached version 0.9 of its A14 process kit and saw optical engines...",
+      "section": "Alert TSM",
+      "source": "[1] Collected news data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Collected news data",
+        "origin": null,
+        "context_words": [
+          "reached",
+          "version",
+          "process",
+          "kit",
+          "tsmc"
+        ],
+        "hl": "0.9",
+        "snippet": "...A14 process kit reaches version 0.9 | new, positive | since 2026-11-29 (1 updates) | TSMC reached version 0.9 of its A14 process kit."
+      }
+    }
+  ]
+}

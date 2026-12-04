@@ -1,0 +1,494 @@
+{
+ "cik": 1336528,
+ "sec_name": "Pershing Square Capital Management, L.P.",
+ "quarters": [
+  {
+   "form": "13F-HR",
+   "filed": "2025-05-15",
+   "period": "2025-03-31",
+   "acc": "0001172661-25-002315",
+   "rows": [
+    {
+     "cusip": "90353T100",
+     "name": "UBER TECHNOLOGIES INC",
+     "value": 2207742590.0,
+     "shares": 30301161.0,
+     "w": 0.18504420318911974,
+     "t": "UBER"
+    },
+    {
+     "cusip": "11271J107",
+     "name": "BROOKFIELD CORP",
+     "value": 2149054073.0,
+     "shares": 41004657.0,
+     "w": 0.180125165112033,
+     "t": "BN"
+    },
+    {
+     "cusip": "76131D103",
+     "name": "RESTAURANT BRANDS INTL INC",
+     "value": 1532780909.0,
+     "shares": 23000914.0,
+     "w": 0.12847159956695842,
+     "t": "QSR"
+    },
+    {
+     "cusip": "44267T102",
+     "name": "HOWARD HUGHES HOLDINGS INC",
+     "value": 1396560901.0,
+     "shares": 18852064.0,
+     "w": 0.11705418027498583,
+     "t": "HHH"
+    },
+    {
+     "cusip": "169656105",
+     "name": "CHIPOTLE MEXICAN GRILL INC",
+     "value": 1081582497.0,
+     "shares": 21541177.0,
+     "w": 0.09065394319392257,
+     "t": "CMG"
+    },
+    {
+     "cusip": "13646K108",
+     "name": "CANADIAN PACIFIC KANSAS CITY",
+     "value": 1039093677.0,
+     "shares": 14799796.0,
+     "w": 0.08709269928942104,
+     "t": "CP"
+    },
+    {
+     "cusip": "02079K107",
+     "name": "ALPHABET INC",
+     "value": 988003363.0,
+     "shares": 6324031.0,
+     "w": 0.08281051236797747,
+     "t": "GOOG"
+    },
+    {
+     "cusip": "02079K305",
+     "name": "ALPHABET INC",
+     "value": 686289227.0,
+     "shares": 4437980.0,
+     "w": 0.05752203347560184,
+     "t": "GOOGL"
+    },
+    {
+     "cusip": "43300A203",
+     "name": "HILTON WORLDWIDE HLDGS INC",
+     "value": 682825214.0,
+     "shares": 3000770.0,
+     "w": 0.057231693683125515,
+     "t": "HLT"
+    },
+    {
+     "cusip": "812215200",
+     "name": "SEAPORT ENTMT GROUP INC",
+     "value": 107860557.0,
+     "shares": 5023780.0,
+     "w": 0.009040442901271217,
+     "t": "SPTX"
+    },
+    {
+     "cusip": "42806J700",
+     "name": "HERTZ GLOBAL HLDGS INC",
+     "value": 59100000.0,
+     "shares": 15000000.0,
+     "w": 0.004953526945583351,
+     "t": "HTZ"
+    }
+   ],
+   "n_options": 0
+  },
+  {
+   "form": "13F-HR",
+   "filed": "2025-08-14",
+   "period": "2025-06-30",
+   "acc": "0001172661-25-003509",
+   "rows": [
+    {
+     "cusip": "90353T100",
+     "name": "UBER TECHNOLOGIES INC",
+     "value": 2827098321.0,
+     "shares": 30301161.0,
+     "w": 0.20591984127494878,
+     "t": "UBER"
+    },
+    {
+     "cusip": "11271J107",
+     "name": "BROOKFIELD CORP",
+     "value": 2545770554.0,
+     "shares": 41160397.0,
+     "w": 0.18542852383594846,
+     "t": "BN"
+    },
+    {
+     "cusip": "76131D103",
+     "name": "RESTAURANT BRANDS INTL INC",
+     "value": 1524730589.0,
+     "shares": 23000914.0,
+     "w": 0.11105813991035197,
+     "t": "QSR"
+    },
+    {
+     "cusip": "023135106",
+     "name": "AMAZON COM INC",
+     "value": 1277577297.0,
+     "shares": 5823316.0,
+     "w": 0.09305601869611031,
+     "t": "AMZN"
+    },
+    {
+     "cusip": "44267T102",
+     "name": "HOWARD HUGHES HOLDINGS INC",
+     "value": 1272514320.0,
+     "shares": 18852064.0,
+     "w": 0.09268724219743872,
+     "t": "HHH"
+    },
+    {
+     "cusip": "169656105",
+     "name": "CHIPOTLE MEXICAN GRILL INC",
+     "value": 1209537089.0,
+     "shares": 21541177.0,
+     "w": 0.0881001143585779,
+     "t": "CMG"
+    },
+    {
+     "cusip": "02079K107",
+     "name": "ALPHABET INC",
+     "value": 1121819859.0,
+     "shares": 6324031.0,
+     "w": 0.08171097750242179,
+     "t": "GOOG"
+    },
+    {
+     "cusip": "02079K305",
+     "name": "ALPHABET INC",
+     "value": 945117965.0,
+     "shares": 5362980.0,
+     "w": 0.0688403865876381,
+     "t": "GOOGL"
+    },
+    {
+     "cusip": "43300A203",
+     "name": "HILTON WORLDWIDE HLDGS INC",
+     "value": 807164145.0,
+     "shares": 3030578.0,
+     "w": 0.05879212314145396,
+     "t": "HLT"
+    },
+    {
+     "cusip": "42806J700",
+     "name": "HERTZ GLOBAL HLDGS INC",
+     "value": 104096897.0,
+     "shares": 15241127.0,
+     "w": 0.007582197035111426,
+     "t": "HTZ"
+    },
+    {
+     "cusip": "812215200",
+     "name": "SEAPORT ENTMT GROUP INC",
+     "value": 93693497.0,
+     "shares": 5023780.0,
+     "w": 0.006824435459998594,
+     "t": "SPTX"
+    }
+   ],
+   "n_options": 0
+  },
+  {
+   "form": "13F-HR",
+   "filed": "2025-11-14",
+   "period": "2025-09-30",
+   "acc": "0001172661-25-005039",
+   "rows": [
+    {
+     "cusip": "90353T100",
+     "name": "UBER TECHNOLOGIES INC",
+     "value": 2965602648.0,
+     "shares": 30270518.0,
+     "w": 0.20252292245090764,
+     "t": "UBER"
+    },
+    {
+     "cusip": "11271J107",
+     "name": "BROOKFIELD CORP",
+     "value": 2813167442.0,
+     "shares": 41020231.0,
+     "w": 0.19211302366546315,
+     "t": "BN"
+    },
+    {
+     "cusip": "44267T102",
+     "name": "HOWARD HUGHES HOLDINGS INC",
+     "value": 1549074099.0,
+     "shares": 18852064.0,
+     "w": 0.105787271883528,
+     "t": "HHH"
+    },
+    {
+     "cusip": "02079K107",
+     "name": "ALPHABET INC",
+     "value": 1540217750.0,
+     "shares": 6324031.0,
+     "w": 0.10518246608362262,
+     "t": "GOOG"
+    },
+    {
+     "cusip": "76131D103",
+     "name": "RESTAURANT BRANDS INTL INC",
+     "value": 1469799913.0,
+     "shares": 22915496.0,
+     "w": 0.10037358646128704,
+     "t": "QSR"
+    },
+    {
+     "cusip": "023135106",
+     "name": "AMAZON COM INC",
+     "value": 1278625494.0,
+     "shares": 5823316.0,
+     "w": 0.08731816177050954,
+     "t": "AMZN"
+    },
+    {
+     "cusip": "02079K305",
+     "name": "ALPHABET INC",
+     "value": 1177569836.0,
+     "shares": 4843973.0,
+     "w": 0.08041700554104578,
+     "t": "GOOGL"
+    },
+    {
+     "cusip": "169656105",
+     "name": "CHIPOTLE MEXICAN GRILL INC",
+     "value": 844198727.0,
+     "shares": 21541177.0,
+     "w": 0.05765087694289648,
+     "t": "CMG"
+    },
+    {
+     "cusip": "43300A203",
+     "name": "HILTON WORLDWIDE HLDGS INC",
+     "value": 786253156.0,
+     "shares": 3030578.0,
+     "w": 0.05369373643052175,
+     "t": "HLT"
+    },
+    {
+     "cusip": "812215200",
+     "name": "SEAPORT ENTMT GROUP INC",
+     "value": 115145038.0,
+     "shares": 5023780.0,
+     "w": 0.007863329100143429,
+     "t": "SPTX"
+    },
+    {
+     "cusip": "42806J700",
+     "name": "HERTZ GLOBAL HLDGS INC",
+     "value": 103639664.0,
+     "shares": 15241127.0,
+     "w": 0.007077619670074601,
+     "t": "HTZ"
+    }
+   ],
+   "n_options": 0
+  },
+  {
+   "form": "13F-HR",
+   "filed": "2026-02-17",
+   "period": "2025-12-31",
+   "acc": "0001172661-26-001091",
+   "rows": [
+    {
+     "cusip": "11271J107",
+     "name": "BROOKFIELD CORP",
+     "value": 2817787754.0,
+     "shares": 61403089.0,
+     "w": 0.18147970230018573,
+     "t": "BN"
+    },
+    {
+     "cusip": "90353T100",
+     "name": "UBER TECHNOLOGIES INC",
+     "value": 2468273945.0,
+     "shares": 30207734.0,
+     "w": 0.1589692552599208,
+     "t": "UBER"
+    },
+    {
+     "cusip": "023135106",
+     "name": "AMAZON COM INC",
+     "value": 2217677936.0,
+     "shares": 9607824.0,
+     "w": 0.14282961200738128,
+     "t": "AMZN"
+    },
+    {
+     "cusip": "02079K107",
+     "name": "ALPHABET INC",
+     "value": 1934222720.0,
+     "shares": 6163871.0,
+     "w": 0.1245736705717316,
+     "t": "GOOG"
+    },
+    {
+     "cusip": "30303M102",
+     "name": "META PLATFORMS INC",
+     "value": 1764796161.0,
+     "shares": 2673569.0,
+     "w": 0.11366174810865141,
+     "t": "META"
+    },
+    {
+     "cusip": "76131D103",
+     "name": "RESTAURANT BRANDS INTL INC",
+     "value": 1560199922.0,
+     "shares": 22866773.0,
+     "w": 0.10048472138165626,
+     "t": "QSR"
+    },
+    {
+     "cusip": "44267T102",
+     "name": "HOWARD HUGHES HOLDINGS INC",
+     "value": 1503829145.0,
+     "shares": 18852064.0,
+     "w": 0.09685415984845779,
+     "t": "HHH"
+    },
+    {
+     "cusip": "43300A203",
+     "name": "HILTON WORLDWIDE HLDGS INC",
+     "value": 869983734.0,
+     "shares": 3028664.0,
+     "w": 0.05603132770670845,
+     "t": "HLT"
+    },
+    {
+     "cusip": "02079K305",
+     "name": "ALPHABET INC",
+     "value": 212306961.0,
+     "shares": 678297.0,
+     "w": 0.013673636001804108,
+     "t": "GOOGL"
+    },
+    {
+     "cusip": "812215200",
+     "name": "SEAPORT ENTMT GROUP INC",
+     "value": 99320131.0,
+     "shares": 5023780.0,
+     "w": 0.006396715927489068,
+     "t": "SPTX"
+    },
+    {
+     "cusip": "42806J700",
+     "name": "HERTZ GLOBAL HLDGS INC",
+     "value": 78339393.0,
+     "shares": 15241127.0,
+     "w": 0.0050454508860134865,
+     "t": "HTZ"
+    }
+   ],
+   "n_options": 0
+  },
+  {
+   "form": "13F-HR",
+   "filed": "2026-05-15",
+   "period": "2026-03-31",
+   "acc": "0001172661-26-002336",
+   "rows": [
+    {
+     "cusip": "11271J107",
+     "name": "BROOKFIELD CORP",
+     "value": 2415946008.0,
+     "shares": 59697208.0,
+     "w": 0.17616254803282663,
+     "t": "BN"
+    },
+    {
+     "cusip": "023135106",
+     "name": "AMAZON COM INC",
+     "value": 2385104083.0,
+     "shares": 11451981.0,
+     "w": 0.1739136599880416,
+     "t": "AMZN"
+    },
+    {
+     "cusip": "90353T100",
+     "name": "UBER TECHNOLOGIES INC",
+     "value": 2154934398.0,
+     "shares": 29958771.0,
+     "w": 0.15713047110250872,
+     "t": "UBER"
+    },
+    {
+     "cusip": "594918104",
+     "name": "MICROSOFT CORP",
+     "value": 2092970053.0,
+     "shares": 5654078.0,
+     "w": 0.15261224227361964,
+     "t": "MSFT"
+    },
+    {
+     "cusip": "76131D103",
+     "name": "RESTAURANT BRANDS INTL INC",
+     "value": 1673501194.0,
+     "shares": 22645483.0,
+     "w": 0.1220260028555314,
+     "t": "QSR"
+    },
+    {
+     "cusip": "30303M102",
+     "name": "META PLATFORMS INC",
+     "value": 1522358404.0,
+     "shares": 2660861.0,
+     "w": 0.11100518578634862,
+     "t": "META"
+    },
+    {
+     "cusip": "44267T102",
+     "name": "HOWARD HUGHES HOLDINGS INC",
+     "value": 1192581569.0,
+     "shares": 18852064.0,
+     "w": 0.08695898303867486,
+     "t": "HHH"
+    },
+    {
+     "cusip": "812215200",
+     "name": "SEAPORT ENTMT GROUP INC",
+     "value": 107910794.0,
+     "shares": 5023780.0,
+     "w": 0.007868487279242815,
+     "t": "SPTX"
+    },
+    {
+     "cusip": "02079K107",
+     "name": "ALPHABET INC",
+     "value": 89421720.0,
+     "shares": 311726.0,
+     "w": 0.0065203270240789145,
+     "t": "GOOG"
+    },
+    {
+     "cusip": "42806J700",
+     "name": "HERTZ GLOBAL HLDGS INC",
+     "value": 70261595.0,
+     "shares": 15241127.0,
+     "w": 0.00512323601730528,
+     "t": "HTZ"
+    },
+    {
+     "cusip": "02079K305",
+     "name": "ALPHABET INC",
+     "value": 9310043.0,
+     "shares": 32376.0,
+     "w": 0.0006788566018215343,
+     "t": "GOOGL"
+    }
+   ],
+   "n_options": 0
+  }
+ ],
+ "checked": 1796377441.006222,
+ "updated": "2026-12-04T10:44",
+ "error": null
+}

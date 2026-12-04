@@ -81,3 +81,7 @@ ai_in_finance/reports/earnings_cache/
 
 # Screenshots fuer die README gehoeren ins Repository
 !ai_in_finance/docs/img/*.png
+
+# Demo-Datenpaket (Valley Forge) gehoert vollstaendig ins Repository, auch Grafiken und Tabellen
+!ai_in_finance/demo_data/**/*.png
+!ai_in_finance/demo_data/**/*.csv

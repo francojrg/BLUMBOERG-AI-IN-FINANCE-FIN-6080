@@ -1,0 +1,462 @@
+{
+ "cik": 1647251,
+ "sec_name": "TCI Fund Management Ltd",
+ "quarters": [
+  {
+   "form": "13F-HR",
+   "filed": "2025-11-14",
+   "period": "2025-09-30",
+   "acc": "0001647251-25-000014",
+   "rows": [
+    {
+     "cusip": "369604301",
+     "name": "GE AEROSPACE",
+     "value": 14292087853.0,
+     "shares": 47510431.0,
+     "w": 0.2711994378340575,
+     "t": "GEV"
+    },
+    {
+     "cusip": "92826C839",
+     "name": "VISA INC",
+     "value": 9578218484.0,
+     "shares": 28057351.0,
+     "w": 0.1817514344321165,
+     "t": "V"
+    },
+    {
+     "cusip": "594918104",
+     "name": "MICROSOFT CORP",
+     "value": 8593932062.0,
+     "shares": 16592204.0,
+     "w": 0.16307411261184349,
+     "t": "MSFT"
+    },
+    {
+     "cusip": "615369105",
+     "name": "MOODYS CORP",
+     "value": 6341224074.0,
+     "shares": 13308479.0,
+     "w": 0.12032786404175426,
+     "t": "MCO"
+    },
+    {
+     "cusip": "78409V104",
+     "name": "S&P GLOBAL INC",
+     "value": 5446221628.0,
+     "shares": 11189870.0,
+     "w": 0.10334474983815965,
+     "t": "SPGI"
+    },
+    {
+     "cusip": "13646K108",
+     "name": "CANADIAN PACIFIC KANSAS CITY",
+     "value": 3713514827.0,
+     "shares": 49865735.0,
+     "w": 0.07046578105517591,
+     "t": "CP"
+    },
+    {
+     "cusip": "02079K107",
+     "name": "ALPHABET INC",
+     "value": 1850205267.0,
+     "shares": 7596819.0,
+     "w": 0.03510856030616174,
+     "t": "GOOG"
+    },
+    {
+     "cusip": "136375102",
+     "name": "CANADIAN NATL RY CO",
+     "value": 1769673250.0,
+     "shares": 18767774.0,
+     "w": 0.03358042544142549,
+     "t": null
+    },
+    {
+     "cusip": "N3168P101",
+     "name": "FERROVIAL SE",
+     "value": 1114470781.0,
+     "shares": 19470666.0,
+     "w": 0.021147634439305524,
+     "t": null
+    }
+   ],
+   "n_options": 0
+  },
+  {
+   "form": "13F-HR",
+   "filed": "2026-02-17",
+   "period": "2025-12-31",
+   "acc": "0001647251-26-000002",
+   "rows": [
+    {
+     "cusip": "369604301",
+     "name": "GE AEROSPACE",
+     "value": 14634638061.0,
+     "shares": 47510431.0,
+     "w": 0.27278585219312934,
+     "t": "GEV"
+    },
+    {
+     "cusip": "92826C839",
+     "name": "VISA INC",
+     "value": 9723165755.0,
+     "shares": 27724233.0,
+     "w": 0.18123728413625623,
+     "t": "V"
+    },
+    {
+     "cusip": "594918104",
+     "name": "MICROSOFT CORP",
+     "value": 8116088110.0,
+     "shares": 16781953.0,
+     "w": 0.15128177426272427,
+     "t": "MSFT"
+    },
+    {
+     "cusip": "615369105",
+     "name": "MOODYS CORP",
+     "value": 6798636497.0,
+     "shares": 13308479.0,
+     "w": 0.1267248183969595,
+     "t": "MCO"
+    },
+    {
+     "cusip": "78409V104",
+     "name": "S&P GLOBAL INC",
+     "value": 6161498103.0,
+     "shares": 11790310.0,
+     "w": 0.11484872422586967,
+     "t": "SPGI"
+    },
+    {
+     "cusip": "13646K108",
+     "name": "CANADIAN PACIFIC KANSAS CITY",
+     "value": 3508630329.0,
+     "shares": 47654423.0,
+     "w": 0.06539995798580925,
+     "t": "CP"
+    },
+    {
+     "cusip": "02079K107",
+     "name": "ALPHABET INC",
+     "value": 2383881802.0,
+     "shares": 7596819.0,
+     "w": 0.044434937589555114,
+     "t": "GOOG"
+    },
+    {
+     "cusip": "N3168P101",
+     "name": "FERROVIAL SE",
+     "value": 1348162940.0,
+     "shares": 20740214.0,
+     "w": 0.025129407023952412,
+     "t": null
+    },
+    {
+     "cusip": "136375102",
+     "name": "CANADIAN NATL RY CO",
+     "value": 974114657.0,
+     "shares": 9849934.0,
+     "w": 0.01815724418574419,
+     "t": null
+    }
+   ],
+   "n_options": 0
+  },
+  {
+   "form": "13F-HR",
+   "filed": "2026-05-15",
+   "period": "2026-03-31",
+   "acc": "0001647251-26-000004",
+   "rows": [
+    {
+     "cusip": "369604301",
+     "name": "GE AEROSPACE",
+     "value": 13482035005.0,
+     "shares": 47510431.0,
+     "w": 0.2984674584931167,
+     "t": "GEV"
+    },
+    {
+     "cusip": "92826C839",
+     "name": "VISA INC",
+     "value": 9208688518.0,
+     "shares": 30468133.0,
+     "w": 0.2038634269235236,
+     "t": "V"
+    },
+    {
+     "cusip": "615369105",
+     "name": "MOODYS CORP",
+     "value": 6253219279.0,
+     "shares": 14334027.0,
+     "w": 0.13843477374974295,
+     "t": "MCO"
+    },
+    {
+     "cusip": "78409V104",
+     "name": "S&P GLOBAL INC",
+     "value": 5969778755.0,
+     "shares": 14035310.0,
+     "w": 0.132159921859738,
+     "t": "SPGI"
+    },
+    {
+     "cusip": "13646K108",
+     "name": "CANADIAN PACIFIC KANSAS CITY",
+     "value": 3659637907.0,
+     "shares": 46521923.0,
+     "w": 0.08101765235754621,
+     "t": "CP"
+    },
+    {
+     "cusip": "02079K107",
+     "name": "ALPHABET INC",
+     "value": 2539863890.0,
+     "shares": 8854019.0,
+     "w": 0.05622791513933922,
+     "t": "GOOG"
+    },
+    {
+     "cusip": "N3168P101",
+     "name": "FERROVIAL SE",
+     "value": 1327927999.0,
+     "shares": 20740214.0,
+     "w": 0.029397883537343624,
+     "t": null
+    },
+    {
+     "cusip": "136375102",
+     "name": "CANADIAN NATL RY CO",
+     "value": 1013208255.0,
+     "shares": 9849934.0,
+     "w": 0.022430567246112535,
+     "t": null
+    },
+    {
+     "cusip": "594918104",
+     "name": "MICROSOFT CORP",
+     "value": 1009976270.0,
+     "shares": 2728412.0,
+     "w": 0.022359017042565363,
+     "t": "MSFT"
+    },
+    {
+     "cusip": "02079K305",
+     "name": "ALPHABET INC",
+     "value": 706534920.0,
+     "shares": 2457000.0,
+     "w": 0.015641383650971872,
+     "t": "GOOGL"
+    }
+   ],
+   "n_options": 0
+  },
+  {
+   "form": "13F-HR",
+   "filed": "2026-08-14",
+   "period": "2026-06-30",
+   "acc": "0001647251-26-000007",
+   "rows": [
+    {
+     "cusip": "369604301",
+     "name": "GE AEROSPACE",
+     "value": 17725353519.0,
+     "shares": 47428233.0,
+     "w": 0.33589904011585453,
+     "t": "GEV"
+    },
+    {
+     "cusip": "92826C839",
+     "name": "VISA INC",
+     "value": 10462232091.0,
+     "shares": 30494133.0,
+     "w": 0.19826141763938432,
+     "t": "V"
+    },
+    {
+     "cusip": "615369105",
+     "name": "MOODYS CORP",
+     "value": 6492167509.0,
+     "shares": 14334027.0,
+     "w": 0.12302788952597805,
+     "t": "MCO"
+    },
+    {
+     "cusip": "78409V104",
+     "name": "S&P GLOBAL INC",
+     "value": 5735017808.0,
+     "shares": 14081957.0,
+     "w": 0.10867974930314461,
+     "t": "SPGI"
+    },
+    {
+     "cusip": "13646K108",
+     "name": "CANADIAN PACIFIC KANSAS CITY",
+     "value": 3925911608.0,
+     "shares": 45325726.0,
+     "w": 0.07439682031127624,
+     "t": "CP"
+    },
+    {
+     "cusip": "02079K107",
+     "name": "ALPHABET INC",
+     "value": 3511682917.0,
+     "shares": 9938819.0,
+     "w": 0.06654710269937066,
+     "t": "GOOG"
+    },
+    {
+     "cusip": "N3168P101",
+     "name": "FERROVIAL NV",
+     "value": 1434611939.0,
+     "shares": 20940441.0,
+     "w": 0.027186186878152094,
+     "t": null
+    },
+    {
+     "cusip": "136375102",
+     "name": "CANADIAN NATL RY CO",
+     "value": 1124534915.0,
+     "shares": 9433422.0,
+     "w": 0.021310164455697368,
+     "t": null
+    },
+    {
+     "cusip": "02079K305",
+     "name": "ALPHABET INC",
+     "value": 878058090.0,
+     "shares": 2457000.0,
+     "w": 0.0166393786888827,
+     "t": "GOOGL"
+    },
+    {
+     "cusip": "573284106",
+     "name": "MARTIN MARIETTA MATLS INC",
+     "value": 758423360.0,
+     "shares": 1315109.0,
+     "w": 0.014372276318910533,
+     "t": "MLM"
+    },
+    {
+     "cusip": "929160109",
+     "name": "VULCAN MATLS CO",
+     "value": 721890650.0,
+     "shares": 2447004.0,
+     "w": 0.013679974063348909,
+     "t": "VMC"
+    }
+   ],
+   "n_options": 0
+  },
+  {
+   "form": "13F-HR",
+   "filed": "2026-11-16",
+   "period": "2026-09-30",
+   "acc": "0001647251-26-000011",
+   "rows": [
+    {
+     "cusip": "369604301",
+     "name": "GE AEROSPACE",
+     "value": 14792625484.0,
+     "shares": 47368233.0,
+     "w": 0.2983353489618858,
+     "t": "GEV"
+    },
+    {
+     "cusip": "92826C839",
+     "name": "VISA INC",
+     "value": 10917930511.0,
+     "shares": 30384133.0,
+     "w": 0.22019110890516785,
+     "t": "V"
+    },
+    {
+     "cusip": "615369105",
+     "name": "MOODYS CORP",
+     "value": 6484531807.0,
+     "shares": 14279021.0,
+     "w": 0.13077901969385064,
+     "t": "MCO"
+    },
+    {
+     "cusip": "78409V104",
+     "name": "S&P GLOBAL INC",
+     "value": 5554909578.0,
+     "shares": 14081957.0,
+     "w": 0.11203054448967431,
+     "t": "SPGI"
+    },
+    {
+     "cusip": "13646K108",
+     "name": "CANADIAN PACIFIC KANSAS CITY",
+     "value": 3787134760.0,
+     "shares": 44469458.0,
+     "w": 0.0763783394240827,
+     "t": "CP"
+    },
+    {
+     "cusip": "02079K107",
+     "name": "ALPHABET INC",
+     "value": 3430344750.0,
+     "shares": 10067338.0,
+     "w": 0.0691826545029309,
+     "t": "GOOG"
+    },
+    {
+     "cusip": "N3168P101",
+     "name": "FERROVIAL NV",
+     "value": 1127199439.0,
+     "shares": 20940441.0,
+     "w": 0.022733181364419576,
+     "t": null
+    },
+    {
+     "cusip": "136375102",
+     "name": "CANADIAN NATL RY CO",
+     "value": 1122649584.0,
+     "shares": 9433422.0,
+     "w": 0.02264142060290911,
+     "t": null
+    },
+    {
+     "cusip": "573284106",
+     "name": "MARTIN MARIETTA MATLS INC",
+     "value": 864084551.0,
+     "shares": 1800889.0,
+     "w": 0.017426721600840026,
+     "t": "MLM"
+    },
+    {
+     "cusip": "02079K305",
+     "name": "ALPHABET INC",
+     "value": 812471975.0,
+     "shares": 2361288.0,
+     "w": 0.016385807269003766,
+     "t": "GOOGL"
+    },
+    {
+     "cusip": "929160109",
+     "name": "VULCAN MATLS CO",
+     "value": 679306442.0,
+     "shares": 2776873.0,
+     "w": 0.01370014570066209,
+     "t": "VMC"
+    },
+    {
+     "cusip": "60744M106",
+     "name": "MOBILITY GLOBAL INC",
+     "value": 10695615.0,
+     "shares": 623651.0,
+     "w": 0.00021570748457319495,
+     "t": "MBGL"
+    }
+   ],
+   "n_options": 0
+  }
+ ],
+ "checked": 1796377440.2044346,
+ "updated": "2026-12-04T10:44",
+ "error": null
+}

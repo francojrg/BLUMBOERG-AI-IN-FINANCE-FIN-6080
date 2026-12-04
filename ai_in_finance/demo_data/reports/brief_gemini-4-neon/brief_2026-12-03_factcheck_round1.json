@@ -1,0 +1,2107 @@
+{
+  "context_kinds": [
+    "pct",
+    "plain",
+    "multiple"
+  ],
+  "context_matched": 90,
+  "context_match_rate": 0.968,
+  "number_only": [
+    {
+      "kind": "pct",
+      "text": "4.4%",
+      "value": 4.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...(6.4%) reports on            amid customer-financing concerns; MA (4.4%) and V (4.0%) face UK regulatory or FX...",
+      "section": "Summary",
+      "source": "[1] Agent outputs",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "MA · Portfolio snapshot 2026-12-03",
+        "hl": "4.4%",
+        "snippet": "- MA (Mastercard Incorporated): weight 4.4%, share of risk 2.5%, 1-year return 30.2%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "4.0%",
+      "value": 4.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...on            amid customer-financing concerns; MA (4.4%) and V (4.0%) face UK regulatory or FX headwinds; and NVDA...",
+      "section": "Summary",
+      "source": "[1] Agent outputs",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "MCO · News signals 2026-12-03",
+        "hl": "4.0%",
+        "snippet": "stock vs MSCI ACWI in the news week: -4.0%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "19%",
+      "value": 19.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": ".... T1 weakened after Q3 value-added services growth slowed to 19%, while card interchange settlement review...",
+      "section": "MA what",
+      "source": "[1] Agent outputs",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "MA · Earnings review 2026-11-26, thesis evidence",
+        "hl": "19%",
+        "snippet": "...(weakened): Reported VAS growth was 22% in Q1 (signpost met, but 18% currency-neutral), 20% in Q2 and 19% in Q3, so the Q3 signpost was missed [1]. Blended reported net revenue growth was 16%, 14% and 14%, and 15%..."
+      }
+    }
+  ],
+  "total_claims": 93,
+  "matched": 93,
+  "match_rate": 1.0,
+  "by_kind": {
+    "money": {
+      "total": 22,
+      "matched": 22,
+      "context_matched": 22
+    },
+    "pct": {
+      "total": 63,
+      "matched": 63,
+      "context_matched": 60
+    },
+    "plain": {
+      "total": 8,
+      "matched": 8,
+      "context_matched": 8
+    }
+  },
+  "by_source": {
+    "[1] Agent outputs": 93
+  },
+  "unmatched": [],
+  "name_issues": [],
+  "claims": [
+    {
+      "kind": "money",
+      "text": "-$42.4bn",
+      "value": 42.4,
+      "unit": "billion",
+      "money_mn": 42400.0,
+      "decimals": 1,
+      "context": "...thesis (T2) broke as trailing free cash flow swung to -$42.4bn at September 30  . ASML (11.1% weight) faces a...",
+      "section": "Summary",
+      "source": "[1] Agent outputs",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "AMZN · Earnings review 2026-11-26, thesis evidence",
+        "hl": "42.4bn",
+        "snippet": "...Trailing free cash flow was +$1.2bn at March 31, down from $25.9bn a year earlier [1], and an outflow of $42.4bn at September 30 [1] (Yahoo Finance: -$37.6bn [3]). Cash capex was $75.9bn in the September quarter against..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$24.1bn",
+      "value": 24.1,
+      "unit": "billion",
+      "money_mn": 24100.0,
+      "decimals": 1,
+      "context": "...UK regulatory or FX headwinds; and NVDA (3.8%) saw net cash fall to $24.1bn  . Only TSM (4.4% weight) needs no action  .",
+      "section": "Summary",
+      "source": "[1] Agent outputs",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "NVDA · Earnings review 2026-11-26, thesis evidence",
+        "hl": "24.1bn",
+        "snippet": "evidence (weakened): Net cash was $68.2bn in Q1 and $24.1bn in Q2, still positive [2][3]. Net cash fell from $43.4bn a year earlier to $24.1bn in Q2, and total debt..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "7.2%",
+      "value": 7.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "Two positions require decisions. Amazon's (AMZN, 7.2% weight) free-cash-flow thesis (T2) broke as...",
+      "section": "Summary",
+      "source": "[1] Agent outputs",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "AMZN · Portfolio snapshot 2026-12-03",
+        "context_words": [
+          "amzn",
+          "amazon",
+          "weight"
+        ],
+        "hl": "7.2%",
+        "snippet": "- AMZN (Amazon.com, Inc.): weight 7.2%, share of risk 6.1%, 1-year return 19.7%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "11.1%",
+      "value": 11.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...trailing free cash flow swung to -$42.4bn at September 30  . ASML (11.1% weight) faces a thesis challenge after JPMorgan...",
+      "section": "Summary",
+      "source": "[1] Agent outputs",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "ASML · Portfolio snapshot 2026-12-03",
+        "context_words": [
+          "asml",
+          "weight"
+        ],
+        "hl": "11.1%",
+        "snippet": "- ASML (ASML Holding N.V. - New York Re): weight 11.1%, share of risk 12.2%, 1-year return 29.7%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "10%",
+      "value": 10.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...JPMorgan warned proposed US export curbs could cut 2028 revenue by 10%  . Seven positions need reading: SPGI (25.0%...",
+      "section": "Summary",
+      "source": "[1] Agent outputs",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "ASML · News digest 2026-12-03",
+        "context_words": [
+          "proposed",
+          "export",
+          "curb",
+          "cut",
+          "united",
+          "revenue"
+        ],
+        "hl": "10%",
+        "snippet": "...revenue expansion above 15% a year [2]. - JPMorgan warns proposed US export curbs could cut 2028 revenue by 10%, and a Tesla Terafab tool delivery slipped to early 2027 [1]. (news digest 2026-12-03)"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "25.0%",
+      "value": 25.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...cut 2028 revenue by 10%  . Seven positions need reading: SPGI (25.0% weight, acknowledged on           ) sits at the...",
+      "section": "Summary",
+      "source": "[1] Agent outputs",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "SPGI · Portfolio snapshot 2026-12-03",
+        "context_words": [
+          "spgi",
+          "weight"
+        ],
+        "hl": "25.0%",
+        "snippet": "- SPGI (S&P Global Inc.): weight 25.0%, share of risk 20.3%, 1-year return 5.7%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "25%",
+      "value": 25.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...SPGI (25.0% weight, acknowledged on           ) sits at the 25% limit; MCO (17.2%, marked handled on           )...",
+      "section": "Summary",
+      "source": "[1] Agent outputs",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "SPGI · Portfolio snapshot 2026-12-03",
+        "context_words": [
+          "spgi",
+          "weight"
+        ],
+        "hl": "25.0%",
+        "snippet": "- SPGI (S&P Global Inc.): weight 25.0%, share of risk 20.3%, 1-year return 5.7%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "17.2%",
+      "value": 17.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...weight, acknowledged on           ) sits at the 25% limit; MCO (17.2%, marked handled on           ) has weakened...",
+      "section": "Summary",
+      "source": "[1] Agent outputs",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "MCO · Portfolio snapshot 2026-12-03",
+        "context_words": [
+          "mco"
+        ],
+        "hl": "17.2%",
+        "snippet": "- MCO (Moody's Corporation): weight 17.2%, share of risk 15.7%, 1-year return 6.7%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "16.5%",
+      "value": 16.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...on           ) has weakened margin and deleveraging theses; FICO (16.5% weight, 23.7% risk share) underperformed MSCI...",
+      "section": "Summary",
+      "source": "[1] Agent outputs",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "FICO · Portfolio snapshot 2026-12-03",
+        "context_words": [
+          "fico",
+          "risk",
+          "weight",
+          "pershare"
+        ],
+        "hl": "16.5%",
+        "snippet": "- FICO (Fair Isaac Corporation): weight 16.5%, share of risk 23.7%, 1-year return -59.6%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "23.7%",
+      "value": 23.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...) has weakened margin and deleveraging theses; FICO (16.5% weight, 23.7% risk share) underperformed MSCI ACWI by -9.0%...",
+      "section": "Summary",
+      "source": "[1] Agent outputs",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "FICO · Portfolio snapshot 2026-12-03",
+        "context_words": [
+          "fico",
+          "risk",
+          "weight",
+          "pershare"
+        ],
+        "hl": "23.7%",
+        "snippet": "- FICO (Fair Isaac Corporation): weight 16.5%, share of risk 23.7%, 1-year return -59.6%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "-9.0%",
+      "value": 9.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...FICO (16.5% weight, 23.7% risk share) underperformed MSCI ACWI by -9.0% despite positive news; AVGO (6.4%) reports on...",
+      "section": "Summary",
+      "source": "[1] Agent outputs",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "FICO · News signals 2026-12-03",
+        "context_words": [
+          "underperformed",
+          "acwi",
+          "msci",
+          "news"
+        ],
+        "hl": "9.0%",
+        "snippet": "trigger [read] Divergence: positive news, stock underperformed (overhang?) (stock vs MSCI ACWI -9.0%) (news signals 2026-12-03)"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "6.4%",
+      "value": 6.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...underperformed MSCI ACWI by -9.0% despite positive news; AVGO (6.4%) reports on            amid customer-financing...",
+      "section": "Summary",
+      "source": "[1] Agent outputs",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "AVGO · Portfolio snapshot 2026-12-03",
+        "context_words": [
+          "avgo"
+        ],
+        "hl": "6.4%",
+        "snippet": "- AVGO (Broadcom Inc.): weight 6.4%, share of risk 7.9%, 1-year return -2.1%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "4.4%",
+      "value": 4.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...(6.4%) reports on            amid customer-financing concerns; MA (4.4%) and V (4.0%) face UK regulatory or FX...",
+      "section": "Summary",
+      "source": "[1] Agent outputs",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "MA · Portfolio snapshot 2026-12-03",
+        "hl": "4.4%",
+        "snippet": "- MA (Mastercard Incorporated): weight 4.4%, share of risk 2.5%, 1-year return 30.2%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "4.0%",
+      "value": 4.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...on            amid customer-financing concerns; MA (4.4%) and V (4.0%) face UK regulatory or FX headwinds; and NVDA...",
+      "section": "Summary",
+      "source": "[1] Agent outputs",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "MCO · News signals 2026-12-03",
+        "hl": "4.0%",
+        "snippet": "stock vs MSCI ACWI in the news week: -4.0%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "3.8%",
+      "value": 3.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...(4.4%) and V (4.0%) face UK regulatory or FX headwinds; and NVDA (3.8%) saw net cash fall to $24.1bn  . Only TSM (4.4%...",
+      "section": "Summary",
+      "source": "[1] Agent outputs",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "NVDA · Portfolio snapshot 2026-12-03",
+        "context_words": [
+          "nvda"
+        ],
+        "hl": "3.8%",
+        "snippet": "- NVDA (NVIDIA Corporation): weight 3.8%, share of risk 4.8%, 1-year return -9.5%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "4.4%",
+      "value": 4.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...and NVDA (3.8%) saw net cash fall to $24.1bn  . Only TSM (4.4% weight) needs no action  .",
+      "section": "Summary",
+      "source": "[1] Agent outputs",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "TSM · Portfolio snapshot 2026-12-03",
+        "context_words": [
+          "tsm",
+          "weight"
+        ],
+        "hl": "4.4%",
+        "snippet": "- TSM (Taiwan Semiconductor Manufactur): weight 4.4%, share of risk 4.6%, 1-year return 38.2%"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "NT$3.03 trillion",
+      "value": 3.03,
+      "unit": "trillion",
+      "money_mn": 3030000.0,
+      "decimals": 2,
+      "context": "...return) needs no action  . T2 strengthened with Q3 net cash at NT$3.03 trillion and trailing free cash flow at NT$1.46 trillion;...",
+      "section": "No action",
+      "source": "[1] Agent outputs",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "TSM · Earnings review 2026-11-25, thesis evidence",
+        "hl": "3.03 trillion",
+        "snippet": "evidence (strengthened): Net cash was NT$2.36 trillion in Q1, NT$2.53 trillion in Q2 and NT$3.03 trillion in Q3, all above the NT$2 trillion limit [2][3]. At Q3 total debt was NT$1.066 trillion, flat against..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "NT$1.46 trillion",
+      "value": 1.46,
+      "unit": "trillion",
+      "money_mn": 1460000.0,
+      "decimals": 2,
+      "context": "...with Q3 net cash at NT$3.03 trillion and trailing free cash flow at NT$1.46 trillion; proposed US Taiwan tariffs spared chips (+6.3%...",
+      "section": "No action",
+      "source": "[1] Agent outputs",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "TSM · Earnings review 2026-11-25, thesis evidence",
+        "hl": "1.46 trillion",
+        "snippet": "...was NT$1.066 trillion, flat against NT$1.065 trillion at FY2025 year end, and trailing free cash flow was NT$1.46 trillion, above the NT$1.3 trillion signpost [2][3]. Q2 is intact because the quarterly free cash flow margin fell to..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "4.4%",
+      "value": 4.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "TSM (4.4% weight, +38.2% 1-year return) needs no action  ....",
+      "section": "No action",
+      "source": "[1] Agent outputs",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "TSM · Portfolio snapshot 2026-12-03",
+        "context_words": [
+          "tsm",
+          "weight"
+        ],
+        "hl": "4.4%",
+        "snippet": "- TSM (Taiwan Semiconductor Manufactur): weight 4.4%, share of risk 4.6%, 1-year return 38.2%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "38.2%",
+      "value": 38.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "TSM (4.4% weight, +38.2% 1-year return) needs no action  . T2...",
+      "section": "No action",
+      "source": "[1] Agent outputs",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "TSM · Portfolio snapshot 2026-12-03",
+        "context_words": [
+          "weight",
+          "return"
+        ],
+        "hl": "38.2%",
+        "snippet": "- TSM (Taiwan Semiconductor Manufactur): weight 4.4%, share of risk 4.6%, 1-year return 38.2%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "6.3%",
+      "value": 6.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...flow at NT$1.46 trillion; proposed US Taiwan tariffs spared chips (+6.3% vs MSCI ACWI)  .",
+      "section": "No action",
+      "source": "[1] Agent outputs",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "TSM · News signals 2026-12-03",
+        "context_words": [
+          "acwi",
+          "msci"
+        ],
+        "hl": "6.3%",
+        "snippet": "stock vs MSCI ACWI in the news week: +6.3%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "50.6%",
+      "value": 50.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "Portfolio concentration breaches limits: Financial Services is 50.6% and Technology 42.2% against the 35% sector...",
+      "section": "Portfolio",
+      "source": "[1] Agent outputs",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "Portfolio snapshot 2026-12-03",
+        "context_words": [
+          "technology",
+          "sector",
+          "servic",
+          "financial"
+        ],
+        "hl": "50.6%",
+        "snippet": "PORTFOLIO STRUCTURE: top five positions 77.1%, effective number of positions 6.8; sectors: Financial Services 50.6%, Technology 42.2%, Consumer Cyclical 7.2%; sector limit 35%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "42.2%",
+      "value": 42.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...breaches limits: Financial Services is 50.6% and Technology 42.2% against the 35% sector limit, and the top five...",
+      "section": "Portfolio",
+      "source": "[1] Agent outputs",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "Portfolio snapshot 2026-12-03",
+        "context_words": [
+          "technology",
+          "sector",
+          "servic",
+          "financial",
+          "limit"
+        ],
+        "hl": "42.2%",
+        "snippet": "...top five positions 77.1%, effective number of positions 6.8; sectors: Financial Services 50.6%, Technology 42.2%, Consumer Cyclical 7.2%; sector limit 35%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "35%",
+      "value": 35.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...Financial Services is 50.6% and Technology 42.2% against the 35% sector limit, and the top five positions hold...",
+      "section": "Portfolio",
+      "source": "[1] Agent outputs",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "Portfolio snapshot 2026-12-03",
+        "context_words": [
+          "technology",
+          "sector",
+          "servic",
+          "financial",
+          "limit"
+        ],
+        "hl": "35%",
+        "snippet": "...of positions 6.8; sectors: Financial Services 50.6%, Technology 42.2%, Consumer Cyclical 7.2%; sector limit 35%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "77.1%",
+      "value": 77.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...42.2% against the 35% sector limit, and the top five positions hold 77.1% (effective positions: 6.8)  . Realised 1-year...",
+      "section": "Portfolio",
+      "source": "[1] Agent outputs",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "Portfolio snapshot 2026-12-03",
+        "context_words": [
+          "five",
+          "effective",
+          "top",
+          "position"
+        ],
+        "hl": "77.1%",
+        "snippet": "PORTFOLIO STRUCTURE: top five positions 77.1%, effective number of positions 6.8; sectors: Financial Services 50.6%, Technology 42.2%, Consumer Cyclical..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "-10.7%",
+      "value": 10.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...hold 77.1% (effective positions: 6.8)  . Realised 1-year TTWROR is -10.7% vs MSCI ACWI +18.3% (YTD -11.2% vs 18.4%; since...",
+      "section": "Portfolio",
+      "source": "[1] Agent outputs",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "Portfolio manager, transaction history",
+        "context_words": [
+          "ttwror",
+          "ytd",
+          "acwi",
+          "msci"
+        ],
+        "hl": "10.7%",
+        "snippet": "REALISED PERFORMANCE (TTWROR vs MSCI ACWI): YTD -11.2% vs 18.4%; 1 year -10.7% vs 18.3%; 3 years 4.6% vs 17.9%; 5 years 8.3% vs 11.1%; Since start 16.1% vs 11.4%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "18.3%",
+      "value": 18.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...positions: 6.8)  . Realised 1-year TTWROR is -10.7% vs MSCI ACWI +18.3% (YTD -11.2% vs 18.4%; since start 16.1% vs...",
+      "section": "Portfolio",
+      "source": "[1] Agent outputs",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "Portfolio manager, transaction history",
+        "context_words": [
+          "realised",
+          "ttwror",
+          "ytd",
+          "acwi",
+          "msci"
+        ],
+        "hl": "18.4%",
+        "snippet": "REALISED PERFORMANCE (TTWROR vs MSCI ACWI): YTD -11.2% vs 18.4%; 1 year -10.7% vs 18.3%; 3 years 4.6% vs 17.9%; 5 years 8.3% vs 11.1%; Since start 16.1% vs 11.4%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "-11.2%",
+      "value": 11.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...6.8)  . Realised 1-year TTWROR is -10.7% vs MSCI ACWI +18.3% (YTD -11.2% vs 18.4%; since start 16.1% vs 11.4%)  . Data...",
+      "section": "Portfolio",
+      "source": "[1] Agent outputs",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "Portfolio manager, transaction history",
+        "context_words": [
+          "realised",
+          "ttwror",
+          "ytd",
+          "acwi",
+          "msci"
+        ],
+        "hl": "11.2%",
+        "snippet": "REALISED PERFORMANCE (TTWROR vs MSCI ACWI): YTD -11.2% vs 18.4%; 1 year -10.7% vs 18.3%; 3 years 4.6% vs 17.9%; 5 years 8.3% vs 11.1%; Since start 16.1% vs 11.4%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "18.4%",
+      "value": 18.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...Realised 1-year TTWROR is -10.7% vs MSCI ACWI +18.3% (YTD -11.2% vs 18.4%; since start 16.1% vs 11.4%)  . Data gaps: FICO...",
+      "section": "Portfolio",
+      "source": "[1] Agent outputs",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "Portfolio manager, transaction history",
+        "context_words": [
+          "realised",
+          "ttwror",
+          "ytd",
+          "acwi",
+          "msci"
+        ],
+        "hl": "18.4%",
+        "snippet": "REALISED PERFORMANCE (TTWROR vs MSCI ACWI): YTD -11.2% vs 18.4%; 1 year -10.7% vs 18.3%; 3 years 4.6% vs 17.9%; 5 years 8.3% vs 11.1%; Since start 16.1% vs 11.4%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "16.1%",
+      "value": 16.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...is -10.7% vs MSCI ACWI +18.3% (YTD -11.2% vs 18.4%; since start 16.1% vs 11.4%)  . Data gaps: FICO and V have annual...",
+      "section": "Portfolio",
+      "source": "[1] Agent outputs",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "Portfolio manager, transaction history",
+        "context_words": [
+          "since"
+        ],
+        "hl": "16.1%",
+        "snippet": "...YTD -11.2% vs 18.4%; 1 year -10.7% vs 18.3%; 3 years 4.6% vs 17.9%; 5 years 8.3% vs 11.1%; Since start 16.1% vs 11.4%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "11.4%",
+      "value": 11.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...vs MSCI ACWI +18.3% (YTD -11.2% vs 18.4%; since start 16.1% vs 11.4%)  . Data gaps: FICO and V have annual reports...",
+      "section": "Portfolio",
+      "source": "[1] Agent outputs",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "Portfolio manager, transaction history",
+        "context_words": [
+          "since"
+        ],
+        "hl": "11.4%",
+        "snippet": "...-11.2% vs 18.4%; 1 year -10.7% vs 18.3%; 3 years 4.6% vs 17.9%; 5 years 8.3% vs 11.1%; Since start 16.1% vs 11.4%"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "6.8",
+      "value": 6.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...limit, and the top five positions hold 77.1% (effective positions: 6.8)  . Realised 1-year TTWROR is -10.7% vs MSCI...",
+      "section": "Portfolio",
+      "source": "[1] Agent outputs",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "Portfolio snapshot 2026-12-03",
+        "context_words": [
+          "five",
+          "effective",
+          "top",
+          "position"
+        ],
+        "hl": "6.8",
+        "snippet": "PORTFOLIO STRUCTURE: top five positions 77.1%, effective number of positions 6.8; sectors: Financial Services 50.6%, Technology 42.2%, Consumer Cyclical 7.2%; sector limit 35%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "10%",
+      "value": 10.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...warned proposed US export curbs could cut projected 2028 revenue by 10%, and a Tesla Terafab tool delivery slipped to...",
+      "section": "ASML what",
+      "source": "[1] Agent outputs",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "ASML · News digest 2026-12-03",
+        "context_words": [
+          "tesla",
+          "proposed",
+          "export",
+          "curb",
+          "cut",
+          "united",
+          "terafab",
+          "tool",
+          "revenue"
+        ],
+        "hl": "10%",
+        "snippet": "...revenue expansion above 15% a year [2]. - JPMorgan warns proposed US export curbs could cut 2028 revenue by 10%, and a Tesla Terafab tool delivery slipped to early 2027 [1]. (news digest 2026-12-03)"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "1.4%",
+      "value": 1.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...tougher chip curbs, though shares outperformed MSCI ACWI by +1.4% this week  .",
+      "section": "ASML what",
+      "source": "[1] Agent outputs",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "ASML · News signals 2026-12-03",
+        "context_words": [
+          "week",
+          "acwi",
+          "msci"
+        ],
+        "hl": "1.4%",
+        "snippet": "stock vs MSCI ACWI in the news week: +1.4%"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "€44",
+      "value": 44.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...strengthened on            after FY2026 net sales guidance rose to €44–45bn  . At 11.1% weight and 12.2% risk share,...",
+      "section": "ASML why",
+      "source": "[1] Agent outputs",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "ASML · Earnings review 2026-11-26, thesis evidence",
+        "hl": "44",
+        "snippet": "evidence (strengthened): Guidance for FY2026 net sales was raised to €36–40bn in April and to €44–45bn in October [1][4]. H1 FY2026 service and field option sales rose 28.1% [1], above the 20% signpost. The..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "15%",
+      "value": 15.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "This challenges T1 (revenue growth above 15%), which was strengthened on            after...",
+      "section": "ASML why",
+      "source": "[1] Agent outputs",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "ASML · News digest 2026-12-03",
+        "context_words": [
+          "above",
+          "revenue"
+        ],
+        "hl": "15%",
+        "snippet": "trigger [decide] News challenged a thesis: EUV and service growth sustain revenue expansion above 15% a year [2]. - JPMorgan warns proposed US export curbs could cut 2028 revenue by 10%, and a Tesla Terafab..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "11.1%",
+      "value": 11.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...after FY2026 net sales guidance rose to €44–45bn  . At 11.1% weight and 12.2% risk share, export-curb risk is...",
+      "section": "ASML why",
+      "source": "[1] Agent outputs",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "ASML · Portfolio snapshot 2026-12-03",
+        "context_words": [
+          "risk",
+          "weight",
+          "pershare"
+        ],
+        "hl": "11.1%",
+        "snippet": "- ASML (ASML Holding N.V. - New York Re): weight 11.1%, share of risk 12.2%, 1-year return 29.7%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "12.2%",
+      "value": 12.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...FY2026 net sales guidance rose to €44–45bn  . At 11.1% weight and 12.2% risk share, export-curb risk is material  .",
+      "section": "ASML why",
+      "source": "[1] Agent outputs",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "ASML · Portfolio snapshot 2026-12-03",
+        "context_words": [
+          "risk",
+          "weight",
+          "pershare"
+        ],
+        "hl": "12.2%",
+        "snippet": "- ASML (ASML Holding N.V. - New York Re): weight 11.1%, share of risk 12.2%, 1-year return 29.7%"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$1.2bn",
+      "value": 1.2,
+      "unit": "billion",
+      "money_mn": 1200.0,
+      "decimals": 1,
+      "context": "Thesis T2 broke: trailing free cash flow fell from +$1.2bn at March 31 to an outflow of $42.4bn at...",
+      "section": "AMZN what",
+      "source": "[1] Agent outputs",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "AMZN · Earnings review 2026-11-26, thesis evidence",
+        "hl": "1.2bn",
+        "snippet": "evidence (broken): Trailing free cash flow was +$1.2bn at March 31, down from $25.9bn a year earlier [1], and an outflow of $42.4bn at September 30 [1] (Yahoo..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$42.4bn",
+      "value": 42.4,
+      "unit": "billion",
+      "money_mn": 42400.0,
+      "decimals": 1,
+      "context": "...free cash flow fell from +$1.2bn at March 31 to an outflow of $42.4bn at September 30 as September-quarter cash capex...",
+      "section": "AMZN what",
+      "source": "[1] Agent outputs",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "AMZN · Earnings review 2026-11-26, thesis evidence",
+        "hl": "42.4bn",
+        "snippet": "...Trailing free cash flow was +$1.2bn at March 31, down from $25.9bn a year earlier [1], and an outflow of $42.4bn at September 30 [1] (Yahoo Finance: -$37.6bn [3]). Cash capex was $75.9bn in the September quarter against..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$75.9bn",
+      "value": 75.9,
+      "unit": "billion",
+      "money_mn": 75900.0,
+      "decimals": 1,
+      "context": "...of $42.4bn at September 30 as September-quarter cash capex hit $75.9bn  . Net cash is -$157.7bn, $0.3bn from the...",
+      "section": "AMZN what",
+      "source": "[1] Agent outputs",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "AMZN · Earnings review 2026-11-26, thesis evidence",
+        "hl": "75.9bn",
+        "snippet": "...earlier [1], and an outflow of $42.4bn at September 30 [1] (Yahoo Finance: -$37.6bn [3]). Cash capex was $75.9bn in the September quarter against $34.2bn [2]. Net cash was -$157.7bn [3], $0.3bn short of the -$158bn..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "-$157.7bn",
+      "value": 157.7,
+      "unit": "billion",
+      "money_mn": 157700.0,
+      "decimals": 1,
+      "context": "...30 as September-quarter cash capex hit $75.9bn  . Net cash is -$157.7bn, $0.3bn from the -$158bn invalidation level  .",
+      "section": "AMZN what",
+      "source": "[1] Agent outputs",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "AMZN · Earnings review 2026-11-26, thesis evidence",
+        "hl": "157.7bn",
+        "snippet": "...Finance: -$37.6bn [3]). Cash capex was $75.9bn in the September quarter against $34.2bn [2]. Net cash was -$157.7bn [3], $0.3bn short of the -$158bn invalidation level [4]."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$0.3bn",
+      "value": 0.3,
+      "unit": "billion",
+      "money_mn": 300.0,
+      "decimals": 1,
+      "context": "...September-quarter cash capex hit $75.9bn  . Net cash is -$157.7bn, $0.3bn from the -$158bn invalidation level  .",
+      "section": "AMZN what",
+      "source": "[1] Agent outputs",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "AMZN · Earnings review 2026-11-26, thesis evidence",
+        "hl": "0.3bn",
+        "snippet": "...[3]). Cash capex was $75.9bn in the September quarter against $34.2bn [2]. Net cash was -$157.7bn [3], $0.3bn short of the -$158bn invalidation level [4]."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "-$158bn",
+      "value": 158.0,
+      "unit": "billion",
+      "money_mn": 158000.0,
+      "decimals": 0,
+      "context": "...cash capex hit $75.9bn  . Net cash is -$157.7bn, $0.3bn from the -$158bn invalidation level  .",
+      "section": "AMZN what",
+      "source": "[1] Agent outputs",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "AMZN · Earnings review 2026-11-26, thesis evidence",
+        "hl": "158bn",
+        "snippet": "...was $75.9bn in the September quarter against $34.2bn [2]. Net cash was -$157.7bn [3], $0.3bn short of the -$158bn invalidation level [4]."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$7.5B",
+      "value": 7.5,
+      "unit": "billion",
+      "money_mn": 7500.0,
+      "decimals": 1,
+      "context": "...the September quarter  . Escalating NYC regulation and a reported $7.5B Decart deal add execution risk at 7.2% weight  .",
+      "section": "AMZN why",
+      "source": "[1] Agent outputs",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "AMZN · News signals 2026-12-03",
+        "hl": "7.5B",
+        "snippet": "trigger [read] Escalating story: NYC delivery fee and regulation dispute; Reported $7.5B acquisition of Decart (news signals 2026-12-03)"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "38.7%",
+      "value": 38.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...case, even though AWS operating margin strengthened to 38.7% in the September quarter  . Escalating NYC...",
+      "section": "AMZN why",
+      "source": "[1] Agent outputs",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "AMZN · Earnings review 2026-11-26, thesis evidence",
+        "context_words": [
+          "operating",
+          "margin"
+        ],
+        "hl": "38.7%",
+        "snippet": "...[1]. September quarter AWS sales rose 39% to $46.0bn with operating income of $17.8bn, a derived margin of 38.7% [1]. The June quarter, not labelled in the scorecard, had 37% growth and a derived margin of 39.3% [1]...."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "7.2%",
+      "value": 7.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...regulation and a reported $7.5B Decart deal add execution risk at 7.2% weight  .",
+      "section": "AMZN why",
+      "source": "[1] Agent outputs",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "AMZN · Portfolio snapshot 2026-12-03",
+        "context_words": [
+          "risk",
+          "weight"
+        ],
+        "hl": "7.2%",
+        "snippet": "- AMZN (Amazon.com, Inc.): weight 7.2%, share of risk 6.1%, 1-year return 19.7%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "7.2%",
+      "value": 7.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...and decide whether AWS margin strength justifies holding the 7.2% position  .",
+      "section": "AMZN next_step",
+      "source": "[1] Agent outputs",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "Portfolio snapshot 2026-12-03",
+        "context_words": [
+          "position"
+        ],
+        "hl": "7.2%",
+        "snippet": "...effective number of positions 6.8; sectors: Financial Services 50.6%, Technology 42.2%, Consumer Cyclical 7.2%; sector limit 35%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "25.0%",
+      "value": 25.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "Weight is 25.0%, at the 25% position limit (acknowledged with no...",
+      "section": "SPGI what",
+      "source": "[1] Agent outputs",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "SPGI · Portfolio snapshot",
+        "context_words": [
+          "position",
+          "limit",
+          "weight"
+        ],
+        "hl": "25%",
+        "snippet": "trigger [read] Weight 25.0% is above the 25% position limit (portfolio snapshot)"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "25%",
+      "value": 25.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "Weight is 25.0%, at the 25% position limit (acknowledged with no action on...",
+      "section": "SPGI what",
+      "source": "[1] Agent outputs",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "SPGI · Portfolio snapshot",
+        "context_words": [
+          "position",
+          "limit",
+          "weight"
+        ],
+        "hl": "25%",
+        "snippet": "trigger [read] Weight 25.0% is above the 25% position limit (portfolio snapshot)"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "-3.6%",
+      "value": 3.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...with no action on           )  . Shares lagged MSCI ACWI by -3.6% this week, while S&P Global Energy launched...",
+      "section": "SPGI what",
+      "source": "[1] Agent outputs",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "SPGI · News signals 2026-12-03",
+        "context_words": [
+          "week",
+          "acwi",
+          "msci"
+        ],
+        "hl": "3.6%",
+        "snippet": "stock vs MSCI ACWI in the news week: -3.6%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "20.3%",
+      "value": 20.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "SPGI accounts for 20.3% of portfolio risk  . T3 strengthened as Q1–Q3...",
+      "section": "SPGI why",
+      "source": "[1] Agent outputs",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "SPGI · Portfolio snapshot 2026-12-03",
+        "context_words": [
+          "spgi",
+          "risk"
+        ],
+        "hl": "20.3%",
+        "snippet": "- SPGI (S&P Global Inc.): weight 25.0%, share of risk 20.3%, 1-year return 5.7%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "10%",
+      "value": 10.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...20.3% of portfolio risk  . T3 strengthened as Q1–Q3 revenue growth (10%, 10%, 7%) stayed below the 11.9% reverse-DCF...",
+      "section": "SPGI why",
+      "source": "[1] Agent outputs",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "SPGI · Earnings review 2026-11-25, thesis evidence",
+        "context_words": [
+          "strengthened",
+          "revenue"
+        ],
+        "hl": "10%",
+        "snippet": "evidence (strengthened): Revenue growth was 10%, 10% and 7% in Q1, Q2 and Q3, all below the 11.9% growth implied by the reverse DCF and the 11.1% three-year..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "10%",
+      "value": 10.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...of portfolio risk  . T3 strengthened as Q1–Q3 revenue growth (10%, 10%, 7%) stayed below the 11.9% reverse-DCF implied...",
+      "section": "SPGI why",
+      "source": "[1] Agent outputs",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "SPGI · Earnings review 2026-11-25, thesis evidence",
+        "context_words": [
+          "strengthened",
+          "revenue"
+        ],
+        "hl": "10%",
+        "snippet": "evidence (strengthened): Revenue growth was 10%, 10% and 7% in Q1, Q2 and Q3, all below the 11.9% growth implied by the reverse DCF and the 11.1% three-year..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "7%",
+      "value": 7.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...risk  . T3 strengthened as Q1–Q3 revenue growth (10%, 10%, 7%) stayed below the 11.9% reverse-DCF implied rate...",
+      "section": "SPGI why",
+      "source": "[1] Agent outputs",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "SPGI · Earnings review 2026-11-25, thesis evidence",
+        "context_words": [
+          "below",
+          "strengthened",
+          "revenue"
+        ],
+        "hl": "7%",
+        "snippet": "evidence (strengthened): Revenue growth was 10%, 10% and 7% in Q1, Q2 and Q3, all below the 11.9% growth implied by the reverse DCF and the 11.1% three-year CAGR, so..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "11.9%",
+      "value": 11.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...as Q1–Q3 revenue growth (10%, 10%, 7%) stayed below the 11.9% reverse-DCF implied rate  .",
+      "section": "SPGI why",
+      "source": "[1] Agent outputs",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "SPGI · Earnings review 2026-11-25, thesis evidence",
+        "context_words": [
+          "implied",
+          "below"
+        ],
+        "hl": "11.9%",
+        "snippet": "evidence (strengthened): Revenue growth was 10%, 10% and 7% in Q1, Q2 and Q3, all below the 11.9% growth implied by the reverse DCF and the 11.1% three-year CAGR, so growth has not returned to historical..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$7,492 million",
+      "value": 7492.0,
+      "unit": "million",
+      "money_mn": 7492.0,
+      "decimals": 0,
+      "context": "...44.8% as costs rose 2% on 1% revenue growth, and total debt reached $7,492 million above the $7.35 billion signpost  .",
+      "section": "MCO what",
+      "source": "[1] Agent outputs",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "MCO · Earnings review 2026-11-26, thesis evidence",
+        "hl": "7,492 million",
+        "snippet": "evidence (weakened): Total debt was $7,492 million at 30 September 2026, above the $7,351 million FY2025 level and the $7.35 billion signpost [3][4]. Net cash..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$7.35 billion",
+      "value": 7.35,
+      "unit": "billion",
+      "money_mn": 7350.0,
+      "decimals": 2,
+      "context": "...1% revenue growth, and total debt reached $7,492 million above the $7.35 billion signpost  .",
+      "section": "MCO what",
+      "source": "[1] Agent outputs",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "MCO · Earnings review 2026-11-26, thesis evidence",
+        "hl": "7.35 billion",
+        "snippet": "...Total debt was $7,492 million at 30 September 2026, above the $7,351 million FY2025 level and the $7.35 billion signpost [3][4]. Net cash moved to -$5,871 million from -$5,104 million a year earlier, and cash fell to..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "44.8%",
+      "value": 44.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...as handled on           )  . Q3 operating margin fell 90 bps to 44.8% as costs rose 2% on 1% revenue growth, and total...",
+      "section": "MCO what",
+      "source": "[1] Agent outputs",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "MCO · Earnings review 2026-11-26, thesis evidence",
+        "context_words": [
+          "operating",
+          "margin",
+          "revenue"
+        ],
+        "hl": "44.8%",
+        "snippet": "...480 bps to 47.9% with operating and SG&A costs up 5% against revenue up 15% [2]. Q3 margin fell 90 bps to 44.8% as operating and SG&A costs rose 2% against revenue up 1%, and restructuring rose 29% to $27 million [2]...."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "2%",
+      "value": 2.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...)  . Q3 operating margin fell 90 bps to 44.8% as costs rose 2% on 1% revenue growth, and total debt reached...",
+      "section": "MCO what",
+      "source": "[1] Agent outputs",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "MCO · Earnings review 2026-11-26, thesis evidence",
+        "context_words": [
+          "cost",
+          "operating",
+          "revenue"
+        ],
+        "hl": "2%",
+        "snippet": "...SG&A costs up 5% against revenue up 15% [2]. Q3 margin fell 90 bps to 44.8% as operating and SG&A costs rose 2% against revenue up 1%, and restructuring rose 29% to $27 million [2]. The Q3 result is the first quarter..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "1%",
+      "value": 1.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...)  . Q3 operating margin fell 90 bps to 44.8% as costs rose 2% on 1% revenue growth, and total debt reached $7,492...",
+      "section": "MCO what",
+      "source": "[1] Agent outputs",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "MCO · Earnings review 2026-11-26, thesis evidence",
+        "context_words": [
+          "cost",
+          "operating",
+          "revenue"
+        ],
+        "hl": "1%",
+        "snippet": "...revenue up 15% [2]. Q3 margin fell 90 bps to 44.8% as operating and SG&A costs rose 2% against revenue up 1%, and restructuring rose 29% to $27 million [2]. The Q3 result is the first quarter where cost growth..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "90",
+      "value": 90.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...(marked as handled on           )  . Q3 operating margin fell 90 bps to 44.8% as costs rose 2% on 1% revenue...",
+      "section": "MCO what",
+      "source": "[1] Agent outputs",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "MCO · Earnings review 2026-11-26, thesis evidence",
+        "context_words": [
+          "cost",
+          "operating",
+          "margin",
+          "revenue"
+        ],
+        "hl": "90",
+        "snippet": "...margin rose 480 bps to 47.9% with operating and SG&A costs up 5% against revenue up 15% [2]. Q3 margin fell 90 bps to 44.8% as operating and SG&A costs rose 2% against revenue up 1%, and restructuring rose 29% to $27..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$1,621 million",
+      "value": 1621.0,
+      "unit": "million",
+      "money_mn": 1621.0,
+      "decimals": 0,
+      "context": "...15.7% risk share, slower MIS issuance (-1% in Q3) and lower cash ($1,621 million vs $2,259 million a year earlier) test both...",
+      "section": "MCO why",
+      "source": "[1] Agent outputs",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "MCO · Earnings review 2026-11-26, thesis evidence",
+        "hl": "1,621 million",
+        "snippet": "...signpost [3][4]. Net cash moved to -$5,871 million from -$5,104 million a year earlier, and cash fell to $1,621 million from $2,259 million [3]. Shares outstanding fell 3.3% y/y [3]. Buyback and dividend dollars for FY2026 are..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$2,259 million",
+      "value": 2259.0,
+      "unit": "million",
+      "money_mn": 2259.0,
+      "decimals": 0,
+      "context": "...slower MIS issuance (-1% in Q3) and lower cash ($1,621 million vs $2,259 million a year earlier) test both margin leverage and...",
+      "section": "MCO why",
+      "source": "[1] Agent outputs",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "MCO · Earnings review 2026-11-26, thesis evidence",
+        "hl": "2,259 million",
+        "snippet": "...Net cash moved to -$5,871 million from -$5,104 million a year earlier, and cash fell to $1,621 million from $2,259 million [3]. Shares outstanding fell 3.3% y/y [3]. Buyback and dividend dollars for FY2026 are not in the data, so..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "17.2%",
+      "value": 17.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "At 17.2% weight and 15.7% risk share, slower MIS issuance...",
+      "section": "MCO why",
+      "source": "[1] Agent outputs",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "MCO · Portfolio snapshot 2026-12-03",
+        "context_words": [
+          "risk",
+          "weight",
+          "pershare"
+        ],
+        "hl": "17.2%",
+        "snippet": "- MCO (Moody's Corporation): weight 17.2%, share of risk 15.7%, 1-year return 6.7%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "15.7%",
+      "value": 15.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "At 17.2% weight and 15.7% risk share, slower MIS issuance (-1% in Q3) and...",
+      "section": "MCO why",
+      "source": "[1] Agent outputs",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "MCO · Portfolio snapshot 2026-12-03",
+        "context_words": [
+          "risk",
+          "weight",
+          "pershare"
+        ],
+        "hl": "15.7%",
+        "snippet": "- MCO (Moody's Corporation): weight 17.2%, share of risk 15.7%, 1-year return 6.7%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "-1%",
+      "value": 1.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "At 17.2% weight and 15.7% risk share, slower MIS issuance (-1% in Q3) and lower cash ($1,621 million vs $2,259...",
+      "section": "MCO why",
+      "source": "[1] Agent outputs",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "MCO · Earnings review 2026-11-26, thesis evidence",
+        "context_words": [
+          "mis"
+        ],
+        "hl": "1%",
+        "snippet": "evidence (strengthened): MIS external revenue grew 8% in Q1, 25% in Q2 and fell 1% in Q3 [2]. The Q2 surge runs against the thesis's near-term prediction, but the logged Q2 status is kept..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "-9.0%",
+      "value": 9.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "Shares fell -9.0% vs MSCI ACWI (-3.9% average CAR[0,+1]) despite...",
+      "section": "FICO what",
+      "source": "[1] Agent outputs",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "FICO · News digest 2026-12-03",
+        "context_words": [
+          "average",
+          "acwi",
+          "msci",
+          "car",
+          "pershare"
+        ],
+        "hl": "9.0%",
+        "snippet": "...and expanded FICO Platform with fraud and AI-agent tools [1]. Yet shares underperformed MSCI ACWI by -9.0% (-3.9% average CAR[0,+1]) [1]."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "-3.9%",
+      "value": 3.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "Shares fell -9.0% vs MSCI ACWI (-3.9% average CAR[0,+1]) despite FICO 10T mortgage...",
+      "section": "FICO what",
+      "source": "[1] Agent outputs",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "FICO · News digest 2026-12-03",
+        "context_words": [
+          "average",
+          "acwi",
+          "msci",
+          "car",
+          "pershare"
+        ],
+        "hl": "3.9%",
+        "snippet": "...and expanded FICO Platform with fraud and AI-agent tools [1]. Yet shares underperformed MSCI ACWI by -9.0% (-3.9% average CAR[0,+1]) [1]."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "90",
+      "value": 90.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...and adding SoFi Bank  . Analyst revisions are negative over 90 days, and Fannie Mae and Freddie Mac plan to...",
+      "section": "FICO what",
+      "source": "[1] Agent outputs",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "FICO · News signals 2026-12-03",
+        "context_words": [
+          "negative",
+          "analyst",
+          "revision",
+          "days"
+        ],
+        "hl": "90",
+        "snippet": "trigger [read] Negative analyst revisions over 90 days (news signals 2026-12-03)"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "23.7%",
+      "value": 23.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "FICO carries 23.7% of portfolio risk on a 16.5% weight after a...",
+      "section": "FICO why",
+      "source": "[1] Agent outputs",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "FICO · Portfolio snapshot 2026-12-03",
+        "context_words": [
+          "fico",
+          "risk",
+          "weight"
+        ],
+        "hl": "23.7%",
+        "snippet": "- FICO (Fair Isaac Corporation): weight 16.5%, share of risk 23.7%, 1-year return -59.6%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "16.5%",
+      "value": 16.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "FICO carries 23.7% of portfolio risk on a 16.5% weight after a -59.6% 1-year return  . Positive...",
+      "section": "FICO why",
+      "source": "[1] Agent outputs",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "FICO · Portfolio snapshot 2026-12-03",
+        "context_words": [
+          "fico",
+          "risk",
+          "weight"
+        ],
+        "hl": "16.5%",
+        "snippet": "- FICO (Fair Isaac Corporation): weight 16.5%, share of risk 23.7%, 1-year return -59.6%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "-59.6%",
+      "value": 59.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "FICO carries 23.7% of portfolio risk on a 16.5% weight after a -59.6% 1-year return  . Positive product news failed to...",
+      "section": "FICO why",
+      "source": "[1] Agent outputs",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "FICO · Portfolio snapshot 2026-12-03",
+        "context_words": [
+          "risk",
+          "weight",
+          "return"
+        ],
+        "hl": "59.6%",
+        "snippet": "- FICO (Fair Isaac Corporation): weight 16.5%, share of risk 23.7%, 1-year return -59.6%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "10.9%",
+      "value": 10.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...are negative over 90 days, though shares beat MSCI ACWI by +10.9% ahead of            results  .",
+      "section": "AVGO what",
+      "source": "[1] Agent outputs",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "AVGO · News digest 2026-12-03",
+        "context_words": [
+          "acwi",
+          "msci",
+          "pershare"
+        ],
+        "hl": "10.9%",
+        "snippet": "...OpenAI's Broadcom chips, raising customer financing questions [1]. Shares still outperformed MSCI ACWI by +10.9% (+0.4% CAR[0,+1]) [1]."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "90",
+      "value": 90.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...for OpenAI's Broadcom chips  . Analyst revisions are negative over 90 days, though shares beat MSCI ACWI by +10.9%...",
+      "section": "AVGO what",
+      "source": "[1] Agent outputs",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "FICO · News signals 2026-12-03",
+        "context_words": [
+          "negative",
+          "analyst",
+          "revision",
+          "days"
+        ],
+        "hl": "90",
+        "snippet": "trigger [read] Negative analyst revisions over 90 days (news signals 2026-12-03)"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$106 billion",
+      "value": 106.0,
+      "unit": "billion",
+      "money_mn": 106000.0,
+      "decimals": 0,
+      "context": "Customer financing strain puts T1 (AI demand supporting ~$106 billion FY2026 revenue) at risk, despite semiconductor...",
+      "section": "AVGO why",
+      "source": "[1] Agent outputs",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "AVGO · News digest 2026-12-03",
+        "hl": "106 billion",
+        "snippet": "trigger [read] News at risk a thesis: AI demand supports consensus FY2026 revenue of about $106 billion [2]. - SB Energy faces high-teens borrowing rates to finance a Texas data center for OpenAI's Broadcom chips..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "127%",
+      "value": 127.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...FY2026 revenue) at risk, despite semiconductor revenue growing 127% in Q3 and 69% GAAP gross margin  .",
+      "section": "AVGO why",
+      "source": "[1] Agent outputs",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "AVGO · Earnings review 2026-11-26, thesis evidence",
+        "context_words": [
+          "semiconductor",
+          "revenue"
+        ],
+        "hl": "127%",
+        "snippet": "evidence (strengthened): Semiconductor revenue grew 52% in Q1, 79% in Q2 and 127% in Q3 [1], each well above the 20% interim invalidation level. Consensus FY2026 revenue is $105,978 million..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "69%",
+      "value": 69.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...at risk, despite semiconductor revenue growing 127% in Q3 and 69% GAAP gross margin  .",
+      "section": "AVGO why",
+      "source": "[1] Agent outputs",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "AVGO · Earnings review 2026-11-26, thesis evidence",
+        "context_words": [
+          "gaap",
+          "gross",
+          "margin"
+        ],
+        "hl": "69%",
+        "snippet": "evidence (strengthened): GAAP gross margin was 68% in Q1, 69% in Q2 and 69% in Q3 as stated in the 10-Qs [2], each above the 66% signpost and far above the 63%..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "19%",
+      "value": 19.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": ".... T1 weakened after Q3 value-added services growth slowed to 19%, while card interchange settlement review...",
+      "section": "MA what",
+      "source": "[1] Agent outputs",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "MA · Earnings review 2026-11-26, thesis evidence",
+        "hl": "19%",
+        "snippet": "...(weakened): Reported VAS growth was 22% in Q1 (signpost met, but 18% currency-neutral), 20% in Q2 and 19% in Q3, so the Q3 signpost was missed [1]. Blended reported net revenue growth was 16%, 14% and 14%, and 15%..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "15%",
+      "value": 15.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "FX and slower VAS growth put blended FY2026 revenue growth (15% year to date vs 13% signpost) at risk, alongside...",
+      "section": "MA why",
+      "source": "[1] Agent outputs",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "MA · Earnings review 2026-11-26, thesis evidence",
+        "context_words": [
+          "date",
+          "blended",
+          "revenue"
+        ],
+        "hl": "15%",
+        "snippet": "...19% in Q3, so the Q3 signpost was missed [1]. Blended reported net revenue growth was 16%, 14% and 14%, and 15% year to date, above the 13% and 12% thresholds [1][2]. The Q1 status is carried from the thesis log, which..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "13%",
+      "value": 13.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...VAS growth put blended FY2026 revenue growth (15% year to date vs 13% signpost) at risk, alongside ongoing regulatory...",
+      "section": "MA why",
+      "source": "[1] Agent outputs",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "MA · Earnings review 2026-11-26",
+        "context_words": [
+          "regulatory",
+          "revenue"
+        ],
+        "hl": "13.5%",
+        "snippet": "...57% in FY2026 as adjus = intact; T3: Returns will lag the cost of capital unless revenue compounds near 13.5% a year, becau = intact; T4: Regulatory action on interchange and switching is the main threat to growth, and..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$2.4 billion",
+      "value": 2.4,
+      "unit": "billion",
+      "money_mn": 2400.0,
+      "decimals": 1,
+      "context": "...UK financial statements by December 2027  . Visa also completed its $2.4 billion BioCatch acquisition, while shares lagged MSCI...",
+      "section": "V what",
+      "source": "[1] Agent outputs",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "V · News digest 2026-12-03",
+        "hl": "2.4 billion",
+        "snippet": "news digest note: Visa completed its $2.4 billion BioCatch acquisition and won processing deals with Arvest Bank, barq, and Everli [1]. However, UK PSR..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "-2.2%",
+      "value": 2.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...$2.4 billion BioCatch acquisition, while shares lagged MSCI ACWI by -2.2% this week  .",
+      "section": "V what",
+      "source": "[1] Agent outputs",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "AMZN · News signals 2026-12-03",
+        "context_words": [
+          "week",
+          "acwi",
+          "msci"
+        ],
+        "hl": "2.3%",
+        "snippet": "stock vs MSCI ACWI in the news week: +2.3%"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "90",
+      "value": 90.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...thesis at risk  . Analyst revisions remain positive over 90 days, but no earnings review exists yet to...",
+      "section": "V why",
+      "source": "[1] Agent outputs",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "MA · News signals 2026-12-03",
+        "context_words": [
+          "positive",
+          "analyst",
+          "revision",
+          "days"
+        ],
+        "hl": "90",
+        "snippet": "trigger [none] Positive analyst revisions over 90 days (news signals 2026-12-03)"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$43.4bn",
+      "value": 43.4,
+      "unit": "billion",
+      "money_mn": 43400.0,
+      "decimals": 1,
+      "context": "T4 weakened as net cash fell from $43.4bn a year earlier to $24.1bn in Q2 and total debt...",
+      "section": "NVDA what",
+      "source": "[1] Agent outputs",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "NVDA · Earnings review 2026-11-26, thesis evidence",
+        "hl": "43.4bn",
+        "snippet": "...(weakened): Net cash was $68.2bn in Q1 and $24.1bn in Q2, still positive [2][3]. Net cash fell from $43.4bn a year earlier to $24.1bn in Q2, and total debt rose to $38.4bn from $11.0bn at year-end [2][3]. Q2 free..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$24.1bn",
+      "value": 24.1,
+      "unit": "billion",
+      "money_mn": 24100.0,
+      "decimals": 1,
+      "context": "T4 weakened as net cash fell from $43.4bn a year earlier to $24.1bn in Q2 and total debt rose to $38.4bn  . Analyst...",
+      "section": "NVDA what",
+      "source": "[1] Agent outputs",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "NVDA · Earnings review 2026-11-26, thesis evidence",
+        "hl": "24.1bn",
+        "snippet": "evidence (weakened): Net cash was $68.2bn in Q1 and $24.1bn in Q2, still positive [2][3]. Net cash fell from $43.4bn a year earlier to $24.1bn in Q2, and total debt..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$38.4bn",
+      "value": 38.4,
+      "unit": "billion",
+      "money_mn": 38400.0,
+      "decimals": 1,
+      "context": "...from $43.4bn a year earlier to $24.1bn in Q2 and total debt rose to $38.4bn  . Analyst revisions turned negative over 90...",
+      "section": "NVDA what",
+      "source": "[1] Agent outputs",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "NVDA · Earnings review 2026-11-26, thesis evidence",
+        "hl": "38.4bn",
+        "snippet": "...still positive [2][3]. Net cash fell from $43.4bn a year earlier to $24.1bn in Q2, and total debt rose to $38.4bn from $11.0bn at year-end [2][3]. Q2 free cash flow margin was 22.2% against 28.8%, and days sales..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "90",
+      "value": 90.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...debt rose to $38.4bn  . Analyst revisions turned negative over 90 days, while Senate testimony and California...",
+      "section": "NVDA what",
+      "source": "[1] Agent outputs",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "FICO · News signals 2026-12-03",
+        "context_words": [
+          "negative",
+          "analyst",
+          "revision",
+          "days"
+        ],
+        "hl": "90",
+        "snippet": "trigger [read] Negative analyst revisions over 90 days (news signals 2026-12-03)"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$16.61)",
+      "value": 16.61,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...shocks, though T3 strengthened on rising FY2028 EPS consensus ($16.61)  .",
+      "section": "NVDA why",
+      "source": "[1] Agent outputs",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "NVDA · Earnings review 2026-11-26, thesis evidence",
+        "hl": "16.61",
+        "snippet": "...(strengthened): FY2027 EPS consensus is $9.67, up 4.0% from $9.30 90 days ago, and FY2028 consensus is $16.61, up 27.7% from $13.00 over 90 days, with 7 upward and 0 downward revisions in the last 30 days [3]. Reverse..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "22.2%",
+      "value": 22.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "Lower free cash flow margin (22.2% vs 28.8%) and higher DSO (60 vs 54) reduce...",
+      "section": "NVDA why",
+      "source": "[1] Agent outputs",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "NVDA · Earnings review 2026-11-26, thesis evidence",
+        "context_words": [
+          "free",
+          "cashflow",
+          "margin"
+        ],
+        "hl": "22.2%",
+        "snippet": "...$24.1bn in Q2, and total debt rose to $38.4bn from $11.0bn at year-end [2][3]. Q2 free cash flow margin was 22.2% against 28.8%, and days sales outstanding rose to 60 from 54 [3]. The Q1 10-Q says no H200 revenue had been..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "28.8%",
+      "value": 28.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "Lower free cash flow margin (22.2% vs 28.8%) and higher DSO (60 vs 54) reduce balance-sheet...",
+      "section": "NVDA why",
+      "source": "[1] Agent outputs",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "NVDA · Earnings review 2026-11-26, thesis evidence",
+        "context_words": [
+          "free",
+          "cashflow",
+          "margin"
+        ],
+        "hl": "28.8%",
+        "snippet": "...and total debt rose to $38.4bn from $11.0bn at year-end [2][3]. Q2 free cash flow margin was 22.2% against 28.8%, and days sales outstanding rose to 60 from 54 [3]. The Q1 10-Q says no H200 revenue had been generated yet..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "60",
+      "value": 60.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "Lower free cash flow margin (22.2% vs 28.8%) and higher DSO (60 vs 54) reduce balance-sheet cushion against...",
+      "section": "NVDA why",
+      "source": "[1] Agent outputs",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "NVDA · Earnings review 2026-11-26, thesis evidence",
+        "context_words": [
+          "against"
+        ],
+        "hl": "60",
+        "snippet": "...at year-end [2][3]. Q2 free cash flow margin was 22.2% against 28.8%, and days sales outstanding rose to 60 from 54 [3]. The Q1 10-Q says no H200 revenue had been generated yet [2]; the Q2 H200 disclosure was not in..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "54",
+      "value": 54.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "Lower free cash flow margin (22.2% vs 28.8%) and higher DSO (60 vs 54) reduce balance-sheet cushion against China and...",
+      "section": "NVDA why",
+      "source": "[1] Agent outputs",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Agent outputs",
+        "origin": "NVDA · Earnings review 2026-11-26, thesis evidence",
+        "context_words": [
+          "against"
+        ],
+        "hl": "54",
+        "snippet": "...[2][3]. Q2 free cash flow margin was 22.2% against 28.8%, and days sales outstanding rose to 60 from 54 [3]. The Q1 10-Q says no H200 revenue had been generated yet [2]; the Q2 H200 disclosure was not in the..."
+      }
+    }
+  ]
+}

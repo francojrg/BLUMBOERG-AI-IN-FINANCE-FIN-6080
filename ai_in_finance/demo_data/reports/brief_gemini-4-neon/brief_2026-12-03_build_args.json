@@ -1,0 +1,62 @@
+{
+  "headline": "Two decisions this week: resolve Amazon's broken cash-flow thesis and assess ASML's export-curb risk; seven positions need reading, while TSMC needs no action.",
+  "summary": "Two positions require decisions. Amazon's (AMZN, 7.2% weight) free-cash-flow thesis (T2) broke as trailing free cash flow swung to -$42.4bn at September 30 [1]. ASML (11.1% weight) faces a thesis challenge after JPMorgan warned proposed US export curbs could cut 2028 revenue by 10% [1]. Seven positions need reading: SPGI (25.0% weight, acknowledged on 2026-11-26) sits at the 25% limit; MCO (17.2%, marked handled on 2026-12-02) has weakened margin and deleveraging theses; FICO (16.5% weight, 23.7% risk share) underperformed MSCI ACWI by -9.0% despite positive news; AVGO (6.4%) reports on 2026-12-09 amid customer-financing concerns; MA (4.4%) and V (4.0%) face UK regulatory or FX headwinds; and NVDA (3.8%) saw net cash fall to $24.1bn [1]. Only TSM (4.4% weight) needs no action [1].",
+  "items": [
+    {
+      "next_step": "Review the US export-curb proposals and resolve thesis T1 in the thesis workbench before Q4 results on 2027-01-27 [1].",
+      "why": "This challenges T1 (revenue growth above 15%), which was strengthened on 2026-11-26 after FY2026 net sales guidance rose to €44–45bn [1]. At 11.1% weight and 12.2% risk share, export-curb risk is material [1].",
+      "ticker": "ASML",
+      "what": "JPMorgan warned proposed US export curbs could cut projected 2028 revenue by 10%, and a Tesla Terafab tool delivery slipped to early 2027 [1]. US Congress is weighing tougher chip curbs, though shares outperformed MSCI ACWI by +1.4% this week [1]."
+    },
+    {
+      "what": "Thesis T2 broke: trailing free cash flow fell from +$1.2bn at March 31 to an outflow of $42.4bn at September 30 as September-quarter cash capex hit $75.9bn [1]. Net cash is -$157.7bn, $0.3bn from the -$158bn invalidation level [1].",
+      "next_step": "Resolve broken thesis T2 in the thesis workbench and decide whether AWS margin strength justifies holding the 7.2% position [1].",
+      "ticker": "AMZN",
+      "why": "Cash burn directly invalidates the FY2026 positive free-cash-flow case, even though AWS operating margin strengthened to 38.7% in the September quarter [1]. Escalating NYC regulation and a reported $7.5B Decart deal add execution risk at 7.2% weight [1]."
+    },
+    {
+      "what": "Weight is 25.0%, at the 25% position limit (acknowledged with no action on 2026-11-26) [1]. Shares lagged MSCI ACWI by -3.6% this week, while S&P Global Energy launched Platts US GPU Compute daily price assessments [1].",
+      "ticker": "SPGI",
+      "why": "SPGI accounts for 20.3% of portfolio risk [1]. T3 strengthened as Q1–Q3 revenue growth (10%, 10%, 7%) stayed below the 11.9% reverse-DCF implied rate [1].",
+      "next_step": "Monitor Capital IQ transfer talks with Cognizant and review FY2026 revenue growth when results arrive on 2027-02-09 [1]."
+    },
+    {
+      "ticker": "MCO",
+      "why": "At 17.2% weight and 15.7% risk share, slower MIS issuance (-1% in Q3) and lower cash ($1,621 million vs $2,259 million a year earlier) test both margin leverage and deleveraging [1].",
+      "what": "Theses T1 and T3 weakened on 2026-11-26 (marked as handled on 2026-12-02) [1]. Q3 operating margin fell 90 bps to 44.8% as costs rose 2% on 1% revenue growth, and total debt reached $7,492 million above the $7.35 billion signpost [1].",
+      "next_step": "Check full-year payout ratios and MIS issuance trends in the FY2026 10-K after results on 2027-02-17 [1]."
+    },
+    {
+      "what": "Shares fell -9.0% vs MSCI ACWI (-3.9% average CAR[0,+1]) despite FICO 10T mortgage approval and adding SoFi Bank [1]. Analyst revisions are negative over 90 days, and Fannie Mae and Freddie Mac plan to replace FICO mortgage scoring [1].",
+      "next_step": "Complete an earnings review before 2027-01-27 results and assess DOJ scrutiny and GSE scoring replacement risk [1].",
+      "ticker": "FICO",
+      "why": "FICO carries 23.7% of portfolio risk on a 16.5% weight after a -59.6% 1-year return [1]. Positive product news failed to lift the stock, signalling regulatory overhang; note that no earnings review exists yet [1]."
+    },
+    {
+      "why": "Customer financing strain puts T1 (AI demand supporting ~$106 billion FY2026 revenue) at risk, despite semiconductor revenue growing 127% in Q3 and 69% GAAP gross margin [1].",
+      "ticker": "AVGO",
+      "what": "Reports indicate SB Energy faces high-teens borrowing rates to finance a Texas data center for OpenAI's Broadcom chips [1]. Analyst revisions are negative over 90 days, though shares beat MSCI ACWI by +10.9% ahead of 2026-12-09 results [1].",
+      "next_step": "Review Q4 results on 2026-12-09 for FY2027 AI demand commentary, customer financing terms, and gross margin guidance [1]."
+    },
+    {
+      "next_step": "Check Q4 FX impact, VAS growth, and interchange settlement updates when results release on 2027-01-28 [1].",
+      "ticker": "MA",
+      "why": "FX and slower VAS growth put blended FY2026 revenue growth (15% year to date vs 13% signpost) at risk, alongside ongoing regulatory pressure on interchange fees [1].",
+      "what": "Management flagged a larger Q4 FX revenue headwind from a stronger dollar, and the UK PSR tightened oversight [1]. T1 weakened after Q3 value-added services growth slowed to 19%, while card interchange settlement review escalated [1]."
+    },
+    {
+      "next_step": "Complete an earnings review before 2027-01-26 results and track UK PSR compliance costs and management changes [1].",
+      "why": "Heightened UK regulatory scrutiny puts the FY2027 litigation and fee-regulation thesis at risk [1]. Analyst revisions remain positive over 90 days, but no earnings review exists yet to verify recent fundamentals [1].",
+      "ticker": "V",
+      "what": "The UK PSR tightened oversight, requiring Visa to file 2024-2026 UK financial statements by December 2027 [1]. Visa also completed its $2.4 billion BioCatch acquisition, while shares lagged MSCI ACWI by -2.2% this week [1]."
+    },
+    {
+      "what": "T4 weakened as net cash fell from $43.4bn a year earlier to $24.1bn in Q2 and total debt rose to $38.4bn [1]. Analyst revisions turned negative over 90 days, while Senate testimony and California scrutiny escalated [1].",
+      "ticker": "NVDA",
+      "next_step": "Check Q3/Q4 cash conversion, H200 disclosures, and regulatory developments ahead of 2027-02-24 results [1].",
+      "why": "Lower free cash flow margin (22.2% vs 28.8%) and higher DSO (60 vs 54) reduce balance-sheet cushion against China and customer shocks, though T3 strengthened on rising FY2028 EPS consensus ($16.61) [1]."
+    }
+  ],
+  "no_action_note": "TSM (4.4% weight, +38.2% 1-year return) needs no action [1]. T2 strengthened with Q3 net cash at NT$3.03 trillion and trailing free cash flow at NT$1.46 trillion; proposed US Taiwan tariffs spared chips (+6.3% vs MSCI ACWI) [1].",
+  "portfolio_note": "Portfolio concentration breaches limits: Financial Services is 50.6% and Technology 42.2% against the 35% sector limit, and the top five positions hold 77.1% (effective positions: 6.8) [1]. Realised 1-year TTWROR is -10.7% vs MSCI ACWI +18.3% (YTD -11.2% vs 18.4%; since start 16.1% vs 11.4%) [1]. Data gaps: FICO and V have annual reports but no earnings reviews yet [1]."
+}

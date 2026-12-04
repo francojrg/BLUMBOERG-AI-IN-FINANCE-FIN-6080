@@ -1,0 +1,218 @@
+{
+ "t": "AVGO",
+ "asof": "2026-11-27T17:44",
+ "fy": "2025",
+ "errors": {},
+ "rdcf": {
+  "error": null,
+  "fy": 2025,
+  "ev": 1471638.274048,
+  "rev0": 63887.0,
+  "fcf0": 26914.0,
+  "m0": 0.4212750637844945,
+  "m_target": 0.4212750637844945,
+  "rf": 0.049240002632141115,
+  "rf_src": "10y US Treasury (^TNX)",
+  "beta": 1.508,
+  "beta_raw": 1.508,
+  "wacc": 0.12464000263214112,
+  "tg": 0.025,
+  "years": 10,
+  "implied_g": 0.2680483039241194,
+  "hist_cagr3": 0.24378426000041764,
+  "rev_end": 686705.411799924,
+  "grid_margins": [
+   0.1,
+   0.15,
+   0.2,
+   0.25,
+   0.4212750637844945
+  ],
+  "grid_waccs": [
+   0.10464000263214111,
+   0.11464000263214112,
+   0.12464000263214112,
+   0.13464000263214113,
+   0.1446400026321411
+  ]
+ },
+ "irr": {
+  "error": null,
+  "irr": 0.19300176170971806,
+  "wacc": 0.12464000263214112,
+  "rev_path": [
+   105978.11379,
+   174745.18518,
+   274506.32744978863,
+   409813.2275472477,
+   579854.9638613528,
+   775231.2759992648,
+   975981.2716376848,
+   1152604.5860516042,
+   1271305.5597127485,
+   1303088.198705567
+  ],
+  "g_year2": 0.6488799331366171,
+  "fy": 2025,
+  "spread": 0.06836175907757694
+ },
+ "quality": {
+  "error": null,
+  "piotroski": {
+   "score": 8,
+   "available": 9,
+   "criteria": [
+    {
+     "criterion": "Return on assets > 0",
+     "pass": true
+    },
+    {
+     "criterion": "Operating cash flow > 0",
+     "pass": true
+    },
+    {
+     "criterion": "Return on assets improved",
+     "pass": true
+    },
+    {
+     "criterion": "Operating cash flow > net income",
+     "pass": true
+    },
+    {
+     "criterion": "Leverage (long-term debt / assets) lower",
+     "pass": true
+    },
+    {
+     "criterion": "Current ratio improved",
+     "pass": true
+    },
+    {
+     "criterion": "No increase in share count",
+     "pass": false
+    },
+    {
+     "criterion": "Gross margin improved",
+     "pass": true
+    },
+    {
+     "criterion": "Asset turnover improved",
+     "pass": true
+    }
+   ]
+  },
+  "altman": {
+   "z": 10.987832883079944,
+   "zone": "safe"
+  },
+  "beneish": {
+   "m": -2.0962577351969944,
+   "flag": false
+  },
+  "fy": 2025
+ },
+ "consensus": {
+  "years": [
+   {
+    "fy": 2026,
+    "rev": 105978.11379,
+    "rev_low": 105797.17713,
+    "rev_high": 106680.502,
+    "rev_n": 44.0,
+    "growth": 0.65879995,
+    "eps": 11.65404,
+    "eps_low": 11.35,
+    "eps_high": 12.38,
+    "eps_n": 50.0,
+    "pe": 26.748663982618904,
+    "ev_sales": 13.886247088376303
+   },
+   {
+    "fy": 2027,
+    "rev": 174745.18518,
+    "rev_low": 163082.916,
+    "rev_high": 199924.0,
+    "rev_n": 49.0,
+    "growth": 0.6489,
+    "eps": 19.32652,
+    "eps_low": 17.46646,
+    "eps_high": 22.44,
+    "eps_n": 50.0,
+    "pe": 16.129649828318808,
+    "ev_sales": 8.421624163962559
+   }
+  ],
+  "methodology": "normalized",
+  "price": 311.73,
+  "error": null
+ },
+ "market": {
+  "mcap": 1488083.746816,
+  "price": 311.73,
+  "cur": "USD",
+  "fin_cur": "USD",
+  "shares": 4773629865.0
+ },
+ "peer_note": "Three US-listed peers were chosen, business model first and size second. Marvell (MRVL, revenue about 0.1x Broadcom's) is the closest model, because it sells data-infrastructure semiconductors for data-centre and networking use [4]. NVIDIA (NVDA) is the main rival in AI accelerators and networking, although it is much larger [4]. AMD (AMD, about half Broadcom's revenue) competes directly in data-centre AI accelerators and is the closest in size [4]. Intel, Micron and Qualcomm were excluded because their core businesses are less comparable.\n\nBroadcom's fiscal 2025 revenue growth of 23.9% trailed NVIDIA's 114.2% and AMD's 34.3%, but was well above Marvell's 4.7% [4]. Gross margin of 67.8% was below NVIDIA's 75.0%, but well above AMD's 49.5% and Marvell's 41.3% [4]. EBITDA margin of 54.3% sat between NVIDIA's 66.0% and AMD's 21.0% [4]. These comparisons show that Broadcom's profit profile is among the strongest in the group, while its growth rate is lower than NVIDIA's [4].\n\nReturns are the weaker side of the picture. Broadcom's ROIC was 13.2% in 2025, after falling from 24.7% in 2023 to 6.4% in 2024 [4]. NVIDIA's ROIC was 83.3%, AMD's 4.8% and Marvell's negative 4.0% [4]. Broadcom's free cash flow conversion of 1.16 on the stated basis was above NVIDIA's 0.83 and below AMD's 1.55. The table did not define the conversion denominator, so this comparison should be read with caution ",
+ "peers": [
+  {
+   "t": "AVGO",
+   "name": "Broadcom Inc.",
+   "mcap": 1488.083746816,
+   "cur": "USD",
+   "growth": 0.855,
+   "gm": 0.75515,
+   "om": 0.48815,
+   "fcfm": 0.3433796440970187,
+   "roe": 0.44245,
+   "evs": 16.516,
+   "eve": 28.16,
+   "fpe": 16.124645,
+   "nde": 0.6782242813169808
+  },
+  {
+   "t": "MRVL",
+   "name": "Marvell Technology, Inc.",
+   "mcap": 124.149694464,
+   "cur": "USD",
+   "growth": 0.365,
+   "gm": 0.52216,
+   "om": 0.16812,
+   "fcfm": 0.25481199686763484,
+   "roe": 0.16523,
+   "evs": 12.292,
+   "eve": 40.756,
+   "fpe": 18.700556,
+   "nde": 0.47479213190893754
+  },
+  {
+   "t": "NVDA",
+   "name": "NVIDIA Corporation",
+   "mcap": 3595.72963328,
+   "cur": "USD",
+   "growth": 1.032,
+   "gm": 0.74921,
+   "om": 0.66082,
+   "fcfm": 0.2742929314702055,
+   "roe": 1.17364,
+   "evs": 9.783,
+   "eve": 14.549,
+   "fpe": 8.967629,
+   "nde": -0.24491532318160197
+  },
+  {
+   "t": "AMD",
+   "name": "Advanced Micro Devices, Inc.",
+   "mcap": 692.967702528,
+   "cur": "USD",
+   "growth": 0.447,
+   "gm": 0.56,
+   "om": 0.17820999,
+   "fcfm": 0.16192282353564794,
+   "roe": 0.1196,
+   "evs": 14.512,
+   "eve": 59.173,
+   "fpe": 23.780085,
+   "nde": -0.5891591271914041
+  }
+ ]
+}

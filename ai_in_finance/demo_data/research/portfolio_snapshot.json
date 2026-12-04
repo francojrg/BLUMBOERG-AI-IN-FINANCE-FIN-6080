@@ -1,0 +1,182 @@
+{
+  "date": "2026-12-04",
+  "name": "app",
+  "title": "DEMO · Valley Forge (13F)",
+  "cap": 0.25,
+  "sector_cap": 0.35,
+  "positions": {
+    "AMZN": {
+      "name": "Amazon.com, Inc.",
+      "sector": "Consumer Cyclical",
+      "weight": 0.07170500538002168,
+      "risk_contrib": 0.06124736635313649,
+      "ret_1y": 0.21519583523440589,
+      "vol": 0.32826697811104005,
+      "upside": 0.2610724553674937
+    },
+    "ASML": {
+      "name": "ASML Holding N.V. - New York Re",
+      "sector": "Technology",
+      "weight": 0.11116455182406727,
+      "risk_contrib": 0.12211440427976186,
+      "ret_1y": 0.3341822949296356,
+      "vol": 0.4473327393911655,
+      "upside": 0.5109976465773047
+    },
+    "AVGO": {
+      "name": "Broadcom Inc.",
+      "sector": "Technology",
+      "weight": 0.06373289800295495,
+      "risk_contrib": 0.07920309196699167,
+      "ret_1y": -0.02123817667786776,
+      "vol": 0.5171211050126964,
+      "upside": 0.5088765984654733
+    },
+    "FICO": {
+      "name": "Fair Isaac Corporation",
+      "sector": "Technology",
+      "weight": 0.16545560935822062,
+      "risk_contrib": 0.23657856010175024,
+      "ret_1y": -0.5973086655299351,
+      "vol": 0.4901830603339543,
+      "upside": 0.2278561519903497
+    },
+    "MA": {
+      "name": "Mastercard Incorporated",
+      "sector": "Financial Services",
+      "weight": 0.044049073888567325,
+      "risk_contrib": 0.02456201892532846,
+      "ret_1y": 0.3314043918898899,
+      "vol": 0.21545752762605003,
+      "upside": 0.09084819219291274
+    },
+    "MCO": {
+      "name": "Moody's Corporation",
+      "sector": "Financial Services",
+      "weight": 0.17197330958607246,
+      "risk_contrib": 0.15674061676221857,
+      "ret_1y": 0.07386778354730383,
+      "vol": 0.25887588921191745,
+      "upside": 0.15046637206517022
+    },
+    "NVDA": {
+      "name": "NVIDIA Corporation",
+      "sector": "Technology",
+      "weight": 0.03791114495019127,
+      "risk_contrib": 0.04842218371028919,
+      "ret_1y": -0.11314061328903613,
+      "vol": 0.5117274019022543,
+      "upside": 0.5880161386730425
+    },
+    "SPGI": {
+      "name": "S&P Global Inc.",
+      "sector": "Financial Services",
+      "weight": 0.25026156941600514,
+      "risk_contrib": 0.20319884108717418,
+      "ret_1y": 0.06456565716620255,
+      "vol": 0.24984508964771396,
+      "upside": 0.15094606025115498
+    },
+    "TSM": {
+      "name": "Taiwan Semiconductor Manufactur",
+      "sector": "Technology",
+      "weight": 0.043801414825292574,
+      "risk_contrib": 0.04621079428467381,
+      "ret_1y": 0.3957691257881315,
+      "vol": 0.422967487060661,
+      "upside": 0.5691875016620129
+    },
+    "V": {
+      "name": "Visa Inc.",
+      "sector": "Financial Services",
+      "weight": 0.03994542276860663,
+      "risk_contrib": 0.021722122528675437,
+      "ret_1y": 0.4265398667341209,
+      "vol": 0.2144288544561579,
+      "upside": 0.060199800153370564
+    }
+  },
+  "structure": {
+    "sector": {
+      "Financial Services": 0.5062293756592515,
+      "Technology": 0.4220656189607267,
+      "Consumer Cyclical": 0.07170500538002168
+    },
+    "top5": 0.7705600455643872,
+    "effective_n": 6.755202364881876
+  },
+  "performance": {
+    "start": "2017-02-13",
+    "ttwror_pa": 0.1607530510327455,
+    "bench_ttwror_pa": null,
+    "periods": {
+      "YTD": {
+        "ttwror": -0.11425046699533481,
+        "bench": 0.18171983158252591,
+        "diff": -0.2959702985778607,
+        "mwr": -0.11457020728705436
+      },
+      "1 year": {
+        "ttwror": -0.10891818314958945,
+        "bench": 0.18077025740325525,
+        "diff": -0.2896884405528447,
+        "mwr": -0.10870756447354557
+      },
+      "3 years": {
+        "ttwror": 0.04506630856037863,
+        "bench": 0.17861683398112205,
+        "diff": -0.13355052542074342,
+        "mwr": 0.045168837488068436
+      },
+      "5 years": {
+        "ttwror": 0.08214338856720671,
+        "bench": 0.11084442135598427,
+        "diff": -0.02870103278877756,
+        "mwr": 0.08216757159730037
+      },
+      "Since start": {
+        "ttwror": 0.1607530510327455,
+        "bench": 0.11424778556665549,
+        "diff": 0.04650526546609002,
+        "mwr": 0.1607605688938415
+      }
+    },
+    "mistakes": [
+      {
+        "date": "2023-05-15",
+        "type": "buy",
+        "ticker": "INTU",
+        "impact_eur": -9742.995182194807,
+        "kind": "buy that lagged the index over its holding period"
+      },
+      {
+        "date": "2021-08-16",
+        "type": "buy",
+        "ticker": "AMZN",
+        "impact_eur": -7227.997114089232,
+        "kind": "buy that lagged the index over its holding period"
+      },
+      {
+        "date": "2023-08-14",
+        "type": "buy",
+        "ticker": "SPGI",
+        "impact_eur": -4392.526344742953,
+        "kind": "buy that lagged the index over its holding period"
+      },
+      {
+        "date": "2023-05-15",
+        "type": "sell",
+        "ticker": "AMZN",
+        "impact_eur": -5457.666702319552,
+        "kind": "sale followed by outperformance of the stock (sold too early)"
+      },
+      {
+        "date": "2026-08-14",
+        "type": "sell",
+        "ticker": "MA",
+        "impact_eur": -3844.895318145107,
+        "kind": "sale followed by outperformance of the stock (sold too early)"
+      }
+    ]
+  }
+}

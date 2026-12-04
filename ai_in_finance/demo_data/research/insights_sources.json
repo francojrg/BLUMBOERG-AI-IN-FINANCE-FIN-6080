@@ -1,0 +1,58 @@
+[
+  {
+    "id": "128db0564a",
+    "name": "J.P. Morgan Research",
+    "url": "https://www.jpmorgan.com/insights/research",
+    "kind": "page",
+    "feed": null,
+    "added": "2026-11-26"
+  },
+  {
+    "id": "36ef40e438",
+    "name": "Goldman Sachs Insights",
+    "url": "https://www.goldmansachs.com/insights",
+    "kind": "page",
+    "feed": null,
+    "added": "2026-11-26"
+  },
+  {
+    "id": "620aa1a86c",
+    "name": "RBC Capital Markets",
+    "url": "https://www.rbccm.com/en/insights",
+    "kind": "page",
+    "feed": null,
+    "added": "2026-11-26"
+  },
+  {
+    "id": "4ec399518c",
+    "name": "Citi Institute",
+    "url": "https://www.citigroup.com/global/insights",
+    "kind": "page",
+    "feed": null,
+    "added": "2026-11-26"
+  },
+  {
+    "id": "ac07d7429a",
+    "name": "Deutsche Bank Research",
+    "url": "https://www.dbresearch.com/",
+    "kind": "page",
+    "feed": null,
+    "added": "2026-11-26"
+  },
+  {
+    "id": "0bdbe2ce00",
+    "name": "LTI Podcast Baskin Wealth Management",
+    "url": "https://www.youtube.com/@LongTermInvestingPodcast",
+    "kind": "youtube",
+    "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCJVRDGEQLGgnYyQ9yBrCnDw",
+    "added": "2026-11-26"
+  },
+  {
+    "id": "e9b5bac38e",
+    "name": "Excess returns pod",
+    "url": "https://www.youtube.com/@ExcessReturns/videos",
+    "kind": "youtube",
+    "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCPYvx_y92dvI1PSdiho0ALw",
+    "added": "2026-11-26"
+  }
+]

@@ -1,0 +1,103 @@
+{
+  "headline": "ASML faces US export-curb risk and Nvidia CEO testifies on China smuggling, while FICO falls despite positive news.",
+  "summary": "Regulatory and geopolitical risks dominated the week from 2026-11-26 to 2026-12-03 across 38 notable news items [1]. ASML faces an escalating US export-curb threat that JPMorgan warns could cut projected 2028 revenue by 10%, alongside a Tesla Terafab tool delivery delay to early 2027 [1]. At Nvidia, CEO Jensen Huang testified before the US Senate, acknowledging chip smuggling into China and confirming a personal affair continued despite the Megaspeed probe [1]. In payments, the UK Payment Systems Regulator tightened oversight on Visa and Mastercard, requiring 2024-2026 financial filings, while Mastercard flagged a larger Q4 FX headwind [1]. Broadcom faced scrutiny over high-teens financing rates for OpenAI chip infrastructure [1]. Market reactions frequently contradicted the news (11 disagreements vs. 5 agreements) [1]: FICO posted six positive developments—including FICO 10T approval for government-backed mortgages—yet fell -9.0% versus MSCI ACWI (-3.9% average CAR[0,+1]), while ASML rose +2.4% average CAR[0,+1] despite three negative alerts [1]. TSMC stood out positively as US tariffs on Taiwan spared chips (+4.2% CAR[0,+1]) and its A14 process kit hit version 0.9 [1].",
+  "position_notes": [
+    {
+      "ticker": "ASML",
+      "note": "JPMorgan warned proposed US export curbs could cut projected 2028 revenue by 10%, and a tool delivery for Tesla's Terafab slipped to early 2027 [1]. Shares still posted +2.4% average CAR[0,+1] on notable news, contradicting the negative headlines [1].",
+      "action": "review"
+    },
+    {
+      "ticker": "NVDA",
+      "action": "review",
+      "note": "CEO Jensen Huang testified before the US Senate, acknowledging chips were smuggled into China and that a personal affair continued despite the Megaspeed probe [1]. Shares dipped -0.9% CAR[0,+1] on the day [1]."
+    },
+    {
+      "action": "review",
+      "note": "FICO won FICO 10T approval for government-backed mortgages, added SoFi Bank to its Preferred Program, and expanded FICO Platform with fraud and AI-agent tools [1]. Yet shares underperformed MSCI ACWI by -9.0% (-3.9% average CAR[0,+1]) [1].",
+      "ticker": "FICO"
+    },
+    {
+      "note": "UK PSR tightened oversight, requiring 2024-2026 UK financial reports, and management flagged a larger Q4 FX revenue headwind despite healthy spending [1]. Mastercard also authorized a $16 billion buyback and $1.00 quarterly dividend [1].",
+      "ticker": "MA",
+      "action": "no action"
+    },
+    {
+      "note": "Visa completed its $2.4 billion BioCatch acquisition and won processing deals with Arvest Bank, barq, and Everli [1]. However, UK PSR oversight tightened, requiring 2024-2026 financial filings by December 2027 [1].",
+      "ticker": "V",
+      "action": "no action"
+    },
+    {
+      "action": "review",
+      "ticker": "AVGO",
+      "note": "Reports showed SB Energy faces high-teens borrowing rates to finance a Texas data center for OpenAI's Broadcom chips, raising customer financing questions [1]. Shares still outperformed MSCI ACWI by +10.9% (+0.4% CAR[0,+1]) [1]."
+    },
+    {
+      "ticker": "AMZN",
+      "note": "Amazon expanded its OpenAI partnership on Bedrock ($25 million credits), launched the free Ergo AI model, ordered 120 Blue Origin launches, cut white-collar jobs, and joined Big Tech's $486 billion equity raising spree (-1.6% CAR[0,+1]) [1].",
+      "action": "no action"
+    },
+    {
+      "action": "no action",
+      "note": "Proposed US tariffs on Taiwan (15-25%) spared chips, lifting shares +4.2% CAR[0,+1] [1]. TSMC also reached version 0.9 of its A14 process kit (+5.4% CAR[0,+1]) and saw Ayar Labs and MediaTek tape out on COUPE [1].",
+      "ticker": "TSM"
+    },
+    {
+      "action": "no action",
+      "note": "Moody's Local expanded into Colombia, extending its domestic ratings coverage across Latin America's six largest economies (+0.1% CAR[0,+1]) [1].",
+      "ticker": "MCO"
+    },
+    {
+      "ticker": "SPGI",
+      "note": "S&P Global Energy launched Platts US GPU Compute daily price assessments, entering compute pricing transparency (+0.3% CAR[0,+1]) [1].",
+      "action": "no action"
+    }
+  ],
+  "thesis_alerts": [
+    {
+      "thesis": "EUV and service growth sustain revenue expansion above 15% a year [2].",
+      "evidence": "JPMorgan warns proposed US export curbs could cut 2028 revenue by 10%, and a Tesla Terafab tool delivery slipped to early 2027 [1].",
+      "ticker": "ASML",
+      "status": "challenged"
+    },
+    {
+      "status": "at risk",
+      "evidence": "SB Energy faces high-teens borrowing rates to finance a Texas data center for OpenAI's Broadcom chips [1].",
+      "thesis": "AI demand supports consensus FY2026 revenue of about $106 billion [2].",
+      "ticker": "AVGO"
+    },
+    {
+      "thesis": "Blended revenue growth stays at or above 13% in FY2026 [2].",
+      "ticker": "MA",
+      "evidence": "Management flagged a larger FX headwind to Q4 revenue from a stronger dollar despite stable spending [1].",
+      "status": "at risk"
+    },
+    {
+      "status": "supported",
+      "thesis": "Regulatory action on interchange and switching is the main threat to growth [2].",
+      "evidence": "UK PSR tightened oversight, requiring detailed 2024-2026 UK card financial statements to scrutinise profits [1].",
+      "ticker": "MA"
+    },
+    {
+      "status": "at risk",
+      "evidence": "UK PSR tightened oversight, requiring Visa to file 2024-2026 UK financial statements by December 2027 [1].",
+      "thesis": "Litigation and fee regulation will not dent Visa's volume in FY2027 [2].",
+      "ticker": "V"
+    },
+    {
+      "status": "supported",
+      "evidence": "FICO won FICO 10T approval for government-backed mortgages and added SoFi Bank and Informative Research to its program [1].",
+      "thesis": "Scores keep driving FY2027 earnings as mortgage origination pricing holds [2].",
+      "ticker": "FICO"
+    },
+    {
+      "status": "supported",
+      "evidence": "TSMC reached version 0.9 of its A14 process kit and saw optical engines tape out on COUPE [1].",
+      "thesis": "Advanced-node and HPC mix keeps gross margin near 60% through 2026 [2].",
+      "ticker": "TSM"
+    }
+  ],
+  "market_context": "Two macro themes dominated portfolio news this week [1]. First, US semiconductor trade and export policy created diverging outcomes: Congress is weighing tougher chip export curbs that JPMorgan warns could cost ASML 10% of projected 2028 revenue, whereas new US tariffs on Taiwan of up to 15-25% spared TSMC's chips [1]. Second, Big Tech AI capex financing strain is drawing scrutiny, with an Amazon deal adding to Big Tech's $486 billion equity raising spree and SB Energy facing high-teens borrowing rates to finance OpenAI's Broadcom chips [1]. Separately, regulatory oversight tightened on card networks as the UK PSR demanded detailed 2024-2026 financial reports from Visa and Mastercard [1].",
+  "analyst_commentary": "Analyst actions this period skewed constructive for payment networks and data providers, while 90-day momentum remains split across the portfolio [1]. Mastercard received a Buy initiation from Guggenheim ($795.00 target) and target raises from KBW ($780.00, +4.0%) and Seaport Global ($724.00, +13.3%), extending its 90-day streak of 23 target raises and 0 cuts (+8.5% average change) [1]. Visa similarly saw KBW ($500.00, +6.4%) and Seaport ($462.00, +12.4%) lift targets, bringing 90-day revisions to 19 raises and 0 cuts (+7.6% average) [1]. Truist initiated both Moody's ($600.00) and S&P Global ($550.00) at Buy, while Morgan Stanley raised targets on both [1]. Conversely, Mizuho cut Broadcom's target 10.4% to $475.00 (still +38.0% implied upside) [1]. Over 90 days, negative revision momentum is steepest at FICO (23 target cuts, -23.6% average) and Nvidia (30 cuts, 10 downgrades, -14.1% average), though consensus implied upside remains wide at Nvidia (+58.8%), TSMC (+56.9%), ASML (+51.3%), and Broadcom (+50.9%) [1].",
+  "signal_commentary": "News-volume baselines remain unavailable ('n/a') because stored history is under three weeks, so volume spikes cannot yet be judged against historical averages [1]. Across the 10 tracked positions, market reactions disagreed with classified news direction on 11 notable items versus 5 agreements (17 showed no reaction) [1]. The sharpest divergence is at FICO: sentiment scored +6 across 6 notable items, yet the stock underperformed MSCI ACWI by -9.0% in the period alongside negative 90-day analyst revisions, pointing to an unresolved valuation or competitive overhang [1]. Conversely, ASML logged -3 sentiment on an escalating US export-curb story but outperformed MSCI ACWI by +1.4%, and Broadcom outperformed by +10.9% despite negative financing news and negative 90-day revisions [1]. Escalating stories are also active at Nvidia (lawmaker scrutiny), Mastercard (interchange settlement review), and Amazon (NYC delivery regulation and a reported $7.5B Decart deal) [1]."
+}

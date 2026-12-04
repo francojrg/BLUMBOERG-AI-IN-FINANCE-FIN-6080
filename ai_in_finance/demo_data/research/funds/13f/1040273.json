@@ -1,0 +1,1614 @@
+{
+ "cik": 1040273,
+ "sec_name": "Third Point LLC",
+ "quarters": [
+  {
+   "form": "13F-HR",
+   "filed": "2025-11-14",
+   "period": "2025-09-30",
+   "acc": "0001040273-25-000003",
+   "rows": [
+    {
+     "cusip": "69331C108",
+     "name": "PG&E CORP",
+     "value": 755508000.0,
+     "shares": 50100000.0,
+     "w": 0.09024581171869836,
+     "t": "PCG"
+    },
+    {
+     "cusip": "023135106",
+     "name": "AMAZON COM INC",
+     "value": 616991700.0,
+     "shares": 2810000.0,
+     "w": 0.07369996980865805,
+     "t": "AMZN"
+    },
+    {
+     "cusip": "594918104",
+     "name": "MICROSOFT CORP",
+     "value": 569745000.0,
+     "shares": 1100000.0,
+     "w": 0.06805632765989214,
+     "t": "MSFT"
+    },
+    {
+     "cusip": "67066G104",
+     "name": "NVIDIA CORPORATION",
+     "value": 531753000.0,
+     "shares": 2850000.0,
+     "w": 0.06351816409469259,
+     "t": "NVDA"
+    },
+    {
+     "cusip": "655844108",
+     "name": "NORFOLK SOUTHN CORP",
+     "value": 495676500.0,
+     "shares": 1650000.0,
+     "w": 0.05920880797077382,
+     "t": "NSC"
+    },
+    {
+     "cusip": "11271J107",
+     "name": "BROOKFIELD CORP",
+     "value": 320611500.0,
+     "shares": 4675000.0,
+     "w": 0.03829720540861176,
+     "t": "BN"
+    },
+    {
+     "cusip": "874039100",
+     "name": "TAIWAN SEMICONDUCTOR MFG LTD",
+     "value": 307219000.0,
+     "shares": 1100000.0,
+     "w": 0.036697464527717494,
+     "t": "TSM"
+    },
+    {
+     "cusip": "14040H105",
+     "name": "CAPITAL ONE FINL CORP",
+     "value": 294423300.0,
+     "shares": 1385000.0,
+     "w": 0.03516901170788111,
+     "t": "COF"
+    },
+    {
+     "cusip": "G3643J108",
+     "name": "FLUTTER ENTMT PLC",
+     "value": 284480000.0,
+     "shares": 1120000.0,
+     "w": 0.03398127950694805,
+     "t": "FLUT"
+    },
+    {
+     "cusip": "147528103",
+     "name": "CASEYS GEN STORES INC",
+     "value": 282660000.0,
+     "shares": 500000.0,
+     "w": 0.033763879588842576,
+     "t": "CASY"
+    },
+    {
+     "cusip": "879433829",
+     "name": "TELEPHONE & DATA SYS INC",
+     "value": 263193432.0,
+     "shares": 6707274.0,
+     "w": 0.031438588221263095,
+     "t": "TDSPRV"
+    },
+    {
+     "cusip": "G25508105",
+     "name": "CRH PLC",
+     "value": 259583500.0,
+     "shares": 2165000.0,
+     "w": 0.031007380022820056,
+     "t": "CRH"
+    },
+    {
+     "cusip": "22160N109",
+     "name": "COSTAR GROUP INC",
+     "value": 254544290.0,
+     "shares": 3017000.0,
+     "w": 0.030405443846272643,
+     "t": "CSGP"
+    },
+    {
+     "cusip": "88023U101",
+     "name": "SOMNIGROUP INTERNATIONAL INC",
+     "value": 252990000.0,
+     "shares": 3000000.0,
+     "w": 0.030219783121705524,
+     "t": "SGI"
+    },
+    {
+     "cusip": "538034109",
+     "name": "LIVE NATION ENTERTAINMENT IN",
+     "value": 220590000.0,
+     "shares": 1350000.0,
+     "w": 0.02634958677741026,
+     "t": "LYV"
+    },
+    {
+     "cusip": "144285103",
+     "name": "CARPENTER TECHNOLOGY CORP",
+     "value": 208709000.0,
+     "shares": 850000.0,
+     "w": 0.024930395333997542,
+     "t": "CRS"
+    },
+    {
+     "cusip": "907818108",
+     "name": "UNION PAC CORP",
+     "value": 206823750.0,
+     "shares": 875000.0,
+     "w": 0.024705201270476474,
+     "t": "UNP"
+    },
+    {
+     "cusip": "50212V100",
+     "name": "LPL FINL HLDGS INC",
+     "value": 197665435.0,
+     "shares": 594143.0,
+     "w": 0.02361123592378189,
+     "t": "LPLA"
+    },
+    {
+     "cusip": "62482R107",
+     "name": "MR COOPER GROUP INC",
+     "value": 194980750.0,
+     "shares": 925000.0,
+     "w": 0.023290548946232992,
+     "t": null
+    },
+    {
+     "cusip": "G8068L108",
+     "name": "SHARKNINJA INC",
+     "value": 185670000.0,
+     "shares": 1800000.0,
+     "w": 0.02217837516189203,
+     "t": "SN"
+    },
+    {
+     "cusip": "92840M102",
+     "name": "VISTRA CORP",
+     "value": 183185200.0,
+     "shares": 935000.0,
+     "w": 0.02188156454842583,
+     "t": "VST"
+    },
+    {
+     "cusip": "199908104",
+     "name": "COMFORT SYS USA INC",
+     "value": 165036000.0,
+     "shares": 200000.0,
+     "w": 0.019713633452997325,
+     "t": "FIX"
+    },
+    {
+     "cusip": "30303M102",
+     "name": "META PLATFORMS INC",
+     "value": 161563600.0,
+     "shares": 220000.0,
+     "w": 0.01929885352133279,
+     "t": "META"
+    },
+    {
+     "cusip": "576323109",
+     "name": "MASTEC INC",
+     "value": 154287250.0,
+     "shares": 725000.0,
+     "w": 0.018429689843252148,
+     "t": "MTZ"
+    },
+    {
+     "cusip": "87422Q109",
+     "name": "TALEN ENERGY CORP",
+     "value": 148883000.0,
+     "shares": 350000.0,
+     "w": 0.017784149454559008,
+     "t": "TLN"
+    },
+    {
+     "cusip": "49177J102",
+     "name": "KENVUE INC",
+     "value": 146070000.0,
+     "shares": 9000000.0,
+     "w": 0.01744813518553115,
+     "t": "BEKE"
+    },
+    {
+     "cusip": "46982L108",
+     "name": "JACOBS SOLUTIONS INC",
+     "value": 137121900.0,
+     "shares": 915000.0,
+     "w": 0.016379280126630272,
+     "t": "J"
+    },
+    {
+     "cusip": "741623102",
+     "name": "PRIMO BRANDS CORPORATION",
+     "value": 127627500.0,
+     "shares": 5775000.0,
+     "w": 0.015245169257146416,
+     "t": "PRMB"
+    },
+    {
+     "cusip": "339750101",
+     "name": "FLOOR & DECOR HLDGS INC",
+     "value": 98021000.0,
+     "shares": 1330000.0,
+     "w": 0.011708657897042165,
+     "t": "FND"
+    },
+    {
+     "cusip": "03769M106",
+     "name": "APOLLO GLOBAL MGMT INC",
+     "value": 86625500.0,
+     "shares": 650000.0,
+     "w": 0.01034745967354165,
+     "t": "APO"
+    },
+    {
+     "cusip": "77311W101",
+     "name": "ROCKET COS INC",
+     "value": 77520000.0,
+     "shares": 4000000.0,
+     "w": 0.009259803105239781,
+     "t": "RKT"
+    },
+    {
+     "cusip": "03769M304",
+     "name": "APOLLO GLOBAL MGMT INC",
+     "value": 63252000.0,
+     "shares": 900000.0,
+     "w": 0.007555483307696422,
+     "t": "APO"
+    },
+    {
+     "cusip": "21874A106",
+     "name": "CORE SCIENTIFIC INC NEW",
+     "value": 53820000.0,
+     "shares": 3000000.0,
+     "w": 0.006428826149690467,
+     "t": "CORZ"
+    },
+    {
+     "cusip": "092667104",
+     "name": "STRATA CRITICAL MEDICAL INC",
+     "value": 25300000.0,
+     "shares": 5000000.0,
+     "w": 0.003022097762675006,
+     "t": "SRTA"
+    },
+    {
+     "cusip": "42806J148",
+     "name": "HERTZ GLOBAL HLDGS INC",
+     "value": 14768400.0,
+     "shares": 3970000.0,
+     "w": 0.0017640928299719194,
+     "t": "HTZ"
+    },
+    {
+     "cusip": "235851102",
+     "name": "DANAHER CORPORATION",
+     "value": 9913000.0,
+     "shares": 50000.0,
+     "w": 0.001184112850648116,
+     "t": "DHR"
+    },
+    {
+     "cusip": "69331C306",
+     "name": "PG&E CORP",
+     "value": 5513200.0,
+     "shares": 140000.0,
+     "w": 0.0006585545211533534,
+     "t": "PCG"
+    },
+    {
+     "cusip": "343928107",
+     "name": "FLYEXCLUSIVE INC",
+     "value": 5048680.0,
+     "shares": 1022000.0,
+     "w": 0.000603067372824587,
+     "t": "FLYX"
+    },
+    {
+     "cusip": "051774107",
+     "name": "AURORA INNOVATION INC",
+     "value": 2173719.0,
+     "shares": 1032463.0,
+     "w": 0.00025965183109028265,
+     "t": "AUR"
+    },
+    {
+     "cusip": "051774115",
+     "name": "AURORA INNOVATION INC",
+     "value": 877000.0,
+     "shares": 1835000.0,
+     "w": 0.00010475809240576997,
+     "t": "AUR"
+    },
+    {
+     "cusip": "071734107",
+     "name": "BAUSCH HEALTH COS INC",
+     "value": 645000.0,
+     "shares": 100000.0,
+     "w": 7.704557537254462e-05,
+     "t": "BHC"
+    },
+    {
+     "cusip": "203668108",
+     "name": "COMMUNITY HEALTH SYS INC NEW",
+     "value": 481500.0,
+     "shares": 150000.0,
+     "w": 5.751541789438796e-05,
+     "t": "CYH"
+    },
+    {
+     "cusip": "343928115",
+     "name": "FLYEXCLUSIVE INC",
+     "value": 116681.0,
+     "shares": 367499.0,
+     "w": 1.3937604310145548e-05,
+     "t": "FLYX"
+    }
+   ],
+   "n_options": 2
+  },
+  {
+   "form": "13F-HR",
+   "filed": "2026-02-17",
+   "period": "2025-12-31",
+   "acc": "0001040273-26-000001",
+   "rows": [
+    {
+     "cusip": "69331C108",
+     "name": "PG&E CORP",
+     "value": 551201000.0,
+     "shares": 34300000.0,
+     "w": 0.07587765945699682,
+     "t": "PCG"
+    },
+    {
+     "cusip": "67066G104",
+     "name": "NVIDIA CORPORATION",
+     "value": 550175000.0,
+     "shares": 2950000.0,
+     "w": 0.07573642154450595,
+     "t": "NVDA"
+    },
+    {
+     "cusip": "023135106",
+     "name": "AMAZON COM INC",
+     "value": 499725300.0,
+     "shares": 2165000.0,
+     "w": 0.06879157718408634,
+     "t": "AMZN"
+    },
+    {
+     "cusip": "594918104",
+     "name": "MICROSOFT CORP",
+     "value": 447348500.0,
+     "shares": 925000.0,
+     "w": 0.06158145058081959,
+     "t": "MSFT"
+    },
+    {
+     "cusip": "907818108",
+     "name": "UNION PAC CORP",
+     "value": 418689200.0,
+     "shares": 1810000.0,
+     "w": 0.05763624618954325,
+     "t": "UNP"
+    },
+    {
+     "cusip": "G25508105",
+     "name": "CRH PLC",
+     "value": 324480000.0,
+     "shares": 2600000.0,
+     "w": 0.04466752226611767,
+     "t": "CRH"
+    },
+    {
+     "cusip": "88023U101",
+     "name": "SOMNIGROUP INTERNATIONAL INC",
+     "value": 303552000.0,
+     "shares": 3400000.0,
+     "w": 0.04178659923238582,
+     "t": "SGI"
+    },
+    {
+     "cusip": "11271J107",
+     "name": "BROOKFIELD CORP",
+     "value": 284518000.0,
+     "shares": 6200000.0,
+     "w": 0.03916640193574725,
+     "t": "BN"
+    },
+    {
+     "cusip": "655844108",
+     "name": "NORFOLK SOUTHN CORP",
+     "value": 281502000.0,
+     "shares": 975000.0,
+     "w": 0.0387512230428891,
+     "t": "NSC"
+    },
+    {
+     "cusip": "879433829",
+     "name": "TELEPHONE & DATA SYS INC",
+     "value": 273675000.0,
+     "shares": 6675000.0,
+     "w": 0.03767376773970585,
+     "t": "TDSPRV"
+    },
+    {
+     "cusip": "14040H105",
+     "name": "CAPITAL ONE FINL CORP",
+     "value": 266596000.0,
+     "shares": 1100000.0,
+     "w": 0.0366992812070325,
+     "t": "COF"
+    },
+    {
+     "cusip": "147528103",
+     "name": "CASEYS GEN STORES INC",
+     "value": 251483050.0,
+     "shares": 455000.0,
+     "w": 0.03461885088580555,
+     "t": "CASY"
+    },
+    {
+     "cusip": "144285103",
+     "name": "CARPENTER TECHNOLOGY CORP",
+     "value": 247149400.0,
+     "shares": 785000.0,
+     "w": 0.034022285896072556,
+     "t": "CRS"
+    },
+    {
+     "cusip": "538034109",
+     "name": "LIVE NATION ENTERTAINMENT IN",
+     "value": 245812500.0,
+     "shares": 1725000.0,
+     "w": 0.033838249867603705,
+     "t": "LYV"
+    },
+    {
+     "cusip": "22160N109",
+     "name": "COSTAR GROUP INC",
+     "value": 212814600.0,
+     "shares": 3165000.0,
+     "w": 0.029295799075613062,
+     "t": "CSGP"
+    },
+    {
+     "cusip": "576323109",
+     "name": "MASTEC INC",
+     "value": 201067250.0,
+     "shares": 925000.0,
+     "w": 0.027678673158167064,
+     "t": "MTZ"
+    },
+    {
+     "cusip": "77311W101",
+     "name": "ROCKET COS INC",
+     "value": 184210400.0,
+     "shares": 9515000.0,
+     "w": 0.02535817968334086,
+     "t": "RKT"
+    },
+    {
+     "cusip": "50212V100",
+     "name": "LPL FINL HLDGS INC",
+     "value": 182156700.0,
+     "shares": 510000.0,
+     "w": 0.025075469838426147,
+     "t": "LPLA"
+    },
+    {
+     "cusip": "169656105",
+     "name": "CHIPOTLE MEXICAN GRILL INC",
+     "value": 174825000.0,
+     "shares": 4725000.0,
+     "w": 0.024066196931009684,
+     "t": "CMG"
+    },
+    {
+     "cusip": "21037T109",
+     "name": "CONSTELLATION ENERGY CORP",
+     "value": 167803250.0,
+     "shares": 475000.0,
+     "w": 0.0230995913637263,
+     "t": "CEG"
+    },
+    {
+     "cusip": "92840M102",
+     "name": "VISTRA CORP",
+     "value": 162136650.0,
+     "shares": 1005000.0,
+     "w": 0.02231953409772167,
+     "t": "VST"
+    },
+    {
+     "cusip": "235851102",
+     "name": "DANAHER CORPORATION",
+     "value": 137352000.0,
+     "shares": 600000.0,
+     "w": 0.018907709314274514,
+     "t": "DHR"
+    },
+    {
+     "cusip": "G8068L108",
+     "name": "SHARKNINJA INC",
+     "value": 134280000.0,
+     "shares": 1200000.0,
+     "w": 0.018484821529506538,
+     "t": "SN"
+    },
+    {
+     "cusip": "874039100",
+     "name": "TAIWAN SEMICONDUCTOR MFG LTD",
+     "value": 129153250.0,
+     "shares": 425000.0,
+     "w": 0.017779079358100535,
+     "t": "TSM"
+    },
+    {
+     "cusip": "01609W102",
+     "name": "ALIBABA GROUP HLDG LTD",
+     "value": 120928500.0,
+     "shares": 825000.0,
+     "w": 0.01664687027353985,
+     "t": "BABA"
+    },
+    {
+     "cusip": "00187Y100",
+     "name": "API GROUP CORP",
+     "value": 114780000.0,
+     "shares": 3000000.0,
+     "w": 0.015800475239475427,
+     "t": "APG"
+    },
+    {
+     "cusip": "199908104",
+     "name": "COMFORT SYS USA INC",
+     "value": 97995450.0,
+     "shares": 105000.0,
+     "w": 0.013489934494739956,
+     "t": "FIX"
+    },
+    {
+     "cusip": "L8681T102",
+     "name": "SPOTIFY TECHNOLOGY S A",
+     "value": 58071000.0,
+     "shares": 100000.0,
+     "w": 0.007993983251712645,
+     "t": "SPOT"
+    },
+    {
+     "cusip": "49177J102",
+     "name": "KENVUE INC",
+     "value": 56062500.0,
+     "shares": 3250000.0,
+     "w": 0.007717495583839442,
+     "t": "BEKE"
+    },
+    {
+     "cusip": "743315103",
+     "name": "PROGRESSIVE CORP",
+     "value": 50098400.0,
+     "shares": 220000.0,
+     "w": 0.0068964848295638235,
+     "t": "PGR"
+    },
+    {
+     "cusip": "883556102",
+     "name": "THERMO FISHER SCIENTIFIC INC",
+     "value": 28972500.0,
+     "shares": 50000.0,
+     "w": 0.003988319122457761,
+     "t": "TMO"
+    },
+    {
+     "cusip": "092667104",
+     "name": "STRATA CRITICAL MEDICAL INC",
+     "value": 24050000.0,
+     "shares": 5000000.0,
+     "w": 0.003310693757705036,
+     "t": "SRTA"
+    },
+    {
+     "cusip": "M98068105",
+     "name": "WIX COM LTD",
+     "value": 23375250.0,
+     "shares": 225000.0,
+     "w": 0.003217808493130754,
+     "t": "WIX"
+    },
+    {
+     "cusip": "126408103",
+     "name": "CSX CORP",
+     "value": 18125000.0,
+     "shares": 500000.0,
+     "w": 0.0024950654618878907,
+     "t": "CSX"
+    },
+    {
+     "cusip": "42806J148",
+     "name": "HERTZ GLOBAL HLDGS INC",
+     "value": 10639600.0,
+     "shares": 3970000.0,
+     "w": 0.0014646343993546154,
+     "t": "HTZ"
+    },
+    {
+     "cusip": "82835W108",
+     "name": "ARS PHARMACEUTICALS INC",
+     "value": 6480161.0,
+     "shares": 556237.0,
+     "w": 0.0008920510840591942,
+     "t": "SPRY"
+    },
+    {
+     "cusip": "62548M209",
+     "name": "CLARITEV CORPORATION",
+     "value": 6198750.0,
+     "shares": 145000.0,
+     "w": 0.0008533123879656587,
+     "t": "CTEV"
+    },
+    {
+     "cusip": "69331C306",
+     "name": "PG&E CORP",
+     "value": 5740000.0,
+     "shares": 140000.0,
+     "w": 0.0007901614207578754,
+     "t": "PCG"
+    },
+    {
+     "cusip": "343928107",
+     "name": "FLYEXCLUSIVE INC",
+     "value": 4200420.0,
+     "shares": 1022000.0,
+     "w": 0.0005782247099267936,
+     "t": "FLYX"
+    },
+    {
+     "cusip": "051774107",
+     "name": "AURORA INNOVATION INC",
+     "value": 3964658.0,
+     "shares": 1032463.0,
+     "w": 0.0005457699996688287,
+     "t": "AUR"
+    },
+    {
+     "cusip": "071734107",
+     "name": "BAUSCH HEALTH COS INC",
+     "value": 2432500.0,
+     "shares": 350000.0,
+     "w": 0.000334854992333368,
+     "t": "BHC"
+    },
+    {
+     "cusip": "051774115",
+     "name": "AURORA INNOVATION INC",
+     "value": 413059.0,
+     "shares": 1835000.0,
+     "w": 5.686119970328001e-05,
+     "t": "AUR"
+    },
+    {
+     "cusip": "343928115",
+     "name": "FLYEXCLUSIVE INC",
+     "value": 104664.0,
+     "shares": 367499.0,
+     "w": 1.4407918979477749e-05,
+     "t": "FLYX"
+    }
+   ],
+   "n_options": 0
+  },
+  {
+   "form": "13F-HR",
+   "filed": "2026-05-15",
+   "period": "2026-03-31",
+   "acc": "0001040273-26-000002",
+   "rows": [
+    {
+     "cusip": "023135106",
+     "name": "AMAZON COM INC",
+     "value": 404043800.0,
+     "shares": 1940000.0,
+     "w": 0.19399108052726208,
+     "t": "AMZN"
+    },
+    {
+     "cusip": "879433829",
+     "name": "TELEPHONE & DATA SYS INC",
+     "value": 277860000.0,
+     "shares": 6600000.0,
+     "w": 0.13340722375966427,
+     "t": "TDSPRV"
+    },
+    {
+     "cusip": "G25508105",
+     "name": "CRH PLC",
+     "value": 199728000.0,
+     "shares": 1900000.0,
+     "w": 0.09589418407496662,
+     "t": "CRH"
+    },
+    {
+     "cusip": "88023U101",
+     "name": "SOMNIGROUP INTERNATIONAL INC",
+     "value": 167855244.0,
+     "shares": 2270769.0,
+     "w": 0.08059131251544319,
+     "t": "SGI"
+    },
+    {
+     "cusip": "144285103",
+     "name": "CARPENTER TECHNOLOGY CORP",
+     "value": 122186500.0,
+     "shares": 310000.0,
+     "w": 0.05866465754664298,
+     "t": "CRS"
+    },
+    {
+     "cusip": "576323109",
+     "name": "MASTEC INC",
+     "value": 102956800.0,
+     "shares": 320000.0,
+     "w": 0.04943201920096092,
+     "t": "MTZ"
+    },
+    {
+     "cusip": "235851102",
+     "name": "DANAHER CORP DEL",
+     "value": 99540000.0,
+     "shares": 525000.0,
+     "w": 0.047791531897491475,
+     "t": "DHR"
+    },
+    {
+     "cusip": "874039100",
+     "name": "TAIWAN SEMICONDUCTOR MANUFAC",
+     "value": 92936250.0,
+     "shares": 275000.0,
+     "w": 0.0446209137664079,
+     "t": "TSM"
+    },
+    {
+     "cusip": "00187Y100",
+     "name": "API GROUP CORP",
+     "value": 82255600.0,
+     "shares": 2030000.0,
+     "w": 0.039492878552815955,
+     "t": "APG"
+    },
+    {
+     "cusip": "538034109",
+     "name": "LIVE NATION ENTERTAINMENT IN",
+     "value": 70917150.0,
+     "shares": 465000.0,
+     "w": 0.034049017845129474,
+     "t": "LYV"
+    },
+    {
+     "cusip": "30303M102",
+     "name": "META PLATFORMS INC",
+     "value": 51491700.0,
+     "shares": 90000.0,
+     "w": 0.02472239524820235,
+     "t": "META"
+    },
+    {
+     "cusip": "02079K305",
+     "name": "ALPHABET INC",
+     "value": 50323000.0,
+     "shares": 175000.0,
+     "w": 0.024161274459287358,
+     "t": "GOOGL"
+    },
+    {
+     "cusip": "78463V107",
+     "name": "SPDR GOLD TR",
+     "value": 40877550.0,
+     "shares": 95000.0,
+     "w": 0.019626288273219838,
+     "t": "GLD"
+    },
+    {
+     "cusip": "44812J104",
+     "name": "HUT 8 CORP",
+     "value": 40791200.0,
+     "shares": 869563.0,
+     "w": 0.01958482957541646,
+     "t": "HUT"
+    },
+    {
+     "cusip": "67066G104",
+     "name": "NVIDIA CORPORATION",
+     "value": 33136000.0,
+     "shares": 190000.0,
+     "w": 0.015909385181387157,
+     "t": "NVDA"
+    },
+    {
+     "cusip": "893641100",
+     "name": "TRANSDIGM GROUP INC",
+     "value": 28974000.0,
+     "shares": 25000.0,
+     "w": 0.013911109555936487,
+     "t": "TDG"
+    },
+    {
+     "cusip": "655844108",
+     "name": "NORFOLK SOUTHN CORP",
+     "value": 28700000.0,
+     "shares": 100000.0,
+     "w": 0.013779555610387838,
+     "t": "NSC"
+    },
+    {
+     "cusip": "14040H105",
+     "name": "CAPITAL ONE FINL CORP",
+     "value": 25540200.0,
+     "shares": 140000.0,
+     "w": 0.012262460146356357,
+     "t": "COF"
+    },
+    {
+     "cusip": "907818108",
+     "name": "UNION PAC CORP",
+     "value": 24262000.0,
+     "shares": 100000.0,
+     "w": 0.011648765791610791,
+     "t": "UNP"
+    },
+    {
+     "cusip": "092667104",
+     "name": "STRATA CRITICAL MEDICAL INC",
+     "value": 20900000.0,
+     "shares": 5000000.0,
+     "w": 0.010034589277251073,
+     "t": "SRTA"
+    },
+    {
+     "cusip": "482480100",
+     "name": "KLA CORP",
+     "value": 16196510.0,
+     "shares": 11000.0,
+     "w": 0.007776331367219607,
+     "t": "KLAC"
+    },
+    {
+     "cusip": "512807306",
+     "name": "LAM RESEARCH CORP",
+     "value": 16024500.0,
+     "shares": 75000.0,
+     "w": 0.007693745257096164,
+     "t": "LRCX"
+    },
+    {
+     "cusip": "N07059210",
+     "name": "ASML HLDG NV",
+     "value": 15849960.0,
+     "shares": 12000.0,
+     "w": 0.007609944433533896,
+     "t": "ASML"
+    },
+    {
+     "cusip": "11135F101",
+     "name": "BROADCOM INC",
+     "value": 15475500.0,
+     "shares": 50000.0,
+     "w": 0.007430157242109999,
+     "t": "AVGO"
+    },
+    {
+     "cusip": "92189F676",
+     "name": "VANECK ETF TRUST",
+     "value": 15336000.0,
+     "shares": 40000.0,
+     "w": 0.007363179959613515,
+     "t": null
+    },
+    {
+     "cusip": "G8068L108",
+     "name": "SHARKNINJA INC",
+     "value": 13820903.0,
+     "shares": 130509.0,
+     "w": 0.006635745695967808,
+     "t": "SN"
+    },
+    {
+     "cusip": "42806J148",
+     "name": "HERTZ GLOBAL HLDGS INC",
+     "value": 9051600.0,
+     "shares": 3970000.0,
+     "w": 0.004345889392438556,
+     "t": "HTZ"
+    },
+    {
+     "cusip": "82835W108",
+     "name": "ARS PHARMACEUTICALS INC",
+     "value": 8030000.0,
+     "shares": 1000000.0,
+     "w": 0.0038553948275754125,
+     "t": "SPRY"
+    },
+    {
+     "cusip": "051774107",
+     "name": "AURORA INNOVATION INC",
+     "value": 4253748.0,
+     "shares": 1032463.0,
+     "w": 0.002042326032006134,
+     "t": "AUR"
+    },
+    {
+     "cusip": "343928107",
+     "name": "FLYEXCLUSIVE INC",
+     "value": 2309720.0,
+     "shares": 1022000.0,
+     "w": 0.0011089517485862368,
+     "t": "FLYX"
+    },
+    {
+     "cusip": "62548M209",
+     "name": "CLARITEV CORPORATION",
+     "value": 718960.0,
+     "shares": 44000.0,
+     "w": 0.0003451898711374369,
+     "t": "CTEV"
+    },
+    {
+     "cusip": "051774115",
+     "name": "AURORA INNOVATION INC",
+     "value": 365165.0,
+     "shares": 1835000.0,
+     "w": 0.00017532443987690853,
+     "t": "AUR"
+    },
+    {
+     "cusip": "343928115",
+     "name": "FLYEXCLUSIVE INC",
+     "value": 88200.0,
+     "shares": 367499.0,
+     "w": 4.234692699777726e-05,
+     "t": "FLYX"
+    }
+   ],
+   "n_options": 0
+  },
+  {
+   "form": "13F-HR",
+   "filed": "2026-08-14",
+   "period": "2026-06-30",
+   "acc": "0001040273-26-000003",
+   "rows": [
+    {
+     "cusip": "934423104",
+     "name": "WARNER BROS DISCOVERY INC",
+     "value": 533200000.0,
+     "shares": 20000000.0,
+     "w": 0.11483641988761689,
+     "t": null
+    },
+    {
+     "cusip": "023135106",
+     "name": "AMAZON COM INC",
+     "value": 417095000.0,
+     "shares": 1750000.0,
+     "w": 0.08983063869659709,
+     "t": "AMZN"
+    },
+    {
+     "cusip": "02079K305",
+     "name": "ALPHABET INC",
+     "value": 366304250.0,
+     "shares": 1025000.0,
+     "w": 0.07889172666845197,
+     "t": "GOOGL"
+    },
+    {
+     "cusip": "G25508105",
+     "name": "CRH PLC",
+     "value": 234865000.0,
+     "shares": 2195000.0,
+     "w": 0.05058337538804415,
+     "t": "CRH"
+    },
+    {
+     "cusip": "879433829",
+     "name": "TELEPHONE & DATA SYS INC",
+     "value": 232237750.0,
+     "shares": 6275000.0,
+     "w": 0.05001753895865604,
+     "t": "TDSPRV"
+    },
+    {
+     "cusip": "874039100",
+     "name": "TAIWAN SEMICONDUCTOR MANUFAC",
+     "value": 219682200.0,
+     "shares": 460000.0,
+     "w": 0.04731342340779338,
+     "t": "TSM"
+    },
+    {
+     "cusip": "538034109",
+     "name": "LIVE NATION ENTERTAINMENT IN",
+     "value": 207829850.0,
+     "shares": 1135000.0,
+     "w": 0.04476075753897306,
+     "t": "LYV"
+    },
+    {
+     "cusip": "49338L103",
+     "name": "KEYSIGHT TECHNOLOGIES INC",
+     "value": 204790950.0,
+     "shares": 585000.0,
+     "w": 0.044106263172137956,
+     "t": "KEYS"
+    },
+    {
+     "cusip": "88023U101",
+     "name": "SOMNIGROUP INTERNATIONAL INC",
+     "value": 201548290.0,
+     "shares": 2570769.0,
+     "w": 0.043407884580028464,
+     "t": "SGI"
+    },
+    {
+     "cusip": "852234103",
+     "name": "BLOCK INC",
+     "value": 194479668.0,
+     "shares": 2558943.0,
+     "w": 0.041885500401448485,
+     "t": "XYZ"
+    },
+    {
+     "cusip": "655844108",
+     "name": "NORFOLK SOUTHN CORP",
+     "value": 188754000.0,
+     "shares": 600000.0,
+     "w": 0.040652351086772766,
+     "t": "NSC"
+    },
+    {
+     "cusip": "Y2573F102",
+     "name": "FLEX LTD",
+     "value": 166932100.0,
+     "shares": 1030000.0,
+     "w": 0.035952521996102126,
+     "t": "FLEX"
+    },
+    {
+     "cusip": "14040H105",
+     "name": "CAPITAL ONE FINL CORP",
+     "value": 165511500.0,
+     "shares": 825000.0,
+     "w": 0.03564656434776688,
+     "t": "COF"
+    },
+    {
+     "cusip": "44812J104",
+     "name": "HUT 8 CORP",
+     "value": 151810175.0,
+     "shares": 1315000.0,
+     "w": 0.0326956807942847,
+     "t": "HUT"
+    },
+    {
+     "cusip": "144285103",
+     "name": "CARPENTER TECHNOLOGY CORP",
+     "value": 132620600.0,
+     "shares": 215000.0,
+     "w": 0.02856278114656355,
+     "t": "CRS"
+    },
+    {
+     "cusip": "00187Y100",
+     "name": "API GROUP CORP",
+     "value": 121332750.0,
+     "shares": 2865000.0,
+     "w": 0.026131692845309917,
+     "t": "APG"
+    },
+    {
+     "cusip": "576323109",
+     "name": "MASTEC INC",
+     "value": 120657400.0,
+     "shares": 290000.0,
+     "w": 0.02598624127709705,
+     "t": "MTZ"
+    },
+    {
+     "cusip": "893641100",
+     "name": "TRANSDIGM GROUP INC",
+     "value": 105231160.0,
+     "shares": 79000.0,
+     "w": 0.022663859105440727,
+     "t": "TDG"
+    },
+    {
+     "cusip": "235851102",
+     "name": "DANAHER CORP DEL",
+     "value": 102859200.0,
+     "shares": 540000.0,
+     "w": 0.022153005027202483,
+     "t": "DHR"
+    },
+    {
+     "cusip": "907818108",
+     "name": "UNION PAC CORP",
+     "value": 95200000.0,
+     "shares": 350000.0,
+     "w": 0.020503426806641276,
+     "t": "UNP"
+    },
+    {
+     "cusip": "87305R109",
+     "name": "TTM TECHNOLOGIES INC",
+     "value": 94445100.0,
+     "shares": 505000.0,
+     "w": 0.020340842385461303,
+     "t": "TTMI"
+    },
+    {
+     "cusip": "71377A103",
+     "name": "PERFORMANCE FOOD GROUP CO",
+     "value": 75458250.0,
+     "shares": 675000.0,
+     "w": 0.016251604052859654,
+     "t": "PFGC"
+    },
+    {
+     "cusip": "02079K404",
+     "name": "ALPHABET INC",
+     "value": 66157000.0,
+     "shares": 1300000.0,
+     "w": 0.014248374025703434,
+     "t": "GOOGL"
+    },
+    {
+     "cusip": "N07059210",
+     "name": "ASML HLDG NV",
+     "value": 59606160.0,
+     "shares": 30000.0,
+     "w": 0.012837505659505767,
+     "t": "ASML"
+    },
+    {
+     "cusip": "871829107",
+     "name": "SYSCO CORP",
+     "value": 48157226.0,
+     "shares": 580000.0,
+     "w": 0.010371724354011368,
+     "t": "SYY"
+    },
+    {
+     "cusip": "03990B101",
+     "name": "ARES MANAGEMENT CORPORATION",
+     "value": 41741250.0,
+     "shares": 375000.0,
+     "w": 0.008989901934797428,
+     "t": "ARES"
+    },
+    {
+     "cusip": "84615Q103",
+     "name": "SPACE EXPLORATION TECHN CORP",
+     "value": 30825707.0,
+     "shares": 180415.0,
+     "w": 0.006638998185267538,
+     "t": "SPCX"
+    },
+    {
+     "cusip": "092667104",
+     "name": "STRATA CRITICAL MEDICAL INC",
+     "value": 26350000.0,
+     "shares": 5000000.0,
+     "w": 0.005675055633981067,
+     "t": "SRTA"
+    },
+    {
+     "cusip": "02079K602",
+     "name": "ALPHABET INC",
+     "value": 10060000.0,
+     "shares": 200000.0,
+     "w": 0.002166643631037933,
+     "t": "GOOGL"
+    },
+    {
+     "cusip": "82835W108",
+     "name": "ARS PHARMACEUTICALS INC",
+     "value": 8010000.0,
+     "shares": 1000000.0,
+     "w": 0.0017251307638781158,
+     "t": "SPRY"
+    },
+    {
+     "cusip": "051774107",
+     "name": "AURORA INNOVATION INC",
+     "value": 7041398.0,
+     "shares": 1032463.0,
+     "w": 0.0015165208877040994,
+     "t": "AUR"
+    },
+    {
+     "cusip": "42806J148",
+     "name": "HERTZ GLOBAL HLDGS INC",
+     "value": 4327300.0,
+     "shares": 3970000.0,
+     "w": 0.000931979819541794,
+     "t": "HTZ"
+    },
+    {
+     "cusip": "343928107",
+     "name": "FLYEXCLUSIVE INC",
+     "value": 2044000.0,
+     "shares": 1022000.0,
+     "w": 0.0004402206343778862,
+     "t": "FLYX"
+    },
+    {
+     "cusip": "071705107",
+     "name": "BAUSCH PLUS LOMB CORP",
+     "value": 1407600.0,
+     "shares": 85000.0,
+     "w": 0.00030315781064105317,
+     "t": null
+    },
+    {
+     "cusip": "21874A106",
+     "name": "CORE SCIENTIFIC INC NEW",
+     "value": 1381860.0,
+     "shares": 54000.0,
+     "w": 0.0002976141320065684,
+     "t": "CORZ"
+    },
+    {
+     "cusip": "296013105",
+     "name": "EROCK INC",
+     "value": 1203935.0,
+     "shares": 83030.0,
+     "w": 0.0002592940457190511,
+     "t": "EROC"
+    },
+    {
+     "cusip": "038169207",
+     "name": "APPLIED DIGITAL CORP",
+     "value": 820600.0,
+     "shares": 22000.0,
+     "w": 0.00017673437014212008,
+     "t": "APLD"
+    },
+    {
+     "cusip": "051774115",
+     "name": "AURORA INNOVATION INC",
+     "value": 587384.0,
+     "shares": 1835000.0,
+     "w": 0.00012650614339697666,
+     "t": "AUR"
+    },
+    {
+     "cusip": "97785W106",
+     "name": "WOLFSPEED INC",
+     "value": 482500.0,
+     "shares": 10000.0,
+     "w": 0.00010391705288029848,
+     "t": "WOLF"
+    },
+    {
+     "cusip": "343928115",
+     "name": "FLYEXCLUSIVE INC",
+     "value": 77175.0,
+     "shares": 367499.0,
+     "w": 1.662134415758971e-05,
+     "t": "FLYX"
+    }
+   ],
+   "n_options": 1
+  },
+  {
+   "form": "13F-HR",
+   "filed": "2026-11-16",
+   "period": "2026-09-30",
+   "acc": "0001040273-26-000004",
+   "rows": [
+    {
+     "cusip": "30303M102",
+     "name": "META PLATFORMS INC",
+     "value": 474992900.0,
+     "shares": 655000.0,
+     "w": 0.10510305572602038,
+     "t": "META"
+    },
+    {
+     "cusip": "91529Y106",
+     "name": "UNUM GROUP",
+     "value": 438650000.0,
+     "shares": 5000000.0,
+     "w": 0.0970613569049534,
+     "t": "UNM"
+    },
+    {
+     "cusip": "67066G104",
+     "name": "NVIDIA CORPORATION",
+     "value": 342570000.0,
+     "shares": 1500000.0,
+     "w": 0.07580145682190788,
+     "t": "NVDA"
+    },
+    {
+     "cusip": "G25508105",
+     "name": "CRH PLC",
+     "value": 235152000.0,
+     "shares": 2840000.0,
+     "w": 0.05203276461623983,
+     "t": "CRH"
+    },
+    {
+     "cusip": "852234103",
+     "name": "BLOCK INC",
+     "value": 233825400.0,
+     "shares": 3180000.0,
+     "w": 0.05173922398915649,
+     "t": "XYZ"
+    },
+    {
+     "cusip": "594918104",
+     "name": "MICROSOFT CORP",
+     "value": 230805000.0,
+     "shares": 450000.0,
+     "w": 0.05107089132667906,
+     "t": "MSFT"
+    },
+    {
+     "cusip": "Y2573F102",
+     "name": "FLEX LTD",
+     "value": 219980000.0,
+     "shares": 2000000.0,
+     "w": 0.04867561220096125,
+     "t": "FLEX"
+    },
+    {
+     "cusip": "14040H105",
+     "name": "CAPITAL ONE FINL CORP",
+     "value": 214307700.0,
+     "shares": 1110000.0,
+     "w": 0.04742048593908511,
+     "t": "COF"
+    },
+    {
+     "cusip": "49338L103",
+     "name": "KEYSIGHT TECHNOLOGIES INC",
+     "value": 207502800.0,
+     "shares": 570000.0,
+     "w": 0.045914745992424864,
+     "t": "KEYS"
+    },
+    {
+     "cusip": "538034109",
+     "name": "LIVE NATION ENTERTAINMENT IN",
+     "value": 202313500.0,
+     "shares": 1195000.0,
+     "w": 0.04476649454049992,
+     "t": "LYV"
+    },
+    {
+     "cusip": "00187Y100",
+     "name": "API GROUP CORP",
+     "value": 190491000.0,
+     "shares": 4935000.0,
+     "w": 0.042150495698578545,
+     "t": "APG"
+    },
+    {
+     "cusip": "874039100",
+     "name": "TAIWAN SEMICONDUCTOR MANUFAC",
+     "value": 182476000.0,
+     "shares": 400000.0,
+     "w": 0.04037699341750434,
+     "t": "TSM"
+    },
+    {
+     "cusip": "84615Q103",
+     "name": "SPACE EXPLORATION TECHN CORP",
+     "value": 147905407.0,
+     "shares": 980415.0,
+     "w": 0.03272745810327002,
+     "t": "SPCX"
+    },
+    {
+     "cusip": "879433829",
+     "name": "TELEPHONE & DATA SYS INC",
+     "value": 145856000.0,
+     "shares": 4300000.0,
+     "w": 0.03227397987627695,
+     "t": "TDSPRV"
+    },
+    {
+     "cusip": "531229755",
+     "name": "LIBERTY MEDIA CORP DEL",
+     "value": 134904000.0,
+     "shares": 1460000.0,
+     "w": 0.02985059909245602,
+     "t": "FWONA"
+    },
+    {
+     "cusip": "03990B101",
+     "name": "ARES MANAGEMENT CORPORATION",
+     "value": 134757200.0,
+     "shares": 1160000.0,
+     "w": 0.029818116230963608,
+     "t": "ARES"
+    },
+    {
+     "cusip": "147528103",
+     "name": "CASEYS GEN STORES INC",
+     "value": 112565100.0,
+     "shares": 185000.0,
+     "w": 0.024907605941278402,
+     "t": "CASY"
+    },
+    {
+     "cusip": "88023U101",
+     "name": "SOMNIGROUP INTERNATIONAL INC",
+     "value": 111798000.0,
+     "shares": 1800000.0,
+     "w": 0.02473786750087765,
+     "t": "SGI"
+    },
+    {
+     "cusip": "060505104",
+     "name": "BANK OF AMER CORP",
+     "value": 108860000.0,
+     "shares": 2000000.0,
+     "w": 0.02408776772523248,
+     "t": "BBD"
+    },
+    {
+     "cusip": "576323109",
+     "name": "MASTEC INC",
+     "value": 107878100.0,
+     "shares": 505000.0,
+     "w": 0.023870499866244736,
+     "t": "MTZ"
+    },
+    {
+     "cusip": "44812J104",
+     "name": "HUT 8 CORP",
+     "value": 105429450.0,
+     "shares": 1224500.0,
+     "w": 0.023328679983455922,
+     "t": "HUT"
+    },
+    {
+     "cusip": "02079K305",
+     "name": "ALPHABET INC",
+     "value": 60214000.0,
+     "shares": 175000.0,
+     "w": 0.013323726307249206,
+     "t": "GOOGL"
+    },
+    {
+     "cusip": "02079K404",
+     "name": "ALPHABET INC",
+     "value": 53988000.0,
+     "shares": 1100000.0,
+     "w": 0.011946081241501481,
+     "t": "GOOGL"
+    },
+    {
+     "cusip": "71377A103",
+     "name": "PERFORMANCE FOOD GROUP CO",
+     "value": 43307291.0,
+     "shares": 473252.0,
+     "w": 0.009582729803573867,
+     "t": "PFGC"
+    },
+    {
+     "cusip": "092667104",
+     "name": "STRATA CRITICAL MEDICAL INC",
+     "value": 25550000.0,
+     "shares": 5000000.0,
+     "w": 0.005653522555389398,
+     "t": "SRTA"
+    },
+    {
+     "cusip": "767292105",
+     "name": "RIOT PLATFORMS INC",
+     "value": 18576748.0,
+     "shares": 921923.0,
+     "w": 0.0041105308737293495,
+     "t": "RIOT"
+    },
+    {
+     "cusip": "02079K602",
+     "name": "ALPHABET INC",
+     "value": 9698000.0,
+     "shares": 200000.0,
+     "w": 0.0021459045691650247,
+     "t": "GOOGL"
+    },
+    {
+     "cusip": "278768106",
+     "name": "ECHOSTAR CORP",
+     "value": 8941000.0,
+     "shares": 100000.0,
+     "w": 0.001978400985038615,
+     "t": "ECHO"
+    },
+    {
+     "cusip": "051774107",
+     "name": "AURORA INNOVATION INC",
+     "value": 5719845.0,
+     "shares": 1032463.0,
+     "w": 0.0012656466818329265,
+     "t": "AUR"
+    },
+    {
+     "cusip": "82835W108",
+     "name": "ARS PHARMACEUTICALS INC",
+     "value": 4310000.0,
+     "shares": 1000000.0,
+     "w": 0.0009536861923181333,
+     "t": "SPRY"
+    },
+    {
+     "cusip": "42806J148",
+     "name": "HERTZ GLOBAL HLDGS INC",
+     "value": 2896765.0,
+     "shares": 3329615.0,
+     "w": 0.0006409755876775957,
+     "t": "HTZ"
+    },
+    {
+     "cusip": "071705107",
+     "name": "BAUSCH PLUS LOMB CORP",
+     "value": 1445000.0,
+     "shares": 85000.0,
+     "w": 0.0003197393382597918,
+     "t": null
+    },
+    {
+     "cusip": "343928107",
+     "name": "FLYEXCLUSIVE INC",
+     "value": 1246840.0,
+     "shares": 1022000.0,
+     "w": 0.00027589190070300264,
+     "t": "FLYX"
+    },
+    {
+     "cusip": "97785W106",
+     "name": "WOLFSPEED INC",
+     "value": 281300.0,
+     "shares": 10000.0,
+     "w": 6.22440663338958e-05,
+     "t": "WOLF"
+    },
+    {
+     "cusip": "051774115",
+     "name": "AURORA INNOVATION INC",
+     "value": 56885.0,
+     "shares": 1835000.0,
+     "w": 1.2587108828310213e-05,
+     "t": "AUR"
+    },
+    {
+     "cusip": "343928115",
+     "name": "FLYEXCLUSIVE INC",
+     "value": 55051.0,
+     "shares": 367499.0,
+     "w": 1.2181294332553494e-05,
+     "t": "FLYX"
+    }
+   ],
+   "n_options": 1
+  }
+ ],
+ "checked": 1796377454.2952516,
+ "updated": "2026-12-04T10:44",
+ "error": null
+}

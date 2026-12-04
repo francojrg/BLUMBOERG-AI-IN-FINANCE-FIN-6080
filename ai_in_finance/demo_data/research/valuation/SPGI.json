@@ -1,0 +1,218 @@
+{
+ "t": "SPGI",
+ "asof": "2026-12-02T17:38",
+ "fy": "2025",
+ "errors": {},
+ "rdcf": {
+  "error": null,
+  "fy": 2025,
+  "ev": 150097.34656,
+  "rev0": 15336.0,
+  "fcf0": 5456.0,
+  "m0": 0.3557642149191445,
+  "m_target": 0.3557642149191445,
+  "rf": 0.05070000171661377,
+  "rf_src": "10y US Treasury (^TNX)",
+  "beta": 1.033,
+  "beta_raw": 1.033,
+  "wacc": 0.10235000171661376,
+  "tg": 0.025,
+  "years": 10,
+  "implied_g": 0.12533591004619826,
+  "hist_cagr3": 0.11107613003386319,
+  "rev_end": 49949.81411684226,
+  "grid_margins": [
+   0.1,
+   0.15,
+   0.2,
+   0.25,
+   0.3557642149191445
+  ],
+  "grid_waccs": [
+   0.08235000171661376,
+   0.09235000171661377,
+   0.10235000171661376,
+   0.11235000171661376,
+   0.12235000171661377
+  ]
+ },
+ "irr": {
+  "error": null,
+  "irr": 0.0658540206330214,
+  "wacc": 0.10235000171661376,
+  "rev_path": [
+   14713.15627,
+   15688.17559,
+   16646.87950841822,
+   17578.295750788497,
+   18471.147221995,
+   19314.06450085478,
+   20095.814797756073,
+   20805.541379775197,
+   21433.006692396324,
+   21968.83185970623
+  ],
+  "g_year2": 0.06626853559545598,
+  "fy": 2025,
+  "spread": -0.036495981083592366
+ },
+ "quality": {
+  "error": null,
+  "piotroski": {
+   "score": 7,
+   "available": 9,
+   "criteria": [
+    {
+     "criterion": "Return on assets > 0",
+     "pass": true
+    },
+    {
+     "criterion": "Operating cash flow > 0",
+     "pass": true
+    },
+    {
+     "criterion": "Return on assets improved",
+     "pass": true
+    },
+    {
+     "criterion": "Operating cash flow > net income",
+     "pass": true
+    },
+    {
+     "criterion": "Leverage (long-term debt / assets) lower",
+     "pass": false
+    },
+    {
+     "criterion": "Current ratio improved",
+     "pass": false
+    },
+    {
+     "criterion": "No increase in share count",
+     "pass": true
+    },
+    {
+     "criterion": "Gross margin improved",
+     "pass": true
+    },
+    {
+     "criterion": "Asset turnover improved",
+     "pass": true
+    }
+   ]
+  },
+  "altman": {
+   "z": 4.367945747986716,
+   "zone": "safe"
+  },
+  "beneish": {
+   "m": -2.4417333507133767,
+   "flag": false
+  },
+  "fy": 2025
+ },
+ "consensus": {
+  "years": [
+   {
+    "fy": 2026,
+    "rev": 14713.15627,
+    "rev_low": 14635.0,
+    "rev_high": 15090.14678,
+    "rev_n": 17.0,
+    "growth": -0.040599998,
+    "eps": 17.93252,
+    "eps_low": 17.682,
+    "eps_high": 18.78,
+    "eps_n": 20.0,
+    "pe": 26.106754655787363,
+    "ev_sales": 10.201573598864522
+   },
+   {
+    "fy": 2027,
+    "rev": 15688.17559,
+    "rev_low": 15498.4,
+    "rev_high": 15870.06224,
+    "rev_n": 21.0,
+    "growth": 0.066300005,
+    "eps": 20.13056,
+    "eps_low": 19.60284,
+    "eps_high": 20.91,
+    "eps_n": 24.0,
+    "pe": 23.256178665670504,
+    "ev_sales": 9.5675463153074
+   }
+  ],
+  "methodology": "normalized",
+  "price": 468.1599,
+  "error": null
+ },
+ "market": {
+  "mcap": 135719.559168,
+  "price": 468.1599,
+  "cur": "USD",
+  "fin_cur": "USD",
+  "shares": 289900000.0
+ },
+ "peer_note": "Peers were chosen by business model first and size second. Moody's (MCO) is the closest, because its Ratings business competes directly with S&P Global Ratings. MSCI competes in index and analytics data, and FactSet (FDS) sells subscription data and analytics to the same financial professionals [4]. Exchanges such as CME and ICE were excluded because their revenue depends on trading volumes, and Verisk because it serves insurers [4].\n\nS&P Global is the largest of the four by revenue, about twice Moody's $7,718 million, 4.9 times MSCI's $3,134 million and 6.6 times FactSet's $2,322 million [4]. Its 2025 revenue growth of 7.9% trailed Moody's 8.9% and MSCI's 9.7%, but was ahead of FactSet's 5.4% [4]. Gross margin of 70.2% sits below Moody's 74.4% and MSCI's 82.4%, and above FactSet's 52.7% [4]. Free cash flow conversion of 1.22 is above Moody's 1.05, MSCI's 1.21 and FactSet's 1.03, which supports the cash-generation case [4].\n\nThe returns gap is the main weakness. ROIC of 11.4% is the lowest in the group, against Moody's 24.3%, MSCI's 38.7% and FactSet's 18.1%, and the gap to Moody's has widened to 12.9 points [4]. EBITDA margin of 50.2% matches Moody's 50.4% and trails MSCI's 61.3% [4]. At 20.7 times EV/EBITDA, S&P Global trades below Moody's 24.6 and MSCI's 25.0, and above FactSet's 15.8, a discount that its lower returns help explain [4]. Consensus data, dated after the 10-K, ",
+ "peers": [
+  {
+   "t": "SPGI",
+   "name": "S&P Global Inc.",
+   "mcap": 135.719559168,
+   "cur": "USD",
+   "growth": 0.068,
+   "gm": 0.70994,
+   "om": 0.44092998,
+   "fcfm": 0.3706423043538131,
+   "roe": 0.17875999,
+   "evs": 9.212,
+   "eve": 17.862,
+   "fpe": 23.25618,
+   "nde": 1.3259550006644485
+  },
+  {
+   "t": "MCO",
+   "name": "Moody's Corporation",
+   "mcap": 84.04639744,
+   "cur": "USD",
+   "growth": 0.008,
+   "gm": 0.74633,
+   "om": 0.46036997,
+   "fcfm": 0.3100079530332681,
+   "roe": 0.76741,
+   "evs": 10.867,
+   "eve": 21.943,
+   "fpe": 26.245285,
+   "nde": 1.4811064536406058
+  },
+  {
+   "t": "MSCI",
+   "name": "MSCI Inc.",
+   "mcap": 47.422910464,
+   "cur": "USD",
+   "growth": 0.124,
+   "gm": 0.8289,
+   "om": 0.55679,
+   "fcfm": 0.34554294070281655,
+   "roe": null,
+   "evs": 15.376,
+   "eve": 26.146,
+   "fpe": 29.575657,
+   "nde": 3.2861548507205955
+  },
+  {
+   "t": "FDS",
+   "name": "FactSet Research Systems Inc.",
+   "mcap": 11.58853632,
+   "cur": "USD",
+   "growth": 0.063,
+   "gm": 0.50605,
+   "om": 0.29055,
+   "fcfm": 0.2639982425080444,
+   "roe": 0.25475,
+   "evs": 5.111,
+   "eve": 14.058,
+   "fpe": 15.121307,
+   "nde": 1.4184945567426102
+  }
+ ]
+}

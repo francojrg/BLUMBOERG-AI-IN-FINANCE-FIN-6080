@@ -18,6 +18,11 @@ AIF = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(AIF))
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from lib import app_backend as ab  # noqa: E402
+try:                                   # frische Installation: Demo-Daten (Valley Forge) an ihre Stellen legen
+    from lib import demo_seed as _demo_seed  # noqa: E402
+    _demo_seed.seed_if_fresh()
+except Exception:
+    _demo_seed = None
 
 
 def _reload_changed_libs():
@@ -3189,6 +3194,12 @@ def page_settings():
     if not all(done):
         st.info(f"**Welcome to BLUMBÖRG.** Three keys and you can start – about 5 minutes. {sum(done)} of 3 done.",
                 icon=":material/waving_hand:")
+        _asof = _demo_seed.seeded_as_of() if _demo_seed else None
+        if _asof:
+            st.success(f"**Just looking around?** The demo portfolio (Valley Forge) is already loaded with its research as of "
+                       f"{_asof}. Open **Agent brief**, **Portfolio** or **Company research** in the menu – no key needed, no "
+                       "costs. Keys are only needed to refresh the reports or analyse your own portfolio.",
+                       icon=":material/visibility:")
     ok = lambda b: "<span class='ui-pill ok'>done</span>" if b else "<span class='ui-pill wait'>missing</span>"
 
     def step(n, title, status, text, links):

@@ -1,0 +1,151 @@
+{
+ "tickers": [
+  "AMZN",
+  "ASML",
+  "AVGO",
+  "FICO",
+  "MA",
+  "MCO",
+  "NVDA",
+  "SPGI",
+  "TSM",
+  "V"
+ ],
+ "ts": 1796377914.2218184,
+ "funds": {
+  "AMZN": {
+   "type": "EQUITY",
+   "name": "Amazon.com, Inc.",
+   "top": [],
+   "sectors": {}
+  },
+  "ASML": {
+   "type": "EQUITY",
+   "name": "ASML Holding N.V. - New York Re",
+   "top": [],
+   "sectors": {}
+  },
+  "AVGO": {
+   "type": "EQUITY",
+   "name": "Broadcom Inc.",
+   "top": [],
+   "sectors": {}
+  },
+  "FICO": {
+   "type": "EQUITY",
+   "name": "Fair Isaac Corporation",
+   "top": [],
+   "sectors": {}
+  },
+  "MA": {
+   "type": "EQUITY",
+   "name": "Mastercard Incorporated",
+   "top": [],
+   "sectors": {}
+  },
+  "MCO": {
+   "type": "EQUITY",
+   "name": "Moody's Corporation",
+   "top": [],
+   "sectors": {}
+  },
+  "NVDA": {
+   "type": "EQUITY",
+   "name": "NVIDIA Corporation",
+   "top": [],
+   "sectors": {}
+  },
+  "SPGI": {
+   "type": "EQUITY",
+   "name": "S&P Global Inc.",
+   "top": [],
+   "sectors": {}
+  },
+  "TSM": {
+   "type": "EQUITY",
+   "name": "Taiwan Semiconductor Manufactur",
+   "top": [],
+   "sectors": {}
+  },
+  "V": {
+   "type": "EQUITY",
+   "name": "Visa Inc.",
+   "top": [],
+   "sectors": {}
+  }
+ },
+ "world": {
+  "ACWI": {
+   "ts": 1796379663.5072618,
+   "data": {
+    "type": "ETF",
+    "name": "iShares MSCI ACWI ETF",
+    "top": [
+     [
+      "AAPL",
+      "Apple Inc",
+      0.0529152
+     ],
+     [
+      "NVDA",
+      "NVIDIA Corp",
+      0.0357907
+     ],
+     [
+      "MSFT",
+      "Microsoft Corp",
+      0.0352008
+     ],
+     [
+      "AMZN",
+      "Amazon.com Inc",
+      0.0257252
+     ],
+     [
+      "GOOGL",
+      "Alphabet Inc Class A",
+      0.0177684
+     ],
+     [
+      "2330.TW",
+      "Taiwan Semiconductor Manufacturing Co Ltd",
+      0.0174841
+     ],
+     [
+      "AVGO",
+      "Broadcom Inc",
+      0.015070501
+     ],
+     [
+      "META",
+      "Meta Platforms Inc Class A",
+      0.0143136
+     ],
+     [
+      "GOOG",
+      "Alphabet Inc Class C",
+      0.0140175
+     ],
+     [
+      "TSLA",
+      "Tesla Inc",
+      0.012151999
+     ]
+    ],
+    "sectors": {
+     "realestate": 0.0154,
+     "consumer_cyclical": 0.090900004,
+     "basic_materials": 0.033,
+     "consumer_defensive": 0.052199997,
+     "technology": 0.2999,
+     "communication_services": 0.0762,
+     "financial_services": 0.16870001,
+     "utilities": 0.025,
+     "industrials": 0.1001,
+     "energy": 0.041500002,
+     "healthcare": 0.096999995
+    }
+   }
+  }
+ }
+}

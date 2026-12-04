@@ -1,0 +1,1654 @@
+{
+ "cik": 1079114,
+ "sec_name": "GREENLIGHT CAPITAL INC",
+ "quarters": [
+  {
+   "form": "13F-HR",
+   "filed": "2023-02-14",
+   "period": "2022-12-31",
+   "acc": "0001172661-23-001336",
+   "rows": [
+    {
+     "cusip": "392709101",
+     "name": "GREEN BRICK PARTNERS INC",
+     "value": 409728355.0,
+     "shares": 16909961.0,
+     "w": 0.284040343607187,
+     "t": "GRBK"
+    },
+    {
+     "cusip": "10922N103",
+     "name": "BRIGHTHOUSE FINL INC",
+     "value": 163840976.0,
+     "shares": 3195650.0,
+     "w": 0.11358122168522332,
+     "t": "BHF"
+    },
+    {
+     "cusip": "20854L108",
+     "name": "CONSOL ENERGY INC NEW",
+     "value": 117815815.0,
+     "shares": 1812551.0,
+     "w": 0.08167471000380429,
+     "t": null
+    },
+    {
+     "cusip": "50155Q100",
+     "name": "KYNDRYL HLDGS INC",
+     "value": 100152948.0,
+     "shares": 9006560.0,
+     "w": 0.06943009292874722,
+     "t": "KD"
+    },
+    {
+     "cusip": "878742204",
+     "name": "TECK RESOURCES LTD",
+     "value": 84585111.0,
+     "shares": 2236518.0,
+     "w": 0.05863783577412418,
+     "t": "TECK"
+    },
+    {
+     "cusip": "88337F105",
+     "name": "THE ODP CORP",
+     "value": 75206578.0,
+     "shares": 1651440.0,
+     "w": 0.05213625563366419,
+     "t": null
+    },
+    {
+     "cusip": "G1890L107",
+     "name": "CAPRI HOLDINGS LIMITED",
+     "value": 54184596.0,
+     "shares": 945300.0,
+     "w": 0.03756296355436911,
+     "t": "CPRI"
+    },
+    {
+     "cusip": "845467109",
+     "name": "SOUTHWESTERN ENERGY CO",
+     "value": 52602324.0,
+     "shares": 8991850.0,
+     "w": 0.03646606831371624,
+     "t": null
+    },
+    {
+     "cusip": "37940X102",
+     "name": "GLOBAL PMTS INC",
+     "value": 46993258.0,
+     "shares": 473150.0,
+     "w": 0.03257763585715514,
+     "t": "GPN"
+    },
+    {
+     "cusip": "G5509L101",
+     "name": "LIVANOVA PLC",
+     "value": 46564736.0,
+     "shares": 838400.0,
+     "w": 0.03228056699521797,
+     "t": "LIVN"
+    },
+    {
+     "cusip": "78463V107",
+     "name": "SPDR GOLD TR",
+     "value": 35546535.0,
+     "shares": 209541.0,
+     "w": 0.024642302374813428,
+     "t": "GLD"
+    },
+    {
+     "cusip": "46428Q109",
+     "name": "ISHARES SILVER TR",
+     "value": 33558700.0,
+     "shares": 1524010.0,
+     "w": 0.02326425438388443,
+     "t": "SLV"
+    },
+    {
+     "cusip": "88033G407",
+     "name": "TENET HEALTHCARE CORP",
+     "value": 32147731.0,
+     "shares": 658900.0,
+     "w": 0.0222861133431476,
+     "t": "THC"
+    },
+    {
+     "cusip": "G48833118",
+     "name": "WEATHERFORD INTL PLC",
+     "value": 29723277.0,
+     "shares": 583725.0,
+     "w": 0.020605383320887318,
+     "t": "WFRD"
+    },
+    {
+     "cusip": "17888H103",
+     "name": "CIVITAS RESOURCES INC",
+     "value": 26728787.0,
+     "shares": 461398.0,
+     "w": 0.01852948118194874,
+     "t": null
+    },
+    {
+     "cusip": "76118Y104",
+     "name": "RESIDEO TECHNOLOGIES INC",
+     "value": 24310847.0,
+     "shares": 1477863.0,
+     "w": 0.01685326692916274,
+     "t": "REZI"
+    },
+    {
+     "cusip": "388689101",
+     "name": "GRAPHIC PACKAGING HLDG CO",
+     "value": 23755658.0,
+     "shares": 1067670.0,
+     "w": 0.0164683873561419,
+     "t": "GPK"
+    },
+    {
+     "cusip": "926400102",
+     "name": "VICTORIAS SECRET AND CO",
+     "value": 14708121.0,
+     "shares": 411071.0,
+     "w": 0.010196267091781048,
+     "t": null
+    },
+    {
+     "cusip": "38268T103",
+     "name": "GOPRO INC",
+     "value": 13272397.0,
+     "shares": 2665140.0,
+     "w": 0.009200964879208805,
+     "t": "GPRO"
+    },
+    {
+     "cusip": "20602D101",
+     "name": "CONCENTRIX CORP",
+     "value": 12786156.0,
+     "shares": 96021.0,
+     "w": 0.008863882861255955,
+     "t": "CNXC"
+    },
+    {
+     "cusip": "402635502",
+     "name": "GULFPORT ENERGY CORP",
+     "value": 9241820.0,
+     "shares": 125500.0,
+     "w": 0.006406805133991209,
+     "t": "GPOR"
+    },
+    {
+     "cusip": "36315X101",
+     "name": "GALAPAGOS NV",
+     "value": 6894789.0,
+     "shares": 155358.0,
+     "w": 0.004779747881151777,
+     "t": null
+    },
+    {
+     "cusip": "361008105",
+     "name": "FUNKO INC",
+     "value": 5689565.0,
+     "shares": 521500.0,
+     "w": 0.003944237634164774,
+     "t": "FNKO"
+    },
+    {
+     "cusip": "236272100",
+     "name": "DANIMER SCIENTIFIC INC",
+     "value": 4027500.0,
+     "shares": 2250000.0,
+     "w": 0.0027920266437941443,
+     "t": null
+    },
+    {
+     "cusip": "12653C108",
+     "name": "CNX RES CORP",
+     "value": 3640218.0,
+     "shares": 216165.0,
+     "w": 0.002523547025504415,
+     "t": "CNX"
+    },
+    {
+     "cusip": "G06536125",
+     "name": "WAVERLEY CAPITAL ACQUIS CORP",
+     "value": 3504410.0,
+     "shares": 350000.0,
+     "w": 0.0024293994018072342,
+     "t": null
+    },
+    {
+     "cusip": "31809Y202",
+     "name": "FINSERV ACQUISITION CORP II",
+     "value": 3159449.0,
+     "shares": 315000.0,
+     "w": 0.002190258420287713,
+     "t": null
+    },
+    {
+     "cusip": "G6882C106",
+     "name": "PANACEA ACQUISITION CORP II",
+     "value": 2763750.0,
+     "shares": 275000.0,
+     "w": 0.0019159437956017544,
+     "t": null
+    },
+    {
+     "cusip": "22407B108",
+     "name": "COYA THERAPEUTICS INC",
+     "value": 1859439.0,
+     "shares": 392444.0,
+     "w": 0.0012890386667932811,
+     "t": "COYA"
+    },
+    {
+     "cusip": "36269B105",
+     "name": "GAIN THERAPEUTICS INC",
+     "value": 1710732.0,
+     "shares": 546560.0,
+     "w": 0.0011859489321890116,
+     "t": "GANX"
+    },
+    {
+     "cusip": "87424L108",
+     "name": "TALIS BIOMEDICAL CORP",
+     "value": 996488.0,
+     "shares": 2235783.0,
+     "w": 0.0006908059705080419,
+     "t": null
+    },
+    {
+     "cusip": "64132K102",
+     "name": "NEUBASE THERAPEUTICS INC",
+     "value": 518681.0,
+     "shares": 2727027.0,
+     "w": 0.0003595707440421578,
+     "t": null
+    },
+    {
+     "cusip": "731105102",
+     "name": "POLESTAR AUTOMOTIVE HLDG UK",
+     "value": 91952.0,
+     "shares": 82100.0,
+     "w": 6.374486255745727e-05,
+     "t": "PSNY"
+    },
+    {
+     "cusip": "67080N101",
+     "name": "NUVATION BIO INC",
+     "value": 67190.0,
+     "shares": 34995.0,
+     "w": 4.6578838037623475e-05,
+     "t": "NUVB"
+    },
+    {
+     "cusip": "90138Q108",
+     "name": "23ANDME HOLDING CO",
+     "value": 50957.0,
+     "shares": 23591.0,
+     "w": 3.532546286475933e-05,
+     "t": null
+    },
+    {
+     "cusip": "485859110",
+     "name": "KATAPULT HOLDINGS INC",
+     "value": 18880.0,
+     "shares": 262227.0,
+     "w": 1.308838312472587e-05,
+     "t": "KPLT"
+    },
+    {
+     "cusip": "G6964L115",
+     "name": "PAYSAFE LIMITED",
+     "value": 16531.0,
+     "shares": 288000.0,
+     "w": 1.1459960881082805e-05,
+     "t": "PSFE"
+    },
+    {
+     "cusip": "67080N119",
+     "name": "NUVATION BIO INC",
+     "value": 14450.0,
+     "shares": 100000.0,
+     "w": 1.0017327126710214e-05,
+     "t": "NUVB"
+    },
+    {
+     "cusip": "87261Y114",
+     "name": "TMC THE METALS COMPANY INC",
+     "value": 13600.0,
+     "shares": 170000.0,
+     "w": 9.428072589844907e-06,
+     "t": "TMC"
+    },
+    {
+     "cusip": "09263B116",
+     "name": "BLACKSKY TECHNOLOGY INC",
+     "value": 4888.0,
+     "shares": 36200.0,
+     "w": 3.3885602072913165e-06,
+     "t": "BKSY"
+    },
+    {
+     "cusip": "073463119",
+     "name": "THE BEACHBODY COMPANY INC",
+     "value": 2366.0,
+     "shares": 57000.0,
+     "w": 1.6402073343803713e-06,
+     "t": "BODI"
+    }
+   ],
+   "n_options": 0
+  },
+  {
+   "form": "13F-HR",
+   "filed": "2023-05-15",
+   "period": "2023-03-31",
+   "acc": "0001172661-23-002282",
+   "rows": [
+    {
+     "cusip": "392709101",
+     "name": "GREEN BRICK PARTNERS INC",
+     "value": 582013810.0,
+     "shares": 16600508.0,
+     "w": 0.3163663506315923,
+     "t": "GRBK"
+    },
+    {
+     "cusip": "20854L108",
+     "name": "CONSOL ENERGY INC NEW",
+     "value": 158304498.0,
+     "shares": 2716741.0,
+     "w": 0.08604987624061051,
+     "t": null
+    },
+    {
+     "cusip": "10922N103",
+     "name": "BRIGHTHOUSE FINL INC",
+     "value": 137744194.0,
+     "shares": 3122743.0,
+     "w": 0.07487387279774353,
+     "t": "BHF"
+    },
+    {
+     "cusip": "50155Q100",
+     "name": "KYNDRYL HLDGS INC",
+     "value": 125442953.0,
+     "shares": 8498845.0,
+     "w": 0.06818726389509616,
+     "t": "KD"
+    },
+    {
+     "cusip": "878742204",
+     "name": "TECK RESOURCES LTD",
+     "value": 90929457.0,
+     "shares": 2491218.0,
+     "w": 0.04942669741118737,
+     "t": "TECK"
+    },
+    {
+     "cusip": "88033G407",
+     "name": "TENET HEALTHCARE CORP",
+     "value": 84790557.0,
+     "shares": 1426970.0,
+     "w": 0.04608976389427944,
+     "t": "THC"
+    },
+    {
+     "cusip": "88337F105",
+     "name": "THE ODP CORP",
+     "value": 73413658.0,
+     "shares": 1632140.0,
+     "w": 0.03990560132581012,
+     "t": null
+    },
+    {
+     "cusip": "37940X102",
+     "name": "GLOBAL PMTS INC",
+     "value": 63189253.0,
+     "shares": 600430.0,
+     "w": 0.0343479021069043,
+     "t": "GPN"
+    },
+    {
+     "cusip": "G1890L107",
+     "name": "CAPRI HOLDINGS LIMITED",
+     "value": 58469880.0,
+     "shares": 1244040.0,
+     "w": 0.031782583573862495,
+     "t": "CPRI"
+    },
+    {
+     "cusip": "09215C105",
+     "name": "BLACK KNIGHT INC",
+     "value": 53228035.0,
+     "shares": 924740.0,
+     "w": 0.028933263944786236,
+     "t": "BTTC"
+    },
+    {
+     "cusip": "G5509L101",
+     "name": "LIVANOVA PLC",
+     "value": 45100767.0,
+     "shares": 1034896.0,
+     "w": 0.02451550946269771,
+     "t": "LIVN"
+    },
+    {
+     "cusip": "845467109",
+     "name": "SOUTHWESTERN ENERGY CO",
+     "value": 44578500.0,
+     "shares": 8915700.0,
+     "w": 0.024231619798902086,
+     "t": null
+    },
+    {
+     "cusip": "78463V107",
+     "name": "SPDR GOLD TR",
+     "value": 41755654.0,
+     "shares": 227899.0,
+     "w": 0.022697200044472225,
+     "t": "GLD"
+    },
+    {
+     "cusip": "G48833118",
+     "name": "WEATHERFORD INTL PLC",
+     "value": 34404899.0,
+     "shares": 579695.0,
+     "w": 0.018701536206638326,
+     "t": "WFRD"
+    },
+    {
+     "cusip": "46428Q109",
+     "name": "ISHARES SILVER TR",
+     "value": 32900846.0,
+     "shares": 1487380.0,
+     "w": 0.017883975264628208,
+     "t": "SLV"
+    },
+    {
+     "cusip": "17888H103",
+     "name": "CIVITAS RESOURCES INC",
+     "value": 31313935.0,
+     "shares": 458208.0,
+     "w": 0.01702137504239786,
+     "t": null
+    },
+    {
+     "cusip": "388689101",
+     "name": "GRAPHIC PACKAGING HLDG CO",
+     "value": 27214909.0,
+     "shares": 1067670.0,
+     "w": 0.014793259704784113,
+     "t": "GPK"
+    },
+    {
+     "cusip": "20602D101",
+     "name": "CONCENTRIX CORP",
+     "value": 25277659.0,
+     "shares": 207961.0,
+     "w": 0.013740225047821158,
+     "t": "CNXC"
+    },
+    {
+     "cusip": "402635502",
+     "name": "GULFPORT ENERGY CORP",
+     "value": 22640000.0,
+     "shares": 283000.0,
+     "w": 0.012306467742233212,
+     "t": "GPOR"
+    },
+    {
+     "cusip": "31946M103",
+     "name": "FIRST CTZNS BANCSHARES INC N",
+     "value": 21943405.0,
+     "shares": 22550.0,
+     "w": 0.011927818276822393,
+     "t": null
+    },
+    {
+     "cusip": "649445103",
+     "name": "NEW YORK CMNTY BANCORP INC",
+     "value": 20606770.0,
+     "shares": 2279510.0,
+     "w": 0.011201261054620985,
+     "t": null
+    },
+    {
+     "cusip": "38268T103",
+     "name": "GOPRO INC",
+     "value": 13067438.0,
+     "shares": 2597900.0,
+     "w": 0.007103092059215215,
+     "t": "GPRO"
+    },
+    {
+     "cusip": "76118Y104",
+     "name": "RESIDEO TECHNOLOGIES INC",
+     "value": 12029849.0,
+     "shares": 658088.0,
+     "w": 0.0065390878384468405,
+     "t": "REZI"
+    },
+    {
+     "cusip": "236272100",
+     "name": "DANIMER SCIENTIFIC INC",
+     "value": 8797500.0,
+     "shares": 2550000.0,
+     "w": 0.004782073761585542,
+     "t": null
+    },
+    {
+     "cusip": "G75529100",
+     "name": "RICE ACQUISITION CORP II",
+     "value": 7778600.0,
+     "shares": 760000.0,
+     "w": 0.0042282283559953735,
+     "t": "KRSP"
+    },
+    {
+     "cusip": "36315X101",
+     "name": "GALAPAGOS NV",
+     "value": 5848859.0,
+     "shares": 151368.0,
+     "w": 0.003179275380405053,
+     "t": null
+    },
+    {
+     "cusip": "G06536125",
+     "name": "WAVERLEY CAPITAL ACQUIS CORP",
+     "value": 3577000.0,
+     "shares": 350000.0,
+     "w": 0.0019443566746452385,
+     "t": null
+    },
+    {
+     "cusip": "G6882C106",
+     "name": "PANACEA ACQUISITION CORP II",
+     "value": 2810500.0,
+     "shares": 275000.0,
+     "w": 0.0015277088157926873,
+     "t": null
+    },
+    {
+     "cusip": "36269B105",
+     "name": "GAIN THERAPEUTICS INC",
+     "value": 2634419.0,
+     "shares": 546560.0,
+     "w": 0.0014319961326425034,
+     "t": "GANX"
+    },
+    {
+     "cusip": "92189H607",
+     "name": "VANECK ETF TRUST",
+     "value": 1928824.0,
+     "shares": 6960.0,
+     "w": 0.0010484545201610085,
+     "t": null
+    },
+    {
+     "cusip": "22407B108",
+     "name": "COYA THERAPEUTICS INC",
+     "value": 1560183.0,
+     "shares": 392647.0,
+     "w": 0.0008480716325742332,
+     "t": "COYA"
+    },
+    {
+     "cusip": "46090F100",
+     "name": "INVESCO ACTVELY MNGD ETC FD",
+     "value": 1379198.0,
+     "shares": 96990.0,
+     "w": 0.0007496932728424276,
+     "t": null
+    },
+    {
+     "cusip": "33733E807",
+     "name": "FIRST TR EXCHANGE-TRADED FD",
+     "value": 1318321.0,
+     "shares": 58540.0,
+     "w": 0.0007166022464844802,
+     "t": null
+    },
+    {
+     "cusip": "87424L108",
+     "name": "TALIS BIOMEDICAL CORP",
+     "value": 1095534.0,
+     "shares": 2235783.0,
+     "w": 0.000595501494325076,
+     "t": null
+    },
+    {
+     "cusip": "64132K102",
+     "name": "NEUBASE THERAPEUTICS INC",
+     "value": 504500.0,
+     "shares": 2727027.0,
+     "w": 0.0002742320219062127,
+     "t": null
+    },
+    {
+     "cusip": "67080N101",
+     "name": "NUVATION BIO INC",
+     "value": 58092.0,
+     "shares": 34995.0,
+     "w": 3.157717862552172e-05,
+     "t": "NUVB"
+    },
+    {
+     "cusip": "485859110",
+     "name": "KATAPULT HOLDINGS INC",
+     "value": 15262.0,
+     "shares": 262227.0,
+     "w": 8.295994288072583e-06,
+     "t": "KPLT"
+    },
+    {
+     "cusip": "67080N119",
+     "name": "NUVATION BIO INC",
+     "value": 12000.0,
+     "shares": 100000.0,
+     "w": 6.522862760900996e-06,
+     "t": "NUVB"
+    },
+    {
+     "cusip": "31809Y111",
+     "name": "FINSERV ACQUISITION CORP II",
+     "value": 3323.0,
+     "shares": 78750.0,
+     "w": 1.806289412872834e-06,
+     "t": null
+    }
+   ],
+   "n_options": 0
+  },
+  {
+   "form": "13F-HR",
+   "filed": "2023-08-14",
+   "period": "2023-06-30",
+   "acc": "0001172661-23-003174",
+   "rows": [
+    {
+     "cusip": "392709101",
+     "name": "GREEN BRICK PARTNERS INC",
+     "value": 942908854.0,
+     "shares": 16600508.0,
+     "w": 0.4421415655687904,
+     "t": "GRBK"
+    },
+    {
+     "cusip": "20854L108",
+     "name": "CONSOL ENERGY INC NEW",
+     "value": 192965628.0,
+     "shares": 2845681.0,
+     "w": 0.09048395770487147,
+     "t": null
+    },
+    {
+     "cusip": "10922N103",
+     "name": "BRIGHTHOUSE FINL INC",
+     "value": 147861881.0,
+     "shares": 3122743.0,
+     "w": 0.06933425566633421,
+     "t": "BHF"
+    },
+    {
+     "cusip": "09215C105",
+     "name": "BLACK KNIGHT INC",
+     "value": 79847064.0,
+     "shares": 1336800.0,
+     "w": 0.03744127094921881,
+     "t": "BTTC"
+    },
+    {
+     "cusip": "88033G407",
+     "name": "TENET HEALTHCARE CORP",
+     "value": 75851856.0,
+     "shares": 932070.0,
+     "w": 0.035567868750905215,
+     "t": "THC"
+    },
+    {
+     "cusip": "88337F105",
+     "name": "THE ODP CORP",
+     "value": 70979589.0,
+     "shares": 1516010.0,
+     "w": 0.03328320279394608,
+     "t": null
+    },
+    {
+     "cusip": "G1890L107",
+     "name": "CAPRI HOLDINGS LIMITED",
+     "value": 59079821.0,
+     "shares": 1646136.0,
+     "w": 0.027703255133994003,
+     "t": "CPRI"
+    },
+    {
+     "cusip": "50155Q100",
+     "name": "KYNDRYL HLDGS INC",
+     "value": 59079613.0,
+     "shares": 4448766.0,
+     "w": 0.027703157600234247,
+     "t": "KD"
+    },
+    {
+     "cusip": "878742204",
+     "name": "TECK RESOURCES LTD",
+     "value": 56667569.0,
+     "shares": 1346023.0,
+     "w": 0.02657212048476263,
+     "t": "TECK"
+    },
+    {
+     "cusip": "845467109",
+     "name": "SOUTHWESTERN ENERGY CO",
+     "value": 55452166.0,
+     "shares": 9226650.0,
+     "w": 0.02600220306067934,
+     "t": null
+    },
+    {
+     "cusip": "G5509L101",
+     "name": "LIVANOVA PLC",
+     "value": 53224702.0,
+     "shares": 1034896.0,
+     "w": 0.024957717778745486,
+     "t": "LIVN"
+    },
+    {
+     "cusip": "388689101",
+     "name": "GRAPHIC PACKAGING HLDG CO",
+     "value": 42477351.0,
+     "shares": 1767680.0,
+     "w": 0.019918152632338128,
+     "t": "GPK"
+    },
+    {
+     "cusip": "78463V107",
+     "name": "SPDR GOLD TR",
+     "value": 40627555.0,
+     "shares": 227899.0,
+     "w": 0.019050760523383673,
+     "t": "GLD"
+    },
+    {
+     "cusip": "64107A105",
+     "name": "NET POWER INC",
+     "value": 32630000.0,
+     "shares": 2510000.0,
+     "w": 0.015300608561800218,
+     "t": "NPWR"
+    },
+    {
+     "cusip": "31946M103",
+     "name": "FIRST CTZNS BANCSHARES INC N",
+     "value": 28941798.0,
+     "shares": 22550.0,
+     "w": 0.013571165255062594,
+     "t": null
+    },
+    {
+     "cusip": "G48833118",
+     "name": "WEATHERFORD INTL PLC",
+     "value": 28833918.0,
+     "shares": 434115.0,
+     "w": 0.013520578995435042,
+     "t": "WFRD"
+    },
+    {
+     "cusip": "46428Q109",
+     "name": "ISHARES SILVER TR",
+     "value": 25833200.0,
+     "shares": 1236630.0,
+     "w": 0.012113505396834121,
+     "t": "SLV"
+    },
+    {
+     "cusip": "402635502",
+     "name": "GULFPORT ENERGY CORP",
+     "value": 22610014.0,
+     "shares": 215190.0,
+     "w": 0.01060211381522595,
+     "t": "GPOR"
+    },
+    {
+     "cusip": "649445103",
+     "name": "NEW YORK CMNTY BANCORP INC",
+     "value": 19191850.0,
+     "shares": 1707460.0,
+     "w": 0.008999294649916811,
+     "t": null
+    },
+    {
+     "cusip": "00507V109",
+     "name": "ACTIVISION BLIZZARD INC",
+     "value": 18704484.0,
+     "shares": 221880.0,
+     "w": 0.008770762734736598,
+     "t": null
+    },
+    {
+     "cusip": "320517105",
+     "name": "FIRST HORIZON CORPORATION",
+     "value": 14637251.0,
+     "shares": 1298780.0,
+     "w": 0.00686358712754578,
+     "t": "FHN"
+    },
+    {
+     "cusip": "G7997W102",
+     "name": "SEADRILL 2021 LTD",
+     "value": 10997836.0,
+     "shares": 266485.0,
+     "w": 0.005157020645506425,
+     "t": "SDRL"
+    },
+    {
+     "cusip": "38268T103",
+     "name": "GOPRO INC",
+     "value": 10755306.0,
+     "shares": 2597900.0,
+     "w": 0.005043295343805739,
+     "t": "GPRO"
+    },
+    {
+     "cusip": "76118Y104",
+     "name": "RESIDEO TECHNOLOGIES INC",
+     "value": 8641020.0,
+     "shares": 489299.0,
+     "w": 0.004051880618899385,
+     "t": "REZI"
+    },
+    {
+     "cusip": "36315X101",
+     "name": "GALAPAGOS NV",
+     "value": 6105832.0,
+     "shares": 150168.0,
+     "w": 0.0028630997663534707,
+     "t": null
+    },
+    {
+     "cusip": "236272100",
+     "name": "DANIMER SCIENTIFIC INC",
+     "value": 6068999.0,
+     "shares": 2550000.0,
+     "w": 0.00284582831936736,
+     "t": null
+    },
+    {
+     "cusip": "42704L104",
+     "name": "HERC HLDGS INC",
+     "value": 5085346.0,
+     "shares": 37160.0,
+     "w": 0.0023845813223204565,
+     "t": "HRI"
+    },
+    {
+     "cusip": "G06536125",
+     "name": "WAVERLEY CAPITAL ACQUIS CORP",
+     "value": 3640000.0,
+     "shares": 350000.0,
+     "w": 0.0017068407957386697,
+     "t": null
+    },
+    {
+     "cusip": "00751Y106",
+     "name": "ADVANCE AUTO PARTS INC",
+     "value": 2641171.0,
+     "shares": 37570.0,
+     "w": 0.001238477585527994,
+     "t": "AAP"
+    },
+    {
+     "cusip": "36269B105",
+     "name": "GAIN THERAPEUTICS INC",
+     "value": 2448589.0,
+     "shares": 546560.0,
+     "w": 0.0011481735157134489,
+     "t": "GANX"
+    },
+    {
+     "cusip": "92189H607",
+     "name": "VANECK ETF TRUST",
+     "value": 2001696.0,
+     "shares": 6960.0,
+     "w": 0.0009386198883150858,
+     "t": null
+    },
+    {
+     "cusip": "22407B108",
+     "name": "COYA THERAPEUTICS INC",
+     "value": 1598073.0,
+     "shares": 392647.0,
+     "w": 0.0007493560964199129,
+     "t": "COYA"
+    },
+    {
+     "cusip": "33733E807",
+     "name": "FIRST TR EXCHANGE-TRADED FD",
+     "value": 1362811.0,
+     "shares": 58540.0,
+     "w": 0.0006390388493630253,
+     "t": null
+    },
+    {
+     "cusip": "46090F100",
+     "name": "INVESCO ACTVELY MNGD ETC FD",
+     "value": 1319548.0,
+     "shares": 96990.0,
+     "w": 0.0006187522962459808,
+     "t": null
+    },
+    {
+     "cusip": "87424L108",
+     "name": "TALIS BIOMEDICAL CORP",
+     "value": 1073176.0,
+     "shares": 2235783.0,
+     "w": 0.0005032254334636381,
+     "t": null
+    },
+    {
+     "cusip": "64132K201",
+     "name": "NEUBASE THERAPEUTICS INC",
+     "value": 254975.0,
+     "shares": 136350.0,
+     "w": 0.00011956091535534816,
+     "t": null
+    },
+    {
+     "cusip": "83601L102",
+     "name": "SOTERA HEALTH CO",
+     "value": 102678.0,
+     "shares": 5450.0,
+     "w": 4.8146977809026134e-05,
+     "t": "SHC"
+    },
+    {
+     "cusip": "67080N101",
+     "name": "NUVATION BIO INC",
+     "value": 62991.0,
+     "shares": 34995.0,
+     "w": 2.95372551001029e-05,
+     "t": "NUVB"
+    },
+    {
+     "cusip": "67080N119",
+     "name": "NUVATION BIO INC",
+     "value": 16539.0,
+     "shares": 100000.0,
+     "w": 7.75534063756095e-06,
+     "t": "NUVB"
+    },
+    {
+     "cusip": "485859110",
+     "name": "KATAPULT HOLDINGS INC",
+     "value": 10226.0,
+     "shares": 262227.0,
+     "w": 4.79509724649001e-06,
+     "t": "KPLT"
+    },
+    {
+     "cusip": "31809Y111",
+     "name": "FINSERV ACQUISITION CORP II",
+     "value": 1938.0,
+     "shares": 78750.0,
+     "w": 9.087520500388852e-07,
+     "t": null
+    }
+   ],
+   "n_options": 0
+  },
+  {
+   "form": "13F-HR",
+   "filed": "2023-11-14",
+   "period": "2023-09-30",
+   "acc": "0001172661-23-004012",
+   "rows": [
+    {
+     "cusip": "392709101",
+     "name": "GREEN BRICK PARTNERS INC",
+     "value": 512332318.0,
+     "shares": 12342383.0,
+     "w": 0.2909880158343633,
+     "t": "GRBK"
+    },
+    {
+     "cusip": "20854L108",
+     "name": "CONSOL ENERGY INC NEW",
+     "value": 252216963.0,
+     "shares": 2404127.0,
+     "w": 0.1432509936317135,
+     "t": null
+    },
+    {
+     "cusip": "10922N103",
+     "name": "BRIGHTHOUSE FINL INC",
+     "value": 153805842.0,
+     "shares": 3142743.0,
+     "w": 0.08735669255070024,
+     "t": "BHF"
+    },
+    {
+     "cusip": "50155Q100",
+     "name": "KYNDRYL HLDGS INC",
+     "value": 84380702.0,
+     "shares": 5588126.0,
+     "w": 0.047925481542022676,
+     "t": "KD"
+    },
+    {
+     "cusip": "88337F105",
+     "name": "THE ODP CORP",
+     "value": 74502252.0,
+     "shares": 1614350.0,
+     "w": 0.042314844726761364,
+     "t": null
+    },
+    {
+     "cusip": "78463V107",
+     "name": "SPDR GOLD TR",
+     "value": 73933354.0,
+     "shares": 431224.0,
+     "w": 0.04199172925187122,
+     "t": "GLD"
+    },
+    {
+     "cusip": "845467109",
+     "name": "SOUTHWESTERN ENERGY CO",
+     "value": 65181186.0,
+     "shares": 10105610.0,
+     "w": 0.03702078381061758,
+     "t": null
+    },
+    {
+     "cusip": "878742204",
+     "name": "TECK RESOURCES LTD",
+     "value": 62989953.0,
+     "shares": 1461823.0,
+     "w": 0.03577623506657216,
+     "t": "TECK"
+    },
+    {
+     "cusip": "G5509L101",
+     "name": "LIVANOVA PLC",
+     "value": 62783155.0,
+     "shares": 1187276.0,
+     "w": 0.035658780559830475,
+     "t": "LIVN"
+    },
+    {
+     "cusip": "88033G407",
+     "name": "TENET HEALTHCARE CORP",
+     "value": 60077185.0,
+     "shares": 911780.0,
+     "w": 0.03412187801914923,
+     "t": "THC"
+    },
+    {
+     "cusip": "64107A105",
+     "name": "NET POWER INC",
+     "value": 42840361.0,
+     "shares": 2837110.0,
+     "w": 0.024331925211514453,
+     "t": "NPWR"
+    },
+    {
+     "cusip": "388689101",
+     "name": "GRAPHIC PACKAGING HLDG CO",
+     "value": 42813472.0,
+     "shares": 1921610.0,
+     "w": 0.024316653138129907,
+     "t": "GPK"
+    },
+    {
+     "cusip": "G48833118",
+     "name": "WEATHERFORD INTL PLC",
+     "value": 38846868.0,
+     "shares": 430055.0,
+     "w": 0.022063751677479423,
+     "t": "WFRD"
+    },
+    {
+     "cusip": "31946M103",
+     "name": "FIRST CTZNS BANCSHARES INC N",
+     "value": 32170131.0,
+     "shares": 23310.0,
+     "w": 0.01827158322817641,
+     "t": null
+    },
+    {
+     "cusip": "46428Q109",
+     "name": "ISHARES SILVER TR",
+     "value": 25215498.0,
+     "shares": 1239700.0,
+     "w": 0.01432157893130481,
+     "t": "SLV"
+    },
+    {
+     "cusip": "402635502",
+     "name": "GULFPORT ENERGY CORP",
+     "value": 24980303.0,
+     "shares": 210520.0,
+     "w": 0.014187995856453453,
+     "t": "GPOR"
+    },
+    {
+     "cusip": "00507V109",
+     "name": "ACTIVISION BLIZZARD INC",
+     "value": 24038566.0,
+     "shares": 256740.0,
+     "w": 0.013653120012318621,
+     "t": null
+    },
+    {
+     "cusip": "Y2065G121",
+     "name": "DHT HOLDINGS INC",
+     "value": 20855646.0,
+     "shares": 2024820.0,
+     "w": 0.011845325456286901,
+     "t": "DHT"
+    },
+    {
+     "cusip": "649445103",
+     "name": "NEW YORK CMNTY BANCORP INC",
+     "value": 19554809.0,
+     "shares": 1724410.0,
+     "w": 0.011106492545976673,
+     "t": null
+    },
+    {
+     "cusip": "G7997W102",
+     "name": "SEADRILL 2021 LTD",
+     "value": 16119697.0,
+     "shares": 359895.0,
+     "w": 0.009155461174481558,
+     "t": "SDRL"
+    },
+    {
+     "cusip": "42704L104",
+     "name": "HERC HLDGS INC",
+     "value": 15192206.0,
+     "shares": 127730.0,
+     "w": 0.008628676592849466,
+     "t": "HRI"
+    },
+    {
+     "cusip": "320517105",
+     "name": "FIRST HORIZON CORPORATION",
+     "value": 14293160.0,
+     "shares": 1297020.0,
+     "w": 0.008118047841758614,
+     "t": "FHN"
+    },
+    {
+     "cusip": "38268T103",
+     "name": "GOPRO INC",
+     "value": 8341284.0,
+     "shares": 2656460.0,
+     "w": 0.00473757675515391,
+     "t": "GPRO"
+    },
+    {
+     "cusip": "36315X101",
+     "name": "GALAPAGOS NV",
+     "value": 5402861.0,
+     "shares": 156378.0,
+     "w": 0.0030686485060246855,
+     "t": null
+    },
+    {
+     "cusip": "236272100",
+     "name": "DANIMER SCIENTIFIC INC",
+     "value": 5387568.0,
+     "shares": 2602690.0,
+     "w": 0.003059962581733345,
+     "t": null
+    },
+    {
+     "cusip": "76118Y104",
+     "name": "RESIDEO TECHNOLOGIES INC",
+     "value": 5119358.0,
+     "shares": 324010.0,
+     "w": 0.0029076280656684527,
+     "t": "REZI"
+    },
+    {
+     "cusip": "83601L102",
+     "name": "SOTERA HEALTH CO",
+     "value": 5047810.0,
+     "shares": 336970.0,
+     "w": 0.0028669911395455975,
+     "t": "SHC"
+    },
+    {
+     "cusip": "92189H607",
+     "name": "VANECK ETF TRUST",
+     "value": 2401478.0,
+     "shares": 6960.0,
+     "w": 0.0013639610341541545,
+     "t": null
+    },
+    {
+     "cusip": "00751Y106",
+     "name": "ADVANCE AUTO PARTS INC",
+     "value": 2101290.0,
+     "shares": 37570.0,
+     "w": 0.001193464058991081,
+     "t": "AAP"
+    },
+    {
+     "cusip": "36269B105",
+     "name": "GAIN THERAPEUTICS INC",
+     "value": 1929985.0,
+     "shares": 588410.0,
+     "w": 0.0010961684164926791,
+     "t": "GANX"
+    },
+    {
+     "cusip": "22407B108",
+     "name": "COYA THERAPEUTICS INC",
+     "value": 1797377.0,
+     "shares": 468067.0,
+     "w": 0.0010208514055447902,
+     "t": "COYA"
+    },
+    {
+     "cusip": "33733E807",
+     "name": "FIRST TR EXCHANGE-TRADED FD",
+     "value": 1521454.0,
+     "shares": 58540.0,
+     "w": 0.0008641361575071581,
+     "t": null
+    },
+    {
+     "cusip": "46090F100",
+     "name": "INVESCO ACTVELY MNGD ETC FD",
+     "value": 1450002.0,
+     "shares": 96990.0,
+     "w": 0.0008235537562474411,
+     "t": null
+    },
+    {
+     "cusip": "87424L207",
+     "name": "TALIS BIOMEDICAL CORP",
+     "value": 860030.0,
+     "shares": 149052.0,
+     "w": 0.0004884689379638695,
+     "t": null
+    },
+    {
+     "cusip": "64132K201",
+     "name": "NEUBASE THERAPEUTICS INC",
+     "value": 118597.0,
+     "shares": 136350.0,
+     "w": 6.735922076636982e-05,
+     "t": null
+    },
+    {
+     "cusip": "67080N101",
+     "name": "NUVATION BIO INC",
+     "value": 46893.0,
+     "shares": 34995.0,
+     "w": 2.6633691740915705e-05,
+     "t": "NUVB"
+    },
+    {
+     "cusip": "67080N119",
+     "name": "NUVATION BIO INC",
+     "value": 10000.0,
+     "shares": 100000.0,
+     "w": 5.679673243536499e-06,
+     "t": "NUVB"
+    },
+    {
+     "cusip": "485859110",
+     "name": "KATAPULT HOLDINGS INC",
+     "value": 2674.0,
+     "shares": 262227.0,
+     "w": 1.5187446253216599e-06,
+     "t": "KPLT"
+    },
+    {
+     "cusip": "31809Y111",
+     "name": "FINSERV ACQUISITION CORP II",
+     "value": 2379.0,
+     "shares": 78750.0,
+     "w": 1.351194264637333e-06,
+     "t": null
+    }
+   ],
+   "n_options": 0
+  },
+  {
+   "form": "13F-HR",
+   "filed": "2024-02-14",
+   "period": "2023-12-31",
+   "acc": "0001172661-24-001512",
+   "rows": [
+    {
+     "cusip": "392709101",
+     "name": "GREEN BRICK PARTNERS INC",
+     "value": 592369623.0,
+     "shares": 11404883.0,
+     "w": 0.28924315976881954,
+     "t": "GRBK"
+    },
+    {
+     "cusip": "20854L108",
+     "name": "CONSOL ENERGY INC NEW",
+     "value": 211673655.0,
+     "shares": 2105577.0,
+     "w": 0.1033563410999132,
+     "t": null
+    },
+    {
+     "cusip": "10922N103",
+     "name": "BRIGHTHOUSE FINL INC",
+     "value": 161068530.0,
+     "shares": 3043623.0,
+     "w": 0.07864679204949525,
+     "t": "BHF"
+    },
+    {
+     "cusip": "50155Q100",
+     "name": "KYNDRYL HLDGS INC",
+     "value": 132079115.0,
+     "shares": 6356069.0,
+     "w": 0.06449179545803498,
+     "t": "KD"
+    },
+    {
+     "cusip": "88033G407",
+     "name": "TENET HEALTHCARE CORP",
+     "value": 99447853.0,
+     "shares": 1315970.0,
+     "w": 0.048558552155779734,
+     "t": "THC"
+    },
+    {
+     "cusip": "88337F105",
+     "name": "THE ODP CORP",
+     "value": 98418030.0,
+     "shares": 1748100.0,
+     "w": 0.04805570858150245,
+     "t": null
+    },
+    {
+     "cusip": "01626W101",
+     "name": "ALIGHT INC",
+     "value": 78831446.0,
+     "shares": 9241670.0,
+     "w": 0.038491940918086325,
+     "t": "ALIT"
+    },
+    {
+     "cusip": "78463V107",
+     "name": "SPDR GOLD TR",
+     "value": 73972084.0,
+     "shares": 386944.0,
+     "w": 0.03611920409167325,
+     "t": "GLD"
+    },
+    {
+     "cusip": "878742204",
+     "name": "TECK RESOURCES LTD",
+     "value": 65605702.0,
+     "shares": 1552063.0,
+     "w": 0.03203405409147991,
+     "t": "TECK"
+    },
+    {
+     "cusip": "G5509L101",
+     "name": "LIVANOVA PLC",
+     "value": 63604811.0,
+     "shares": 1229316.0,
+     "w": 0.031057055925601658,
+     "t": "LIVN"
+    },
+    {
+     "cusip": "388689101",
+     "name": "GRAPHIC PACKAGING HLDG CO",
+     "value": 62514865.0,
+     "shares": 2536100.0,
+     "w": 0.030524855399482874,
+     "t": "GPK"
+    },
+    {
+     "cusip": "G48833118",
+     "name": "WEATHERFORD INTL PLC",
+     "value": 44669667.0,
+     "shares": 456605.0,
+     "w": 0.02181137439740215,
+     "t": "WFRD"
+    },
+    {
+     "cusip": "Y2065G121",
+     "name": "DHT HOLDINGS INC",
+     "value": 37080623.0,
+     "shares": 3779880.0,
+     "w": 0.018105784203448872,
+     "t": "DHT"
+    },
+    {
+     "cusip": "92556V106",
+     "name": "VIATRIS INC",
+     "value": 36342990.0,
+     "shares": 3355770.0,
+     "w": 0.017745611616290815,
+     "t": "VTRS"
+    },
+    {
+     "cusip": "31946M103",
+     "name": "FIRST CTZNS BANCSHARES INC N",
+     "value": 35218836.0,
+     "shares": 24820.0,
+     "w": 0.017196707954789663,
+     "t": null
+    },
+    {
+     "cusip": "64107A105",
+     "name": "NET POWER INC",
+     "value": 30220311.0,
+     "shares": 2992110.0,
+     "w": 0.014756020402545885,
+     "t": "NPWR"
+    },
+    {
+     "cusip": "402635502",
+     "name": "GULFPORT ENERGY CORP",
+     "value": 29699604.0,
+     "shares": 222970.0,
+     "w": 0.014501768779663894,
+     "t": "GPOR"
+    },
+    {
+     "cusip": "G7997W102",
+     "name": "SEADRILL 2021 LTD",
+     "value": 25717246.0,
+     "shares": 543935.0,
+     "w": 0.012557256828802706,
+     "t": "SDRL"
+    },
+    {
+     "cusip": "42704L104",
+     "name": "HERC HLDGS INC",
+     "value": 20190973.0,
+     "shares": 135610.0,
+     "w": 0.009858879663258697,
+     "t": "HRI"
+    },
+    {
+     "cusip": "320517105",
+     "name": "FIRST HORIZON CORPORATION",
+     "value": 19499594.0,
+     "shares": 1377090.0,
+     "w": 0.009521292051076553,
+     "t": "FHN"
+    },
+    {
+     "cusip": "649445103",
+     "name": "NEW YORK CMNTY BANCORP INC",
+     "value": 18707908.0,
+     "shares": 1828730.0,
+     "w": 0.009134726381106779,
+     "t": null
+    },
+    {
+     "cusip": "N00985106",
+     "name": "AERCAP HOLDINGS NV",
+     "value": 18580000.0,
+     "shares": 250000.0,
+     "w": 0.0090722712641608,
+     "t": "AER"
+    },
+    {
+     "cusip": "78464A631",
+     "name": "SPDR SER TR",
+     "value": 17559506.0,
+     "shares": 129667.0,
+     "w": 0.008573982868496187,
+     "t": null
+    },
+    {
+     "cusip": "46137V100",
+     "name": "INVESCO EXCHANGE TRADED FD T",
+     "value": 17097615.0,
+     "shares": 185521.0,
+     "w": 0.008348450013465267,
+     "t": null
+    },
+    {
+     "cusip": "49177J102",
+     "name": "KENVUE INC",
+     "value": 11938170.0,
+     "shares": 554490.0,
+     "w": 0.005829188193631138,
+     "t": "BEKE"
+    },
+    {
+     "cusip": "38268T103",
+     "name": "GOPRO INC",
+     "value": 9796156.0,
+     "shares": 2823100.0,
+     "w": 0.004783282270077309,
+     "t": "GPRO"
+    },
+    {
+     "cusip": "22407B108",
+     "name": "COYA THERAPEUTICS INC",
+     "value": 9440533.0,
+     "shares": 1274026.0,
+     "w": 0.004609638119174475,
+     "t": "COYA"
+    },
+    {
+     "cusip": "36315X101",
+     "name": "GALAPAGOS NV",
+     "value": 6608796.0,
+     "shares": 162578.0,
+     "w": 0.003226953177691111,
+     "t": null
+    },
+    {
+     "cusip": "83601L102",
+     "name": "SOTERA HEALTH CO",
+     "value": 5677944.0,
+     "shares": 336970.0,
+     "w": 0.002772435317045976,
+     "t": "SHC"
+    },
+    {
+     "cusip": "92189H607",
+     "name": "VANECK ETF TRUST",
+     "value": 2869251.0,
+     "shares": 9270.0,
+     "w": 0.0014010023356816276,
+     "t": null
+    },
+    {
+     "cusip": "881624209",
+     "name": "TEVA PHARMACEUTICAL INDS LTD",
+     "value": 2802826.0,
+     "shares": 268470.0,
+     "w": 0.0013685682334899224,
+     "t": "TEVA"
+    },
+    {
+     "cusip": "236272100",
+     "name": "DANIMER SCIENTIFIC INC",
+     "value": 2789272.0,
+     "shares": 2734580.0,
+     "w": 0.001361950065313688,
+     "t": null
+    },
+    {
+     "cusip": "36269B105",
+     "name": "GAIN THERAPEUTICS INC",
+     "value": 1921158.0,
+     "shares": 588410.0,
+     "w": 0.0009380660127724776,
+     "t": "GANX"
+    },
+    {
+     "cusip": "33733E807",
+     "name": "FIRST TR EXCHANGE-TRADED FD",
+     "value": 1421936.0,
+     "shares": 58540.0,
+     "w": 0.0006943051190675862,
+     "t": null
+    },
+    {
+     "cusip": "46090F100",
+     "name": "INVESCO ACTVELY MNGD ETC FD",
+     "value": 1289967.0,
+     "shares": 96990.0,
+     "w": 0.0006298670907328157,
+     "t": null
+    },
+    {
+     "cusip": "87424L207",
+     "name": "TALIS BIOMEDICAL CORP",
+     "value": 1110437.0,
+     "shares": 149052.0,
+     "w": 0.0005422059034316968,
+     "t": null
+    },
+    {
+     "cusip": "64132K201",
+     "name": "NEUBASE THERAPEUTICS INC",
+     "value": 100912.0,
+     "shares": 136350.0,
+     "w": 4.927346812750241e-05,
+     "t": null
+    },
+    {
+     "cusip": "67080N101",
+     "name": "NUVATION BIO INC",
+     "value": 52842.0,
+     "shares": 34995.0,
+     "w": 2.5801773850419e-05,
+     "t": "NUVB"
+    },
+    {
+     "cusip": "67080N119",
+     "name": "NUVATION BIO INC",
+     "value": 6000.0,
+     "shares": 100000.0,
+     "w": 2.929689321042239e-06,
+     "t": "NUVB"
+    },
+    {
+     "cusip": "485859110",
+     "name": "KATAPULT HOLDINGS INC",
+     "value": 1940.0,
+     "shares": 262227.0,
+     "w": 9.472662138036573e-07,
+     "t": "KPLT"
+    }
+   ],
+   "n_options": 0
+  }
+ ],
+ "checked": 1796375823.0130708,
+ "updated": "2026-12-04T10:17",
+ "error": null
+}

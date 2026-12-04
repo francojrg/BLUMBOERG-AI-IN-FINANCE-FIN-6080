@@ -1,0 +1,2460 @@
+{
+  "context_kinds": [
+    "pct",
+    "plain",
+    "multiple"
+  ],
+  "context_matched": 76,
+  "context_match_rate": 0.809,
+  "number_only": [
+    {
+      "kind": "pct",
+      "text": "-20.2%",
+      "value": 20.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...23.0% against 16.4%  , and the maximum drawdown was -25.0% against -20.2%  . In the 2022 rate shock the portfolio fell...",
+      "section": "Summary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "hl": "20.2%",
+        "snippet": "- Benchmark MSCI ACWI: CAGR 15.9%, volatility 16.4%, max drawdown -20.2%."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "-59.7%",
+      "value": 59.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...and ASML (14.9% weight, 18.9% of risk)  . FICO's one-year return is -59.7%  , so the position has lost value while carrying...",
+      "section": "Risk commentary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "hl": "59.7%",
+        "snippet": "- FICO (Fair Isaac Corporation, Technology): 15.0%, -59.7%, 49.1%, risk 19.0%, P/E 13.6, PEG 0.69, growth 27.4%, upside 17.6%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "10%",
+      "value": 10.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...largest weight 10.0%, turnover 28.1%  . With ten holdings and a 10% cap, each of these becomes an equal-weight...",
+      "section": "Optimization commentary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "hl": "10%",
+        "snippet": "OPTIMIZATION (long-only, max 10% per position, max 35% per sector; Ledoit-Wolf covariance, shrinkage 0.03; expected returns = 50% historical..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "35%",
+      "value": 35.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...names (FICO, ASML, AVGO, NVDA, TSM) at 10% each are above the 35% cap, as are four financial names (SPGI, MCO, MA,...",
+      "section": "Optimization commentary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "hl": "35%",
+        "snippet": "OPTIMIZATION (long-only, max 10% per position, max 35% per sector; Ledoit-Wolf covariance, shrinkage 0.03; expected returns = 50% historical + 50% CAPM; these are..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "22.8%",
+      "value": 22.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...output shows 23.3% volatility, above the current portfolio's 22.8%  . A minimum-variance portfolio should not be...",
+      "section": "Optimization commentary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "hl": "22.8%",
+        "snippet": "- Current: expected return 15.8%, volatility 22.8%, Sharpe 0.60, largest weight 21.7%, turnover vs current 0.0%; top weights SPGI 21.7%, MCO 16.4%, FICO 15.0%,..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "31.3%",
+      "value": 31.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...50% historical and 50% CAPM  . The historical half includes ASML's 31.3% one-year gain and FICO's -59.7%  , and a...",
+      "section": "Optimization commentary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "hl": "31.3%",
+        "snippet": "- ASML (ASML Holding N.V. - New York Re, Technology): 14.9%, 31.3%, 44.9%, risk 18.9%, P/E 19.6, PEG 0.73, growth 55.2%, upside 69.0%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "-59.7%",
+      "value": 59.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": ".... The historical half includes ASML's 31.3% one-year gain and FICO's -59.7%  , and a three-year window is short for a...",
+      "section": "Optimization commentary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "hl": "59.7%",
+        "snippet": "- FICO (Fair Isaac Corporation, Technology): 15.0%, -59.7%, 49.1%, risk 19.0%, P/E 13.6, PEG 0.69, growth 27.4%, upside 17.6%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "28.1%",
+      "value": 28.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "..., and a three-year window is short for a 10-stock set. Turnover of 28.1% is a material trade volume before costs  . The...",
+      "section": "Optimization commentary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "hl": "28.1%",
+        "snippet": "...variance: expected return 19.7%, volatility 23.3%, Sharpe 0.76, largest weight 10.0%, turnover vs current 28.1%; top weights SPGI 10.0%, MCO 10.0%, FICO 10.0%, ASML 10.0%, AMZN 10.0%"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "10",
+      "value": 10.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...gain and FICO's -59.7%  , and a three-year window is short for a 10-stock set. Turnover of 28.1% is a material trade...",
+      "section": "Optimization commentary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "hl": "10",
+        "snippet": "- 10 positions, total value EUR 100,000; top 5 = 75.1%; effective number of positions 7.3 (HHI 0.137)."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "0%",
+      "value": 0.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...checking before any conclusion is drawn. The backtest also reports 0% turnover for every method, which does not fit...",
+      "section": "Backtest commentary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "hl": "0.0%",
+        "snippet": "- Currencies: EUR 0.0%, USD 100.0%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "1.0%",
+      "value": 1.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...and ASML four from FY2025 [R]. ASML's weekly forecast is DOWN, 1.0% to 4.0% [R]. Trim toward the 10% limit only if...",
+      "section": "Recommendations",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "hl": "1.0%",
+        "snippet": "- SPGI: thesis status intact 3, strengthened 1 (review 2026-11-25) | weekly forecast 2026-11-25: UP (1.0% to 3.0%) | news sentiment +0"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "4.0%",
+      "value": 4.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...ASML four from FY2025 [R]. ASML's weekly forecast is DOWN, 1.0% to 4.0% [R]. Trim toward the 10% limit only if the...",
+      "section": "Recommendations",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "hl": "4.0%",
+        "snippet": "- FICO: 4 theses from the FY2026 annual report, not yet reviewed | weekly forecast 2026-11-25: UP (1.0% to 4.0%) | news flags: negative analyst revisions (90 days) | news sentiment +3"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "10%",
+      "value": 10.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...ASML's weekly forecast is DOWN, 1.0% to 4.0% [R]. Trim toward the 10% limit only if the review confirms the...",
+      "section": "Recommendations",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "hl": "10%",
+        "snippet": "OPTIMIZATION (long-only, max 10% per position, max 35% per sector; Ledoit-Wolf covariance, shrinkage 0.03; expected returns = 50% historical..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "10%",
+      "value": 10.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...only if the review confirms the theses.  2. Trim MCO first, toward 10% from 16.4%  . Its thesis review shows two...",
+      "section": "Recommendations",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "hl": "10%",
+        "snippet": "OPTIMIZATION (long-only, max 10% per position, max 35% per sector; Ledoit-Wolf covariance, shrinkage 0.03; expected returns = 50% historical..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "16.4%",
+      "value": 16.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...the review confirms the theses.  2. Trim MCO first, toward 10% from 16.4%  . Its thesis review shows two weakened and two...",
+      "section": "Recommendations",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "hl": "16.4%",
+        "snippet": "- Benchmark MSCI ACWI: CAGR 15.9%, volatility 16.4%, max drawdown -20.2%."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "0.8%",
+      "value": 0.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...two weakened and two strengthened theses, and revenue growth is 0.8% [R] . Trimming is the clearest response to the...",
+      "section": "Recommendations",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "hl": "0.8%",
+        "snippet": "- MCO (Moody's Corporation, Financial Services): 16.4%, 5.1%, 25.9%, risk 13.5%, P/E 25.9, PEG 1.69, growth 0.8%, upside 15.2%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "10%",
+      "value": 10.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...response to the stated limit.  3. Trim SPGI in stages toward 10% from 21.7%  . Its theses are intact or...",
+      "section": "Recommendations",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "hl": "10%",
+        "snippet": "OPTIMIZATION (long-only, max 10% per position, max 35% per sector; Ledoit-Wolf covariance, shrinkage 0.03; expected returns = 50% historical..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "21.7%",
+      "value": 21.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...to the stated limit.  3. Trim SPGI in stages toward 10% from 21.7%  . Its theses are intact or strengthened [R], so...",
+      "section": "Recommendations",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "hl": "21.7%",
+        "snippet": "- SPGI (S&P Global Inc., Financial Services): 21.7%, 3.0%, 25.0%, risk 15.5%, P/E 22.6, PEG 1.76, growth 6.8%, upside 16.5%"
+      }
+    }
+  ],
+  "total_claims": 94,
+  "matched": 94,
+  "match_rate": 1.0,
+  "by_kind": {
+    "pct": {
+      "total": 82,
+      "matched": 82,
+      "context_matched": 65
+    },
+    "plain": {
+      "total": 12,
+      "matched": 12,
+      "context_matched": 11
+    }
+  },
+  "by_source": {
+    "[1] Calculated portfolio data": 94
+  },
+  "unmatched": [],
+  "name_issues": [],
+  "claims": [
+    {
+      "kind": "pct",
+      "text": "19.6%",
+      "value": 19.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "Over three years to            the portfolio compounded at 19.6% a year against 15.9% for MSCI ACWI  . Volatility...",
+      "section": "Summary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "acwi",
+          "msci"
+        ],
+        "hl": "19.6%",
+        "snippet": "- Performance with today's weights over 3 years: CAGR 19.6% vs MSCI ACWI 15.9%; volatility 23.0%; Sharpe 0.76; Sortino 1.01; max drawdown -25.0%; beta 1.16; tracking..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "15.9%",
+      "value": 15.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...to            the portfolio compounded at 19.6% a year against 15.9% for MSCI ACWI  . Volatility was 23.0% against...",
+      "section": "Summary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "acwi",
+          "msci"
+        ],
+        "hl": "15.9%",
+        "snippet": "- Performance with today's weights over 3 years: CAGR 19.6% vs MSCI ACWI 15.9%; volatility 23.0%; Sharpe 0.76; Sortino 1.01; max drawdown -25.0%; beta 1.16; tracking error 13.2%;..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "23.0%",
+      "value": 23.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...at 19.6% a year against 15.9% for MSCI ACWI  . Volatility was 23.0% against 16.4%  , and the maximum drawdown was...",
+      "section": "Summary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "drawdown",
+          "volatility"
+        ],
+        "hl": "23.0%",
+        "snippet": "- Performance with today's weights over 3 years: CAGR 19.6% vs MSCI ACWI 15.9%; volatility 23.0%; Sharpe 0.76; Sortino 1.01; max drawdown -25.0%; beta 1.16; tracking error 13.2%; information ratio 0.28;..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "16.4%",
+      "value": 16.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...a year against 15.9% for MSCI ACWI  . Volatility was 23.0% against 16.4%  , and the maximum drawdown was -25.0% against...",
+      "section": "Summary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "drawdown",
+          "volatility"
+        ],
+        "hl": "16.4%",
+        "snippet": "- Benchmark MSCI ACWI: CAGR 15.9%, volatility 16.4%, max drawdown -20.2%."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "-25.0%",
+      "value": 25.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": ".... Volatility was 23.0% against 16.4%  , and the maximum drawdown was -25.0% against -20.2%  . In the 2022 rate shock the...",
+      "section": "Summary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "drawdown",
+          "volatility"
+        ],
+        "hl": "25.0%",
+        "snippet": "...over 3 years: CAGR 19.6% vs MSCI ACWI 15.9%; volatility 23.0%; Sharpe 0.76; Sortino 1.01; max drawdown -25.0%; beta 1.16; tracking error 13.2%; information ratio 0.28; 1-day VaR 95% -2.31%, CVaR -3.44% (risk-free rate..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "-20.2%",
+      "value": 20.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...23.0% against 16.4%  , and the maximum drawdown was -25.0% against -20.2%  . In the 2022 rate shock the portfolio fell...",
+      "section": "Summary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "hl": "20.2%",
+        "snippet": "- Benchmark MSCI ACWI: CAGR 15.9%, volatility 16.4%, max drawdown -20.2%."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "23.8%",
+      "value": 23.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...-25.0% against -20.2%  . In the 2022 rate shock the portfolio fell 23.8% against 13.7% for the index  .  The main risk is...",
+      "section": "Summary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "rate",
+          "shock",
+          "portfolio"
+        ],
+        "hl": "23.8%",
+        "snippet": "...to 2020-03-23): portfolio -34.6% vs MSCI ACWI -32.7%; 2022 rate shock (2022-01-03 to 2022-10-12): portfolio -23.8% vs MSCI ACWI -13.7%; 2025 tariff shock (2025-02-19 to 2025-04-08): portfolio -23.2% vs MSCI ACWI -20.0%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "13.7%",
+      "value": 13.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...-20.2%  . In the 2022 rate shock the portfolio fell 23.8% against 13.7% for the index  .  The main risk is...",
+      "section": "Summary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "rate",
+          "shock",
+          "portfolio"
+        ],
+        "hl": "13.7%",
+        "snippet": "...-34.6% vs MSCI ACWI -32.7%; 2022 rate shock (2022-01-03 to 2022-10-12): portfolio -23.8% vs MSCI ACWI -13.7%; 2025 tariff shock (2025-02-19 to 2025-04-08): portfolio -23.2% vs MSCI ACWI -20.0%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "75.1%",
+      "value": 75.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "....  The main risk is concentration. The top five positions are 75.1% of value and the effective number of positions...",
+      "section": "Summary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "effective",
+          "value",
+          "number",
+          "position",
+          "top"
+        ],
+        "hl": "75.1%",
+        "snippet": "- 10 positions, total value EUR 100,000; top 5 = 75.1%; effective number of positions 7.3 (HHI 0.137)."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "47.8%",
+      "value": 47.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...value and the effective number of positions is 7.3  . Technology (47.8%) and Financial Services (45.2%) are both above...",
+      "section": "Summary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "servic",
+          "financial",
+          "technology"
+        ],
+        "hl": "47.8%",
+        "snippet": "- Sectors: Technology 47.8%, Financial Services 45.2%, Consumer Cyclical 7.0%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "45.2%",
+      "value": 45.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...of positions is 7.3  . Technology (47.8%) and Financial Services (45.2%) are both above the 35% sector limit, and SPGI...",
+      "section": "Summary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "sector",
+          "servic",
+          "financial",
+          "technology"
+        ],
+        "hl": "45.2%",
+        "snippet": "- Sectors: Technology 47.8%, Financial Services 45.2%, Consumer Cyclical 7.0%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "35%",
+      "value": 35.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...(47.8%) and Financial Services (45.2%) are both above the 35% sector limit, and SPGI (21.7%), MCO (16.4%),...",
+      "section": "Summary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "sector"
+        ],
+        "hl": "35%",
+        "snippet": "OPTIMIZATION (long-only, max 10% per position, max 35% per sector; Ledoit-Wolf covariance, shrinkage 0.03; expected returns = 50% historical + 50% CAPM; these are..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "21.7%",
+      "value": 21.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...Services (45.2%) are both above the 35% sector limit, and SPGI (21.7%), MCO (16.4%), FICO (15.0%) and ASML (14.9%) are...",
+      "section": "Summary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "spgi",
+          "asml",
+          "fico",
+          "mco"
+        ],
+        "hl": "21.7%",
+        "snippet": "...15.8%, volatility 22.8%, Sharpe 0.60, largest weight 21.7%, turnover vs current 0.0%; top weights SPGI 21.7%, MCO 16.4%, FICO 15.0%, ASML 14.9%, AMZN 7.0%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "16.4%",
+      "value": 16.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...(45.2%) are both above the 35% sector limit, and SPGI (21.7%), MCO (16.4%), FICO (15.0%) and ASML (14.9%) are above the...",
+      "section": "Summary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "spgi",
+          "asml",
+          "fico",
+          "mco"
+        ],
+        "hl": "16.4%",
+        "snippet": "...volatility 22.8%, Sharpe 0.60, largest weight 21.7%, turnover vs current 0.0%; top weights SPGI 21.7%, MCO 16.4%, FICO 15.0%, ASML 14.9%, AMZN 7.0%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "15.0%",
+      "value": 15.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...above the 35% sector limit, and SPGI (21.7%), MCO (16.4%), FICO (15.0%) and ASML (14.9%) are above the 10% position...",
+      "section": "Summary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "spgi",
+          "asml",
+          "fico",
+          "mco"
+        ],
+        "hl": "15.0%",
+        "snippet": "...22.8%, Sharpe 0.60, largest weight 21.7%, turnover vs current 0.0%; top weights SPGI 21.7%, MCO 16.4%, FICO 15.0%, ASML 14.9%, AMZN 7.0%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "14.9%",
+      "value": 14.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...sector limit, and SPGI (21.7%), MCO (16.4%), FICO (15.0%) and ASML (14.9%) are above the 10% position limit  . FICO and...",
+      "section": "Summary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "spgi",
+          "asml",
+          "fico",
+          "mco"
+        ],
+        "hl": "15.0%",
+        "snippet": "...22.8%, Sharpe 0.60, largest weight 21.7%, turnover vs current 0.0%; top weights SPGI 21.7%, MCO 16.4%, FICO 15.0%, ASML 14.9%, AMZN 7.0%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "10%",
+      "value": 10.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...(21.7%), MCO (16.4%), FICO (15.0%) and ASML (14.9%) are above the 10% position limit  . FICO and ASML each carry a...",
+      "section": "Summary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "asml",
+          "fico",
+          "mco"
+        ],
+        "hl": "10.0%",
+        "snippet": "...19.7%, volatility 23.3%, Sharpe 0.76, largest weight 10.0%, turnover vs current 28.1%; top weights SPGI 10.0%, MCO 10.0%, FICO 10.0%, ASML 10.0%, AMZN 10.0%"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "7.3",
+      "value": 7.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...are 75.1% of value and the effective number of positions is 7.3  . Technology (47.8%) and Financial Services...",
+      "section": "Summary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "effective",
+          "value",
+          "number",
+          "position"
+        ],
+        "hl": "7.3",
+        "snippet": "- 10 positions, total value EUR 100,000; top 5 = 75.1%; effective number of positions 7.3 (HHI 0.137)."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "15.0%",
+      "value": 15.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...an effective number of 7.3  . Risk share exceeds weight for FICO (15.0% weight, 19.0% of risk) and ASML (14.9% weight,...",
+      "section": "Risk commentary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "asml",
+          "fico",
+          "weight"
+        ],
+        "hl": "15.0%",
+        "snippet": "...22.8%, Sharpe 0.60, largest weight 21.7%, turnover vs current 0.0%; top weights SPGI 21.7%, MCO 16.4%, FICO 15.0%, ASML 14.9%, AMZN 7.0%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "19.0%",
+      "value": 19.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...number of 7.3  . Risk share exceeds weight for FICO (15.0% weight, 19.0% of risk) and ASML (14.9% weight, 18.9% of risk)...",
+      "section": "Risk commentary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "asml",
+          "fico",
+          "risk"
+        ],
+        "hl": "19.0%",
+        "snippet": "- FICO (Fair Isaac Corporation, Technology): 15.0%, -59.7%, 49.1%, risk 19.0%, P/E 13.6, PEG 0.69, growth 27.4%, upside 17.6%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "14.9%",
+      "value": 14.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...exceeds weight for FICO (15.0% weight, 19.0% of risk) and ASML (14.9% weight, 18.9% of risk)  . FICO's one-year return...",
+      "section": "Risk commentary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "asml",
+          "fico",
+          "weight"
+        ],
+        "hl": "15.0%",
+        "snippet": "...22.8%, Sharpe 0.60, largest weight 21.7%, turnover vs current 0.0%; top weights SPGI 21.7%, MCO 16.4%, FICO 15.0%, ASML 14.9%, AMZN 7.0%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "18.9%",
+      "value": 18.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...for FICO (15.0% weight, 19.0% of risk) and ASML (14.9% weight, 18.9% of risk)  . FICO's one-year return is -59.7%  ,...",
+      "section": "Risk commentary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "asml",
+          "fico",
+          "risk"
+        ],
+        "hl": "19.0%",
+        "snippet": "- FICO (Fair Isaac Corporation, Technology): 15.0%, -59.7%, 49.1%, risk 19.0%, P/E 13.6, PEG 0.69, growth 27.4%, upside 17.6%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "-59.7%",
+      "value": 59.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...and ASML (14.9% weight, 18.9% of risk)  . FICO's one-year return is -59.7%  , so the position has lost value while carrying...",
+      "section": "Risk commentary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "hl": "59.7%",
+        "snippet": "- FICO (Fair Isaac Corporation, Technology): 15.0%, -59.7%, 49.1%, risk 19.0%, P/E 13.6, PEG 0.69, growth 27.4%, upside 17.6%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "21.7%",
+      "value": 21.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...has lost value while carrying the risk. SPGI runs the other way: 21.7% weight, 15.5% of risk  . NVDA (5.8% weight, 8.3%...",
+      "section": "Risk commentary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "spgi",
+          "weight"
+        ],
+        "hl": "21.7%",
+        "snippet": "...15.8%, volatility 22.8%, Sharpe 0.60, largest weight 21.7%, turnover vs current 0.0%; top weights SPGI 21.7%, MCO 16.4%, FICO 15.0%, ASML 14.9%, AMZN 7.0%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "15.5%",
+      "value": 15.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...while carrying the risk. SPGI runs the other way: 21.7% weight, 15.5% of risk  . NVDA (5.8% weight, 8.3% of risk) and...",
+      "section": "Risk commentary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "spgi",
+          "risk"
+        ],
+        "hl": "15.5%",
+        "snippet": "- SPGI (S&P Global Inc., Financial Services): 21.7%, 3.0%, 25.0%, risk 15.5%, P/E 22.6, PEG 1.76, growth 6.8%, upside 16.5%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "5.8%",
+      "value": 5.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...risk. SPGI runs the other way: 21.7% weight, 15.5% of risk  . NVDA (5.8% weight, 8.3% of risk) and AVGO (6.6%, 8.9%) also...",
+      "section": "Risk commentary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "nvda",
+          "risk"
+        ],
+        "hl": "5.8%",
+        "snippet": "- NVDA (NVIDIA Corporation, Technology): 5.8%, -15.4%, 51.4%, risk 8.3%, P/E 8.6, PEG 0.15, growth 103.2%, upside 71.6%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "8.3%",
+      "value": 8.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...the other way: 21.7% weight, 15.5% of risk  . NVDA (5.8% weight, 8.3% of risk) and AVGO (6.6%, 8.9%) also carry more...",
+      "section": "Risk commentary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "nvda",
+          "risk"
+        ],
+        "hl": "8.3%",
+        "snippet": "- NVDA (NVIDIA Corporation, Technology): 5.8%, -15.4%, 51.4%, risk 8.3%, P/E 8.6, PEG 0.15, growth 103.2%, upside 71.6%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "6.6%",
+      "value": 6.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...weight, 15.5% of risk  . NVDA (5.8% weight, 8.3% of risk) and AVGO (6.6%, 8.9%) also carry more risk than weight...",
+      "section": "Risk commentary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "avgo",
+          "risk"
+        ],
+        "hl": "6.6%",
+        "snippet": "- AVGO (Broadcom Inc., Technology): 6.6%, -22.0%, 51.7%, risk 8.9%, P/E 14.7, PEG 0.30, growth 85.5%, upside 85.5%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "8.9%",
+      "value": 8.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...15.5% of risk  . NVDA (5.8% weight, 8.3% of risk) and AVGO (6.6%, 8.9%) also carry more risk than weight  .  Currency:...",
+      "section": "Risk commentary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "avgo",
+          "nvda",
+          "risk"
+        ],
+        "hl": "8.9%",
+        "snippet": "- AVGO (Broadcom Inc., Technology): 6.6%, -22.0%, 51.7%, risk 8.9%, P/E 14.7, PEG 0.30, growth 85.5%, upside 85.5%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "100%",
+      "value": 100.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...AVGO (6.6%, 8.9%) also carry more risk than weight  .  Currency: 100% USD and 0% EUR  , which is a single-currency...",
+      "section": "Risk commentary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "currency"
+        ],
+        "hl": "100.0%",
+        "snippet": "- Currencies: EUR 0.0%, USD 100.0%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "0%",
+      "value": 0.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...8.9%) also carry more risk than weight  .  Currency: 100% USD and 0% EUR  , which is a single-currency exposure for a...",
+      "section": "Risk commentary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "currency"
+        ],
+        "hl": "0.0%",
+        "snippet": "- Currencies: EUR 0.0%, USD 100.0%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "79.7%",
+      "value": 79.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...exposure for a EUR-based review. Countries: United States 79.7%, Netherlands 14.9% (ASML), Taiwan 5.4% (TSM)  ....",
+      "section": "Risk commentary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "netherland",
+          "stat",
+          "country",
+          "united",
+          "taiwan"
+        ],
+        "hl": "79.7%",
+        "snippet": "- Countries: United States 79.7%, Netherlands 14.9%, Taiwan 5.4%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "14.9%",
+      "value": 14.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...for a EUR-based review. Countries: United States 79.7%, Netherlands 14.9% (ASML), Taiwan 5.4% (TSM)  . Sectors: Technology...",
+      "section": "Risk commentary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "netherland",
+          "stat",
+          "country",
+          "united",
+          "taiwan"
+        ],
+        "hl": "14.9%",
+        "snippet": "- Countries: United States 79.7%, Netherlands 14.9%, Taiwan 5.4%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "5.4%",
+      "value": 5.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...Countries: United States 79.7%, Netherlands 14.9% (ASML), Taiwan 5.4% (TSM)  . Sectors: Technology 47.8% and Financial...",
+      "section": "Risk commentary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "netherland",
+          "stat",
+          "country",
+          "united",
+          "taiwan"
+        ],
+        "hl": "5.4%",
+        "snippet": "- Countries: United States 79.7%, Netherlands 14.9%, Taiwan 5.4%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "47.8%",
+      "value": 47.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...Netherlands 14.9% (ASML), Taiwan 5.4% (TSM)  . Sectors: Technology 47.8% and Financial Services 45.2%  , so the portfolio...",
+      "section": "Risk commentary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "sector",
+          "servic",
+          "financial",
+          "technology"
+        ],
+        "hl": "47.8%",
+        "snippet": "- Sectors: Technology 47.8%, Financial Services 45.2%, Consumer Cyclical 7.0%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "45.2%",
+      "value": 45.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...5.4% (TSM)  . Sectors: Technology 47.8% and Financial Services 45.2%  , so the portfolio is effectively two sector...",
+      "section": "Risk commentary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "sector",
+          "servic",
+          "financial",
+          "technology"
+        ],
+        "hl": "45.2%",
+        "snippet": "- Sectors: Technology 47.8%, Financial Services 45.2%, Consumer Cyclical 7.0%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "13.2%",
+      "value": 13.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...is effectively two sector bets.  Beta is 1.16 and tracking error 13.2%, with an information ratio of 0.28  . One-day...",
+      "section": "Risk commentary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "ratio",
+          "information",
+          "tracking",
+          "beta",
+          "error"
+        ],
+        "hl": "13.2%",
+        "snippet": "...MSCI ACWI 15.9%; volatility 23.0%; Sharpe 0.76; Sortino 1.01; max drawdown -25.0%; beta 1.16; tracking error 13.2%; information ratio 0.28; 1-day VaR 95% -2.31%, CVaR -3.44% (risk-free rate assumed 2.0%)."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "95%",
+      "value": 95.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...tracking error 13.2%, with an information ratio of 0.28  . One-day 95% VaR is -2.31% and CVaR -3.44%  . The stress...",
+      "section": "Risk commentary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "var",
+          "cvar"
+        ],
+        "hl": "95%",
+        "snippet": "...0.76; Sortino 1.01; max drawdown -25.0%; beta 1.16; tracking error 13.2%; information ratio 0.28; 1-day VaR 95% -2.31%, CVaR -3.44% (risk-free rate assumed 2.0%)."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "-2.31%",
+      "value": 2.31,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...13.2%, with an information ratio of 0.28  . One-day 95% VaR is -2.31% and CVaR -3.44%  . The stress tests use today's...",
+      "section": "Risk commentary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "var",
+          "cvar"
+        ],
+        "hl": "2.31%",
+        "snippet": "...Sortino 1.01; max drawdown -25.0%; beta 1.16; tracking error 13.2%; information ratio 0.28; 1-day VaR 95% -2.31%, CVaR -3.44% (risk-free rate assumed 2.0%)."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "-3.44%",
+      "value": 3.44,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...an information ratio of 0.28  . One-day 95% VaR is -2.31% and CVaR -3.44%  . The stress tests use today's weights, not the...",
+      "section": "Risk commentary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "var",
+          "cvar"
+        ],
+        "hl": "3.44%",
+        "snippet": "...max drawdown -25.0%; beta 1.16; tracking error 13.2%; information ratio 0.28; 1-day VaR 95% -2.31%, CVaR -3.44% (risk-free rate assumed 2.0%)."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "-34.6%",
+      "value": 34.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...time. The portfolio fell more than MSCI ACWI in all three: COVID -34.6% vs -32.7%, 2022 rate shock -23.8% vs -13.7%,...",
+      "section": "Risk commentary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "covid",
+          "rate",
+          "portfolio",
+          "acwi",
+          "msci"
+        ],
+        "hl": "34.6%",
+        "snippet": "STRESS TESTS (today's weights in past crises): COVID crash (2020-02-19 to 2020-03-23): portfolio -34.6% vs MSCI ACWI -32.7%; 2022 rate shock (2022-01-03 to 2022-10-12): portfolio -23.8% vs MSCI ACWI -13.7%; 2025..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "-32.7%",
+      "value": 32.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...portfolio fell more than MSCI ACWI in all three: COVID -34.6% vs -32.7%, 2022 rate shock -23.8% vs -13.7%, 2025 tariff...",
+      "section": "Risk commentary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "covid",
+          "rate",
+          "shock",
+          "portfolio",
+          "acwi",
+          "msci"
+        ],
+        "hl": "32.7%",
+        "snippet": "...(today's weights in past crises): COVID crash (2020-02-19 to 2020-03-23): portfolio -34.6% vs MSCI ACWI -32.7%; 2022 rate shock (2022-01-03 to 2022-10-12): portfolio -23.8% vs MSCI ACWI -13.7%; 2025 tariff shock..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "-23.8%",
+      "value": 23.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...MSCI ACWI in all three: COVID -34.6% vs -32.7%, 2022 rate shock -23.8% vs -13.7%, 2025 tariff shock -23.2% vs -20.0%  ....",
+      "section": "Risk commentary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "tariff",
+          "rate",
+          "shock",
+          "acwi",
+          "msci"
+        ],
+        "hl": "23.8%",
+        "snippet": "...to 2020-03-23): portfolio -34.6% vs MSCI ACWI -32.7%; 2022 rate shock (2022-01-03 to 2022-10-12): portfolio -23.8% vs MSCI ACWI -13.7%; 2025 tariff shock (2025-02-19 to 2025-04-08): portfolio -23.2% vs MSCI ACWI -20.0%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "-13.7%",
+      "value": 13.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...in all three: COVID -34.6% vs -32.7%, 2022 rate shock -23.8% vs -13.7%, 2025 tariff shock -23.2% vs -20.0%  . The gap...",
+      "section": "Risk commentary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "tariff",
+          "rate",
+          "shock"
+        ],
+        "hl": "13.7%",
+        "snippet": "...-34.6% vs MSCI ACWI -32.7%; 2022 rate shock (2022-01-03 to 2022-10-12): portfolio -23.8% vs MSCI ACWI -13.7%; 2025 tariff shock (2025-02-19 to 2025-04-08): portfolio -23.2% vs MSCI ACWI -20.0%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "-23.2%",
+      "value": 23.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...vs -32.7%, 2022 rate shock -23.8% vs -13.7%, 2025 tariff shock -23.2% vs -20.0%  . The gap was widest in the 2022 rate...",
+      "section": "Risk commentary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "tariff",
+          "shock"
+        ],
+        "hl": "23.2%",
+        "snippet": "...2022-10-12): portfolio -23.8% vs MSCI ACWI -13.7%; 2025 tariff shock (2025-02-19 to 2025-04-08): portfolio -23.2% vs MSCI ACWI -20.0%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "-20.0%",
+      "value": 20.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...2022 rate shock -23.8% vs -13.7%, 2025 tariff shock -23.2% vs -20.0%  . The gap was widest in the 2022 rate shock  .",
+      "section": "Risk commentary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "tariff",
+          "shock"
+        ],
+        "hl": "20.0%",
+        "snippet": "...-23.8% vs MSCI ACWI -13.7%; 2025 tariff shock (2025-02-19 to 2025-04-08): portfolio -23.2% vs MSCI ACWI -20.0%"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "0.137",
+      "value": 0.137,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 3,
+      "context": "Concentration is the dominant risk. Ten positions give an HHI of 0.137 and an effective number of 7.3  . Risk share...",
+      "section": "Risk commentary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "hhi",
+          "effective",
+          "number",
+          "position"
+        ],
+        "hl": "0.137)",
+        "snippet": "- 10 positions, total value EUR 100,000; top 5 = 75.1%; effective number of positions 7.3 (HHI 0.137)."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "7.3",
+      "value": 7.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...risk. Ten positions give an HHI of 0.137 and an effective number of 7.3  . Risk share exceeds weight for FICO (15.0%...",
+      "section": "Risk commentary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "hhi",
+          "effective",
+          "number",
+          "position"
+        ],
+        "hl": "7.3",
+        "snippet": "- 10 positions, total value EUR 100,000; top 5 = 75.1%; effective number of positions 7.3 (HHI 0.137)."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "1.16",
+      "value": 1.16,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...45.2%  , so the portfolio is effectively two sector bets.  Beta is 1.16 and tracking error 13.2%, with an information...",
+      "section": "Risk commentary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "information",
+          "tracking",
+          "beta",
+          "error"
+        ],
+        "hl": "1.16",
+        "snippet": "...years: CAGR 19.6% vs MSCI ACWI 15.9%; volatility 23.0%; Sharpe 0.76; Sortino 1.01; max drawdown -25.0%; beta 1.16; tracking error 13.2%; information ratio 0.28; 1-day VaR 95% -2.31%, CVaR -3.44% (risk-free rate assumed..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "0.28",
+      "value": 0.28,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...is 1.16 and tracking error 13.2%, with an information ratio of 0.28  . One-day 95% VaR is -2.31% and CVaR -3.44%  ....",
+      "section": "Risk commentary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "ratio",
+          "information",
+          "tracking",
+          "error"
+        ],
+        "hl": "0.28",
+        "snippet": "...23.0%; Sharpe 0.76; Sortino 1.01; max drawdown -25.0%; beta 1.16; tracking error 13.2%; information ratio 0.28; 1-day VaR 95% -2.31%, CVaR -3.44% (risk-free rate assumed 2.0%)."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "19.7%",
+      "value": 19.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...HRP and equal weight) report identical results: expected return 19.7%, volatility 23.3%, Sharpe 0.76, largest weight...",
+      "section": "Optimization commentary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "equal",
+          "largest",
+          "expected",
+          "return",
+          "sharpe",
+          "volatility",
+          "weight"
+        ],
+        "hl": "19.7%",
+        "snippet": "- Equal weight: expected return 19.7%, volatility 23.3%, Sharpe 0.76, largest weight 10.0%, turnover vs current 28.1%; top weights SPGI 10.0%, MCO..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "23.3%",
+      "value": 23.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...weight) report identical results: expected return 19.7%, volatility 23.3%, Sharpe 0.76, largest weight 10.0%, turnover...",
+      "section": "Optimization commentary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "largest",
+          "expected",
+          "return",
+          "revenue",
+          "sharpe",
+          "volatility",
+          "weight"
+        ],
+        "hl": "23.3%",
+        "snippet": "- Min variance: expected return 19.7%, volatility 23.3%, Sharpe 0.76, largest weight 10.0%, turnover vs current 28.1%; top weights SPGI 10.0%, MCO 10.0%, FICO..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "10.0%",
+      "value": 10.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...return 19.7%, volatility 23.3%, Sharpe 0.76, largest weight 10.0%, turnover 28.1%  . With ten holdings and a 10%...",
+      "section": "Optimization commentary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "largest",
+          "return",
+          "revenue",
+          "sharpe",
+          "volatility",
+          "weight"
+        ],
+        "hl": "10.0%",
+        "snippet": "- Min variance: expected return 19.7%, volatility 23.3%, Sharpe 0.76, largest weight 10.0%, turnover vs current 28.1%; top weights SPGI 10.0%, MCO 10.0%, FICO 10.0%, ASML 10.0%, AMZN 10.0%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "28.1%",
+      "value": 28.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...volatility 23.3%, Sharpe 0.76, largest weight 10.0%, turnover 28.1%  . With ten holdings and a 10% cap, each of...",
+      "section": "Optimization commentary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "largest",
+          "revenue",
+          "sharpe",
+          "volatility",
+          "weight"
+        ],
+        "hl": "28.1%",
+        "snippet": "...variance: expected return 19.7%, volatility 23.3%, Sharpe 0.76, largest weight 10.0%, turnover vs current 28.1%; top weights SPGI 10.0%, MCO 10.0%, FICO 10.0%, ASML 10.0%, AMZN 10.0%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "10%",
+      "value": 10.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...largest weight 10.0%, turnover 28.1%  . With ten holdings and a 10% cap, each of these becomes an equal-weight...",
+      "section": "Optimization commentary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "hl": "10%",
+        "snippet": "OPTIMIZATION (long-only, max 10% per position, max 35% per sector; Ledoit-Wolf covariance, shrinkage 0.03; expected returns = 50% historical..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "10%",
+      "value": 10.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...and a 10% cap, each of these becomes an equal-weight portfolio at 10% per name. The four outputs therefore describe...",
+      "section": "Optimization commentary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "portfolio"
+        ],
+        "hl": "10%",
+        "snippet": "OPTIMIZATION (long-only, max 10% per position, max 35% per sector; Ledoit-Wolf covariance, shrinkage 0.03; expected returns = 50% historical..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "10%",
+      "value": 10.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...limit. Five technology names (FICO, ASML, AVGO, NVDA, TSM) at 10% each are above the 35% cap, as are four...",
+      "section": "Optimization commentary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "asml",
+          "fico"
+        ],
+        "hl": "10.0%",
+        "snippet": "...19.7%, volatility 23.3%, Sharpe 0.76, largest weight 10.0%, turnover vs current 28.1%; top weights SPGI 10.0%, MCO 10.0%, FICO 10.0%, ASML 10.0%, AMZN 10.0%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "35%",
+      "value": 35.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...names (FICO, ASML, AVGO, NVDA, TSM) at 10% each are above the 35% cap, as are four financial names (SPGI, MCO, MA,...",
+      "section": "Optimization commentary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "hl": "35%",
+        "snippet": "OPTIMIZATION (long-only, max 10% per position, max 35% per sector; Ledoit-Wolf covariance, shrinkage 0.03; expected returns = 50% historical + 50% CAPM; these are..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "23.3%",
+      "value": 23.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...names (SPGI, MCO, MA, V)  .  The min variance output shows 23.3% volatility, above the current portfolio's 22.8%...",
+      "section": "Optimization commentary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "variance",
+          "min",
+          "volatility"
+        ],
+        "hl": "23.3%",
+        "snippet": "- Min variance: expected return 19.7%, volatility 23.3%, Sharpe 0.76, largest weight 10.0%, turnover vs current 28.1%; top weights SPGI 10.0%, MCO 10.0%, FICO..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "22.8%",
+      "value": 22.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...output shows 23.3% volatility, above the current portfolio's 22.8%  . A minimum-variance portfolio should not be...",
+      "section": "Optimization commentary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "hl": "22.8%",
+        "snippet": "- Current: expected return 15.8%, volatility 22.8%, Sharpe 0.60, largest weight 21.7%, turnover vs current 0.0%; top weights SPGI 21.7%, MCO 16.4%, FICO 15.0%,..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "50%",
+      "value": 50.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...returns. I do not rely on that output.  Expected returns are 50% historical and 50% CAPM  . The historical half...",
+      "section": "Optimization commentary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "capm",
+          "historical",
+          "expected",
+          "return"
+        ],
+        "hl": "50%",
+        "snippet": "...max 10% per position, max 35% per sector; Ledoit-Wolf covariance, shrinkage 0.03; expected returns = 50% historical + 50% CAPM; these are model outputs, sensitive to estimation error):"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "50%",
+      "value": 50.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...not rely on that output.  Expected returns are 50% historical and 50% CAPM  . The historical half includes ASML's...",
+      "section": "Optimization commentary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "capm",
+          "historical",
+          "expected",
+          "return"
+        ],
+        "hl": "50%",
+        "snippet": "...max 10% per position, max 35% per sector; Ledoit-Wolf covariance, shrinkage 0.03; expected returns = 50% historical + 50% CAPM; these are model outputs, sensitive to estimation error):"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "31.3%",
+      "value": 31.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...50% historical and 50% CAPM  . The historical half includes ASML's 31.3% one-year gain and FICO's -59.7%  , and a...",
+      "section": "Optimization commentary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "hl": "31.3%",
+        "snippet": "- ASML (ASML Holding N.V. - New York Re, Technology): 14.9%, 31.3%, 44.9%, risk 18.9%, P/E 19.6, PEG 0.73, growth 55.2%, upside 69.0%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "-59.7%",
+      "value": 59.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": ".... The historical half includes ASML's 31.3% one-year gain and FICO's -59.7%  , and a three-year window is short for a...",
+      "section": "Optimization commentary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "hl": "59.7%",
+        "snippet": "- FICO (Fair Isaac Corporation, Technology): 15.0%, -59.7%, 49.1%, risk 19.0%, P/E 13.6, PEG 0.69, growth 27.4%, upside 17.6%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "28.1%",
+      "value": 28.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "..., and a three-year window is short for a 10-stock set. Turnover of 28.1% is a material trade volume before costs  . The...",
+      "section": "Optimization commentary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "hl": "28.1%",
+        "snippet": "...variance: expected return 19.7%, volatility 23.3%, Sharpe 0.76, largest weight 10.0%, turnover vs current 28.1%; top weights SPGI 10.0%, MCO 10.0%, FICO 10.0%, ASML 10.0%, AMZN 10.0%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "21.7%",
+      "value": 21.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...costs  . The current weights breach the stated limits: SPGI at 21.7% against the 10% cap  . The model outputs are a...",
+      "section": "Optimization commentary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "spgi",
+          "weight"
+        ],
+        "hl": "21.7%",
+        "snippet": "...15.8%, volatility 22.8%, Sharpe 0.60, largest weight 21.7%, turnover vs current 0.0%; top weights SPGI 21.7%, MCO 16.4%, FICO 15.0%, ASML 14.9%, AMZN 7.0%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "10%",
+      "value": 10.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...current weights breach the stated limits: SPGI at 21.7% against the 10% cap  . The model outputs are a guide toward the...",
+      "section": "Optimization commentary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "spgi",
+          "weight"
+        ],
+        "hl": "10.0%",
+        "snippet": "...19.7%, volatility 23.3%, Sharpe 0.76, largest weight 10.0%, turnover vs current 28.1%; top weights SPGI 10.0%, MCO 10.0%, FICO 10.0%, ASML 10.0%, AMZN 10.0%"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "0.76",
+      "value": 0.76,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...identical results: expected return 19.7%, volatility 23.3%, Sharpe 0.76, largest weight 10.0%, turnover 28.1%  . With...",
+      "section": "Optimization commentary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "largest",
+          "expected",
+          "return",
+          "revenue",
+          "sharpe",
+          "volatility",
+          "weight"
+        ],
+        "hl": "0.76",
+        "snippet": "- Min variance: expected return 19.7%, volatility 23.3%, Sharpe 0.76, largest weight 10.0%, turnover vs current 28.1%; top weights SPGI 10.0%, MCO 10.0%, FICO 10.0%, ASML 10.0%,..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "10",
+      "value": 10.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...gain and FICO's -59.7%  , and a three-year window is short for a 10-stock set. Turnover of 28.1% is a material trade...",
+      "section": "Optimization commentary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "hl": "10",
+        "snippet": "- 10 positions, total value EUR 100,000; top 5 = 75.1%; effective number of positions 7.3 (HHI 0.137)."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "21.0%",
+      "value": 21.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...optimized methods and equal weight produced identical results: CAGR 21.0%, volatility 26.1%, Sharpe 0.73, maximum drawdown...",
+      "section": "Backtest commentary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "equal",
+          "cagr",
+          "drawdown",
+          "sharpe",
+          "volatility",
+          "weight"
+        ],
+        "hl": "21.0%",
+        "snippet": "- Equal weight: CAGR 21.0%, volatility 26.1%, Sharpe 0.73, max drawdown -26.5%, turnover 0% p.a."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "26.1%",
+      "value": 26.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...and equal weight produced identical results: CAGR 21.0%, volatility 26.1%, Sharpe 0.73, maximum drawdown -26.5%, over...",
+      "section": "Backtest commentary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "equal",
+          "cagr",
+          "drawdown",
+          "sharpe",
+          "volatility",
+          "weight"
+        ],
+        "hl": "26.2%",
+        "snippet": "- Current weights (rebalanced): CAGR 16.4%, volatility 25.8%, Sharpe 0.56, max drawdown -26.2%, turnover 0% p.a."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "-26.5%",
+      "value": 26.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...CAGR 21.0%, volatility 26.1%, Sharpe 0.73, maximum drawdown -26.5%, over            to            with quarterly...",
+      "section": "Backtest commentary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "cagr",
+          "drawdown",
+          "sharpe",
+          "volatility"
+        ],
+        "hl": "26.5%",
+        "snippet": "- Equal weight: CAGR 21.0%, volatility 26.1%, Sharpe 0.73, max drawdown -26.5%, turnover 0% p.a."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "16.4%",
+      "value": 16.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...with quarterly rebalancing  . Current weights, rebalanced, returned 16.4% CAGR with a Sharpe of 0.56 and a -26.2% maximum...",
+      "section": "Backtest commentary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "rebalanced",
+          "cagr",
+          "sharpe",
+          "weight"
+        ],
+        "hl": "16.4%",
+        "snippet": "- Current weights (rebalanced): CAGR 16.4%, volatility 25.8%, Sharpe 0.56, max drawdown -26.2%, turnover 0% p.a."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "-26.2%",
+      "value": 26.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...rebalanced, returned 16.4% CAGR with a Sharpe of 0.56 and a -26.2% maximum drawdown; MSCI ACWI returned 9.0% CAGR...",
+      "section": "Backtest commentary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "rebalanced",
+          "cagr",
+          "drawdown",
+          "sharpe"
+        ],
+        "hl": "26.2%",
+        "snippet": "- Current weights (rebalanced): CAGR 16.4%, volatility 25.8%, Sharpe 0.56, max drawdown -26.2%, turnover 0% p.a."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "9.0%",
+      "value": 9.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...a Sharpe of 0.56 and a -26.2% maximum drawdown; MSCI ACWI returned 9.0% CAGR with a Sharpe of 0.39 over the same window...",
+      "section": "Backtest commentary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "acwi",
+          "cagr",
+          "msci",
+          "sharpe"
+        ],
+        "hl": "9.0%",
+        "snippet": "- MSCI ACWI (EUR): CAGR 9.0%, volatility 18.1%, Sharpe 0.39, max drawdown -20.2%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "10%",
+      "value": 10.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...window  .  The identical outputs are a warning sign. Either the 10% cap forces equal weight at each rebalancing, or...",
+      "section": "Backtest commentary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "equal",
+          "weight"
+        ],
+        "hl": "10.0%",
+        "snippet": "...volatility 23.3%, Sharpe 0.76, largest weight 10.0%, turnover vs current 28.1%; top weights ASML 10.0%, SPGI 10.0%, MCO 10.0%, FICO 10.0%, AMZN 10.0%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "0%",
+      "value": 0.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...checking before any conclusion is drawn. The backtest also reports 0% turnover for every method, which does not fit...",
+      "section": "Backtest commentary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "hl": "0.0%",
+        "snippet": "- Currencies: EUR 0.0%, USD 100.0%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "9.0%",
+      "value": 9.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...It compares weighting rules, not stock picks. The ACWI figure here (9.0% CAGR) differs from the three-year figure (15.9%)...",
+      "section": "Backtest commentary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "acwi",
+          "cagr"
+        ],
+        "hl": "9.0%",
+        "snippet": "- MSCI ACWI (EUR): CAGR 9.0%, volatility 18.1%, Sharpe 0.39, max drawdown -20.2%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "15.9%",
+      "value": 15.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...ACWI figure here (9.0% CAGR) differs from the three-year figure (15.9%) because the windows differ  .",
+      "section": "Backtest commentary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "acwi",
+          "cagr"
+        ],
+        "hl": "15.9%",
+        "snippet": "- Performance with today's weights over 3 years: CAGR 19.6% vs MSCI ACWI 15.9%; volatility 23.0%; Sharpe 0.76; Sortino 1.01; max drawdown -25.0%; beta 1.16; tracking error 13.2%;..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "0.73",
+      "value": 0.73,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...produced identical results: CAGR 21.0%, volatility 26.1%, Sharpe 0.73, maximum drawdown -26.5%, over            to...",
+      "section": "Backtest commentary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "cagr",
+          "drawdown",
+          "sharpe",
+          "volatility"
+        ],
+        "hl": "0.73",
+        "snippet": "- Equal weight: CAGR 21.0%, volatility 26.1%, Sharpe 0.73, max drawdown -26.5%, turnover 0% p.a."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "0.56",
+      "value": 0.56,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": ".... Current weights, rebalanced, returned 16.4% CAGR with a Sharpe of 0.56 and a -26.2% maximum drawdown; MSCI ACWI...",
+      "section": "Backtest commentary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "rebalanced",
+          "cagr",
+          "drawdown",
+          "sharpe",
+          "weight"
+        ],
+        "hl": "0.56",
+        "snippet": "- Current weights (rebalanced): CAGR 16.4%, volatility 25.8%, Sharpe 0.56, max drawdown -26.2%, turnover 0% p.a."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "0.39",
+      "value": 0.39,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...maximum drawdown; MSCI ACWI returned 9.0% CAGR with a Sharpe of 0.39 over the same window  .  The identical outputs...",
+      "section": "Backtest commentary",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "acwi",
+          "cagr",
+          "msci",
+          "sharpe"
+        ],
+        "hl": "0.39",
+        "snippet": "- MSCI ACWI (EUR): CAGR 9.0%, volatility 18.1%, Sharpe 0.39, max drawdown -20.2%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "1.0%",
+      "value": 1.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...and ASML four from FY2025 [R]. ASML's weekly forecast is DOWN, 1.0% to 4.0% [R]. Trim toward the 10% limit only if...",
+      "section": "Recommendations",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "hl": "1.0%",
+        "snippet": "- SPGI: thesis status intact 3, strengthened 1 (review 2026-11-25) | weekly forecast 2026-11-25: UP (1.0% to 3.0%) | news sentiment +0"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "4.0%",
+      "value": 4.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...ASML four from FY2025 [R]. ASML's weekly forecast is DOWN, 1.0% to 4.0% [R]. Trim toward the 10% limit only if the...",
+      "section": "Recommendations",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "hl": "4.0%",
+        "snippet": "- FICO: 4 theses from the FY2026 annual report, not yet reviewed | weekly forecast 2026-11-25: UP (1.0% to 4.0%) | news flags: negative analyst revisions (90 days) | news sentiment +3"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "10%",
+      "value": 10.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...ASML's weekly forecast is DOWN, 1.0% to 4.0% [R]. Trim toward the 10% limit only if the review confirms the...",
+      "section": "Recommendations",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "hl": "10%",
+        "snippet": "OPTIMIZATION (long-only, max 10% per position, max 35% per sector; Ledoit-Wolf covariance, shrinkage 0.03; expected returns = 50% historical..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "10%",
+      "value": 10.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...only if the review confirms the theses.  2. Trim MCO first, toward 10% from 16.4%  . Its thesis review shows two...",
+      "section": "Recommendations",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "hl": "10%",
+        "snippet": "OPTIMIZATION (long-only, max 10% per position, max 35% per sector; Ledoit-Wolf covariance, shrinkage 0.03; expected returns = 50% historical..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "16.4%",
+      "value": 16.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...the review confirms the theses.  2. Trim MCO first, toward 10% from 16.4%  . Its thesis review shows two weakened and two...",
+      "section": "Recommendations",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "hl": "16.4%",
+        "snippet": "- Benchmark MSCI ACWI: CAGR 15.9%, volatility 16.4%, max drawdown -20.2%."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "0.8%",
+      "value": 0.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...two weakened and two strengthened theses, and revenue growth is 0.8% [R] . Trimming is the clearest response to the...",
+      "section": "Recommendations",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "hl": "0.8%",
+        "snippet": "- MCO (Moody's Corporation, Financial Services): 16.4%, 5.1%, 25.9%, risk 13.5%, P/E 25.9, PEG 1.69, growth 0.8%, upside 15.2%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "10%",
+      "value": 10.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...response to the stated limit.  3. Trim SPGI in stages toward 10% from 21.7%  . Its theses are intact or...",
+      "section": "Recommendations",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "hl": "10%",
+        "snippet": "OPTIMIZATION (long-only, max 10% per position, max 35% per sector; Ledoit-Wolf covariance, shrinkage 0.03; expected returns = 50% historical..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "21.7%",
+      "value": 21.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...to the stated limit.  3. Trim SPGI in stages toward 10% from 21.7%  . Its theses are intact or strengthened [R], so...",
+      "section": "Recommendations",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "hl": "21.7%",
+        "snippet": "- SPGI (S&P Global Inc., Financial Services): 21.7%, 3.0%, 25.0%, risk 15.5%, P/E 22.6, PEG 1.76, growth 6.8%, upside 16.5%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "5.8%",
+      "value": 5.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...2, and a regulatory dispute is escalating [R].  5. Hold NVDA at 5.8% with no add. Its news sentiment is -8, lawmaker...",
+      "section": "Recommendations",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "nvda"
+        ],
+        "hl": "5.8%",
+        "snippet": "- NVDA (NVIDIA Corporation, Technology): 5.8%, -15.4%, 51.4%, risk 8.3%, P/E 8.6, PEG 0.15, growth 103.2%, upside 71.6%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "100%",
+      "value": 100.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...so these could not be weighed. Confirm them before trading. The 100% USD exposure is a currency decision for the...",
+      "section": "Recommendations",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "currency"
+        ],
+        "hl": "100.0%",
+        "snippet": "- Currencies: EUR 0.0%, USD 100.0%"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "2",
+      "value": 2.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...is reviewed. Its thesis status is strengthened 1, broken 1, intact 2, and a regulatory dispute is escalating [R].  5....",
+      "section": "Recommendations",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "broken",
+          "intact",
+          "strengthened",
+          "thesi",
+          "statu"
+        ],
+        "hl": "2",
+        "snippet": "- AMZN: thesis status strengthened 1, broken 1, intact 2 (review 2026-11-25) | weekly forecast 2026-11-24: UP (1.0% to 3.0%) | news flags: escalating story: NYC..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "-8",
+      "value": 8.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...[R].  5. Hold NVDA at 5.8% with no add. Its news sentiment is -8, lawmaker scrutiny is escalating, and its...",
+      "section": "Recommendations",
+      "source": "[1] Calculated portfolio data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Calculated portfolio data",
+        "origin": null,
+        "context_words": [
+          "scrutiny",
+          "lawmaker",
+          "sentiment"
+        ],
+        "hl": "8",
+        "snippet": "...analyst revisions (90 days); escalating story: Lawmaker and California scrutiny of Nvidia | news sentiment -8 - TSM: thesis status intact 2, strengthened 1 (review 2026-11-25) | weekly forecast 2026-11-25: UP (1.0% to..."
+      }
+    }
+  ]
+}

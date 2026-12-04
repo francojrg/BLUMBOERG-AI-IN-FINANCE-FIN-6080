@@ -1,0 +1,58 @@
+{
+ "created": "2026-12-03T22:47",
+ "picks": [
+  {
+   "title": "S&P Global’s Platts Moves into Compute Pricing",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5qb082LWw5aWlibVliVVc1ZHBiU1hrYlJMR0dSMjh3NjNRX0oydmVwMlJVQ29CczVudXU4c1FTSm9sZkEyVEdKUmNNcG10WHNQcmdQSHBuQV9peWJuZVptUS1DOWVReGlIVkU2WWJfTjg3WG5ROTRYSnJzRmM3QkU?oc=5",
+   "source": "Markets Media",
+   "date": "2026-12-03",
+   "type": "read",
+   "origin": "search",
+   "why": "Covers a notable strategic expansion by your largest holding, S&P Global, as Platts moves into pricing AI compute.",
+   "topic": "SPGI"
+  },
+  {
+   "title": "Moody's Ratings Gain From AI Infrastructure and Private Credit Growth",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTkJMNE9uWENURzJjM1g3OVFfY01Cc3pOYUItckFDZWo5TFRKSE9KVThPOU5KLWlfSnNTV1NPYmJyb3dUSVJuRUYtTGVEdEFDS0JoWnA1ZUtoWC15N0praV9jTWZlb3ZmT3l2Q3R5MGNaSFc5WWljWWJNa3RQVGNpbUEzeFAtZnlpcHRPRmlOWWtPTTRXaDdmSE9seUlGUG9BLWpzNw?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-11-20",
+   "type": "read",
+   "origin": "search",
+   "why": "Examines how AI infrastructure spending and private credit growth are driving new ratings demand for Moody's, your second-largest position.",
+   "topic": "MCO"
+  },
+  {
+   "title": "Fair Isaac Is Down 55%, And The Worst May Not Be Priced In (NYSE:FICO)",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZ1VjOVNQbFdfcGhTRnF5QVhxWEhXTjlXbXpTN2JUaU9xRFkwTzFxZm1NaDdGT3JSR3RjdVFUaktZTTRqZDlQSHQ4ZzQ1UUt6TVRZbFBGM09vcGFWT0FpX28tZ2Zwb2xKOGdwNVRZODFMQzBPVG1nTEktMVhoMWw2ZXZuOC02WnRYbXdBeF93TzFkcENxY2NFMWtuc2M3YWdwTm1vZEtnSHY?oc=5",
+   "source": "Seeking Alpha",
+   "date": "2026-11-07",
+   "type": "read",
+   "origin": "search",
+   "why": "Offers a detailed bear-case analysis on Fair Isaac's steep drawdown, worth stress-testing given its 17% weight in your portfolio.",
+   "topic": "FICO"
+  },
+  {
+   "title": "Amazon Angles to Take On Nvidia With Its Own AI Chip Business",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTjB1TUFSQXdkZkNpMTJNR1Vpb1ptYk52WkpSVTlvVkloRVJoeDdrNHZkaHN4ak1UbXZRcUJRWUl4eEJWTlFRVlVIdDNMX0MzaEFqYmhGRWxjakpocW54LWM2QUdVSFMtWVMyX0wwWW1pRENjaUQ3NXNRRnBkc2IyT0liNnZpN2tvTDE5ZW9wVUt5Q0w2a3dRTDFZaGFud2J6c0g3X0RYOWdERTdLY1FMOE5kN0Z3N3hIRzgw?oc=5",
+   "source": "Bloomberg",
+   "date": "2026-11-29",
+   "type": "read",
+   "origin": "search",
+   "why": "Explores Amazon's push into custom AI chips, a strategic shift with direct competitive implications for both Amazon and Nvidia in your portfolio.",
+   "topic": "AMZN"
+  },
+  {
+   "title": "What happens to Nvidia after Jensen Huang?",
+   "url": "https://www.youtube.com/shorts/zPoQ1xwFtGA",
+   "source": "LTI Podcast Baskin Wealth Management",
+   "date": "2026-11-20",
+   "type": "watch",
+   "origin": "source",
+   "why": "A dedicated podcast discussion on Nvidia's leadership transition and long-term outlook following Jensen Huang's departure.",
+   "topic": "NVDA"
+  }
+ ],
+ "n_candidates": 152,
+ "cost": 0.085311,
+ "model": null
+}

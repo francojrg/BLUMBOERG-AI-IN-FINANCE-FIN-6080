@@ -1,0 +1,1566 @@
+{
+ "cik": 1569205,
+ "sec_name": "Fundsmith LLP",
+ "quarters": [
+  {
+   "form": "13F-HR",
+   "filed": "2025-11-14",
+   "period": "2025-09-30",
+   "acc": "0001569205-25-000004",
+   "rows": [
+    {
+     "cusip": "863667101",
+     "name": "STRYKER CORPORATION",
+     "value": 1697263283.0,
+     "shares": 4591293.0,
+     "w": 0.08574104291238875,
+     "t": "SYK"
+    },
+    {
+     "cusip": "45168D104",
+     "name": "IDEXX LABS INC",
+     "value": 1667794873.0,
+     "shares": 2610457.0,
+     "w": 0.08425238040983117,
+     "t": null
+    },
+    {
+     "cusip": "02079K305",
+     "name": "ALPHABET INC",
+     "value": 1528941471.0,
+     "shares": 6289352.0,
+     "w": 0.07723789089682545,
+     "t": "GOOGL"
+    },
+    {
+     "cusip": "594918104",
+     "name": "MICROSOFT CORP",
+     "value": 1338055974.0,
+     "shares": 2583369.0,
+     "w": 0.06759488397293759,
+     "t": "MSFT"
+    },
+    {
+     "cusip": "92826C839",
+     "name": "VISA INC",
+     "value": 1315793224.0,
+     "shares": 3854336.0,
+     "w": 0.06647023146780366,
+     "t": "V"
+    },
+    {
+     "cusip": "053015103",
+     "name": "AUTOMATIC DATA PROCESSING IN",
+     "value": 1265455481.0,
+     "shares": 4311603.0,
+     "w": 0.06392730802987538,
+     "t": "ADP"
+    },
+    {
+     "cusip": "941848103",
+     "name": "WATERS CORP",
+     "value": 1185897855.0,
+     "shares": 3955498.0,
+     "w": 0.059908276985489214,
+     "t": "WAT"
+    },
+    {
+     "cusip": "718172109",
+     "name": "PHILIP MORRIS INTL INC",
+     "value": 1165916957.0,
+     "shares": 7188144.0,
+     "w": 0.058898897327067615,
+     "t": "PM"
+    },
+    {
+     "cusip": "30303M102",
+     "name": "META PLATFORMS INC",
+     "value": 1144651668.0,
+     "shares": 1558664.0,
+     "w": 0.05782463379061112,
+     "t": "META"
+    },
+    {
+     "cusip": "571903202",
+     "name": "MARRIOTT INTL INC NEW",
+     "value": 1101217931.0,
+     "shares": 4228298.0,
+     "w": 0.05563048162502609,
+     "t": null
+    },
+    {
+     "cusip": "592688105",
+     "name": "METTLER TOLEDO INTERNATIONAL",
+     "value": 725092757.0,
+     "shares": 590654.0,
+     "w": 0.03662967897562141,
+     "t": "MTD"
+    },
+    {
+     "cusip": "34959E109",
+     "name": "FORTINET INC",
+     "value": 707961335.0,
+     "shares": 8420092.0,
+     "w": 0.03576424695716877,
+     "t": "FTNT"
+    },
+    {
+     "cusip": "742718109",
+     "name": "PROCTER AND GAMBLE CO",
+     "value": 703262196.0,
+     "shares": 4577040.0,
+     "w": 0.03552685946243777,
+     "t": "PG"
+    },
+    {
+     "cusip": "171340102",
+     "name": "CHURCH & DWIGHT CO INC",
+     "value": 595414654.0,
+     "shares": 6794644.0,
+     "w": 0.030078700170219318,
+     "t": "CHD"
+    },
+    {
+     "cusip": "68902V107",
+     "name": "OTIS WORLDWIDE CORP",
+     "value": 532044976.0,
+     "shares": 5819151.0,
+     "w": 0.026877439449408534,
+     "t": "OTIS"
+    },
+    {
+     "cusip": "98978V103",
+     "name": "ZOETIS INC",
+     "value": 528965968.0,
+     "shares": 3615131.0,
+     "w": 0.02672189648816038,
+     "t": "ZTS"
+    },
+    {
+     "cusip": "882508104",
+     "name": "TEXAS INSTRS INC",
+     "value": 500091196.0,
+     "shares": 2721881.0,
+     "w": 0.025263222934130847,
+     "t": "TXN"
+    },
+    {
+     "cusip": "654106103",
+     "name": "NIKE INC",
+     "value": 427408850.0,
+     "shares": 6129483.0,
+     "w": 0.021591512004083532,
+     "t": "NKE"
+    },
+    {
+     "cusip": "461202103",
+     "name": "INTUIT",
+     "value": 412789047.0,
+     "shares": 604456.0,
+     "w": 0.02085296002517192,
+     "t": "INTU"
+    },
+    {
+     "cusip": "74758T303",
+     "name": "QUALYS INC",
+     "value": 115240771.0,
+     "shares": 870859.0,
+     "w": 0.005821644756317848,
+     "t": "QLYS"
+    },
+    {
+     "cusip": "70432V102",
+     "name": "PAYCOM SOFTWARE INC",
+     "value": 108947345.0,
+     "shares": 523433.0,
+     "w": 0.005503718295445988,
+     "t": "PAYC"
+    },
+    {
+     "cusip": "26622P107",
+     "name": "DOXIMITY INC",
+     "value": 99187304.0,
+     "shares": 1355944.0,
+     "w": 0.005010668040609553,
+     "t": "DOCS"
+    },
+    {
+     "cusip": "55354G100",
+     "name": "MSCI INC",
+     "value": 94541287.0,
+     "shares": 166619.0,
+     "w": 0.004775964122273103,
+     "t": "MSCI"
+    },
+    {
+     "cusip": "92537N108",
+     "name": "VERTIV HOLDINGS CO",
+     "value": 89226147.0,
+     "shares": 591450.0,
+     "w": 0.004507457962156427,
+     "t": "VRT"
+    },
+    {
+     "cusip": "M7518J104",
+     "name": "ODDITY TECH LTD",
+     "value": 88276359.0,
+     "shares": 1416956.0,
+     "w": 0.004459477301476765,
+     "t": "ODD"
+    },
+    {
+     "cusip": "775711104",
+     "name": "ROLLINS INC",
+     "value": 86854667.0,
+     "shares": 1478629.0,
+     "w": 0.004387657356980741,
+     "t": "ROL"
+    },
+    {
+     "cusip": "384109104",
+     "name": "GRACO INC",
+     "value": 76510303.0,
+     "shares": 900545.0,
+     "w": 0.003865088721631684,
+     "t": "GGG"
+    },
+    {
+     "cusip": "630402105",
+     "name": "NAPCO SEC TECHNOLOGIES INC",
+     "value": 76444858.0,
+     "shares": 1779857.0,
+     "w": 0.0038617826213880714,
+     "t": "NSSC"
+    },
+    {
+     "cusip": "92343E102",
+     "name": "VERISIGN INC",
+     "value": 75661147.0,
+     "shares": 270634.0,
+     "w": 0.003822191711035531,
+     "t": "VRSN"
+    },
+    {
+     "cusip": "189054109",
+     "name": "CLOROX CO DEL",
+     "value": 75644180.0,
+     "shares": 613497.0,
+     "w": 0.003821334585161387,
+     "t": "CLX"
+    },
+    {
+     "cusip": "14888U101",
+     "name": "CATALYST PHARMACEUTICALS INC",
+     "value": 66266998.0,
+     "shares": 3363807.0,
+     "w": 0.0033476253072241705,
+     "t": "CATL"
+    },
+    {
+     "cusip": "58506Q109",
+     "name": "MEDPACE HLDGS INC",
+     "value": 65574424.0,
+     "shares": 127537.0,
+     "w": 0.0033126383858379706,
+     "t": "MEDP"
+    },
+    {
+     "cusip": "562750109",
+     "name": "MANHATTAN ASSOCIATES INC",
+     "value": 59102293.0,
+     "shares": 288332.0,
+     "w": 0.0029856842430341863,
+     "t": "MANH"
+    },
+    {
+     "cusip": "78573M104",
+     "name": "SABRE CORP",
+     "value": 39343344.0,
+     "shares": 21499095.0,
+     "w": 0.0019875168337220622,
+     "t": "SABR"
+    },
+    {
+     "cusip": "437076102",
+     "name": "HOME DEPOT INC",
+     "value": 34384423.0,
+     "shares": 84860.0,
+     "w": 0.0017370058714460076,
+     "t": "HD"
+    }
+   ],
+   "n_options": 0
+  },
+  {
+   "form": "13F-HR",
+   "filed": "2026-02-17",
+   "period": "2025-12-31",
+   "acc": "0001569205-26-000002",
+   "rows": [
+    {
+     "cusip": "941848103",
+     "name": "WATERS CORP",
+     "value": 1351426784.0,
+     "shares": 3557978.0,
+     "w": 0.07895650884740177,
+     "t": "WAT"
+    },
+    {
+     "cusip": "863667101",
+     "name": "STRYKER CORPORATION",
+     "value": 1296049491.0,
+     "shares": 3687511.0,
+     "w": 0.0757211151313189,
+     "t": "SYK"
+    },
+    {
+     "cusip": "45168D104",
+     "name": "IDEXX LABS INC",
+     "value": 1269193959.0,
+     "shares": 1876035.0,
+     "w": 0.07415209261743652,
+     "t": null
+    },
+    {
+     "cusip": "92826C839",
+     "name": "VISA INC",
+     "value": 1239649026.0,
+     "shares": 3534684.0,
+     "w": 0.07242594304616208,
+     "t": "V"
+    },
+    {
+     "cusip": "571903202",
+     "name": "MARRIOTT INTL INC NEW",
+     "value": 1234732552.0,
+     "shares": 3979927.0,
+     "w": 0.07213870023917104,
+     "t": null
+    },
+    {
+     "cusip": "02079K305",
+     "name": "ALPHABET INC",
+     "value": 1095036447.0,
+     "shares": 3498519.0,
+     "w": 0.06397701743033006,
+     "t": "GOOGL"
+    },
+    {
+     "cusip": "053015103",
+     "name": "AUTOMATIC DATA PROCESSING IN",
+     "value": 1074698966.0,
+     "shares": 4177969.0,
+     "w": 0.06278880914740885,
+     "t": "ADP"
+    },
+    {
+     "cusip": "594918104",
+     "name": "MICROSOFT CORP",
+     "value": 1005915575.0,
+     "shares": 2079971.0,
+     "w": 0.05877017011764859,
+     "t": "MSFT"
+    },
+    {
+     "cusip": "718172109",
+     "name": "PHILIP MORRIS INTL INC",
+     "value": 982385359.0,
+     "shares": 6124597.0,
+     "w": 0.05739542771222852,
+     "t": "PM"
+    },
+    {
+     "cusip": "30303M102",
+     "name": "META PLATFORMS INC",
+     "value": 900058459.0,
+     "shares": 1363539.0,
+     "w": 0.05258551519222539,
+     "t": "META"
+    },
+    {
+     "cusip": "592688105",
+     "name": "METTLER TOLEDO INTERNATIONAL",
+     "value": 809337054.0,
+     "shares": 580507.0,
+     "w": 0.04728515745080947,
+     "t": "MTD"
+    },
+    {
+     "cusip": "742718109",
+     "name": "PROCTER AND GAMBLE CO",
+     "value": 608787759.0,
+     "shares": 4248048.0,
+     "w": 0.03556815407890672,
+     "t": "PG"
+    },
+    {
+     "cusip": "171340102",
+     "name": "CHURCH AND DWIGHT CO INC",
+     "value": 564176675.0,
+     "shares": 6728404.0,
+     "w": 0.03296177133569021,
+     "t": "CHD"
+    },
+    {
+     "cusip": "34959E109",
+     "name": "FORTINET INC",
+     "value": 517436434.0,
+     "shares": 6516011.0,
+     "w": 0.030230993541629423,
+     "t": "FTNT"
+    },
+    {
+     "cusip": "98978V103",
+     "name": "ZOETIS INC",
+     "value": 490799033.0,
+     "shares": 3900803.0,
+     "w": 0.028674715234414602,
+     "t": "ZTS"
+    },
+    {
+     "cusip": "882508104",
+     "name": "TEXAS INSTRS INC",
+     "value": 455160036.0,
+     "shares": 2623552.0,
+     "w": 0.026592522684098074,
+     "t": "TXN"
+    },
+    {
+     "cusip": "461202103",
+     "name": "INTUIT",
+     "value": 414422538.0,
+     "shares": 625619.0,
+     "w": 0.02421245248026673,
+     "t": "INTU"
+    },
+    {
+     "cusip": "654106103",
+     "name": "NIKE INC",
+     "value": 367618232.0,
+     "shares": 5770181.0,
+     "w": 0.021477931717071987,
+     "t": "NKE"
+    },
+    {
+     "cusip": "68902V107",
+     "name": "OTIS WORLDWIDE CORP",
+     "value": 271866393.0,
+     "shares": 3112380.0,
+     "w": 0.015883673106345437,
+     "t": "OTIS"
+    },
+    {
+     "cusip": "55354G100",
+     "name": "MSCI INC",
+     "value": 95594319.0,
+     "shares": 166619.0,
+     "w": 0.005585055574778994,
+     "t": "MSCI"
+    },
+    {
+     "cusip": "775711104",
+     "name": "ROLLINS INC",
+     "value": 88747313.0,
+     "shares": 1478629.0,
+     "w": 0.005185022294235981,
+     "t": "ROL"
+    },
+    {
+     "cusip": "74758T303",
+     "name": "QUALYS INC",
+     "value": 86093417.0,
+     "shares": 647806.0,
+     "w": 0.0050299696006791215,
+     "t": "QLYS"
+    },
+    {
+     "cusip": "70432V102",
+     "name": "PAYCOM SOFTWARE INC",
+     "value": 83414283.0,
+     "shares": 523433.0,
+     "w": 0.004873442388196129,
+     "t": "PAYC"
+    },
+    {
+     "cusip": "M7518J104",
+     "name": "ODDITY TECH LTD",
+     "value": 83340030.0,
+     "shares": 2074167.0,
+     "w": 0.004869104189692994,
+     "t": "ODD"
+    },
+    {
+     "cusip": "14888U101",
+     "name": "CATALYST PHARMACEUTICALS INC",
+     "value": 78511255.0,
+     "shares": 3363807.0,
+     "w": 0.004586985157775381,
+     "t": "CATL"
+    },
+    {
+     "cusip": "630402105",
+     "name": "NAPCO SEC TECHNOLOGIES INC",
+     "value": 74220037.0,
+     "shares": 1779857.0,
+     "w": 0.004336272654519911,
+     "t": "NSSC"
+    },
+    {
+     "cusip": "26622P107",
+     "name": "DOXIMITY INC",
+     "value": 73062089.0,
+     "shares": 1650002.0,
+     "w": 0.004268620057583642,
+     "t": "DOCS"
+    },
+    {
+     "cusip": "67059N108",
+     "name": "NUTANIX INC",
+     "value": 71185297.0,
+     "shares": 1377158.0,
+     "w": 0.0041589693196323555,
+     "t": "NTNX"
+    },
+    {
+     "cusip": "92537N108",
+     "name": "VERTIV HOLDINGS CO",
+     "value": 66577037.0,
+     "shares": 410944.0,
+     "w": 0.0038897337785221034,
+     "t": "VRT"
+    },
+    {
+     "cusip": "92343E102",
+     "name": "VERISIGN INC",
+     "value": 65750530.0,
+     "shares": 270634.0,
+     "w": 0.0038414454746120786,
+     "t": "VRSN"
+    },
+    {
+     "cusip": "189054109",
+     "name": "CLOROX CO DEL",
+     "value": 61858903.0,
+     "shares": 613497.0,
+     "w": 0.003614078897825121,
+     "t": "CLX"
+    },
+    {
+     "cusip": "562750109",
+     "name": "MANHATTAN ASSOCIATES INC",
+     "value": 49970819.0,
+     "shares": 288332.0,
+     "w": 0.002919522877005087,
+     "t": "MANH"
+    },
+    {
+     "cusip": "384109104",
+     "name": "GRACO INC",
+     "value": 47461942.0,
+     "shares": 579016.0,
+     "w": 0.0027729428540302407,
+     "t": "GGG"
+    },
+    {
+     "cusip": "58506Q109",
+     "name": "MEDPACE HLDGS INC",
+     "value": 46373756.0,
+     "shares": 82567.0,
+     "w": 0.002709366070919348,
+     "t": "MEDP"
+    },
+    {
+     "cusip": "000899104",
+     "name": "ADMA BIOLOGICS INC",
+     "value": 38341465.0,
+     "shares": 2102054.0,
+     "w": 0.002240083041372403,
+     "t": "ADMA"
+    },
+    {
+     "cusip": "78573M104",
+     "name": "SABRE CORP",
+     "value": 29238769.0,
+     "shares": 21499095.0,
+     "w": 0.0017082620757319818,
+     "t": "SABR"
+    },
+    {
+     "cusip": "437076102",
+     "name": "HOME DEPOT INC",
+     "value": 27598885.0,
+     "shares": 80206.0,
+     "w": 0.001612452582322746,
+     "t": "HD"
+    }
+   ],
+   "n_options": 0
+  },
+  {
+   "form": "13F-HR",
+   "filed": "2026-05-15",
+   "period": "2026-03-31",
+   "acc": "0001569205-26-000005",
+   "rows": [
+    {
+     "cusip": "571903202",
+     "name": "MARRIOTT INTL INC NEW",
+     "value": 1102511105.0,
+     "shares": 3370872.0,
+     "w": 0.08594723509690455,
+     "t": null
+    },
+    {
+     "cusip": "863667101",
+     "name": "STRYKER CORPORATION",
+     "value": 1005950683.0,
+     "shares": 3061416.0,
+     "w": 0.07841978140228593,
+     "t": "SYK"
+    },
+    {
+     "cusip": "941848103",
+     "name": "WATERS CORP",
+     "value": 956555935.0,
+     "shares": 3212075.0,
+     "w": 0.07456916983052461,
+     "t": "WAT"
+    },
+    {
+     "cusip": "92826C839",
+     "name": "VISA INC",
+     "value": 938180162.0,
+     "shares": 3104090.0,
+     "w": 0.07313667008067551,
+     "t": "V"
+    },
+    {
+     "cusip": "02079K305",
+     "name": "ALPHABET INC",
+     "value": 850084297.0,
+     "shares": 2956198.0,
+     "w": 0.06626907846560497,
+     "t": "GOOGL"
+    },
+    {
+     "cusip": "718172109",
+     "name": "PHILIP MORRIS INTL INC",
+     "value": 845410370.0,
+     "shares": 5113163.0,
+     "w": 0.06590471832367717,
+     "t": "PM"
+    },
+    {
+     "cusip": "45168D104",
+     "name": "IDEXX LABS INC",
+     "value": 823610496.0,
+     "shares": 1465786.0,
+     "w": 0.06420528973083692,
+     "t": null
+    },
+    {
+     "cusip": "053015103",
+     "name": "AUTOMATIC DATA PROCESSING IN",
+     "value": 783280234.0,
+     "shares": 3855105.0,
+     "w": 0.061061308238121025,
+     "t": "ADP"
+    },
+    {
+     "cusip": "594918104",
+     "name": "MICROSOFT CORP",
+     "value": 769856245.0,
+     "shares": 2079737.0,
+     "w": 0.060014829220096745,
+     "t": "MSFT"
+    },
+    {
+     "cusip": "30303M102",
+     "name": "META PLATFORMS INC",
+     "value": 755998279.0,
+     "shares": 1321375.0,
+     "w": 0.05893451913853352,
+     "t": "META"
+    },
+    {
+     "cusip": "592688105",
+     "name": "METTLER TOLEDO INTERNATIONAL",
+     "value": 717012379.0,
+     "shares": 568516.0,
+     "w": 0.055895338582828906,
+     "t": "MTD"
+    },
+    {
+     "cusip": "171340102",
+     "name": "CHURCH & DWIGHT CO INC",
+     "value": 619785527.0,
+     "shares": 6641508.0,
+     "w": 0.04831593274403153,
+     "t": "CHD"
+    },
+    {
+     "cusip": "742718109",
+     "name": "PROCTER & GAMBLE CO",
+     "value": 606635578.0,
+     "shares": 4199914.0,
+     "w": 0.04729081675826982,
+     "t": "PG"
+    },
+    {
+     "cusip": "882508104",
+     "name": "TEXAS INSTRS INC",
+     "value": 509253293.0,
+     "shares": 2623124.0,
+     "w": 0.03969929400152738,
+     "t": "TXN"
+    },
+    {
+     "cusip": "34959E109",
+     "name": "FORTINET INC",
+     "value": 503123481.0,
+     "shares": 6156675.0,
+     "w": 0.03922143904779988,
+     "t": "FTNT"
+    },
+    {
+     "cusip": "98978V103",
+     "name": "ZOETIS INC",
+     "value": 458366249.0,
+     "shares": 3877559.0,
+     "w": 0.035732349166033385,
+     "t": "ZTS"
+    },
+    {
+     "cusip": "68902V107",
+     "name": "OTIS WORLDWIDE CORP",
+     "value": 210554426.0,
+     "shares": 2731635.0,
+     "w": 0.016413957800557294,
+     "t": "OTIS"
+    },
+    {
+     "cusip": "55354G100",
+     "name": "MSCI INC",
+     "value": 34921380.0,
+     "shares": 64788.0,
+     "w": 0.0027223272792053564,
+     "t": "MSCI"
+    },
+    {
+     "cusip": "775711104",
+     "name": "ROLLINS INC",
+     "value": 33110728.0,
+     "shares": 619935.0,
+     "w": 0.002581176289961869,
+     "t": "ROL"
+    },
+    {
+     "cusip": "58506Q109",
+     "name": "MEDPACE HLDGS INC",
+     "value": 30092547.0,
+     "shares": 62668.0,
+     "w": 0.002345891302086839,
+     "t": "MEDP"
+    },
+    {
+     "cusip": "92343E102",
+     "name": "VERISIGN INC",
+     "value": 28180664.0,
+     "shares": 113467.0,
+     "w": 0.002196848760081083,
+     "t": "VRSN"
+    },
+    {
+     "cusip": "70432V102",
+     "name": "PAYCOM SOFTWARE INC",
+     "value": 26672804.0,
+     "shares": 219457.0,
+     "w": 0.0020793021908669627,
+     "t": "PAYC"
+    },
+    {
+     "cusip": "189054109",
+     "name": "CLOROX CO DEL",
+     "value": 26655398.0,
+     "shares": 257217.0,
+     "w": 0.0020779452906350177,
+     "t": "CLX"
+    },
+    {
+     "cusip": "92537N108",
+     "name": "VERTIV HOLDINGS CO",
+     "value": 22866427.0,
+     "shares": 91254.0,
+     "w": 0.0017825726818372556,
+     "t": "VRT"
+    },
+    {
+     "cusip": "67059N108",
+     "name": "NUTANIX INC",
+     "value": 21946670.0,
+     "shares": 577392.0,
+     "w": 0.001710872205758129,
+     "t": "NTNX"
+    },
+    {
+     "cusip": "056525108",
+     "name": "BADGER METER INC",
+     "value": 21708504.0,
+     "shares": 142491.0,
+     "w": 0.0016923057631152776,
+     "t": "BMI"
+    },
+    {
+     "cusip": "14888U101",
+     "name": "CATALYST PHARMACEUTICALS INC",
+     "value": 20919402.0,
+     "shares": 844887.0,
+     "w": 0.0016307906139237077,
+     "t": "CATL"
+    },
+    {
+     "cusip": "74758T303",
+     "name": "QUALYS INC",
+     "value": 19860864.0,
+     "shares": 226077.0,
+     "w": 0.0015482713413899338,
+     "t": "QLYS"
+    },
+    {
+     "cusip": "26622P107",
+     "name": "DOXIMITY INC",
+     "value": 16118614.0,
+     "shares": 691786.0,
+     "w": 0.001256540909757328,
+     "t": "DOCS"
+    },
+    {
+     "cusip": "562750109",
+     "name": "MANHATTAN ASSOCIATES INC",
+     "value": 16092611.0,
+     "shares": 120888.0,
+     "w": 0.0012545138227338147,
+     "t": "MANH"
+    },
+    {
+     "cusip": "630402105",
+     "name": "NAPCO SEC TECHNOLOGIES INC",
+     "value": 15109846.0,
+     "shares": 383596.0,
+     "w": 0.0011779015018991785,
+     "t": "NSSC"
+    },
+    {
+     "cusip": "000899104",
+     "name": "ADMA BIOLOGICS INC",
+     "value": 14861932.0,
+     "shares": 1649493.0,
+     "w": 0.0011585751452346676,
+     "t": "ADMA"
+    },
+    {
+     "cusip": "78573M104",
+     "name": "SABRE CORP",
+     "value": 13069985.0,
+     "shares": 9013783.0,
+     "w": 0.001018882320925027,
+     "t": "SABR"
+    },
+    {
+     "cusip": "437076102",
+     "name": "HOME DEPOT INC",
+     "value": 9409872.0,
+     "shares": 28611.0,
+     "w": 0.0007335549522793963,
+     "t": "HD"
+    }
+   ],
+   "n_options": 0
+  },
+  {
+   "form": "13F-HR",
+   "filed": "2026-08-14",
+   "period": "2026-06-30",
+   "acc": "0001569205-26-000012",
+   "rows": [
+    {
+     "cusip": "571903202",
+     "name": "MARRIOTT INTL INC NEW",
+     "value": 958255687.0,
+     "shares": 2585757.0,
+     "w": 0.0702074177661154,
+     "t": null
+    },
+    {
+     "cusip": "863667101",
+     "name": "STRYKER CORPORATION",
+     "value": 917391182.0,
+     "shares": 2913833.0,
+     "w": 0.06721344505793098,
+     "t": "SYK"
+    },
+    {
+     "cusip": "941848103",
+     "name": "WATERS CORP",
+     "value": 852702945.0,
+     "shares": 2273632.0,
+     "w": 0.062474006366123366,
+     "t": "WAT"
+    },
+    {
+     "cusip": "92826C839",
+     "name": "VISA INC",
+     "value": 692976613.0,
+     "shares": 2019810.0,
+     "w": 0.05077152082796736,
+     "t": "V"
+    },
+    {
+     "cusip": "90353T100",
+     "name": "UBER TECHNOLOGIES INC",
+     "value": 645337776.0,
+     "shares": 8943151.0,
+     "w": 0.047281220925211996,
+     "t": "UBER"
+    },
+    {
+     "cusip": "57636Q104",
+     "name": "MASTERCARD INCORPORATED",
+     "value": 639458194.0,
+     "shares": 1245051.0,
+     "w": 0.046850448350246696,
+     "t": "MA"
+    },
+    {
+     "cusip": "02079K305",
+     "name": "ALPHABET INC",
+     "value": 633743519.0,
+     "shares": 1773354.0,
+     "w": 0.04643175782686598,
+     "t": "GOOGL"
+    },
+    {
+     "cusip": "171340102",
+     "name": "CHURCH & DWIGHT CO INC",
+     "value": 625518702.0,
+     "shares": 6456634.0,
+     "w": 0.04582915961534204,
+     "t": "CHD"
+    },
+    {
+     "cusip": "742718109",
+     "name": "PROCTER & GAMBLE CO",
+     "value": 598052323.0,
+     "shares": 4078371.0,
+     "w": 0.043816812001718684,
+     "t": "PG"
+    },
+    {
+     "cusip": "594918104",
+     "name": "MICROSOFT CORP",
+     "value": 595614836.0,
+     "shares": 1596737.0,
+     "w": 0.04363822744393304,
+     "t": "MSFT"
+    },
+    {
+     "cusip": "30303M102",
+     "name": "META PLATFORMS INC",
+     "value": 592511232.0,
+     "shares": 1051876.0,
+     "w": 0.04341083925770609,
+     "t": "META"
+    },
+    {
+     "cusip": "053015103",
+     "name": "AUTOMATIC DATA PROCESSING IN",
+     "value": 582620930.0,
+     "shares": 2601567.0,
+     "w": 0.042686217871402705,
+     "t": "ADP"
+    },
+    {
+     "cusip": "34959E109",
+     "name": "FORTINET INC",
+     "value": 557631076.0,
+     "shares": 3629938.0,
+     "w": 0.04085531496783117,
+     "t": "FTNT"
+    },
+    {
+     "cusip": "874039100",
+     "name": "TAIWAN SEMICONDUCTOR MANUFAC",
+     "value": 548464789.0,
+     "shares": 1148449.0,
+     "w": 0.04018373915617297,
+     "t": "TSM"
+    },
+    {
+     "cusip": "45168D104",
+     "name": "IDEXX LABS INC",
+     "value": 536909312.0,
+     "shares": 1019887.0,
+     "w": 0.03933711730750375,
+     "t": null
+    },
+    {
+     "cusip": "882508104",
+     "name": "TEXAS INSTRS INC",
+     "value": 536282179.0,
+     "shares": 1799182.0,
+     "w": 0.03929116987497271,
+     "t": "TXN"
+    },
+    {
+     "cusip": "718172109",
+     "name": "PHILIP MORRIS INTL INC",
+     "value": 527116201.0,
+     "shares": 2913693.0,
+     "w": 0.03861961670246227,
+     "t": "PM"
+    },
+    {
+     "cusip": "64110L106",
+     "name": "NETFLIX INC.",
+     "value": 499110633.0,
+     "shares": 6990345.0,
+     "w": 0.03656776494825154,
+     "t": "NFLX"
+    },
+    {
+     "cusip": "36828A101",
+     "name": "GE VERNOVA INC",
+     "value": 481498748.0,
+     "shares": 409835.0,
+     "w": 0.035277415217362044,
+     "t": "GEV"
+    },
+    {
+     "cusip": "03831W108",
+     "name": "APPLOVIN CORP",
+     "value": 358892731.0,
+     "shares": 696568.0,
+     "w": 0.026294581123147642,
+     "t": "APP"
+    },
+    {
+     "cusip": "872540109",
+     "name": "TJX COS INC NEW",
+     "value": 344297688.0,
+     "shares": 2272592.0,
+     "w": 0.02522526288677654,
+     "t": null
+    },
+    {
+     "cusip": "65290E101",
+     "name": "NEXTPOWER INC",
+     "value": 340274801.0,
+     "shares": 2856092.0,
+     "w": 0.024930522649837174,
+     "t": "NXT"
+    },
+    {
+     "cusip": "922475108",
+     "name": "VEEVA SYS INC",
+     "value": 144954834.0,
+     "shares": 816785.0,
+     "w": 0.010620239176160411,
+     "t": "VEEV"
+    },
+    {
+     "cusip": "988498101",
+     "name": "YUM BRANDS INC",
+     "value": 88899265.0,
+     "shares": 556107.0,
+     "w": 0.006513280246210113,
+     "t": "YUM"
+    },
+    {
+     "cusip": "55354G100",
+     "name": "MSCI INC",
+     "value": 30006943.0,
+     "shares": 53580.0,
+     "w": 0.002198484195466102,
+     "t": "MSCI"
+    },
+    {
+     "cusip": "58506Q109",
+     "name": "MEDPACE HLDGS INC",
+     "value": 27735687.0,
+     "shares": 52372.0,
+     "w": 0.002032078693250913,
+     "t": "MEDP"
+    },
+    {
+     "cusip": "67059N108",
+     "name": "NUTANIX INC",
+     "value": 27430800.0,
+     "shares": 538281.0,
+     "w": 0.0020097408879335547,
+     "t": "NTNX"
+    },
+    {
+     "cusip": "056525108",
+     "name": "BADGER METER INC",
+     "value": 25911154.0,
+     "shares": 174627.0,
+     "w": 0.0018984027315041149,
+     "t": "BMI"
+    },
+    {
+     "cusip": "189054109",
+     "name": "CLOROX CO DEL",
+     "value": 25894590.0,
+     "shares": 271318.0,
+     "w": 0.0018971891559588251,
+     "t": "CLX"
+    },
+    {
+     "cusip": "775711104",
+     "name": "ROLLINS INC",
+     "value": 25876087.0,
+     "shares": 619935.0,
+     "w": 0.001895833517929696,
+     "t": "ROL"
+    },
+    {
+     "cusip": "562750109",
+     "name": "MANHATTAN ASSOCIATES INC",
+     "value": 24087047.0,
+     "shares": 172977.0,
+     "w": 0.0017647579810095681,
+     "t": "MANH"
+    },
+    {
+     "cusip": "630402105",
+     "name": "NAPCO SEC TECHNOLOGIES INC",
+     "value": 23052873.0,
+     "shares": 606974.0,
+     "w": 0.0016889883434839474,
+     "t": "NSSC"
+    },
+    {
+     "cusip": "303250104",
+     "name": "FAIR ISAAC CORP",
+     "value": 21449885.0,
+     "shares": 17953.0,
+     "w": 0.0015715440645541739,
+     "t": "FICO"
+    },
+    {
+     "cusip": "78573M104",
+     "name": "SABRE CORP",
+     "value": 18838806.0,
+     "shares": 9013783.0,
+     "w": 0.0013802411412736039,
+     "t": "SABR"
+    },
+    {
+     "cusip": "45867G101",
+     "name": "INTERDIGITAL INC",
+     "value": 17079534.0,
+     "shares": 60324.0,
+     "w": 0.0012513465821868605,
+     "t": "IDCC"
+    },
+    {
+     "cusip": "67103H107",
+     "name": "OREILLY AUTOMOTIVE INC",
+     "value": 14982214.0,
+     "shares": 162691.0,
+     "w": 0.0010976846489191177,
+     "t": null
+    },
+    {
+     "cusip": "92537N108",
+     "name": "VERTIV HOLDINGS CO",
+     "value": 14026614.0,
+     "shares": 41893.0,
+     "w": 0.0010276718023193355,
+     "t": "VRT"
+    },
+    {
+     "cusip": "92343E102",
+     "name": "VERISIGN INC",
+     "value": 14015162.0,
+     "shares": 55713.0,
+     "w": 0.0010268327618010635,
+     "t": "VRSN"
+    },
+    {
+     "cusip": "000899104",
+     "name": "ADMA BIOLOGICS INC",
+     "value": 13806256.0,
+     "shares": 1649493.0,
+     "w": 0.0010115270860666828,
+     "t": "ADMA"
+    },
+    {
+     "cusip": "26622P107",
+     "name": "DOXIMITY INC",
+     "value": 13549940.0,
+     "shares": 653324.0,
+     "w": 0.0009927478763669447,
+     "t": "DOCS"
+    },
+    {
+     "cusip": "70432V102",
+     "name": "PAYCOM SOFTWARE INC",
+     "value": 12663894.0,
+     "shares": 100763.0,
+     "w": 0.0009278309627227939,
+     "t": "PAYC"
+    }
+   ],
+   "n_options": 0
+  },
+  {
+   "form": "13F-HR",
+   "filed": "2026-11-16",
+   "period": "2026-09-30",
+   "acc": "0001569205-26-000014",
+   "rows": [
+    {
+     "cusip": "941848103",
+     "name": "WATERS CORP",
+     "value": 995873920.0,
+     "shares": 2266492.0,
+     "w": 0.07706534603232723,
+     "t": "WAT"
+    },
+    {
+     "cusip": "92826C839",
+     "name": "VISA INC",
+     "value": 809191397.0,
+     "shares": 2251945.0,
+     "w": 0.06261898596178449,
+     "t": "V"
+    },
+    {
+     "cusip": "57636Q104",
+     "name": "MASTERCARD INCORPORATED",
+     "value": 805835538.0,
+     "shares": 1461250.0,
+     "w": 0.06235929401697414,
+     "t": "MA"
+    },
+    {
+     "cusip": "922475108",
+     "name": "VEEVA SYS INC",
+     "value": 772240730.0,
+     "shares": 2705345.0,
+     "w": 0.05975957185193381,
+     "t": "VEEV"
+    },
+    {
+     "cusip": "863667101",
+     "name": "STRYKER CORPORATION",
+     "value": 735976470.0,
+     "shares": 2672488.0,
+     "w": 0.05695327510153163,
+     "t": "SYK"
+    },
+    {
+     "cusip": "90353T100",
+     "name": "UBER TECHNOLOGIES INC",
+     "value": 611891721.0,
+     "shares": 8931422.0,
+     "w": 0.04735102131520949,
+     "t": "UBER"
+    },
+    {
+     "cusip": "171340102",
+     "name": "CHURCH & DWIGHT CO INC",
+     "value": 607398369.0,
+     "shares": 6446597.0,
+     "w": 0.047003304882666457,
+     "t": "CHD"
+    },
+    {
+     "cusip": "34959E109",
+     "name": "FORTINET INC",
+     "value": 604335183.0,
+     "shares": 3380707.0,
+     "w": 0.04676626133296553,
+     "t": "FTNT"
+    },
+    {
+     "cusip": "988498101",
+     "name": "YUM BRANDS INC",
+     "value": 567458805.0,
+     "shares": 4162086.0,
+     "w": 0.04391259605072889,
+     "t": "YUM"
+    },
+    {
+     "cusip": "718172109",
+     "name": "PHILIP MORRIS INTL INC",
+     "value": 526531725.0,
+     "shares": 2759311.0,
+     "w": 0.04074546864739983,
+     "t": "PM"
+    },
+    {
+     "cusip": "874039100",
+     "name": "TAIWAN SEMICONDUCTOR MANUFAC",
+     "value": 523436968.0,
+     "shares": 1147410.0,
+     "w": 0.0405059819871899,
+     "t": "TSM"
+    },
+    {
+     "cusip": "882508104",
+     "name": "TEXAS INSTRS INC",
+     "value": 503167681.0,
+     "shares": 1796450.0,
+     "w": 0.03893745048424267,
+     "t": "TXN"
+    },
+    {
+     "cusip": "571903202",
+     "name": "MARRIOTT INTL INC NEW",
+     "value": 482966427.0,
+     "shares": 1357906.0,
+     "w": 0.037374183690593796,
+     "t": null
+    },
+    {
+     "cusip": "053015103",
+     "name": "AUTOMATIC DATA PROCESSING IN",
+     "value": 479074713.0,
+     "shares": 1856447.0,
+     "w": 0.037073024798844875,
+     "t": "ADP"
+    },
+    {
+     "cusip": "64110L106",
+     "name": "NETFLIX INC.",
+     "value": 475828536.0,
+     "shares": 6838582.0,
+     "w": 0.036821820556256435,
+     "t": "NFLX"
+    },
+    {
+     "cusip": "30303M102",
+     "name": "META PLATFORMS INC",
+     "value": 438401042.0,
+     "shares": 604541.0,
+     "w": 0.033925507360071064,
+     "t": "META"
+    },
+    {
+     "cusip": "872540109",
+     "name": "TJX COS INC NEW",
+     "value": 432469260.0,
+     "shares": 3268606.0,
+     "w": 0.03346647853801061,
+     "t": null
+    },
+    {
+     "cusip": "594918104",
+     "name": "MICROSOFT CORP",
+     "value": 404985840.0,
+     "shares": 789600.0,
+     "w": 0.03133968394090761,
+     "t": "MSFT"
+    },
+    {
+     "cusip": "742718109",
+     "name": "PROCTER & GAMBLE CO",
+     "value": 377443396.0,
+     "shares": 2598041.0,
+     "w": 0.029208321792739304,
+     "t": "PG"
+    },
+    {
+     "cusip": "45168D104",
+     "name": "IDEXX LABS INC",
+     "value": 373304754.0,
+     "shares": 714883.0,
+     "w": 0.028888054466295086,
+     "t": null
+    },
+    {
+     "cusip": "02079K305",
+     "name": "ALPHABET INC",
+     "value": 332974818.0,
+     "shares": 967725.0,
+     "w": 0.025767136837182344,
+     "t": "GOOGL"
+    },
+    {
+     "cusip": "65290E101",
+     "name": "NEXTPOWER INC",
+     "value": 326508776.0,
+     "shares": 4189770.0,
+     "w": 0.02526676449668611,
+     "t": "NXT"
+    },
+    {
+     "cusip": "03831W108",
+     "name": "APPLOVIN CORP",
+     "value": 241495740.0,
+     "shares": 831511.0,
+     "w": 0.01868806120400555,
+     "t": "APP"
+    },
+    {
+     "cusip": "36828A101",
+     "name": "GE VERNOVA INC",
+     "value": 169425793.0,
+     "shares": 178251.0,
+     "w": 0.013110954210294457,
+     "t": "GEV"
+    },
+    {
+     "cusip": "55354G100",
+     "name": "MSCI INC",
+     "value": 27697359.0,
+     "shares": 51419.0,
+     "w": 0.0021433501898680037,
+     "t": "MSCI"
+    },
+    {
+     "cusip": "67059N108",
+     "name": "NUTANIX INC",
+     "value": 26440293.0,
+     "shares": 375519.0,
+     "w": 0.0020460725884267755,
+     "t": "NTNX"
+    },
+    {
+     "cusip": "750917106",
+     "name": "RAMBUS INC DEL",
+     "value": 23529050.0,
+     "shares": 220392.0,
+     "w": 0.0018207870932717357,
+     "t": "RMBS"
+    },
+    {
+     "cusip": "562750109",
+     "name": "MANHATTAN ASSOCIATES INC",
+     "value": 22717172.0,
+     "shares": 114329.0,
+     "w": 0.0017579602055006072,
+     "t": "MANH"
+    },
+    {
+     "cusip": "70432V102",
+     "name": "PAYCOM SOFTWARE INC",
+     "value": 21931067.0,
+     "shares": 100763.0,
+     "w": 0.0016971277520884899,
+     "t": "PAYC"
+    },
+    {
+     "cusip": "630402105",
+     "name": "NAPCO SEC TECHNOLOGIES INC",
+     "value": 21620414.0,
+     "shares": 606974.0,
+     "w": 0.0016730879811293503,
+     "t": "NSSC"
+    },
+    {
+     "cusip": "056525108",
+     "name": "BADGER METER INC",
+     "value": 21573420.0,
+     "shares": 174627.0,
+     "w": 0.001669451367298311,
+     "t": "BMI"
+    },
+    {
+     "cusip": "92343E102",
+     "name": "VERISIGN INC",
+     "value": 19990279.0,
+     "shares": 70885.0,
+     "w": 0.0015469405689605411,
+     "t": "VRSN"
+    },
+    {
+     "cusip": "45867G101",
+     "name": "INTERDIGITAL INC",
+     "value": 19669847.0,
+     "shares": 60324.0,
+     "w": 0.0015221440535945893,
+     "t": "IDCC"
+    },
+    {
+     "cusip": "78573M104",
+     "name": "SABRE CORP",
+     "value": 19109220.0,
+     "shares": 9013783.0,
+     "w": 0.0014787601343228952,
+     "t": "SABR"
+    },
+    {
+     "cusip": "000899104",
+     "name": "ADMA BIOLOGICS INC",
+     "value": 16544415.0,
+     "shares": 1649493.0,
+     "w": 0.0012802836195142304,
+     "t": "ADMA"
+    },
+    {
+     "cusip": "58506Q109",
+     "name": "MEDPACE HLDGS INC",
+     "value": 16191229.0,
+     "shares": 25940.0,
+     "w": 0.001252952447608681,
+     "t": "MEDP"
+    },
+    {
+     "cusip": "775711104",
+     "name": "ROLLINS INC",
+     "value": 14966688.0,
+     "shares": 496902.0,
+     "w": 0.0011581917816242036,
+     "t": "ROL"
+    },
+    {
+     "cusip": "67103H107",
+     "name": "OREILLY AUTOMOTIVE INC",
+     "value": 13684561.0,
+     "shares": 160222.0,
+     "w": 0.0010589748436885364,
+     "t": null
+    },
+    {
+     "cusip": "26622P107",
+     "name": "DOXIMITY INC",
+     "value": 12370438.0,
+     "shares": 436501.0,
+     "w": 0.0009572819067713411,
+     "t": "DOCS"
+    },
+    {
+     "cusip": "303250104",
+     "name": "FAIR ISAAC CORP",
+     "value": 10636614.0,
+     "shares": 17953.0,
+     "w": 0.0008231105585356591,
+     "t": "FICO"
+    },
+    {
+     "cusip": "92537N108",
+     "name": "VERTIV HOLDINGS CO",
+     "value": 8143489.0,
+     "shares": 33747.0,
+     "w": 0.0006301809748120028,
+     "t": "VRT"
+    },
+    {
+     "cusip": "G25457105",
+     "name": "CREDO TECHNOLOGY GROUP HOLDI",
+     "value": 7427732.0,
+     "shares": 38132.0,
+     "w": 0.0005747923761427451,
+     "t": "CRDO"
+    }
+   ],
+   "n_options": 0
+  }
+ ],
+ "checked": 1796377441.891737,
+ "updated": "2026-12-04T10:44",
+ "error": null
+}

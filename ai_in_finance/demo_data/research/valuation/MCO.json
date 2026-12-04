@@ -1,0 +1,215 @@
+{
+ "t": "MCO",
+ "asof": "2026-11-27T17:06",
+ "fy": "2025",
+ "errors": {},
+ "rdcf": {
+  "error": null,
+  "fy": 2025,
+  "ev": 89885.65504,
+  "rev0": 7718.0,
+  "fcf0": 2575.0,
+  "m0": 0.33363565690593416,
+  "m_target": 0.33363565690593416,
+  "rf": 0.049099998474121095,
+  "rf_src": "10y US Treasury (^TNX)",
+  "beta": 1.299,
+  "beta_raw": 1.299,
+  "wacc": 0.11404999847412109,
+  "tg": 0.025,
+  "years": 10,
+  "implied_g": 0.18220001509328843,
+  "hist_cagr3": 0.12173969738374057,
+  "rev_end": 41154.220467618106,
+  "grid_margins": [
+   0.1,
+   0.15,
+   0.2,
+   0.25,
+   0.33363565690593416
+  ],
+  "grid_waccs": [
+   0.09404999847412109,
+   0.1040499984741211,
+   0.11404999847412109,
+   0.12404999847412108,
+   0.13404999847412108
+  ]
+ },
+ "irr": {
+  "error": null,
+  "irr": 0.06088207439430912,
+  "wacc": 0.11404999847412109,
+  "rev_path": [
+   8218.30613,
+   8766.77928,
+   9306.117962842785,
+   9830.08483585489,
+   10332.26688432149,
+   10806.19753062913,
+   11245.488289980445,
+   11643.966488517171,
+   11995.815105757994,
+   12295.710483401943
+  ],
+  "g_year2": 0.06673797998323039,
+  "fy": 2025,
+  "spread": -0.05316792407981197
+ },
+ "quality": {
+  "error": null,
+  "piotroski": {
+   "score": 7,
+   "available": 8,
+   "criteria": [
+    {
+     "criterion": "Return on assets > 0",
+     "pass": true
+    },
+    {
+     "criterion": "Operating cash flow > 0",
+     "pass": true
+    },
+    {
+     "criterion": "Return on assets improved",
+     "pass": true
+    },
+    {
+     "criterion": "Operating cash flow > net income",
+     "pass": true
+    },
+    {
+     "criterion": "Leverage (long-term debt / assets) lower",
+     "pass": false
+    },
+    {
+     "criterion": "Current ratio improved",
+     "pass": null
+    },
+    {
+     "criterion": "No increase in share count",
+     "pass": true
+    },
+    {
+     "criterion": "Gross margin improved",
+     "pass": true
+    },
+    {
+     "criterion": "Asset turnover improved",
+     "pass": true
+    }
+   ]
+  },
+  "altman": {
+   "z": 7.274829647373929,
+   "zone": "safe"
+  },
+  "beneish": null,
+  "fy": 2025
+ },
+ "consensus": {
+  "years": [
+   {
+    "fy": 2026,
+    "rev": 8218.30613,
+    "rev_low": 8177.0,
+    "rev_high": 8314.0,
+    "rev_n": 21.0,
+    "growth": 0.0648,
+    "eps": 16.75997,
+    "eps_low": 16.53,
+    "eps_high": 16.97,
+    "eps_n": 24.0,
+    "pe": 29.03167487769966,
+    "ev_sales": 10.937248335381733
+   },
+   {
+    "fy": 2027,
+    "rev": 8766.77928,
+    "rev_low": 8396.0,
+    "rev_high": 8859.0,
+    "rev_n": 21.0,
+    "growth": 0.066700004,
+    "eps": 18.58675,
+    "eps_low": 17.08,
+    "eps_high": 19.07,
+    "eps_n": 24.0,
+    "pe": 26.178325958007722,
+    "ev_sales": 10.252984838463961
+   }
+  ],
+  "methodology": "normalized",
+  "price": 486.57,
+  "error": null
+ },
+ "market": {
+  "mcap": 83896.385536,
+  "price": 486.57,
+  "cur": "USD",
+  "fin_cur": "USD",
+  "shares": 172424082.0
+ },
+ "peer_note": "Peers were chosen for business model first and size second. S&P Global (SPGI) is the closest, with data, analytics and benchmarks at similar scale [4]. MSCI (MSCI) is next, with subscription-based research, analytics and index data that carries a comparable recurring-revenue profile [4]. Morningstar (MORN) is third, a subscription data and research provider that is much smaller, at $2.6 billion of revenue [4]. FICO was excluded because its scores business is a different model.\\n\\nOn growth and margins, Moody's 2025 revenue growth of 8.9% was second behind MSCI at 9.7%, and ahead of SPGI at 7.9% and MORN at 7.5% [4]. Its EBITDA margin of 50.4% was level with SPGI at 50.2%, well below MSCI at 61.3%, and far above MORN at 29.7% [4]. Its gross margin of 74.4% trails only MSCI, which sits near 82%, and stays 3.3 to 4.6 points above SPGI in every year [4].\\n\\nOn returns and valuation, Moody's ROIC of 24.3% is second to MSCI at 38.7%, and well ahead of MORN at 17.6% and SPGI at 11.4% [4]. Its EV/EBITDA of 24.59x sits near MSCI at 24.97x and above the peer median of 20.74x [4]. Consensus rates the stock Buy with a $553.67 target, and forward P/E is 29.0x on FY2026 EPS, both dated after the 10-K [3]. Cash conversion is the weak point: the reported FCF conversion of 1.05 is the lowest in the group, against 1.18 to 1.22 for peers [4]. That ratio does not match a simple division of free ca",
+ "peers": [
+  {
+   "t": "MCO",
+   "name": "Moody's Corporation",
+   "mcap": 83.896385536,
+   "cur": "USD",
+   "growth": 0.008,
+   "gm": 0.74633,
+   "om": 0.46036997,
+   "fcfm": 0.3100079530332681,
+   "roe": 0.76741,
+   "evs": 10.994,
+   "eve": 22.199,
+   "fpe": 26.165615,
+   "nde": 1.4811064536406058
+  },
+  {
+   "t": "SPGI",
+   "name": "S&P Global Inc.",
+   "mcap": 132.9227776,
+   "cur": "USD",
+   "growth": 0.068,
+   "gm": 0.70994,
+   "om": 0.44092998,
+   "fcfm": 0.3706423043538131,
+   "roe": 0.17875999,
+   "evs": 9.217,
+   "eve": 17.872,
+   "fpe": 22.752342,
+   "nde": 1.3259550006644485
+  },
+  {
+   "t": "MSCI",
+   "name": "MSCI Inc.",
+   "mcap": 45.280231424,
+   "cur": "USD",
+   "growth": 0.124,
+   "gm": 0.8289,
+   "om": 0.55679,
+   "fcfm": 0.34554294070281655,
+   "roe": null,
+   "evs": 15.119,
+   "eve": 25.709,
+   "fpe": 28.23936,
+   "nde": 3.2861548507205955
+  },
+  {
+   "t": "MORN",
+   "name": "Morningstar, Inc.",
+   "mcap": 8.795948032,
+   "cur": "USD",
+   "growth": 0.089,
+   "gm": 0.63067,
+   "om": 0.23527001,
+   "fcfm": 0.17733290656898062,
+   "roe": 0.35084,
+   "evs": 3.896,
+   "eve": 14.195,
+   "fpe": 15.850357,
+   "nde": 1.8554349958298582
+  }
+ ]
+}

@@ -29,6 +29,12 @@ The design rule: **Python fetches and computes every number, the language model 
 3. Double-click `ai_in_finance\setup.bat`. It creates the Python environment and installs the packages (once, 5 to 10 minutes).
 4. Double-click `ai_in_finance\Start BLUMBÖRG.bat`. The app opens in the browser at http://localhost:8501.
 
+### Look around first (no keys, no costs)
+
+The repository ships with the research of the demo portfolio as of 4 December 2026 in `ai_in_finance/demo_data/`. On the first start the app copies it into place, so every page is filled before you enter a key: the agent brief, the portfolio pages, ten company pages with their reports, the news and the 13F data of the funds. Open any page from the menu.
+
+Prices, news and reports stay at that date until you refresh them. **Update market data** reloads the free data. A run under **Setup and automation** brings the reports up to date; it needs the keys below and creates only what is missing or outdated.
+
 ### Step 1: enter three keys
 
 On first start the app opens on **Settings** with a setup guide. Each card has links to create the key, a **Save** and a **Test** button.
@@ -141,6 +147,7 @@ ai_in_finance/        the project
   notebooks/          one notebook per agent
   notes/              logs of the first runs of the original FinRobot
   docs/img/           screenshots used in this file
+  demo_data/          state of the demo portfolio, copied into place on a fresh installation
   *.bat               setup, start and test by double-click
   INSTALLATION.md     installation and first run (German)
   ANLEITUNG_APP.md    user guide (German)
@@ -151,7 +158,7 @@ finrobot_autogen/     FinRobot library, with own extensions
   finrobot/data_source/edgar_sections.py  10-K and 10-Q sections from SEC EDGAR
 ```
 
-Not in the repository: API keys, own portfolios and everything under `ai_in_finance/research/` (app state, costs, portfolio data, 13F data and investor letters).
+Not in the repository: API keys, own portfolios and everything under `ai_in_finance/research/` (app state, costs, portfolio data, investor letters). The demo data is the one exception: it holds the demo portfolio only and is rebuilt with `python ai_in_finance/scripts/build_demo_data.py`, which refuses to run while another portfolio is active.
 
 ## What comes from where
 

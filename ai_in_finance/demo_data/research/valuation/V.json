@@ -1,0 +1,218 @@
+{
+ "t": "V",
+ "asof": "2026-12-02T20:07",
+ "fy": "2026",
+ "errors": {},
+ "rdcf": {
+  "error": null,
+  "fy": 2026,
+  "ev": 787712.114688,
+  "rev0": 45903.0,
+  "fcf0": 22057.0,
+  "m0": 0.4805132562141908,
+  "m_target": 0.45,
+  "rf": 0.05074000358581543,
+  "rf_src": "10y US Treasury (^TNX)",
+  "beta": 0.786,
+  "beta_raw": 0.786,
+  "wacc": 0.09004000358581543,
+  "tg": 0.025,
+  "years": 10,
+  "implied_g": 0.14070741479719195,
+  "hist_cagr3": 0.12022689143753085,
+  "rev_end": 171231.52136472933,
+  "grid_margins": [
+   0.1,
+   0.15,
+   0.2,
+   0.25,
+   0.45
+  ],
+  "grid_waccs": [
+   0.07004000358581543,
+   0.08004000358581544,
+   0.09004000358581543,
+   0.10004000358581543,
+   0.11004000358581544
+  ]
+ },
+ "irr": {
+  "error": null,
+  "irr": 0.0659622072795335,
+  "wacc": 0.09004000358581543,
+  "rev_path": [
+   51085.5383,
+   56799.33342,
+   62535.59208019354,
+   68172.2816918723,
+   73576.9633635541,
+   78611.37898121978,
+   83136.86720845308,
+   87020.34834420781,
+   90140.5456601522,
+   92394.059301656
+  ],
+  "g_year2": 0.11184760521550574,
+  "fy": 2026,
+  "spread": -0.02407779630628193
+ },
+ "quality": {
+  "error": null,
+  "piotroski": {
+   "score": 7,
+   "available": 9,
+   "criteria": [
+    {
+     "criterion": "Return on assets > 0",
+     "pass": true
+    },
+    {
+     "criterion": "Operating cash flow > 0",
+     "pass": true
+    },
+    {
+     "criterion": "Return on assets improved",
+     "pass": true
+    },
+    {
+     "criterion": "Operating cash flow > net income",
+     "pass": true
+    },
+    {
+     "criterion": "Leverage (long-term debt / assets) lower",
+     "pass": false
+    },
+    {
+     "criterion": "Current ratio improved",
+     "pass": false
+    },
+    {
+     "criterion": "No increase in share count",
+     "pass": true
+    },
+    {
+     "criterion": "Gross margin improved",
+     "pass": true
+    },
+    {
+     "criterion": "Asset turnover improved",
+     "pass": true
+    }
+   ]
+  },
+  "altman": {
+   "z": 10.001048628477632,
+   "zone": "safe"
+  },
+  "beneish": {
+   "m": -2.2991721962479885,
+   "flag": false
+  },
+  "fy": 2026
+ },
+ "consensus": {
+  "years": [
+   {
+    "fy": 2027,
+    "rev": 51085.5383,
+    "rev_low": 50606.0,
+    "rev_high": 51712.56089,
+    "rev_n": 36.0,
+    "growth": 0.1129,
+    "eps": 15.03528,
+    "eps_low": 14.67,
+    "eps_high": 15.34216,
+    "eps_n": 40.0,
+    "pe": 28.78363422563464,
+    "ev_sales": 15.419473708237307
+   },
+   {
+    "fy": 2028,
+    "rev": 56799.33342,
+    "rev_low": 55546.0,
+    "rev_high": 58757.0,
+    "rev_n": 31.0,
+    "growth": 0.1118,
+    "eps": 17.14463,
+    "eps_low": 16.54,
+    "eps_high": 17.87,
+    "eps_n": 33.0,
+    "pe": 25.242306191501363,
+    "ev_sales": 13.868333785949561
+   }
+  ],
+  "methodology": "normalized",
+  "price": 432.77,
+  "error": null
+ },
+ "market": {
+  "mcap": 807462.305792,
+  "price": 432.77,
+  "cur": "USD",
+  "fin_cur": "USD",
+  "shares": 1724473215.0
+ },
+ "peer_note": "Against Mastercard (MA), the closest business model and a similar card network, Visa leads on scale and gross margin. Visa's gross margin was 80.4% in 2025 against Mastercard's 77.9%, and its revenue growth was 14.8% in 2026 [2][4]. Mastercard earns a higher return on invested capital, at 58.2% against Visa's 33.0% in 2025, and it grew faster in 2025 [2][4]. The EBITDA margin lead also narrowed sharply, from about 11.6 points in 2024 to 2.7 points in 2025 [4].\\n\\nAmerican Express (AXP) is a closed-loop competitor the filing names directly [1]. Its revenue is larger, at $72.2 billion in 2025 against Visa's $40.0 billion, but its growth is slower at 9.5% against Visa's 11.3% in 2025 [4]. The data does not provide gross margin or EBITDA for AXP, so the comparison relies on revenue growth and cash conversion alone [4]. Visa's FCF conversion of 0.94 in 2026 trails AXP's 1.2 to 2.5 range in prior years [4].\\n\\nPayPal (PYPL) represents the digital-wallet and alternative rails the filing warns about [1]. Its gross margin of about 46% is far below Visa's 80.4%, and its EBITDA margin of about 23% is well below Visa's 65.0% in 2025 [4]. Its growth slowed each year, to 4.3% in 2025 against Visa's 11.3% [4]. On valuation, Visa's EV/EBITDA of 22.5 sits well above PayPal's 7.2, and near Mastercard's 25.4 in 2025 [4]. Visa's premium is supported by margins and growth, but the weaker FCF conver",
+ "peers": [
+  {
+   "t": "V",
+   "name": "Visa Inc.",
+   "mcap": 807.462305792,
+   "cur": "USD",
+   "growth": 0.132,
+   "gm": 0.97678,
+   "om": 0.66306996,
+   "fcfm": 0.4571242854887846,
+   "roe": 0.63507,
+   "evs": 17.16,
+   "eve": 24.74,
+   "fpe": 25.242306,
+   "nde": 0.2786432
+  },
+  {
+   "t": "MA",
+   "name": "Mastercard Incorporated",
+   "mcap": 588.409864192,
+   "cur": "USD",
+   "growth": 0.14,
+   "gm": 1.0,
+   "om": 0.60069,
+   "fcfm": 0.4582575520282187,
+   "roe": 2.31366,
+   "evs": 16.25,
+   "eve": 25.606,
+   "fpe": 29.126167,
+   "nde": 0.5850884008712071
+  },
+  {
+   "t": "AXP",
+   "name": "American Express Company",
+   "mcap": 214.93874688,
+   "cur": "USD",
+   "growth": 0.113,
+   "gm": 0.61954,
+   "om": 0.19356,
+   "fcfm": null,
+   "roe": 0.35933998,
+   "evs": 3.122,
+   "eve": null,
+   "fpe": 15.864367,
+   "nde": null
+  },
+  {
+   "t": "PYPL",
+   "name": "PayPal Holdings, Inc.",
+   "mcap": 49.4324736,
+   "cur": "USD",
+   "growth": 0.02,
+   "gm": 0.40548,
+   "om": 0.17695999,
+   "fcfm": 0.13084633251530775,
+   "roe": 0.23825,
+   "evs": 1.56,
+   "eve": 8.206,
+   "fpe": 10.080323,
+   "nde": 0.6089557366927109
+  }
+ ]
+}

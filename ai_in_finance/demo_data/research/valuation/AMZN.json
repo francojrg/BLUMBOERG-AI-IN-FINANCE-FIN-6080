@@ -1,0 +1,218 @@
+{
+ "t": "AMZN",
+ "asof": "2026-11-27T17:14",
+ "fy": "2025",
+ "errors": {},
+ "rdcf": {
+  "error": null,
+  "fy": 2025,
+  "ev": 2833670.47168,
+  "rev0": 716924.0,
+  "fcf0": 7695.0,
+  "m0": 0.010733355278941701,
+  "m_target": 0.15,
+  "rf": 0.049140000343322755,
+  "rf_src": "10y US Treasury (^TNX)",
+  "beta": 1.503,
+  "beta_raw": 1.503,
+  "wacc": 0.12429000034332274,
+  "tg": 0.025,
+  "years": 10,
+  "implied_g": 0.18739155054682988,
+  "hist_cagr3": 0.11731283601806397,
+  "rev_end": 3994042.3078838144,
+  "grid_margins": [
+   0.1,
+   0.15,
+   0.2,
+   0.25,
+   0.3
+  ],
+  "grid_waccs": [
+   0.10429000034332274,
+   0.11429000034332275,
+   0.12429000034332274,
+   0.13429000034332275,
+   0.14429000034332273
+  ]
+ },
+ "irr": {
+  "error": null,
+  "irr": 0.0846126441068592,
+  "wacc": 0.12429000034332274,
+  "rev_path": [
+   829232.64114,
+   960547.94355,
+   1096645.976194536,
+   1233746.6935993014,
+   1367421.3079406202,
+   1492784.862043266,
+   1604757.3188138714,
+   1698377.9035112946,
+   1769148.8041858857,
+   1813377.5242905328
+  ],
+  "g_year2": 0.15835761388923664,
+  "fy": 2025,
+  "spread": -0.03967735623646354
+ },
+ "quality": {
+  "error": null,
+  "piotroski": {
+   "score": 6,
+   "available": 9,
+   "criteria": [
+    {
+     "criterion": "Return on assets > 0",
+     "pass": true
+    },
+    {
+     "criterion": "Operating cash flow > 0",
+     "pass": true
+    },
+    {
+     "criterion": "Return on assets improved",
+     "pass": true
+    },
+    {
+     "criterion": "Operating cash flow > net income",
+     "pass": true
+    },
+    {
+     "criterion": "Leverage (long-term debt / assets) lower",
+     "pass": true
+    },
+    {
+     "criterion": "Current ratio improved",
+     "pass": false
+    },
+    {
+     "criterion": "No increase in share count",
+     "pass": false
+    },
+    {
+     "criterion": "Gross margin improved",
+     "pass": true
+    },
+    {
+     "criterion": "Asset turnover improved",
+     "pass": false
+    }
+   ]
+  },
+  "altman": {
+   "z": 5.76617750111006,
+   "zone": "safe"
+  },
+  "beneish": {
+   "m": -2.5942276080143962,
+   "flag": false
+  },
+  "fy": 2025
+ },
+ "consensus": {
+  "years": [
+   {
+    "fy": 2026,
+    "rev": 829232.64114,
+    "rev_low": 824285.0,
+    "rev_high": 837435.0,
+    "rev_n": 57.0,
+    "growth": 0.1567,
+    "eps": 12.79857,
+    "eps_low": 12.04,
+    "eps_high": 13.08,
+    "eps_n": 53.0,
+    "pe": 19.815885680978422,
+    "ev_sales": 3.4172201274956677
+   },
+   {
+    "fy": 2027,
+    "rev": 960547.94355,
+    "rev_low": 902078.0,
+    "rev_high": 984051.0,
+    "rev_n": 61.0,
+    "growth": 0.1584,
+    "eps": 10.67043,
+    "eps_low": 9.03,
+    "eps_high": 12.95,
+    "eps_n": 58.0,
+    "pe": 23.768020595233747,
+    "ev_sales": 2.950056257689023
+   }
+  ],
+  "methodology": "gaap",
+  "price": 253.615,
+  "error": null
+ },
+ "market": {
+  "mcap": 2742374.105088,
+  "price": 253.615,
+  "cur": "USD",
+  "fin_cur": "USD",
+  "shares": 10813138306.0
+ },
+ "peer_note": "Amazon was compared with Microsoft, Alphabet, and Walmart. The three peers were chosen on business model first, then size. Microsoft is the closest match to AWS in cloud infrastructure, Alphabet competes with Amazon in advertising and cloud, and Walmart is the largest pure-play retail rival. Their revenue is 0.4x, 0.6x, and 0.9x of Amazon's, so all three are comparable in scale. Coupang, eBay, and Etsy were excluded because they are far smaller and have less comparable models [4].\n\nOn growth and profitability, Amazon's 2025 revenue growth of 12.4% trailed Microsoft's 14.9% and Alphabet's 15.1%, and was ahead of Walmart's 5.1% [1][4]. Amazon's gross margin of 50.3% was well below Microsoft's 68.8% and Alphabet's 59.7%, though far above Walmart's margin of roughly 24 to 25% [4]. The EBITDA margin gap was wider still. Amazon's 23.1% compares with 55.2% at Microsoft, 44.9% at Alphabet, and 6.2% at Walmart [4]. Return on invested capital of 16.8% sits below Microsoft's 26.8% and Alphabet's 28.7%, and slightly below Walmart's 17.1% [4].\n\nCash conversion is the weakest comparison. The competitor tool reports Amazon's FCF conversion at 0.10 for 2025, the lowest of the four companies, against 0.70 at Microsoft, 0.55 at Alphabet, and 0.65 at Walmart [4]. This figure does not reconcile with a simple FCF-to-EBITDA calculation, which gives about 5%, so the exact level should be verified bef",
+ "peers": [
+  {
+   "t": "AMZN",
+   "name": "Amazon.com, Inc.",
+   "mcap": 2742.374105088,
+   "cur": "USD",
+   "growth": 0.121,
+   "gm": 0.51374,
+   "om": 0.13087,
+   "fcfm": -0.04355323914847539,
+   "roe": 0.27416,
+   "evs": 3.553,
+   "eve": 15.424,
+   "fpe": 23.211895,
+   "nde": 1.0375355447870114
+  },
+  {
+   "t": "MSFT",
+   "name": "Microsoft Corporation",
+   "mcap": 3632.745152512,
+   "cur": "USD",
+   "growth": 0.188,
+   "gm": 0.67657,
+   "om": 0.47104,
+   "fcfm": 0.008642425655194502,
+   "roe": 0.34221,
+   "evs": 10.702,
+   "eve": 18.026,
+   "fpe": 20.190844,
+   "nde": 0.33750625877084195
+  },
+  {
+   "t": "GOOGL",
+   "name": "Alphabet Inc.",
+   "mcap": 3346.672648192,
+   "cur": "USD",
+   "growth": 0.247,
+   "gm": 0.60857,
+   "om": 0.33321,
+   "fcfm": -0.0024676393650138384,
+   "roe": 0.44286,
+   "evs": 6.922,
+   "eve": 17.577,
+   "fpe": 17.797985,
+   "nde": -0.6186366896823615
+  },
+  {
+   "t": "WMT",
+   "name": "Walmart Inc.",
+   "mcap": 1047.730520064,
+   "cur": "USD",
+   "growth": 0.052,
+   "gm": 0.25323,
+   "om": 0.04453,
+   "fcfm": 0.008512551944592904,
+   "roe": 0.20552999,
+   "evs": 1.504,
+   "eve": 23.019,
+   "fpe": 40.930435,
+   "nde": 1.391011432016613
+  }
+ ]
+}

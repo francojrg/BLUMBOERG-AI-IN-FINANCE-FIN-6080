@@ -1,0 +1,814 @@
+{
+ "cik": 1112520,
+ "sec_name": "AKRE CAPITAL MANAGEMENT LLC",
+ "quarters": [
+  {
+   "form": "13F-HR",
+   "filed": "2025-11-13",
+   "period": "2025-09-30",
+   "acc": "0001112520-25-000029",
+   "rows": [
+    {
+     "cusip": "57636Q104",
+     "name": "MASTERCARD INCORPORATED",
+     "value": 1794933423.0,
+     "shares": 3155594.0,
+     "w": 0.17894478379060036,
+     "t": "MA"
+    },
+    {
+     "cusip": "11271J107",
+     "name": "BROOKFIELD CORP",
+     "value": 1317829230.0,
+     "shares": 19215941.0,
+     "w": 0.13138017467029103,
+     "t": "BN"
+    },
+    {
+     "cusip": "48251W104",
+     "name": "KKR & CO L P DEL",
+     "value": 1132288599.0,
+     "shares": 8713264.0,
+     "w": 0.11288281556313569,
+     "t": null
+    },
+    {
+     "cusip": "92826C839",
+     "name": "VISA INC",
+     "value": 1015182189.0,
+     "shares": 2973760.0,
+     "w": 0.10120796403414759,
+     "t": "V"
+    },
+    {
+     "cusip": "615369105",
+     "name": "MOODYS CORP",
+     "value": 1009636820.0,
+     "shares": 2118949.0,
+     "w": 0.10065512188188236,
+     "t": "MCO"
+    },
+    {
+     "cusip": "67103H107",
+     "name": "OREILLY AUTOMOTIVE INC",
+     "value": 928505863.0,
+     "shares": 8612428.0,
+     "w": 0.092566821016202,
+     "t": null
+    },
+    {
+     "cusip": "22160N109",
+     "name": "COSTAR GROUP INC",
+     "value": 785188139.0,
+     "shares": 9306485.0,
+     "w": 0.07827884865693922,
+     "t": "CSGP"
+    },
+    {
+     "cusip": "776696106",
+     "name": "ROPER TECHNOLOGIES INC",
+     "value": 576821258.0,
+     "shares": 1156673.0,
+     "w": 0.057505840593304346,
+     "t": "ROP"
+    },
+    {
+     "cusip": "009066101",
+     "name": "AIRBNB INC",
+     "value": 421721165.0,
+     "shares": 3473243.0,
+     "w": 0.042043232202292724,
+     "t": "ABNB"
+    },
+    {
+     "cusip": "303250104",
+     "name": "FAIR ISAAC CORP",
+     "value": 390368354.0,
+     "shares": 260849.0,
+     "w": 0.038917532990426995,
+     "t": "FICO"
+    },
+    {
+     "cusip": "217204106",
+     "name": "COPART INC",
+     "value": 190527097.0,
+     "shares": 4236760.0,
+     "w": 0.018994481768539524,
+     "t": "CPRT"
+    },
+    {
+     "cusip": "235851102",
+     "name": "DANAHER CORPORATION",
+     "value": 173443994.0,
+     "shares": 874831.0,
+     "w": 0.017291392320409306,
+     "t": "DHR"
+    },
+    {
+     "cusip": "12510Q100",
+     "name": "CCC INTELLIGENT SOLUTIONS HL",
+     "value": 148220866.0,
+     "shares": 16270128.0,
+     "w": 0.01477678808570804,
+     "t": "CCC"
+    },
+    {
+     "cusip": "03027X100",
+     "name": "AMERICAN TOWER CORP NEW",
+     "value": 85167566.0,
+     "shares": 442843.0,
+     "w": 0.00849072811757525,
+     "t": "AMT"
+    },
+    {
+     "cusip": "38267D109",
+     "name": "GOOSEHEAD INS INC",
+     "value": 27247022.0,
+     "shares": 366125.0,
+     "w": 0.002716375102413886,
+     "t": "GSHD"
+    },
+    {
+     "cusip": "H82027105",
+     "name": "SOPHIA GENETICS SA",
+     "value": 17703106.0,
+     "shares": 3719140.0,
+     "w": 0.001764900265937095,
+     "t": "SOPH"
+    },
+    {
+     "cusip": "084670702",
+     "name": "BERKSHIRE HATHAWAY INC DEL",
+     "value": 7030819.0,
+     "shares": 13985.0,
+     "w": 0.0007009331765202999,
+     "t": "BRK-B"
+    },
+    {
+     "cusip": "143130102",
+     "name": "CARMAX INC",
+     "value": 6757422.0,
+     "shares": 150600.0,
+     "w": 0.0006736770307339952,
+     "t": "KMX"
+    },
+    {
+     "cusip": "92345Y106",
+     "name": "VERISK ANALYTICS INC",
+     "value": 2082251.0,
+     "shares": 8279.0,
+     "w": 0.0002075887329402977,
+     "t": "VRSK"
+    }
+   ],
+   "n_options": 0
+  },
+  {
+   "form": "13F-HR",
+   "filed": "2026-02-13",
+   "period": "2025-12-31",
+   "acc": "0001112520-26-000008",
+   "rows": [
+    {
+     "cusip": "57636Q104",
+     "name": "MASTERCARD INCORPORATED",
+     "value": 1715654246.0,
+     "shares": 3005280.0,
+     "w": 0.18810465908135587,
+     "t": "MA"
+    },
+    {
+     "cusip": "11271J107",
+     "name": "BROOKFIELD CORP",
+     "value": 1231854338.0,
+     "shares": 26843633.0,
+     "w": 0.135060744801945,
+     "t": "BN"
+    },
+    {
+     "cusip": "48251W104",
+     "name": "KKR & CO L P DEL",
+     "value": 1033359070.0,
+     "shares": 8106049.0,
+     "w": 0.11329768572203153,
+     "t": null
+    },
+    {
+     "cusip": "92826C839",
+     "name": "VISA INC",
+     "value": 938720206.0,
+     "shares": 2676628.0,
+     "w": 0.10292146260477367,
+     "t": "V"
+    },
+    {
+     "cusip": "615369105",
+     "name": "MOODYS CORP",
+     "value": 886442756.0,
+     "shares": 1735231.0,
+     "w": 0.09718975300604801,
+     "t": "MCO"
+    },
+    {
+     "cusip": "22160N109",
+     "name": "COSTAR GROUP INC",
+     "value": 646701208.0,
+     "shares": 9617805.0,
+     "w": 0.07090444391226192,
+     "t": "CSGP"
+    },
+    {
+     "cusip": "67103H107",
+     "name": "OREILLY AUTOMOTIVE INC",
+     "value": 612914691.0,
+     "shares": 6719819.0,
+     "w": 0.0672000837379151,
+     "t": null
+    },
+    {
+     "cusip": "776696106",
+     "name": "ROPER TECHNOLOGIES INC",
+     "value": 491936755.0,
+     "shares": 1105153.0,
+     "w": 0.053936039737964486,
+     "t": "ROP"
+    },
+    {
+     "cusip": "009066101",
+     "name": "AIRBNB INC",
+     "value": 471388540.0,
+     "shares": 3473243.0,
+     "w": 0.05168312952233273,
+     "t": "ABNB"
+    },
+    {
+     "cusip": "303250104",
+     "name": "FAIR ISAAC CORP",
+     "value": 469054066.0,
+     "shares": 277445.0,
+     "w": 0.051427177347278745,
+     "t": "FICO"
+    },
+    {
+     "cusip": "217204106",
+     "name": "COPART INC",
+     "value": 308030908.0,
+     "shares": 7867967.0,
+     "w": 0.03377256756187954,
+     "t": "CPRT"
+    },
+    {
+     "cusip": "12510Q100",
+     "name": "CCC INTELLIGENT SOLUTIONS HL",
+     "value": 197454023.0,
+     "shares": 24836984.0,
+     "w": 0.021648896779320654,
+     "t": "CCC"
+    },
+    {
+     "cusip": "03027X100",
+     "name": "AMERICAN TOWER CORP NEW",
+     "value": 44817227.0,
+     "shares": 255267.0,
+     "w": 0.004913769324712025,
+     "t": "AMT"
+    },
+    {
+     "cusip": "38267D109",
+     "name": "GOOSEHEAD INS INC",
+     "value": 27331220.0,
+     "shares": 371096.0,
+     "w": 0.0029966001788320324,
+     "t": "GSHD"
+    },
+    {
+     "cusip": "H82027105",
+     "name": "SOPHIA GENETICS SA",
+     "value": 17368384.0,
+     "shares": 3719140.0,
+     "w": 0.0019042729377036008,
+     "t": "SOPH"
+    },
+    {
+     "cusip": "235851102",
+     "name": "DANAHER CORPORATION",
+     "value": 15913603.0,
+     "shares": 69516.0,
+     "w": 0.0017447704711191804,
+     "t": "DHR"
+    },
+    {
+     "cusip": "084670702",
+     "name": "BERKSHIRE HATHAWAY INC DEL",
+     "value": 5982540.0,
+     "shares": 11902.0,
+     "w": 0.0006559268277767983,
+     "t": "BRK-B"
+    },
+    {
+     "cusip": "143130102",
+     "name": "CARMAX INC",
+     "value": 5819184.0,
+     "shares": 150600.0,
+     "w": 0.0006380164447491368,
+     "t": "KMX"
+    }
+   ],
+   "n_options": 0
+  },
+  {
+   "form": "13F-HR",
+   "filed": "2026-05-14",
+   "period": "2026-03-31",
+   "acc": "0001112520-26-000009",
+   "rows": [
+    {
+     "cusip": "57636Q104",
+     "name": "MASTERCARD INCORPORATED",
+     "value": 1139777424.0,
+     "shares": 2281106.0,
+     "w": 0.1863638812220989,
+     "t": "MA"
+    },
+    {
+     "cusip": "11271J107",
+     "name": "BROOKFIELD CORP",
+     "value": 689085823.0,
+     "shares": 17027077.0,
+     "w": 0.11267174253962435,
+     "t": "BN"
+    },
+    {
+     "cusip": "48251W104",
+     "name": "KKR & CO L P DEL",
+     "value": 621422174.0,
+     "shares": 6718078.0,
+     "w": 0.10160812610034156,
+     "t": null
+    },
+    {
+     "cusip": "615369105",
+     "name": "MOODYS CORP",
+     "value": 543617232.0,
+     "shares": 1246114.0,
+     "w": 0.0888863168557848,
+     "t": "MCO"
+    },
+    {
+     "cusip": "92826C839",
+     "name": "VISA INC",
+     "value": 495310308.0,
+     "shares": 1638798.0,
+     "w": 0.08098769940910254,
+     "t": "V"
+    },
+    {
+     "cusip": "776696106",
+     "name": "ROPER TECHNOLOGIES INC",
+     "value": 444884116.0,
+     "shares": 1257232.0,
+     "w": 0.07274256254423098,
+     "t": "ROP"
+    },
+    {
+     "cusip": "22160N109",
+     "name": "COSTAR GROUP INC",
+     "value": 417449333.0,
+     "shares": 10348273.0,
+     "w": 0.06825672826404079,
+     "t": "CSGP"
+    },
+    {
+     "cusip": "303250104",
+     "name": "FAIR ISAAC CORP",
+     "value": 388333688.0,
+     "shares": 363765.0,
+     "w": 0.06349605789785463,
+     "t": "FICO"
+    },
+    {
+     "cusip": "67103H107",
+     "name": "OREILLY AUTOMOTIVE INC",
+     "value": 358699398.0,
+     "shares": 3885813.0,
+     "w": 0.05865058439981031,
+     "t": null
+    },
+    {
+     "cusip": "217204106",
+     "name": "COPART INC",
+     "value": 265564742.0,
+     "shares": 7998938.0,
+     "w": 0.04342222875513398,
+     "t": "CPRT"
+    },
+    {
+     "cusip": "009066101",
+     "name": "AIRBNB INC",
+     "value": 256913250.0,
+     "shares": 2034473.0,
+     "w": 0.0420076318403929,
+     "t": "ABNB"
+    },
+    {
+     "cusip": "12510Q100",
+     "name": "CCC INTELLIGENT SOLUTIONS HL",
+     "value": 189078420.0,
+     "shares": 31513070.0,
+     "w": 0.03091602576481821,
+     "t": "CCC"
+    },
+    {
+     "cusip": "79466L302",
+     "name": "SALESFORCE INC",
+     "value": 133991539.0,
+     "shares": 717799.0,
+     "w": 0.021908824243357036,
+     "t": "CRM"
+    },
+    {
+     "cusip": "81762P102",
+     "name": "SERVICENOW INC",
+     "value": 114597150.0,
+     "shares": 1096099.0,
+     "w": 0.018737666847304612,
+     "t": "NOW"
+    },
+    {
+     "cusip": "38267D109",
+     "name": "GOOSEHEAD INS INC",
+     "value": 18914804.0,
+     "shares": 443385.0,
+     "w": 0.003092740926227787,
+     "t": "GSHD"
+    },
+    {
+     "cusip": "H82027105",
+     "name": "SOPHIA GENETICS SA",
+     "value": 18409743.0,
+     "shares": 3719140.0,
+     "w": 0.0030101589007972547,
+     "t": "SOPH"
+    },
+    {
+     "cusip": "03027X100",
+     "name": "AMERICAN TOWER CORP NEW",
+     "value": 8762232.0,
+     "shares": 50772.0,
+     "w": 0.0014327039028003015,
+     "t": "AMT"
+    },
+    {
+     "cusip": "71385M107",
+     "name": "PERIMETER SOLUTIONS INC",
+     "value": 6105000.0,
+     "shares": 250000.0,
+     "w": 0.0009982225221377202,
+     "t": "PRM"
+    },
+    {
+     "cusip": "084670702",
+     "name": "BERKSHIRE HATHAWAY INC DEL",
+     "value": 4954449.0,
+     "shares": 10339.0,
+     "w": 0.0008100970641413114,
+     "t": "BRK-B"
+    }
+   ],
+   "n_options": 1
+  },
+  {
+   "form": "13F-HR",
+   "filed": "2026-08-14",
+   "period": "2026-06-30",
+   "acc": "0001112520-26-000014",
+   "rows": [
+    {
+     "cusip": "57636Q104",
+     "name": "MASTERCARD INCORPORATED",
+     "value": 1022015722.0,
+     "shares": 1989906.0,
+     "w": 0.20012564650388612,
+     "t": "MA"
+    },
+    {
+     "cusip": "615369105",
+     "name": "MOODYS CORP",
+     "value": 523979978.0,
+     "shares": 1156893.0,
+     "w": 0.10260295374628496,
+     "t": "MCO"
+    },
+    {
+     "cusip": "11271J107",
+     "name": "BROOKFIELD CORP",
+     "value": 516187709.0,
+     "shares": 12119927.0,
+     "w": 0.10107711335284608,
+     "t": "BN"
+    },
+    {
+     "cusip": "48251W104",
+     "name": "KKR & CO L P DEL",
+     "value": 457200745.0,
+     "shares": 4981486.0,
+     "w": 0.08952660189623128,
+     "t": null
+    },
+    {
+     "cusip": "303250104",
+     "name": "FAIR ISAAC CORP",
+     "value": 432302468.0,
+     "shares": 361826.0,
+     "w": 0.08465115460692056,
+     "t": "FICO"
+    },
+    {
+     "cusip": "776696106",
+     "name": "ROPER TECHNOLOGIES INC",
+     "value": 398136815.0,
+     "shares": 1176562.0,
+     "w": 0.07796101936959547,
+     "t": "ROP"
+    },
+    {
+     "cusip": "92826C839",
+     "name": "VISA INC",
+     "value": 381132162.0,
+     "shares": 1110881.0,
+     "w": 0.07463125926713861,
+     "t": "V"
+    },
+    {
+     "cusip": "22160N109",
+     "name": "COSTAR GROUP INC",
+     "value": 331326895.0,
+     "shares": 11699396.0,
+     "w": 0.06487865855550919,
+     "t": "CSGP"
+    },
+    {
+     "cusip": "217204106",
+     "name": "COPART INC",
+     "value": 225119928.0,
+     "shares": 7985808.0,
+     "w": 0.04408177894146749,
+     "t": "CPRT"
+    },
+    {
+     "cusip": "67103H107",
+     "name": "OREILLY AUTOMOTIVE INC",
+     "value": 199081820.0,
+     "shares": 2161818.0,
+     "w": 0.03898313604873319,
+     "t": null
+    },
+    {
+     "cusip": "009066101",
+     "name": "AIRBNB INC",
+     "value": 169394482.0,
+     "shares": 1183749.0,
+     "w": 0.033169920476468856,
+     "t": "ABNB"
+    },
+    {
+     "cusip": "12510Q100",
+     "name": "CCC INTELLIGENT SOLUTIONS HL",
+     "value": 154072105.0,
+     "shares": 29858935.0,
+     "w": 0.030169574652922634,
+     "t": "CCC"
+    },
+    {
+     "cusip": "81762P102",
+     "name": "SERVICENOW INC",
+     "value": 123712709.0,
+     "shares": 1246099.0,
+     "w": 0.024224760281498028,
+     "t": "NOW"
+    },
+    {
+     "cusip": "79466L302",
+     "name": "SALESFORCE INC",
+     "value": 112450391.0,
+     "shares": 717799.0,
+     "w": 0.02201943347256039,
+     "t": "CRM"
+    },
+    {
+     "cusip": "38267D109",
+     "name": "GOOSEHEAD INS INC",
+     "value": 21504172.0,
+     "shares": 443385.0,
+     "w": 0.004210831821265041,
+     "t": "GSHD"
+    },
+    {
+     "cusip": "H82027105",
+     "name": "SOPHIA GENETICS SA",
+     "value": 21459438.0,
+     "shares": 3719140.0,
+     "w": 0.00420207224890427,
+     "t": "SOPH"
+    },
+    {
+     "cusip": "71385M107",
+     "name": "PERIMETER SOLUTIONS INC",
+     "value": 8912500.0,
+     "shares": 250000.0,
+     "w": 0.0017451980298067128,
+     "t": "PRM"
+    },
+    {
+     "cusip": "03027X100",
+     "name": "AMERICAN TOWER CORP NEW",
+     "value": 4785077.0,
+     "shares": 29254.0,
+     "w": 0.0009369881574051518,
+     "t": "AMT"
+    },
+    {
+     "cusip": "084670702",
+     "name": "BERKSHIRE HATHAWAY INC DEL",
+     "value": 4095192.0,
+     "shares": 8184.0,
+     "w": 0.0008018985705559844,
+     "t": "BRK-B"
+    }
+   ],
+   "n_options": 1
+  },
+  {
+   "form": "13F-HR",
+   "filed": "2026-11-13",
+   "period": "2026-09-30",
+   "acc": "0001112520-26-000022",
+   "rows": [
+    {
+     "cusip": "57636Q104",
+     "name": "MASTERCARD INCORPORATED",
+     "value": 970165325.0,
+     "shares": 1759235.0,
+     "w": 0.22039600622274813,
+     "t": "MA"
+    },
+    {
+     "cusip": "615369105",
+     "name": "MOODYS CORP",
+     "value": 462720323.0,
+     "shares": 1018916.0,
+     "w": 0.10511786863470926,
+     "t": "MCO"
+    },
+    {
+     "cusip": "48251W104",
+     "name": "KKR & CO L P DEL",
+     "value": 393502138.0,
+     "shares": 4309991.0,
+     "w": 0.08939332031405336,
+     "t": null
+    },
+    {
+     "cusip": "11271J107",
+     "name": "BROOKFIELD CORP",
+     "value": 382924957.0,
+     "shares": 10502604.0,
+     "w": 0.08699046340974674,
+     "t": "BN"
+    },
+    {
+     "cusip": "776696106",
+     "name": "ROPER TECHNOLOGIES INC",
+     "value": 350242644.0,
+     "shares": 1002383.0,
+     "w": 0.07956590279754201,
+     "t": "ROP"
+    },
+    {
+     "cusip": "92826C839",
+     "name": "VISA INC",
+     "value": 334207084.0,
+     "shares": 930084.0,
+     "w": 0.07592304596636713,
+     "t": "V"
+    },
+    {
+     "cusip": "22160N109",
+     "name": "COSTAR GROUP INC",
+     "value": 296188465.0,
+     "shares": 10809798.0,
+     "w": 0.06728621719730729,
+     "t": "CSGP"
+    },
+    {
+     "cusip": "303250104",
+     "name": "FAIR ISAAC CORP",
+     "value": 222811378.0,
+     "shares": 376072.0,
+     "w": 0.05061687589399991,
+     "t": "FICO"
+    },
+    {
+     "cusip": "217204106",
+     "name": "COPART INC",
+     "value": 202342334.0,
+     "shares": 7417241.0,
+     "w": 0.045966848282677365,
+     "t": "CPRT"
+    },
+    {
+     "cusip": "12510Q100",
+     "name": "CCC INTELLIGENT SOLUTIONS HL",
+     "value": 194420911.0,
+     "shares": 29192329.0,
+     "w": 0.04416730963930128,
+     "t": "CCC"
+    },
+    {
+     "cusip": "67103H107",
+     "name": "OREILLY AUTOMOTIVE INC",
+     "value": 173387510.0,
+     "shares": 2030061.0,
+     "w": 0.039389074983592925,
+     "t": null
+    },
+    {
+     "cusip": "81762P102",
+     "name": "SERVICENOW INC",
+     "value": 166989727.0,
+     "shares": 1246099.0,
+     "w": 0.03793566721324225,
+     "t": "NOW"
+    },
+    {
+     "cusip": "79466L302",
+     "name": "SALESFORCE INC",
+     "value": 164785116.0,
+     "shares": 717799.0,
+     "w": 0.03743483766681959,
+     "t": "CRM"
+    },
+    {
+     "cusip": "H82027105",
+     "name": "SOPHIA GENETICS SA",
+     "value": 31166393.0,
+     "shares": 3719140.0,
+     "w": 0.007080183519822886,
+     "t": "SOPH"
+    },
+    {
+     "cusip": "38267D109",
+     "name": "GOOSEHEAD INS INC",
+     "value": 18801402.0,
+     "shares": 414493.0,
+     "w": 0.004271183277126905,
+     "t": "GSHD"
+    },
+    {
+     "cusip": "893641100",
+     "name": "TRANSDIGM GROUP INC",
+     "value": 12449900.0,
+     "shares": 11500.0,
+     "w": 0.002828289330864914,
+     "t": "TDG"
+    },
+    {
+     "cusip": "775711104",
+     "name": "ROLLINS INC",
+     "value": 9638400.0,
+     "shares": 320000.0,
+     "w": 0.0021895905900134447,
+     "t": "ROL"
+    },
+    {
+     "cusip": "71385M107",
+     "name": "PERIMETER SOLUTIONS INC",
+     "value": 6580000.0,
+     "shares": 250000.0,
+     "w": 0.0014948026728801946,
+     "t": "PRM"
+    },
+    {
+     "cusip": "03027X100",
+     "name": "AMERICAN TOWER CORP NEW",
+     "value": 4619168.0,
+     "shares": 28219.0,
+     "w": 0.0010493532937511645,
+     "t": "AMT"
+    },
+    {
+     "cusip": "084670702",
+     "name": "BERKSHIRE HATHAWAY INC DEL",
+     "value": 3975633.0,
+     "shares": 7984.0,
+     "w": 0.0009031590934332381,
+     "t": "BRK-B"
+    }
+   ],
+   "n_options": 1
+  }
+ ],
+ "checked": 1796377444.3727663,
+ "updated": "2026-12-04T10:44",
+ "error": null
+}

@@ -1,0 +1,2094 @@
+{
+ "cik": 1641864,
+ "sec_name": "Giverny Capital Inc.",
+ "quarters": [
+  {
+   "form": "13F-HR/A",
+   "filed": "2025-11-17",
+   "period": "2025-09-30",
+   "acc": "0001641864-25-000012",
+   "rows": [
+    {
+     "cusip": "084670702",
+     "name": "BERKSHIRE HATHAWAY INC DEL",
+     "value": 256721165.0,
+     "shares": 510644.0,
+     "w": 0.08699041087521749,
+     "t": "BRK-B"
+    },
+    {
+     "cusip": "30303M102",
+     "name": "META PLATFORMS INC",
+     "value": 228987028.0,
+     "shares": 311810.0,
+     "w": 0.07759265057407685,
+     "t": "META"
+    },
+    {
+     "cusip": "422806208",
+     "name": "HEICO CORP NEW",
+     "value": 190440709.0,
+     "shares": 749501.0,
+     "w": 0.06453116369769406,
+     "t": "HEI"
+    },
+    {
+     "cusip": "031100100",
+     "name": "AMETEK INC",
+     "value": 187375088.0,
+     "shares": 996676.0,
+     "w": 0.06349237271847076,
+     "t": "AME"
+    },
+    {
+     "cusip": "02079K107",
+     "name": "ALPHABET INC C",
+     "value": 155436776.0,
+     "shares": 638213.0,
+     "w": 0.05267002044556452,
+     "t": "GOOG"
+    },
+    {
+     "cusip": "808513105",
+     "name": "SCHWAB CHARLES CORP",
+     "value": 150439335.0,
+     "shares": 1575776.0,
+     "w": 0.0509766289173878,
+     "t": "SCHW"
+    },
+    {
+     "cusip": "92826C839",
+     "name": "VISA INC",
+     "value": 138436418.0,
+     "shares": 405520.0,
+     "w": 0.04690941972748275,
+     "t": "V"
+    },
+    {
+     "cusip": "58506Q109",
+     "name": "MEDPACE HOLDINGS INC",
+     "value": 134608116.0,
+     "shares": 261802.0,
+     "w": 0.04561219297200889,
+     "t": "MEDP"
+    },
+    {
+     "cusip": "743315103",
+     "name": "PROGRESSIVE CORP",
+     "value": 131843889.0,
+     "shares": 533889.0,
+     "w": 0.04467552987108237,
+     "t": "PGR"
+    },
+    {
+     "cusip": "45780R101",
+     "name": "INSTALLED BLDG PRODS INC",
+     "value": 126964782.0,
+     "shares": 514736.0,
+     "w": 0.043022236023517645,
+     "t": null
+    },
+    {
+     "cusip": "09857L108",
+     "name": "BOOKING HOLDINGS INC.",
+     "value": 115236620.0,
+     "shares": 21343.0,
+     "w": 0.0390481280406752,
+     "t": "BKNG"
+    },
+    {
+     "cusip": "62944T105",
+     "name": "NVR INC",
+     "value": 113087840.0,
+     "shares": 14075.0,
+     "w": 0.038320010220391665,
+     "t": "NVR"
+    },
+    {
+     "cusip": "33829M101",
+     "name": "FIVE BELOW INC",
+     "value": 98557823.0,
+     "shares": 637090.0,
+     "w": 0.03339648882372811,
+     "t": "FIVE"
+    },
+    {
+     "cusip": "02079K305",
+     "name": "ALPHABET INC",
+     "value": 87307663.0,
+     "shares": 359143.0,
+     "w": 0.029584352645505574,
+     "t": "GOOGL"
+    },
+    {
+     "cusip": "337738108",
+     "name": "FISERV INC",
+     "value": 83966565.0,
+     "shares": 651257.0,
+     "w": 0.02845221580827064,
+     "t": "FISV"
+    },
+    {
+     "cusip": "570535104",
+     "name": "MARKEL CORP",
+     "value": 83772997.0,
+     "shares": 43829.0,
+     "w": 0.028386624956607535,
+     "t": "MKL"
+    },
+    {
+     "cusip": "49714P108",
+     "name": "KINSALE CAPITAL GROUP IN",
+     "value": 80995870.0,
+     "shares": 190462.0,
+     "w": 0.027445590668364647,
+     "t": "KNSL"
+    },
+    {
+     "cusip": "143130102",
+     "name": "CARMAX INC",
+     "value": 74938015.0,
+     "shares": 1670114.0,
+     "w": 0.025392876021823954,
+     "t": "KMX"
+    },
+    {
+     "cusip": "761152107",
+     "name": "RESMED INC",
+     "value": 64440969.0,
+     "shares": 235418.0,
+     "w": 0.021835933825351535,
+     "t": "RMD"
+    },
+    {
+     "cusip": "06417N103",
+     "name": "BANK OZK LITTLE ROCK ARK",
+     "value": 64334721.0,
+     "shares": 1261960.0,
+     "w": 0.02179993150674773,
+     "t": null
+    },
+    {
+     "cusip": "040413205",
+     "name": "ARISTA NETWORKS INC",
+     "value": 60090658.0,
+     "shares": 412399.0,
+     "w": 0.02036182341717783,
+     "t": "ANET"
+    },
+    {
+     "cusip": "49338L103",
+     "name": "KEYSIGHT TECHNOLOGIES INC",
+     "value": 58410511.0,
+     "shares": 333927.0,
+     "w": 0.019792502699656298,
+     "t": "KEYS"
+    },
+    {
+     "cusip": "032654105",
+     "name": "ANALOG DEVICES INC",
+     "value": 43358188.0,
+     "shares": 176468.0,
+     "w": 0.014691997011329097,
+     "t": "ADI"
+    },
+    {
+     "cusip": "115236101",
+     "name": "BROWN & BROWN",
+     "value": 30223452.0,
+     "shares": 322246.0,
+     "w": 0.01024126899528293,
+     "t": "BRO"
+    },
+    {
+     "cusip": "254687106",
+     "name": "DISNEY WALT CO",
+     "value": 29815800.0,
+     "shares": 260400.0,
+     "w": 0.010103135409865054,
+     "t": null
+    },
+    {
+     "cusip": "550021109",
+     "name": "LULULEMON ATHLETICA INC",
+     "value": 25622098.0,
+     "shares": 144001.0,
+     "w": 0.008682092232267208,
+     "t": "LULU"
+    },
+    {
+     "cusip": "537008104",
+     "name": "LITTELFUSE INC",
+     "value": 21046376.0,
+     "shares": 81257.0,
+     "w": 0.007131600916793581,
+     "t": "LFUS"
+    },
+    {
+     "cusip": "339750101",
+     "name": "FLOOR & DECOR HLDGS INC",
+     "value": 17404108.0,
+     "shares": 236148.0,
+     "w": 0.005897412104049386,
+     "t": "FND"
+    },
+    {
+     "cusip": "46625H100",
+     "name": "JPMORGAN CHASE & CO",
+     "value": 15993878.0,
+     "shares": 50705.0,
+     "w": 0.005419553228920964,
+     "t": "JPM"
+    },
+    {
+     "cusip": "57636Q104",
+     "name": "MASTERCARD INCORPORATED",
+     "value": 15769688.0,
+     "shares": 27724.0,
+     "w": 0.00534358605958331,
+     "t": "MA"
+    },
+    {
+     "cusip": "12008R107",
+     "name": "BUILDERS FIRSTSOURCE INC",
+     "value": 10560390.0,
+     "shares": 87096.0,
+     "w": 0.0035784064204544175,
+     "t": "BLDR"
+    },
+    {
+     "cusip": "084670108",
+     "name": "BERKSHIRE HATHAWAY INC DEL",
+     "value": 8472035.0,
+     "shares": 11.0,
+     "w": 0.0028707637159531554,
+     "t": "BRK-A"
+    },
+    {
+     "cusip": "87318A101",
+     "name": "TWFG INC",
+     "value": 8240698.0,
+     "shares": 300317.0,
+     "w": 0.002792374773301543,
+     "t": "TWFG"
+    },
+    {
+     "cusip": "31488V107",
+     "name": "FERGUSON ENTERPRISES INC",
+     "value": 7973264.0,
+     "shares": 35503.0,
+     "w": 0.0027017542997538986,
+     "t": "FERG"
+    },
+    {
+     "cusip": "016255101",
+     "name": "ALIGN TECHNOLOGY INC",
+     "value": 5721427.0,
+     "shares": 45691.0,
+     "w": 0.0019387154367368304,
+     "t": "ALGN"
+    },
+    {
+     "cusip": "037833100",
+     "name": "APPLE INC",
+     "value": 4296881.0,
+     "shares": 16875.0,
+     "w": 0.001456005560242434,
+     "t": "AAPL"
+    },
+    {
+     "cusip": "225310101",
+     "name": "CREDIT ACCEP CORP MICH",
+     "value": 2584624.0,
+     "shares": 6874.0,
+     "w": 0.0008758043136721824,
+     "t": "CACC"
+    },
+    {
+     "cusip": "874039100",
+     "name": "TAIWAN SEMICONDUCTOR MFG LTD",
+     "value": 2279844.0,
+     "shares": 8163.0,
+     "w": 0.0007725290834177982,
+     "t": "TSM"
+    },
+    {
+     "cusip": "14040H105",
+     "name": "CAPITAL ONE FC",
+     "value": 1759100.0,
+     "shares": 8275.0,
+     "w": 0.0005960740781563338,
+     "t": "COF"
+    },
+    {
+     "cusip": "78462F103",
+     "name": "SPDR S&P 500 ETF",
+     "value": 1648129.0,
+     "shares": 2474.0,
+     "w": 0.000558471362831971,
+     "t": "SPY"
+    },
+    {
+     "cusip": "98850P109",
+     "name": "YUM CHINA HLDGS INC",
+     "value": 1546665.0,
+     "shares": 36036.0,
+     "w": 0.0005240901109042499,
+     "t": "YUMC"
+    },
+    {
+     "cusip": "55261F104",
+     "name": "M & T BK CORP",
+     "value": 1490055.0,
+     "shares": 7540.0,
+     "w": 0.0005049077144717389,
+     "t": "MPTI"
+    },
+    {
+     "cusip": "78463V107",
+     "name": "SPDR GOLD TR",
+     "value": 1377802.0,
+     "shares": 3876.0,
+     "w": 0.0004668705912295794,
+     "t": "GLD"
+    },
+    {
+     "cusip": "464288752",
+     "name": "ISHARES TR",
+     "value": 1239917.0,
+     "shares": 11561.0,
+     "w": 0.0004201480204453226,
+     "t": null
+    },
+    {
+     "cusip": "M2029K104",
+     "name": "BIRKENSTOCK HLDG PLC",
+     "value": 1239488.0,
+     "shares": 27392.0,
+     "w": 0.0004200026530531737,
+     "t": "BIRK"
+    },
+    {
+     "cusip": "217204106",
+     "name": "COPART INC",
+     "value": 1235955.0,
+     "shares": 27484.0,
+     "w": 0.0004188054898912578,
+     "t": "CPRT"
+    },
+    {
+     "cusip": "594918104",
+     "name": "MICROSOFT CORP",
+     "value": 882069.0,
+     "shares": 1703.0,
+     "w": 0.0002988906065859128,
+     "t": "MSFT"
+    },
+    {
+     "cusip": "26154D100",
+     "name": "DREAM FINDERS HOMES",
+     "value": 834676.0,
+     "shares": 32202.0,
+     "w": 0.00028283140654835774,
+     "t": "DFH"
+    },
+    {
+     "cusip": "679580100",
+     "name": "OLD DOMINION FREIGHT LINE IN",
+     "value": 739799.0,
+     "shares": 5255.0,
+     "w": 0.0002506821709658221,
+     "t": "ODFL"
+    },
+    {
+     "cusip": "670100205",
+     "name": "NOVO-NORDISK A S",
+     "value": 688076.0,
+     "shares": 12400.0,
+     "w": 0.00023315574293758032,
+     "t": "NVO"
+    },
+    {
+     "cusip": "82982L103",
+     "name": "SITEONE LANDSCAPE SUPPLY INC",
+     "value": 483386.0,
+     "shares": 3753.0,
+     "w": 0.00016379618233396486,
+     "t": "SITE"
+    },
+    {
+     "cusip": "22160K105",
+     "name": "COSTCO WHSL CORP NEW",
+     "value": 221837.0,
+     "shares": 240.0,
+     "w": 7.516985121708068e-05,
+     "t": "COST"
+    }
+   ],
+   "n_options": 0
+  },
+  {
+   "form": "13F-HR",
+   "filed": "2026-02-13",
+   "period": "2025-12-31",
+   "acc": "0001641864-26-000002",
+   "rows": [
+    {
+     "cusip": "084670702",
+     "name": "BERKSHIRE HATHAWAY INC DEL",
+     "value": 254332858.0,
+     "shares": 505984.0,
+     "w": 0.084840686138138,
+     "t": "BRK-B"
+    },
+    {
+     "cusip": "30303M102",
+     "name": "META PLATFORMS INC",
+     "value": 206904550.0,
+     "shares": 313449.0,
+     "w": 0.0690194893618609,
+     "t": "META"
+    },
+    {
+     "cusip": "031100100",
+     "name": "AMETEK INC",
+     "value": 201092522.0,
+     "shares": 979458.0,
+     "w": 0.06708070548921607,
+     "t": "AME"
+    },
+    {
+     "cusip": "02079K107",
+     "name": "ALPHABET INC C",
+     "value": 200677297.0,
+     "shares": 639507.0,
+     "w": 0.0669421941927256,
+     "t": "GOOG"
+    },
+    {
+     "cusip": "422806208",
+     "name": "HEICO CORP NEW",
+     "value": 190466513.0,
+     "shares": 754532.0,
+     "w": 0.06353606756252698,
+     "t": "HEI"
+    },
+    {
+     "cusip": "808513105",
+     "name": "SCHWAB CHARLES CORP",
+     "value": 158423391.0,
+     "shares": 1585661.0,
+     "w": 0.05284708117725991,
+     "t": "SCHW"
+    },
+    {
+     "cusip": "58506Q109",
+     "name": "MEDPACE HOLDINGS INC",
+     "value": 147893678.0,
+     "shares": 263320.0,
+     "w": 0.04933456579571345,
+     "t": "MEDP"
+    },
+    {
+     "cusip": "92826C839",
+     "name": "VISA INC",
+     "value": 142859965.0,
+     "shares": 407345.0,
+     "w": 0.04765541325482365,
+     "t": "V"
+    },
+    {
+     "cusip": "45780R101",
+     "name": "INSTALLED BLDG PRODS INC",
+     "value": 134684626.0,
+     "shares": 519236.0,
+     "w": 0.04492827301967606,
+     "t": null
+    },
+    {
+     "cusip": "743315103",
+     "name": "PROGRESSIVE CORP",
+     "value": 122247383.0,
+     "shares": 536832.0,
+     "w": 0.04077944129543713,
+     "t": "PGR"
+    },
+    {
+     "cusip": "33829M101",
+     "name": "FIVE BELOW INC",
+     "value": 120126025.0,
+     "shares": 637747.0,
+     "w": 0.04007179592991134,
+     "t": "FIVE"
+    },
+    {
+     "cusip": "09857L108",
+     "name": "BOOKING HOLDINGS INC.",
+     "value": 114845052.0,
+     "shares": 21445.0,
+     "w": 0.038310162076070166,
+     "t": "BKNG"
+    },
+    {
+     "cusip": "02079K305",
+     "name": "ALPHABET INC",
+     "value": 113117574.0,
+     "shares": 361398.0,
+     "w": 0.03773390771412477,
+     "t": "GOOGL"
+    },
+    {
+     "cusip": "62944T105",
+     "name": "NVR INC",
+     "value": 102915570.0,
+     "shares": 14112.0,
+     "w": 0.0343307099277655,
+     "t": "NVR"
+    },
+    {
+     "cusip": "570535104",
+     "name": "MARKEL CORP",
+     "value": 94537308.0,
+     "shares": 43978.0,
+     "w": 0.031535878373892545,
+     "t": "MKL"
+    },
+    {
+     "cusip": "49714P108",
+     "name": "KINSALE CAPITAL GROUP IN",
+     "value": 83802936.0,
+     "shares": 214264.0,
+     "w": 0.027955092576478918,
+     "t": "KNSL"
+    },
+    {
+     "cusip": "49338L103",
+     "name": "KEYSIGHT TECHNOLOGIES INC",
+     "value": 67874807.0,
+     "shares": 334046.0,
+     "w": 0.022641766552136542,
+     "t": "KEYS"
+    },
+    {
+     "cusip": "254687106",
+     "name": "DISNEY WALT CO",
+     "value": 61938550.0,
+     "shares": 544419.0,
+     "w": 0.020661542207815586,
+     "t": null
+    },
+    {
+     "cusip": "115236101",
+     "name": "BROWN & BROWN",
+     "value": 61569844.0,
+     "shares": 772520.0,
+     "w": 0.02053854877995402,
+     "t": "BRO"
+    },
+    {
+     "cusip": "06417N103",
+     "name": "BANK OZK LITTLE ROCK ARK",
+     "value": 58171213.0,
+     "shares": 1264042.0,
+     "w": 0.01940482902294824,
+     "t": null
+    },
+    {
+     "cusip": "761152107",
+     "name": "RESMED INC",
+     "value": 56697908.0,
+     "shares": 235388.0,
+     "w": 0.018913362021501068,
+     "t": "RMD"
+    },
+    {
+     "cusip": "040413205",
+     "name": "ARISTA NETWORKS INC",
+     "value": 54922273.0,
+     "shares": 419158.0,
+     "w": 0.018321043384752635,
+     "t": "ANET"
+    },
+    {
+     "cusip": "032654105",
+     "name": "ANALOG DEVICES INC",
+     "value": 47933786.0,
+     "shares": 176747.0,
+     "w": 0.015989814786096863,
+     "t": "ADI"
+    },
+    {
+     "cusip": "109194100",
+     "name": "BRIGHT HORIZONSFAMILY SOLUTION",
+     "value": 41593874.0,
+     "shares": 410196.0,
+     "w": 0.013874938680959811,
+     "t": "HZN"
+    },
+    {
+     "cusip": "550021109",
+     "name": "LULULEMON ATHLETICA INC",
+     "value": 29973891.0,
+     "shares": 144237.0,
+     "w": 0.009998729612316784,
+     "t": "LULU"
+    },
+    {
+     "cusip": "537008104",
+     "name": "LITTELFUSE INC",
+     "value": 20634478.0,
+     "shares": 81585.0,
+     "w": 0.006883276055594491,
+     "t": "LFUS"
+    },
+    {
+     "cusip": "46625H100",
+     "name": "JPMORGAN CHASE & CO",
+     "value": 16703240.0,
+     "shares": 51838.0,
+     "w": 0.0055718885616029695,
+     "t": "JPM"
+    },
+    {
+     "cusip": "57636Q104",
+     "name": "MASTERCARD INCORPORATED",
+     "value": 16417938.0,
+     "shares": 28759.0,
+     "w": 0.005476717148727237,
+     "t": "MA"
+    },
+    {
+     "cusip": "339750101",
+     "name": "FLOOR & DECOR HLDGS INC",
+     "value": 14362490.0,
+     "shares": 235876.0,
+     "w": 0.004791058126874608,
+     "t": "FND"
+    },
+    {
+     "cusip": "87318A101",
+     "name": "TWFG INC",
+     "value": 9537571.0,
+     "shares": 331511.0,
+     "w": 0.003181555360539404,
+     "t": "TWFG"
+    },
+    {
+     "cusip": "12008R107",
+     "name": "BUILDERS FIRSTSOURCE INC",
+     "value": 9258454.0,
+     "shares": 89984.0,
+     "w": 0.003088447148022016,
+     "t": "BLDR"
+    },
+    {
+     "cusip": "084670108",
+     "name": "BERKSHIRE HATHAWAY INC DEL",
+     "value": 8302800.0,
+     "shares": 11.0,
+     "w": 0.002769658841594633,
+     "t": "BRK-A"
+    },
+    {
+     "cusip": "31488V107",
+     "name": "FERGUSON ENTERPRISES INC",
+     "value": 8097944.0,
+     "shares": 36374.0,
+     "w": 0.002701322710210797,
+     "t": "FERG"
+    },
+    {
+     "cusip": "874039100",
+     "name": "TAIWAN SEMICONDUCTOR MFG LTD",
+     "value": 4836769.0,
+     "shares": 16069.0,
+     "w": 0.0016134557047743931,
+     "t": "TSM"
+    },
+    {
+     "cusip": "037833100",
+     "name": "APPLE INC",
+     "value": 4490583.0,
+     "shares": 16518.0,
+     "w": 0.0014979745278538023,
+     "t": "AAPL"
+    },
+    {
+     "cusip": "14040H105",
+     "name": "CAPITAL ONE FC",
+     "value": 2005287.0,
+     "shares": 8274.0,
+     "w": 0.0006689262501186077,
+     "t": "COF"
+    },
+    {
+     "cusip": "98850P109",
+     "name": "YUM CHINA HLDGS INC",
+     "value": 1720359.0,
+     "shares": 36036.0,
+     "w": 0.0005738795966501543,
+     "t": "YUMC"
+    },
+    {
+     "cusip": "78462F103",
+     "name": "SPDR S&P 500 ETF",
+     "value": 1687070.0,
+     "shares": 2474.0,
+     "w": 0.0005627750086584113,
+     "t": "SPY"
+    },
+    {
+     "cusip": "78463V107",
+     "name": "SPDR GOLD TR",
+     "value": 1536098.0,
+     "shares": 3876.0,
+     "w": 0.0005124135721992378,
+     "t": "GLD"
+    },
+    {
+     "cusip": "55261F104",
+     "name": "M & T BK CORP",
+     "value": 1519159.0,
+     "shares": 7540.0,
+     "w": 0.0005067630385096667,
+     "t": "MPTI"
+    },
+    {
+     "cusip": "464288752",
+     "name": "ISHARES TR",
+     "value": 1126517.0,
+     "shares": 11698.0,
+     "w": 0.0003757850085822447,
+     "t": null
+    },
+    {
+     "cusip": "M2029K104",
+     "name": "BIRKENSTOCK HLDG PLC",
+     "value": 1120333.0,
+     "shares": 27392.0,
+     "w": 0.00037372214180520305,
+     "t": "BIRK"
+    },
+    {
+     "cusip": "217204106",
+     "name": "COPART INC",
+     "value": 1075999.0,
+     "shares": 27484.0,
+     "w": 0.0003589331483230938,
+     "t": "CPRT"
+    },
+    {
+     "cusip": "594918104",
+     "name": "MICROSOFT CORP",
+     "value": 824088.0,
+     "shares": 1704.0,
+     "w": 0.0002749003487319986,
+     "t": "MSFT"
+    },
+    {
+     "cusip": "679580100",
+     "name": "OLD DOMINION FREIGHT LINE IN",
+     "value": 823984.0,
+     "shares": 5255.0,
+     "w": 0.00027486565627649854,
+     "t": "ODFL"
+    },
+    {
+     "cusip": "670100205",
+     "name": "NOVO-NORDISK A S",
+     "value": 630912.0,
+     "shares": 12400.0,
+     "w": 0.00021046044696586128,
+     "t": "NVO"
+    },
+    {
+     "cusip": "26154D100",
+     "name": "DREAM FINDERS HOMES",
+     "value": 550654.0,
+     "shares": 32202.0,
+     "w": 0.00018368787875890674,
+     "t": "DFH"
+    },
+    {
+     "cusip": "82982L103",
+     "name": "SITEONE LANDSCAPE SUPPLY INC",
+     "value": 467474.0,
+     "shares": 3753.0,
+     "w": 0.00015594058598492188,
+     "t": "SITE"
+    },
+    {
+     "cusip": "46120E602",
+     "name": "INTUITIVE SURGICAL INC",
+     "value": 229376.0,
+     "shares": 405.0,
+     "w": 7.65155449305789e-05,
+     "t": "ISRG"
+    },
+    {
+     "cusip": "22160K105",
+     "name": "COSTCO WHSL CORP NEW",
+     "value": 206962.0,
+     "shares": 240.0,
+     "w": 6.903865360771167e-05,
+     "t": "COST"
+    }
+   ],
+   "n_options": 0
+  },
+  {
+   "form": "13F-HR",
+   "filed": "2026-05-15",
+   "period": "2026-03-31",
+   "acc": "0001641864-26-000004",
+   "rows": [
+    {
+     "cusip": "084670702",
+     "name": "BERKSHIRE HATHAWAY INC DEL",
+     "value": 181437100.0,
+     "shares": 378625.0,
+     "w": 0.06642759628225307,
+     "t": "BRK-B"
+    },
+    {
+     "cusip": "02079K107",
+     "name": "ALPHABET INC C",
+     "value": 178113956.0,
+     "shares": 620909.0,
+     "w": 0.06521092963568635,
+     "t": "GOOG"
+    },
+    {
+     "cusip": "30303M102",
+     "name": "META PLATFORMS INC",
+     "value": 176113629.0,
+     "shares": 307821.0,
+     "w": 0.0644785716207683,
+     "t": "META"
+    },
+    {
+     "cusip": "422806208",
+     "name": "HEICO CORP NEW",
+     "value": 155886165.0,
+     "shares": 738482.0,
+     "w": 0.05707290975554994,
+     "t": "HEI"
+    },
+    {
+     "cusip": "808513105",
+     "name": "SCHWAB CHARLES CORP",
+     "value": 144372640.0,
+     "shares": 1536206.0,
+     "w": 0.05285758780383429,
+     "t": "SCHW"
+    },
+    {
+     "cusip": "33829M101",
+     "name": "FIVE BELOW INC",
+     "value": 141015800.0,
+     "shares": 617191.0,
+     "w": 0.05162858440649098,
+     "t": "FIVE"
+    },
+    {
+     "cusip": "031100100",
+     "name": "AMETEK INC",
+     "value": 131200753.0,
+     "shares": 612058.0,
+     "w": 0.048035107771297075,
+     "t": "AME"
+    },
+    {
+     "cusip": "58506Q109",
+     "name": "MEDPACE HOLDINGS INC",
+     "value": 122967535.0,
+     "shares": 256081.0,
+     "w": 0.045020769020249034,
+     "t": "MEDP"
+    },
+    {
+     "cusip": "92826C839",
+     "name": "VISA INC",
+     "value": 119794940.0,
+     "shares": 396357.0,
+     "w": 0.04385922124514077,
+     "t": "V"
+    },
+    {
+     "cusip": "45780R101",
+     "name": "INSTALLED BLDG PRODS INC",
+     "value": 107031775.0,
+     "shares": 403665.0,
+     "w": 0.03918638216259491,
+     "t": null
+    },
+    {
+     "cusip": "743315103",
+     "name": "PROGRESSIVE CORP",
+     "value": 104742879.0,
+     "shares": 528364.0,
+     "w": 0.0383483735115524,
+     "t": "PGR"
+    },
+    {
+     "cusip": "02079K305",
+     "name": "ALPHABET INC",
+     "value": 100205746.0,
+     "shares": 348469.0,
+     "w": 0.03668724224786439,
+     "t": "GOOGL"
+    },
+    {
+     "cusip": "49338L103",
+     "name": "KEYSIGHT TECHNOLOGIES INC",
+     "value": 91257466.0,
+     "shares": 323184.0,
+     "w": 0.033411105607339606,
+     "t": "KEYS"
+    },
+    {
+     "cusip": "62944T105",
+     "name": "NVR INC",
+     "value": 89931410.0,
+     "shares": 13647.0,
+     "w": 0.032925611115773884,
+     "t": "NVR"
+    },
+    {
+     "cusip": "09857L108",
+     "name": "BOOKING HOLDINGS INC.",
+     "value": 88909327.0,
+     "shares": 21117.0,
+     "w": 0.03255140695967265,
+     "t": "BKNG"
+    },
+    {
+     "cusip": "053015103",
+     "name": "AUTOMATIC DATA PROC INC",
+     "value": 85150706.0,
+     "shares": 419090.0,
+     "w": 0.031175303845337173,
+     "t": "ADP"
+    },
+    {
+     "cusip": "570535104",
+     "name": "MARKEL CORP",
+     "value": 82197822.0,
+     "shares": 42944.0,
+     "w": 0.030094196474130707,
+     "t": "MKL"
+    },
+    {
+     "cusip": "49714P108",
+     "name": "KINSALE CAPITAL GROUP IN",
+     "value": 74803724.0,
+     "shares": 218942.0,
+     "w": 0.02738707562169526,
+     "t": "KNSL"
+    },
+    {
+     "cusip": "109194100",
+     "name": "BRIGHT HORIZONSFAMILY SOLUTION",
+     "value": 60967481.0,
+     "shares": 742329.0,
+     "w": 0.022321362137148,
+     "t": "HZN"
+    },
+    {
+     "cusip": "06417N103",
+     "name": "BANK OZK LITTLE ROCK ARK",
+     "value": 56493298.0,
+     "shares": 1231059.0,
+     "w": 0.020683278073762287,
+     "t": null
+    },
+    {
+     "cusip": "032654105",
+     "name": "ANALOG DEVICES INC",
+     "value": 54418483.0,
+     "shares": 171052.0,
+     "w": 0.01992364857582409,
+     "t": "ADI"
+    },
+    {
+     "cusip": "040413205",
+     "name": "ARISTA NETWORKS INC",
+     "value": 51981534.0,
+     "shares": 423361.0,
+     "w": 0.019031434886713976,
+     "t": "ANET"
+    },
+    {
+     "cusip": "254687106",
+     "name": "DISNEY WALT CO",
+     "value": 51709219.0,
+     "shares": 536514.0,
+     "w": 0.018931735151204523,
+     "t": null
+    },
+    {
+     "cusip": "761152107",
+     "name": "RESMED INC",
+     "value": 51631522.0,
+     "shares": 230005.0,
+     "w": 0.018903288791841735,
+     "t": "RMD"
+    },
+    {
+     "cusip": "115236101",
+     "name": "BROWN & BROWN",
+     "value": 49251091.0,
+     "shares": 755269.0,
+     "w": 0.018031767424680555,
+     "t": "BRO"
+    },
+    {
+     "cusip": "537008104",
+     "name": "LITTELFUSE INC",
+     "value": 27391993.0,
+     "shares": 80719.0,
+     "w": 0.010028733111201085,
+     "t": "LFUS"
+    },
+    {
+     "cusip": "550021109",
+     "name": "LULULEMON ATHLETICA INC",
+     "value": 21832060.0,
+     "shares": 142600.0,
+     "w": 0.007993135183983464,
+     "t": "LULU"
+    },
+    {
+     "cusip": "866966104",
+     "name": "SUNBELT RENTALS HLDGS IN GB SHRS",
+     "value": 17629171.0,
+     "shares": 270843.0,
+     "w": 0.006454377048458137,
+     "t": null
+    },
+    {
+     "cusip": "000360206",
+     "name": "AAON INC",
+     "value": 16701598.0,
+     "shares": 201832.0,
+     "w": 0.006114774812937847,
+     "t": "AAON"
+    },
+    {
+     "cusip": "46625H100",
+     "name": "JPMORGAN CHASE & CO",
+     "value": 15383980.0,
+     "shares": 52298.0,
+     "w": 0.005632369634734328,
+     "t": "JPM"
+    },
+    {
+     "cusip": "57636Q104",
+     "name": "MASTERCARD INCORPORATED",
+     "value": 14023458.0,
+     "shares": 28066.0,
+     "w": 0.005134256480648843,
+     "t": "MA"
+    },
+    {
+     "cusip": "339750101",
+     "name": "FLOOR & DECOR HLDGS INC",
+     "value": 11776913.0,
+     "shares": 231829.0,
+     "w": 0.004311753341600026,
+     "t": "FND"
+    },
+    {
+     "cusip": "87318A101",
+     "name": "TWFG INC",
+     "value": 10153248.0,
+     "shares": 552107.0,
+     "w": 0.0037172984968211766,
+     "t": "TWFG"
+    },
+    {
+     "cusip": "31488V107",
+     "name": "FERGUSON ENTERPRISES INC",
+     "value": 8567173.0,
+     "shares": 36728.0,
+     "w": 0.00313660607077725,
+     "t": "FERG"
+    },
+    {
+     "cusip": "084670108",
+     "name": "BERKSHIRE HATHAWAY INC DEL",
+     "value": 7899540.0,
+     "shares": 11.0,
+     "w": 0.002892172846322552,
+     "t": "BRK-A"
+    },
+    {
+     "cusip": "12008R107",
+     "name": "BUILDERS FIRSTSOURCE INC",
+     "value": 7558964.0,
+     "shares": 91813.0,
+     "w": 0.0027674814517212017,
+     "t": "BLDR"
+    },
+    {
+     "cusip": "037833100",
+     "name": "APPLE INC",
+     "value": 3817002.0,
+     "shares": 15040.0,
+     "w": 0.0013974775162552344,
+     "t": "AAPL"
+    },
+    {
+     "cusip": "874039100",
+     "name": "TAIWAN SEMICONDUCTOR MFG LTD",
+     "value": 2745844.0,
+     "shares": 8125.0,
+     "w": 0.0010053060630160365,
+     "t": "TSM"
+    },
+    {
+     "cusip": "98850P109",
+     "name": "YUM CHINA HLDGS INC",
+     "value": 1757836.0,
+     "shares": 36036.0,
+     "w": 0.0006435774168481012,
+     "t": "YUMC"
+    },
+    {
+     "cusip": "78463V107",
+     "name": "SPDR GOLD TR",
+     "value": 1667804.0,
+     "shares": 3876.0,
+     "w": 0.0006106149778073328,
+     "t": "GLD"
+    },
+    {
+     "cusip": "78462F103",
+     "name": "SPDR S&P 500 ETF",
+     "value": 1608941.0,
+     "shares": 2474.0,
+     "w": 0.0005890641064587373,
+     "t": "SPY"
+    },
+    {
+     "cusip": "55261F104",
+     "name": "M & T BK CORP",
+     "value": 1557635.0,
+     "shares": 7535.0,
+     "w": 0.0005702799975038582,
+     "t": "MPTI"
+    },
+    {
+     "cusip": "46137V357",
+     "name": "INVESCO S&P500 EQ WGT ETF",
+     "value": 1171672.0,
+     "shares": 6105.0,
+     "w": 0.00042897155317859483,
+     "t": null
+    },
+    {
+     "cusip": "46138G649",
+     "name": "INVESCO EXCH TRADED FD TR II",
+     "value": 1003232.0,
+     "shares": 4222.0,
+     "w": 0.00036730244406153604,
+     "t": null
+    },
+    {
+     "cusip": "464288752",
+     "name": "ISHARES TR",
+     "value": 982830.0,
+     "shares": 10854.0,
+     "w": 0.00035983288122488064,
+     "t": null
+    },
+    {
+     "cusip": "M2029K104",
+     "name": "BIRKENSTOCK HLDG PLC",
+     "value": 981455.0,
+     "shares": 27392.0,
+     "w": 0.0003593294673977852,
+     "t": "BIRK"
+    },
+    {
+     "cusip": "679580100",
+     "name": "OLD DOMINION FREIGHT LINE IN",
+     "value": 978172.0,
+     "shares": 5006.0,
+     "w": 0.0003581274982382548,
+     "t": "ODFL"
+    },
+    {
+     "cusip": "217204106",
+     "name": "COPART INC",
+     "value": 912469.0,
+     "shares": 27484.0,
+     "w": 0.00033407237192432633,
+     "t": "CPRT"
+    },
+    {
+     "cusip": "594918104",
+     "name": "MICROSOFT CORP",
+     "value": 707025.0,
+     "shares": 1910.0,
+     "w": 0.000258855389892475,
+     "t": "MSFT"
+    },
+    {
+     "cusip": "82982L103",
+     "name": "SITEONE LANDSCAPE SUPPLY INC",
+     "value": 499562.0,
+     "shares": 3753.0,
+     "w": 0.00018289921330287418,
+     "t": "SITE"
+    },
+    {
+     "cusip": "670100205",
+     "name": "NOVO-NORDISK A S",
+     "value": 455700.0,
+     "shares": 12400.0,
+     "w": 0.00016684049527810314,
+     "t": "NVO"
+    }
+   ],
+   "n_options": 0
+  },
+  {
+   "form": "13F-HR/A",
+   "filed": "2026-08-26",
+   "period": "2026-06-30",
+   "acc": "0001641864-26-000010",
+   "rows": [
+    {
+     "cusip": "02079K107",
+     "name": "ALPHABET INC C",
+     "value": 213927182.0,
+     "shares": 605460.0,
+     "w": 0.07192470765806053,
+     "t": "GOOG"
+    },
+    {
+     "cusip": "422806208",
+     "name": "HEICO CORP NEW",
+     "value": 189627812.0,
+     "shares": 735248.0,
+     "w": 0.06375498809654616,
+     "t": "HEI"
+    },
+    {
+     "cusip": "30303M102",
+     "name": "META PLATFORMS INC",
+     "value": 170613782.0,
+     "shares": 302888.0,
+     "w": 0.057362258868001496,
+     "t": "META"
+    },
+    {
+     "cusip": "808513105",
+     "name": "SCHWAB CHARLES CORP",
+     "value": 155158187.0,
+     "shares": 1681567.0,
+     "w": 0.05216591522590938,
+     "t": "SCHW"
+    },
+    {
+     "cusip": "053015103",
+     "name": "AUTOMATIC DATA PROC INC",
+     "value": 146587816.0,
+     "shares": 654556.0,
+     "w": 0.04928446078457467,
+     "t": "ADP"
+    },
+    {
+     "cusip": "031100100",
+     "name": "AMETEK INC",
+     "value": 144869075.0,
+     "shares": 598781.0,
+     "w": 0.04870660086603041,
+     "t": "AME"
+    },
+    {
+     "cusip": "58506Q109",
+     "name": "MEDPACE HOLDINGS INC",
+     "value": 134479318.0,
+     "shares": 253931.0,
+     "w": 0.04521344853318059,
+     "t": "MEDP"
+    },
+    {
+     "cusip": "92826C839",
+     "name": "VISA INC",
+     "value": 133770791.0,
+     "shares": 389900.0,
+     "w": 0.04497523384317994,
+     "t": "V"
+    },
+    {
+     "cusip": "084670702",
+     "name": "BERKSHIRE HATHAWAY INC DEL",
+     "value": 124320394.0,
+     "shares": 248447.0,
+     "w": 0.041797904832799146,
+     "t": "BRK-B"
+    },
+    {
+     "cusip": "743315103",
+     "name": "PROGRESSIVE CORP",
+     "value": 118463687.0,
+     "shares": 542292.0,
+     "w": 0.039828814533587345,
+     "t": "PGR"
+    },
+    {
+     "cusip": "02079K305",
+     "name": "ALPHABET INC",
+     "value": 110826870.0,
+     "shares": 310118.0,
+     "w": 0.03726123137268213,
+     "t": "GOOGL"
+    },
+    {
+     "cusip": "33829M101",
+     "name": "FIVE BELOW INC",
+     "value": 107536354.0,
+     "shares": 598122.0,
+     "w": 0.03615492314606242,
+     "t": "FIVE"
+    },
+    {
+     "cusip": "09857L108",
+     "name": "BOOKING HOLDINGS INC.",
+     "value": 93159631.0,
+     "shares": 522664.0,
+     "w": 0.03132130831886428,
+     "t": "BKNG"
+    },
+    {
+     "cusip": "45780R101",
+     "name": "INSTALLED BLDG PRODS INC",
+     "value": 91398634.0,
+     "shares": 397662.0,
+     "w": 0.030729241461218665,
+     "t": null
+    },
+    {
+     "cusip": "62944T105",
+     "name": "NVR INC",
+     "value": 90195789.0,
+     "shares": 13238.0,
+     "w": 0.03032483153923428,
+     "t": "NVR"
+    },
+    {
+     "cusip": "49714P108",
+     "name": "KINSALE CAPITAL GROUP IN",
+     "value": 79395491.0,
+     "shares": 240731.0,
+     "w": 0.026693650737395193,
+     "t": "KNSL"
+    },
+    {
+     "cusip": "109194100",
+     "name": "BRIGHT HORIZONSFAMILY SOLUTION",
+     "value": 76606608.0,
+     "shares": 1080793.0,
+     "w": 0.025755997127450785,
+     "t": "HZN"
+    },
+    {
+     "cusip": "761152107",
+     "name": "RESMED INC",
+     "value": 75548155.0,
+     "shares": 387665.0,
+     "w": 0.02540013340838961,
+     "t": "RMD"
+    },
+    {
+     "cusip": "06417N103",
+     "name": "BANK OZK LITTLE ROCK ARK",
+     "value": 62409862.0,
+     "shares": 1198116.0,
+     "w": 0.020982892577577638,
+     "t": null
+    },
+    {
+     "cusip": "570535104",
+     "name": "MARKEL CORP",
+     "value": 60303090.0,
+     "shares": 30877.0,
+     "w": 0.020274572303428526,
+     "t": "MKL"
+    },
+    {
+     "cusip": "040413205",
+     "name": "ARISTA NETWORKS INC",
+     "value": 57740853.0,
+     "shares": 339892.0,
+     "w": 0.019413119609793427,
+     "t": "ANET"
+    },
+    {
+     "cusip": "49338L103",
+     "name": "KEYSIGHT TECHNOLOGIES INC",
+     "value": 50085215.0,
+     "shares": 143072.0,
+     "w": 0.016839208618501356,
+     "t": "KEYS"
+    },
+    {
+     "cusip": "254687106",
+     "name": "DISNEY WALT CO",
+     "value": 49623324.0,
+     "shares": 515567.0,
+     "w": 0.01668391570605188,
+     "t": null
+    },
+    {
+     "cusip": "115236101",
+     "name": "BROWN & BROWN",
+     "value": 48323425.0,
+     "shares": 753288.0,
+     "w": 0.016246875145399773,
+     "t": "BRO"
+    },
+    {
+     "cusip": "032654105",
+     "name": "ANALOG DEVICES INC",
+     "value": 37059933.0,
+     "shares": 93310.0,
+     "w": 0.012459963347959728,
+     "t": "ADI"
+    },
+    {
+     "cusip": "650111107",
+     "name": "NEW YORK TIMES CO-A-",
+     "value": 33899992.0,
+     "shares": 484424.0,
+     "w": 0.011397555894559442,
+     "t": "NYT"
+    },
+    {
+     "cusip": "537008104",
+     "name": "LITTELFUSE INC",
+     "value": 33751336.0,
+     "shares": 74125.0,
+     "w": 0.011347576087217258,
+     "t": "LFUS"
+    },
+    {
+     "cusip": "553498106",
+     "name": "MSA SAFETY INC",
+     "value": 29033527.0,
+     "shares": 166305.0,
+     "w": 0.009761396014450408,
+     "t": "MSA"
+    },
+    {
+     "cusip": "942622200",
+     "name": "WATSCO INC",
+     "value": 27493762.0,
+     "shares": 65975.0,
+     "w": 0.0092437098258523,
+     "t": "WSO"
+    },
+    {
+     "cusip": "000360206",
+     "name": "AAON INC",
+     "value": 25978264.0,
+     "shares": 204779.0,
+     "w": 0.008734182473660212,
+     "t": "AAON"
+    },
+    {
+     "cusip": "78463V107",
+     "name": "SPDR GOLD TR",
+     "value": 25033146.0,
+     "shares": 3876.0,
+     "w": 0.008416423247287702,
+     "t": "GLD"
+    },
+    {
+     "cusip": "866966104",
+     "name": "SUNBELT RENTALS HOLDINGS",
+     "value": 21593757.0,
+     "shares": 246369.0,
+     "w": 0.007260062255502427,
+     "t": null
+    },
+    {
+     "cusip": "922475108",
+     "name": "VEEVA SYSTEMS INC CL-A",
+     "value": 16851841.0,
+     "shares": 94956.0,
+     "w": 0.00566577714011639,
+     "t": "VEEV"
+    },
+    {
+     "cusip": "025816109",
+     "name": "AMERICAN EXPRESS CO",
+     "value": 15753986.0,
+     "shares": 46702.0,
+     "w": 0.005296666028626406,
+     "t": "AXP"
+    },
+    {
+     "cusip": "87318A101",
+     "name": "TWFG INC",
+     "value": 15691471.0,
+     "shares": 652452.0,
+     "w": 0.005275647787479082,
+     "t": "TWFG"
+    },
+    {
+     "cusip": "46625H100",
+     "name": "JPMORGAN CHASE & CO",
+     "value": 15671251.0,
+     "shares": 47876.0,
+     "w": 0.005268849597668653,
+     "t": "JPM"
+    },
+    {
+     "cusip": "57636Q104",
+     "name": "MASTERCARD INCORPORATED",
+     "value": 14799898.0,
+     "shares": 28816.0,
+     "w": 0.004975890988079835,
+     "t": "MA"
+    },
+    {
+     "cusip": "550021109",
+     "name": "LULULEMON ATHLETICA INC",
+     "value": 14706727.0,
+     "shares": 128803.0,
+     "w": 0.004944565857376205,
+     "t": "LULU"
+    },
+    {
+     "cusip": "339750101",
+     "name": "FLOOR & DECOR HLDGS INC",
+     "value": 13644905.0,
+     "shares": 229867.0,
+     "w": 0.004587569442891125,
+     "t": "FND"
+    },
+    {
+     "cusip": "420261109",
+     "name": "HAWKINS INC",
+     "value": 13492963.0,
+     "shares": 94954.0,
+     "w": 0.004536484845651953,
+     "t": "HWKN"
+    },
+    {
+     "cusip": "31488V107",
+     "name": "FERGUSON ENTERPRISES INC",
+     "value": 8871395.0,
+     "shares": 37380.0,
+     "w": 0.002982662071873503,
+     "t": "FERG"
+    },
+    {
+     "cusip": "12008R107",
+     "name": "BUILDERS FIRSTSOURCE INC",
+     "value": 8184199.0,
+     "shares": 91464.0,
+     "w": 0.0027516191022905695,
+     "t": "BLDR"
+    },
+    {
+     "cusip": "084670108",
+     "name": "BERKSHIRE HATHAWAY INC DEL",
+     "value": 6739650.0,
+     "shares": 9.0,
+     "w": 0.0022659455962339915,
+     "t": "BRK-A"
+    },
+    {
+     "cusip": "037833100",
+     "name": "APPLE INC",
+     "value": 3760233.0,
+     "shares": 12995.0,
+     "w": 0.0012642323276674207,
+     "t": "AAPL"
+    },
+    {
+     "cusip": "874039100",
+     "name": "TAIWAN SEMICONDUCTOR MFG LTD",
+     "value": 1745518.0,
+     "shares": 3655.0,
+     "w": 0.0005868626449811436,
+     "t": "TSM"
+    },
+    {
+     "cusip": "78462F103",
+     "name": "SPDR S&P 500 ETF",
+     "value": 1713090.0,
+     "shares": 2294.0,
+     "w": 0.0005759599892357153,
+     "t": "SPY"
+    },
+    {
+     "cusip": "98850P109",
+     "name": "YUM CHINA HLDGS INC",
+     "value": 1472791.0,
+     "shares": 36036.0,
+     "w": 0.0004951687818541107,
+     "t": "YUMC"
+    },
+    {
+     "cusip": "464288752",
+     "name": "ISHARES TR",
+     "value": 1218446.0,
+     "shares": 11662.0,
+     "w": 0.00040965515241131543,
+     "t": null
+    },
+    {
+     "cusip": "594918104",
+     "name": "MICROSOFT CORP",
+     "value": 666587.0,
+     "shares": 1787.0,
+     "w": 0.0002241139936282786,
+     "t": "MSFT"
+    },
+    {
+     "cusip": "46090E103",
+     "name": "INVESCO QQQ TR",
+     "value": 287932.0,
+     "shares": 391.0,
+     "w": 9.680595393156108e-05,
+     "t": null
+    },
+    {
+     "cusip": "217204106",
+     "name": "COPART INC",
+     "value": 233244.0,
+     "shares": 8274.0,
+     "w": 7.841923759364376e-05,
+     "t": "CPRT"
+    }
+   ],
+   "n_options": 0
+  },
+  {
+   "form": "13F-HR",
+   "filed": "2026-11-12",
+   "period": "2026-09-30",
+   "acc": "0001641864-26-000011",
+   "rows": [
+    {
+     "cusip": "30303M102",
+     "name": "META PLATFORMS INC",
+     "value": 210835932.0,
+     "shares": 290736.0,
+     "w": 0.07225736096072741,
+     "t": "META"
+    },
+    {
+     "cusip": "02079K107",
+     "name": "ALPHABET INC C",
+     "value": 199304278.0,
+     "shares": 584916.0,
+     "w": 0.06830525053226298,
+     "t": "GOOG"
+    },
+    {
+     "cusip": "808513105",
+     "name": "SCHWAB CHARLES CORP",
+     "value": 166179503.0,
+     "shares": 1700220.0,
+     "w": 0.05695277943678634,
+     "t": "SCHW"
+    },
+    {
+     "cusip": "422806208",
+     "name": "HEICO CORP NEW",
+     "value": 163913997.0,
+     "shares": 717882.0,
+     "w": 0.05617634876271749,
+     "t": "HEI"
+    },
+    {
+     "cusip": "053015103",
+     "name": "AUTOMATIC DATA PROC INC",
+     "value": 162740894.0,
+     "shares": 630632.0,
+     "w": 0.055774304736772654,
+     "t": "ADP"
+    },
+    {
+     "cusip": "58506Q109",
+     "name": "MEDPACE HOLDINGS INC",
+     "value": 152765558.0,
+     "shares": 244746.0,
+     "w": 0.052355573179874,
+     "t": "MEDP"
+    },
+    {
+     "cusip": "031100100",
+     "name": "AMETEK INC",
+     "value": 142214609.0,
+     "shares": 574071.0,
+     "w": 0.04873956843561994,
+     "t": "AME"
+    },
+    {
+     "cusip": "92826C839",
+     "name": "VISA INC",
+     "value": 133533496.0,
+     "shares": 371618.0,
+     "w": 0.04576439096168792,
+     "t": "V"
+    },
+    {
+     "cusip": "33829M101",
+     "name": "FIVE BELOW INC",
+     "value": 127197560.0,
+     "shares": 579303.0,
+     "w": 0.04359294888237448,
+     "t": "FIVE"
+    },
+    {
+     "cusip": "743315103",
+     "name": "PROGRESSIVE CORP",
+     "value": 105973348.0,
+     "shares": 511183.0,
+     "w": 0.03631902013103146,
+     "t": "PGR"
+    },
+    {
+     "cusip": "02079K305",
+     "name": "ALPHABET INC",
+     "value": 105283663.0,
+     "shares": 305986.0,
+     "w": 0.0360826523661943,
+     "t": "GOOGL"
+    },
+    {
+     "cusip": "761152107",
+     "name": "RESMED INC",
+     "value": 81800367.0,
+     "shares": 369970.0,
+     "w": 0.028034493878581257,
+     "t": "RMD"
+    },
+    {
+     "cusip": "09857L108",
+     "name": "BOOKING HOLDINGS INC.",
+     "value": 80279767.0,
+     "shares": 492786.0,
+     "w": 0.027513356224128305,
+     "t": "BKNG"
+    },
+    {
+     "cusip": "49714P108",
+     "name": "KINSALE CAPITAL GROUP IN",
+     "value": 76631824.0,
+     "shares": 237434.0,
+     "w": 0.026263138902940575,
+     "t": "KNSL"
+    },
+    {
+     "cusip": "62944T105",
+     "name": "NVR INC",
+     "value": 76517531.0,
+     "shares": 12433.0,
+     "w": 0.026223968584684364,
+     "t": "NVR"
+    },
+    {
+     "cusip": "084670702",
+     "name": "BERKSHIRE HATHAWAY INC DEL (CLASS B)",
+     "value": 75784006.0,
+     "shares": 152192.0,
+     "w": 0.02597257604359361,
+     "t": "BRK-B"
+    },
+    {
+     "cusip": "45780R101",
+     "name": "INSTALLED BLDG PRODS INC",
+     "value": 73239637.0,
+     "shares": 381695.0,
+     "w": 0.025100573878183374,
+     "t": null
+    },
+    {
+     "cusip": "040413205",
+     "name": "ARISTA NETWORKS INC",
+     "value": 69040219.0,
+     "shares": 339114.0,
+     "w": 0.023661355907259065,
+     "t": "ANET"
+    },
+    {
+     "cusip": "109194100",
+     "name": "BRIGHT HORIZONSFAMILY SOLUTION",
+     "value": 67185094.0,
+     "shares": 1054380.0,
+     "w": 0.02302557036785552,
+     "t": "HZN"
+    },
+    {
+     "cusip": "650111107",
+     "name": "NEW YORK TIMES CO-A-",
+     "value": 62327584.0,
+     "shares": 978455.0,
+     "w": 0.021360812135656545,
+     "t": "NYT"
+    },
+    {
+     "cusip": "553498106",
+     "name": "MSA SAFETY INC",
+     "value": 57957573.0,
+     "shares": 325824.0,
+     "w": 0.019863128798504368,
+     "t": "MSA"
+    },
+    {
+     "cusip": "254687106",
+     "name": "DISNEY WALT CO",
+     "value": 52559306.0,
+     "shares": 501042.0,
+     "w": 0.018013043172770596,
+     "t": null
+    },
+    {
+     "cusip": "06417N103",
+     "name": "BANK OZK LITTLE ROCK ARK",
+     "value": 52199759.0,
+     "shares": 1135765.0,
+     "w": 0.017889819787103363,
+     "t": null
+    },
+    {
+     "cusip": "49338L103",
+     "name": "KEYSIGHT TECHNOLOGIES INC",
+     "value": 48574221.0,
+     "shares": 133431.0,
+     "w": 0.016647281072484102,
+     "t": "KEYS"
+    },
+    {
+     "cusip": "922475108",
+     "name": "VEEVA SYSTEMS INC CL-A",
+     "value": 43968720.0,
+     "shares": 154033.0,
+     "w": 0.015068890970734316,
+     "t": "VEEV"
+    },
+    {
+     "cusip": "115236101",
+     "name": "BROWN & BROWN",
+     "value": 43697638.0,
+     "shares": 717531.0,
+     "w": 0.01497598617154688,
+     "t": "BRO"
+    },
+    {
+     "cusip": "032654105",
+     "name": "ANALOG DEVICES INC",
+     "value": 34866048.0,
+     "shares": 87888.0,
+     "w": 0.011949237455454452,
+     "t": "ADI"
+    },
+    {
+     "cusip": "570535104",
+     "name": "MARKEL CORP",
+     "value": 34009257.0,
+     "shares": 19860.0,
+     "w": 0.011655599383577298,
+     "t": "MKL"
+    },
+    {
+     "cusip": "537008104",
+     "name": "LITTELFUSE INC",
+     "value": 29457981.0,
+     "shares": 69519.0,
+     "w": 0.010095793189043552,
+     "t": "LFUS"
+    },
+    {
+     "cusip": "866966104",
+     "name": "SUNBELT RENTALS HOLDINGS",
+     "value": 20195784.0,
+     "shares": 275861.0,
+     "w": 0.006921467515190357,
+     "t": null
+    },
+    {
+     "cusip": "942622200",
+     "name": "WATSCO INC",
+     "value": 19883101.0,
+     "shares": 65688.0,
+     "w": 0.006814305286328518,
+     "t": "WSO"
+    },
+    {
+     "cusip": "025816109",
+     "name": "AMERICAN EXPRESS CO",
+     "value": 17118701.0,
+     "shares": 56293.0,
+     "w": 0.005866894440629622,
+     "t": "AXP"
+    },
+    {
+     "cusip": "000360206",
+     "name": "AAON INC",
+     "value": 16872447.0,
+     "shares": 203872.0,
+     "w": 0.005782498654782156,
+     "t": "AAON"
+    },
+    {
+     "cusip": "57636Q104",
+     "name": "MASTERCARD INCORPORATED",
+     "value": 15748880.0,
+     "shares": 28558.0,
+     "w": 0.005397431529304884,
+     "t": "MA"
+    },
+    {
+     "cusip": "87318A101",
+     "name": "TWFG INC",
+     "value": 15662179.0,
+     "shares": 652319.0,
+     "w": 0.005367717498146969,
+     "t": "TWFG"
+    },
+    {
+     "cusip": "46625H100",
+     "name": "JPMORGAN CHASE & CO",
+     "value": 15616499.0,
+     "shares": 47204.0,
+     "w": 0.005352062119970321,
+     "t": "JPM"
+    },
+    {
+     "cusip": "023135106",
+     "name": "AMAZON COM INC",
+     "value": 12433083.0,
+     "shares": 49902.0,
+     "w": 0.004261046765907452,
+     "t": "AMZN"
+    },
+    {
+     "cusip": "420261109",
+     "name": "HAWKINS INC",
+     "value": 12002634.0,
+     "shares": 95259.0,
+     "w": 0.004113523957659643,
+     "t": "HWKN"
+    },
+    {
+     "cusip": "339750101",
+     "name": "FLOOR & DECOR HLDGS INC",
+     "value": 10326353.0,
+     "shares": 225417.0,
+     "w": 0.003539031554303041,
+     "t": "FND"
+    },
+    {
+     "cusip": "31488V107",
+     "name": "FERGUSON ENTERPRISES INC",
+     "value": 8263432.0,
+     "shares": 37119.0,
+     "w": 0.002832030494680696,
+     "t": "FERG"
+    },
+    {
+     "cusip": "724078209",
+     "name": "PIPER SANDLER COS",
+     "value": 4551930.0,
+     "shares": 69000.0,
+     "w": 0.0015600303323911784,
+     "t": "PIPR"
+    },
+    {
+     "cusip": "084670108",
+     "name": "BERKSHIRE HATHAWAY INC DEL (CLASS A)",
+     "value": 4482030.0,
+     "shares": 6.0,
+     "w": 0.0015360743136839173,
+     "t": "BRK-A"
+    },
+    {
+     "cusip": "037833100",
+     "name": "APPLE INC",
+     "value": 4141437.0,
+     "shares": 12436.0,
+     "w": 0.0014193468132609958,
+     "t": "AAPL"
+    },
+    {
+     "cusip": "78462F103",
+     "name": "SPDR S&P 500 ETF",
+     "value": 2090369.0,
+     "shares": 2741.0,
+     "w": 0.0007164079952657917,
+     "t": "SPY"
+    },
+    {
+     "cusip": "874039100",
+     "name": "TAIWAN SEMICONDUCTOR MFG LTD",
+     "value": 1663725.0,
+     "shares": 3647.0,
+     "w": 0.0005701892306686424,
+     "t": "TSM"
+    },
+    {
+     "cusip": "14040H105",
+     "name": "CAPITAL ONE FINANCIAL",
+     "value": 1615224.0,
+     "shares": 8366.0,
+     "w": 0.000553567043782793,
+     "t": "COF"
+    },
+    {
+     "cusip": "98850P109",
+     "name": "YUM CHINA HLDGS INC",
+     "value": 1481080.0,
+     "shares": 36036.0,
+     "w": 0.0005075934218447838,
+     "t": "YUMC"
+    },
+    {
+     "cusip": "78463V107",
+     "name": "SPDR GOLD TR",
+     "value": 1476136.0,
+     "shares": 3876.0,
+     "w": 0.0005058990218950169,
+     "t": "GLD"
+    },
+    {
+     "cusip": "464288752",
+     "name": "ISHARES TR",
+     "value": 997945.0,
+     "shares": 11468.0,
+     "w": 0.0003420141500546174,
+     "t": null
+    },
+    {
+     "cusip": "594918104",
+     "name": "MICROSOFT CORP",
+     "value": 895523.0,
+     "shares": 1746.0,
+     "w": 0.0003069122423574056,
+     "t": "MSFT"
+    },
+    {
+     "cusip": "46090E103",
+     "name": "INVESCO QQQ TR",
+     "value": 289250.0,
+     "shares": 391.0,
+     "w": 9.913130774070523e-05,
+     "t": null
+    }
+   ],
+   "n_options": 0
+  }
+ ],
+ "checked": 1796377442.8212788,
+ "updated": "2026-12-04T10:44",
+ "error": null
+}

@@ -1,0 +1,1152 @@
+{
+  "date": "2026-12-03",
+  "cap": 0.25,
+  "positions": [
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V. - New York Re",
+      "weight": 0.11116455182406727,
+      "risk_contrib": 0.1221887512397964,
+      "ret_1y": 0.29650767587172444,
+      "level": "decide",
+      "triggers": [
+        {
+          "level": "decide",
+          "code": "news_thesis_alert",
+          "text": "News challenged a thesis: EUV and service growth sustain revenue expansion above 15% a year [2]. - JPMorgan warns proposed US export curbs could cut 2028 revenue by 10%, and a Tesla Terafab tool delivery slipped to early 2027 [1].",
+          "source": "news digest 2026-12-03"
+        },
+        {
+          "level": "read",
+          "code": "story_escalating",
+          "text": "Escalating story: US Congress weighs tougher chip export curbs",
+          "source": "news signals 2026-12-03"
+        },
+        {
+          "level": "none",
+          "code": "thesis_strengthened",
+          "text": "Thesis strengthened: T1: EUV and service growth can sustain revenue expansion above 15% a year as AI capacity spending continues.",
+          "source": "earnings review 2026-11-26"
+        },
+        {
+          "level": "none",
+          "code": "thesis_strengthened",
+          "text": "Thesis strengthened: T2: Margins can stay near 50%+ gross as mix shifts to EUV and service, supporting earnings growth.",
+          "source": "earnings review 2026-11-26"
+        }
+      ],
+      "theses": [
+        {
+          "thesis": "T1: EUV and service growth can sustain revenue expansion above 15% a year as AI capacity spending continues.",
+          "signpost": "Q4 2026 results show full-year 2026 net sales within or above the €34–39bn guidance, with service growing above 20% [1]. Invalidated if 2026 net sales fall below €34bn or EUV system sales decline y/y in any 2026 quarter.",
+          "status": "strengthened",
+          "history": {
+            "Q1 FY2026": "strengthened",
+            "Q2 FY2026": "intact",
+            "Q3 FY2026": "strengthened"
+          }
+        },
+        {
+          "thesis": "T2: Margins can stay near 50%+ gross as mix shifts to EUV and service, supporting earnings growth.",
+          "signpost": "Gross margin holds above the baseline floor in each 2026 quarterly report, with EPS beating consensus as it has in Q1 to Q3 2026 [3]. Invalidated if gross margin falls below that floor in any 2026 quarter, or EPS misses consensus two quarters in a row.",
+          "status": "strengthened",
+          "history": {
+            "Q1 FY2026": "intact",
+            "Q2 FY2026": "intact",
+            "Q3 FY2026": "strengthened"
+          }
+        },
+        {
+          "thesis": "T3: Customer concentration is a material risk that could cut revenue faster than the cycle would otherwise imply.",
+          "signpost": "Largest-customer share is reported in the FY2026 20-F, with a decline below 20% alongside rising unit shipments [1]. Invalidated if the largest customer's share falls below 20% in the FY2026 20-F with unit shipments rising.",
+          "status": "intact",
+          "history": {
+            "Q1 FY2026": "intact",
+            "Q2 FY2026": "intact",
+            "Q3 FY2026": "intact"
+          }
+        },
+        {
+          "thesis": "T4: The current price is fully valued: the shares need growth that history has not delivered for a decade.",
+          "signpost": "Consensus FY2027 revenue (€57.4bn, as stated in EUR by the data source) is cut by more than 10% in a 2027 quarterly update, or the share price falls below the implied value [3]. Invalidated if consensus and sustained orders lift the 10-year growth needed to justify the price below 15%.",
+          "status": "intact",
+          "history": {
+            "Q1 FY2026": "intact",
+            "Q2 FY2026": "intact",
+            "Q3 FY2026": "intact"
+          }
+        }
+      ],
+      "evidence": {
+        "T1: EUV and service growth can sustain revenue expansion above 15% a year as AI capacity spending continues.": "Guidance for FY2026 net sales was raised to €36–40bn in April and to €44–45bn in October [1][4]. H1 FY2026 service and field option sales rose 28.1% [1], above the 20% signpost. The Q4 test is not yet due, and EUV system sales are not disclosed separately in the releases, so the EUV invalidation test cannot be run from these sources.",
+        "T2: Margins can stay near 50%+ gross as mix shifts to EUV and service, supporting earnings growth.": "Gross margin was 53.0%, 54.0% and 57.5% in Q1 to Q3 [1], and Q3 was 57.5% against 51.6% a year earlier [3]. EPS beat consensus by 8.0%, 9.1% and 9.9% [3]. On the EU-IFRS basis, H1 gross margin was 50.9%, below the 53.3% of H1 2025, because of capitalised development amortisation [1]; this basis is not the one the signpost uses.",
+        "T3: Customer concentration is a material risk that could cut revenue faster than the cycle would otherwise imply.": "The largest-customer share is not reported in the 2026 quarterly releases, so the signpost cannot be tested before the FY2026 20-F [1][4]. Unit shipments rose: H1 FY2026 lithography units were 170 against 153 [1]. Management said customers are placing orders for 2029 and 2030 and that 2027 and 2028 supply will not fully meet demand [1], which supports volume but does not change the concentration exposure.",
+        "T4: The current price is fully valued: the shares need growth that history has not delivered for a decade.": "Consensus FY2027 revenue has not been cut: it is €57.4bn, and FY2027 EPS estimates rose 10.5% over 90 days [3]. The valuation inputs are a single snapshot dated 26 November 2026, so they apply to all three quarters. The reverse DCF implies 20.6% annual revenue growth for ten years, up from 20.1% in the baseline, and a 10.6% implied return against an 11.5% WACC [2][3]. Consensus was raised, so the required growth did not fall; the thesis is not triggered."
+      },
+      "review_date": "2026-11-26",
+      "committee": null,
+      "model": {
+        "date": "2026-12-03",
+        "pt": 605.1484343930631,
+        "rating": "SELL",
+        "ret": -0.548349778592581,
+        "price": 1361.26,
+        "cur": "USD",
+        "bear": 425.90164720710766,
+        "bull": 777.5780927394535
+      },
+      "sentiment": -3,
+      "period_ar": 0.014023863026465744,
+      "stories": [
+        {
+          "title": "US Congress weighs tougher chip export curbs",
+          "status": "escalating",
+          "since": "2026-11-25",
+          "last_update": "2026-12-03"
+        }
+      ],
+      "news_note": {
+        "ticker": "ASML",
+        "note": "JPMorgan warned proposed US export curbs could cut projected 2028 revenue by 10%, and a tool delivery for Tesla's Terafab slipped to early 2027 [1]. Shares still posted +2.4% average CAR[0,+1] on notable news, contradicting the negative headlines [1].",
+        "action": "review"
+      },
+      "next_earnings": "2027-01-27"
+    },
+    {
+      "ticker": "AMZN",
+      "name": "Amazon.com, Inc.",
+      "weight": 0.07170500538002168,
+      "risk_contrib": 0.0612379513482979,
+      "ret_1y": 0.19660947488881275,
+      "level": "decide",
+      "triggers": [
+        {
+          "level": "decide",
+          "code": "thesis_broken",
+          "text": "Thesis broken: T2: Free cash flow turns clearly positive in FY2026 as operating cash flow catches up with capex.",
+          "source": "earnings review 2026-11-26"
+        },
+        {
+          "level": "read",
+          "code": "story_escalating",
+          "text": "Escalating story: NYC delivery fee and regulation dispute; Reported $7.5B acquisition of Decart",
+          "source": "news signals 2026-12-03"
+        },
+        {
+          "level": "none",
+          "code": "thesis_strengthened",
+          "text": "Thesis strengthened: T1: AWS operating margin will recover above 36% in FY2026 as new infrastructure scales.",
+          "source": "earnings review 2026-11-26"
+        }
+      ],
+      "theses": [
+        {
+          "thesis": "T1: AWS operating margin will recover above 36% in FY2026 as new infrastructure scales.",
+          "signpost": "AWS operating margin above 36% in the FY2026 10-K, with AWS sales growth of at least 20%. Interim test: AWS sales growth at least 18% and operating margin at least 35% each quarter.",
+          "status": "strengthened",
+          "history": {
+            "Q1 FY2026": "strengthened",
+            "Q2 FY2026": "strengthened"
+          }
+        },
+        {
+          "thesis": "T2: Free cash flow turns clearly positive in FY2026 as operating cash flow catches up with capex.",
+          "signpost": "FY2026 free cash flow above $11.2 billion on the 10-K basis, with capex growth slowing. Interim test: trailing free cash flow positive.",
+          "status": "broken",
+          "history": {
+            "Q1 FY2026": "weakened",
+            "Q2 FY2026": "broken"
+          }
+        },
+        {
+          "thesis": "T3: The stock earns its cost of capital only if revenue growth beats consensus for a decade.",
+          "signpost": "FY2026 revenue growth at or above 15.7% in the FY2026 10-K, and consensus FY2027 revenue not revised down from $960.5 billion. Interim test: reported revenue at or above $829 billion consensus.",
+          "status": "intact",
+          "history": {
+            "Q1 FY2026": "intact",
+            "Q2 FY2026": "intact"
+          }
+        },
+        {
+          "thesis": "T4: Gross margin keeps rising despite competitive pressure, supporting profit growth.",
+          "signpost": "Gross margin above 50% for FY2026 in the FY2026 10-K, with no new legal charge comparable to the $5.2 billion recorded in 2025. Interim test: no new settlement or tax reserve above $2.5 billion.",
+          "status": "intact",
+          "history": {
+            "Q1 FY2026": "intact",
+            "Q2 FY2026": "intact"
+          }
+        }
+      ],
+      "evidence": {
+        "T1: AWS operating margin will recover above 36% in FY2026 as new infrastructure scales.": "March quarter AWS sales rose 28% to $37.6bn with operating income of $14.2bn, a derived margin of 37.8% [1]. September quarter AWS sales rose 39% to $46.0bn with operating income of $17.8bn, a derived margin of 38.7% [1]. The June quarter, not labelled in the scorecard, had 37% growth and a derived margin of 39.3% [1]. Every quarter passed the interim test [4].",
+        "T2: Free cash flow turns clearly positive in FY2026 as operating cash flow catches up with capex.": "Trailing free cash flow was +$1.2bn at March 31, down from $25.9bn a year earlier [1], and an outflow of $42.4bn at September 30 [1] (Yahoo Finance: -$37.6bn [3]). Cash capex was $75.9bn in the September quarter against $34.2bn [2]. Net cash was -$157.7bn [3], $0.3bn short of the -$158bn invalidation level [4].",
+        "T3: The stock earns its cost of capital only if revenue growth beats consensus for a decade.": "Net sales grew 17%, 20% and 12% in the three quarters reported [1]. Nine-month sales of $584.0bn are up about 16% (derived), so FY2026 consensus revenue of $829.2bn needs about $245bn in the fourth quarter (derived: $829.2bn less $584.0bn) [1][3]. Consensus FY2027 revenue is unchanged at $960.5bn [3]. Consensus FY2026 EPS fell 0.2% over 90 days, which literally meets the invalidation test for EPS revisions; we judge the move immaterial and keep the status at intact [3][4].",
+        "T4: Gross margin keeps rising despite competitive pressure, supporting profit growth.": "Gross margin was 51.8% in the March quarter [3] and 53.2% in the September quarter, against 50.8% a year earlier [3]. The earnings releases and MD&A excerpts provided show no new settlement or tax reserve [1][2]. The MD&A excerpts do not quantify legal reserves, so this check is not fully verified."
+      },
+      "review_date": "2026-11-26",
+      "committee": null,
+      "model": {
+        "date": "2026-12-03",
+        "pt": 209.7895531248306,
+        "rating": "SELL",
+        "ret": -0.18925045167401988,
+        "price": 258.76,
+        "cur": "USD",
+        "bear": 127.03087443513428,
+        "bull": 290.94204336716626
+      },
+      "sentiment": 0,
+      "period_ar": 0.02285809344241807,
+      "stories": [
+        {
+          "title": "NYC delivery fee and regulation dispute",
+          "status": "escalating",
+          "since": "2026-11-21",
+          "last_update": "2026-11-23"
+        },
+        {
+          "title": "Reported $7.5B acquisition of Decart",
+          "status": "escalating",
+          "since": "2026-11-21",
+          "last_update": "2026-11-24"
+        },
+        {
+          "title": "ULA Vulcan launch failure hits Kuiper",
+          "status": "ongoing",
+          "since": "2026-11-22",
+          "last_update": "2026-11-24"
+        }
+      ],
+      "news_note": {
+        "ticker": "AMZN",
+        "note": "Amazon expanded its OpenAI partnership on Bedrock ($25 million credits), launched the free Ergo AI model, ordered 120 Blue Origin launches, cut white-collar jobs, and joined Big Tech's $486 billion equity raising spree (-1.6% CAR[0,+1]) [1].",
+        "action": "no action"
+      },
+      "next_earnings": "2027-02-04"
+    },
+    {
+      "ticker": "SPGI",
+      "name": "S&P Global Inc.",
+      "weight": 0.2502615694160052,
+      "risk_contrib": 0.20316430597482482,
+      "ret_1y": 0.05709791240675499,
+      "level": "read",
+      "triggers": [
+        {
+          "level": "read",
+          "code": "overweight",
+          "text": "Weight 25.0% is above the 25% position limit",
+          "source": "portfolio snapshot"
+        },
+        {
+          "level": "none",
+          "code": "thesis_strengthened",
+          "text": "Thesis strengthened: T3: The current valuation requires revenue growth to return to historical rates, which consensus does not yet forecast.",
+          "source": "earnings review 2026-11-25"
+        }
+      ],
+      "theses": [
+        {
+          "thesis": "T1: Indices asset-linked fees keep growing at mid-teens rates as ETF assets compound, so Indices remains the main earnings driver.",
+          "signpost": "Indices asset-linked fee growth of at least 10% reported in the FY2026 10-K (about February 2027). Interim test: ETF AUM rising, not falling, each quarter.",
+          "status": "intact",
+          "history": {
+            "Q1 FY2026": "strengthened",
+            "Q2 FY2026": "intact",
+            "Q3 FY2026": "intact"
+          }
+        },
+        {
+          "thesis": "T2: Shareholder payouts above free cash flow are not sustainable without disposal proceeds, so leverage keeps rising.",
+          "signpost": "FY2026 buybacks plus dividends at or below free cash flow, and total debt growth below 10%, in the FY2026 10-K (about February 2027).",
+          "status": "intact",
+          "history": {
+            "Q1 FY2026": "intact",
+            "Q2 FY2026": "intact",
+            "Q3 FY2026": "intact"
+          }
+        },
+        {
+          "thesis": "T3: The current valuation requires revenue growth to return to historical rates, which consensus does not yet forecast.",
+          "signpost": "FY2026 consensus EPS at or above $17.94 with more analysts raising than cutting estimates over the next 30 days, confirmed at the FY2026 results (about February 2027).",
+          "status": "strengthened",
+          "history": {
+            "Q1 FY2026": "intact",
+            "Q2 FY2026": "intact",
+            "Q3 FY2026": "strengthened"
+          }
+        },
+        {
+          "thesis": "T4: Regulatory and legal costs will not erode the 42% operating margin, so the margin story holds despite supervision in Ratings, Indices and Energy.",
+          "signpost": "Operating margin excluding disposal gains of at least 40% in the FY2026 10-K (about February 2027).",
+          "status": "intact",
+          "history": {
+            "Q1 FY2026": "intact",
+            "Q2 FY2026": "intact",
+            "Q3 FY2026": "intact"
+          }
+        }
+      ],
+      "evidence": {
+        "T1: Indices asset-linked fees keep growing at mid-teens rates as ETF assets compound, so Indices remains the main earnin": "Q1 FY2026 asset-linked fees rose 18% to $339 million from $288 million, and the 10-Q links this to higher ETF and mutual fund AUM [2]. Q2 and Q3 MD&A cite higher ETF AUM and higher asset-linked fees, but the excerpts give no quarterly fee figures, so these quarters are rated on narrative only [2]. Final test is the FY2026 10-K [4].",
+        "T2: Shareholder payouts above free cash flow are not sustainable without disposal proceeds, so leverage keeps rising.": "Q1 net cash widened to $(11,966) million from $(11,781) million at FY2025, consistent with the thesis [3][4]. By Q3, total debt was $13,465 million against $13,582 million at FY2025, and net debt narrowed to $(11,024) million, helped by $386 million of nine-month disposal gains and a cash build to $2,441 million [2][3]. Leverage has not risen in FY2026 so far, so the Q3 status is intact, not weakened. The payout-versus-FCF signpost cannot be tested until the FY2026 10-K, because the 10-Qs do not show quarterly buyback or dividend totals [2]. The invalidation test (debt above $15 billion) is not met.",
+        "T3: The current valuation requires revenue growth to return to historical rates, which consensus does not yet forecast.": "Revenue growth was 10%, 10% and 7% in Q1, Q2 and Q3, all below the 11.9% growth implied by the reverse DCF and the 11.1% three-year CAGR, so growth has not returned to historical rates [2][3][4]. Current FY2026 consensus EPS is $17.94, unchanged from the signpost level, with 13 raises and 4 cuts in the last 30 days, and FY2027 consensus is $20.15, 0.4% lower over 90 days with 11 raises and 11 cuts [3]. The FY2026 signpost is met at the current consensus level but is not yet confirmed. Consensus data is dated after the 10-K.",
+        "T4: Regulatory and legal costs will not erode the 42% operating margin, so the margin story holds despite supervision in": "Reported operating margin was 48% in Q1, 44% in Q2 and 53% in Q3 [2]. Excluding disposal gains, the margin is 43.8%, 43.4% and 47.7% (illustrative calculation from 10-Q operating profit less gains, over revenue), all above the 40% signpost [2]. The Q3 step-up is partly a mix effect of removing Mobility, which the filing does not quantify [2]. The 10-Qs disclose no new regulatory fine or legal charge; legal costs in the year-ago quarters were $29 million in Q2 2025 and $13 million in Q3 2025 [2]."
+      },
+      "review_date": "2026-11-25",
+      "committee": null,
+      "model": {
+        "date": "2026-12-03",
+        "pt": 335.85333108417956,
+        "rating": "SELL",
+        "ret": -0.26385462397915294,
+        "price": 461.435,
+        "cur": "USD",
+        "bear": 229.94044871179568,
+        "bull": 438.5404364167704
+      },
+      "sentiment": 1,
+      "period_ar": -0.03590162715260092,
+      "stories": [
+        {
+          "title": "Talks to transfer Capital IQ operations to Cognizant",
+          "status": "new",
+          "since": "2026-11-25",
+          "last_update": "2026-11-25"
+        },
+        {
+          "title": "Board adds BlackRock veteran as director",
+          "status": "new",
+          "since": "2026-11-21",
+          "last_update": "2026-11-21"
+        }
+      ],
+      "news_note": {
+        "ticker": "SPGI",
+        "note": "S&P Global Energy launched Platts US GPU Compute daily price assessments, entering compute pricing transparency (+0.3% CAR[0,+1]) [1].",
+        "action": "no action"
+      },
+      "next_earnings": "2027-02-09"
+    },
+    {
+      "ticker": "MCO",
+      "name": "Moody's Corporation",
+      "weight": 0.17197330958607251,
+      "risk_contrib": 0.15673573225417567,
+      "ret_1y": 0.06702040337464843,
+      "level": "read",
+      "triggers": [
+        {
+          "level": "read",
+          "code": "thesis_weakened",
+          "text": "Thesis weakened: T1: Operating leverage keeps margins expanding, because operating and SG&A cost growth stays well below revenue growth.",
+          "source": "earnings review 2026-11-26"
+        },
+        {
+          "level": "read",
+          "code": "thesis_weakened",
+          "text": "Thesis weakened: T3: Deleveraging continues, but payouts near 94% of free cash flow will limit further debt reduction.",
+          "source": "earnings review 2026-11-26"
+        },
+        {
+          "level": "none",
+          "code": "thesis_strengthened",
+          "text": "Thesis strengthened: T2: The share price assumes growth well above consensus, so at consensus growth the implied return falls short of the cost of capital.",
+          "source": "earnings review 2026-11-26"
+        },
+        {
+          "level": "none",
+          "code": "thesis_strengthened",
+          "text": "Thesis strengthened: T4: Debt-issuance cyclicality will show up in MIS earnings within a year, so the stock is exposed to a weaker issuance cycle.",
+          "source": "earnings review 2026-11-26"
+        }
+      ],
+      "theses": [
+        {
+          "thesis": "T1: Operating leverage keeps margins expanding, because operating and SG&A cost growth stays well below revenue growth.",
+          "signpost": "FY2026 operating margin above 43.4% in the FY2026 10-K (filed about February 2027). Invalidation: below 40.6%, or restructuring rising again without a matching margin gain.",
+          "status": "weakened",
+          "history": {
+            "Q1 FY2026": "intact",
+            "Q2 FY2026": "strengthened",
+            "Q3 FY2026": "weakened"
+          }
+        },
+        {
+          "thesis": "T2: The share price assumes growth well above consensus, so at consensus growth the implied return falls short of the cost of capital.",
+          "signpost": "FY2026 revenue growth of at least 9%, matching the FY2025 pace, reported in the FY2026 10-K (about February 2027). Invalidation: FY2026 revenue growth of 12% or more.",
+          "status": "strengthened",
+          "history": {
+            "Q1 FY2026": "intact",
+            "Q2 FY2026": "weakened",
+            "Q3 FY2026": "strengthened"
+          }
+        },
+        {
+          "thesis": "T3: Deleveraging continues, but payouts near 94% of free cash flow will limit further debt reduction.",
+          "signpost": "FY2026 total debt below $7.35 billion, with buybacks plus dividends at or below free cash flow, in the FY2026 10-K. Invalidation: total debt rising above $7.35 billion, or payouts exceeding free cash flow for a second consecutive year.",
+          "status": "weakened",
+          "history": {
+            "Q1 FY2026": "weakened",
+            "Q2 FY2026": "weakened",
+            "Q3 FY2026": "weakened"
+          }
+        },
+        {
+          "thesis": "T4: Debt-issuance cyclicality will show up in MIS earnings within a year, so the stock is exposed to a weaker issuance cycle.",
+          "signpost": "Corporate Finance (CFG) revenue growth of at least 5% in FY2026, against 9% in FY2025, reported in the FY2026 10-K. Invalidation: CFG revenue growth at or above 9% in FY2026 even if debt issuance is flat. CFG is not reported separately in the 10-Qs, so MIS external revenue is the proxy.",
+          "status": "strengthened",
+          "history": {
+            "Q1 FY2026": "intact",
+            "Q2 FY2026": "strengthened",
+            "Q3 FY2026": "strengthened"
+          }
+        }
+      ],
+      "evidence": {
+        "T1: Operating leverage keeps margins expanding, because operating and SG&A cost growth stays well below revenue growth.": "Q2 operating margin rose 480 bps to 47.9% with operating and SG&A costs up 5% against revenue up 15% [2]. Q3 margin fell 90 bps to 44.8% as operating and SG&A costs rose 2% against revenue up 1%, and restructuring rose 29% to $27 million [2]. The Q3 result is the first quarter where cost growth outpaced revenue growth, and the 43.4% signpost cannot be checked until the FY2026 10-K.",
+        "T2: The share price assumes growth well above consensus, so at consensus growth the implied return falls short of the co": "Q2 revenue growth of 15% was the strongest quarter, which the logged Q2 status already treats as weakening the thesis [2]. Q3 growth slowed to 1%, below the 9% signpost, which supports the thesis that growth at the current price is not sustained [2]. Consensus FY2026 growth is 6.5% and the reverse DCF implies 18.1% per year [3][4].",
+        "T3: Deleveraging continues, but payouts near 94% of free cash flow will limit further debt reduction.": "Total debt was $7,492 million at 30 September 2026, above the $7,351 million FY2025 level and the $7.35 billion signpost [3][4]. Net cash moved to -$5,871 million from -$5,104 million a year earlier, and cash fell to $1,621 million from $2,259 million [3]. Shares outstanding fell 3.3% y/y [3]. Buyback and dividend dollars for FY2026 are not in the data, so the payout test cannot be confirmed. The 10-Q cites lower interest income from higher repurchases [2].",
+        "T4: Debt-issuance cyclicality will show up in MIS earnings within a year, so the stock is exposed to a weaker issuance c": "MIS external revenue grew 8% in Q1, 25% in Q2 and fell 1% in Q3 [2]. The Q2 surge runs against the thesis's near-term prediction, but the logged Q2 status is kept because the issuance-driven swing in Q3 confirms the cyclicality the thesis describes [2]. The Q3 10-Q cites lower leveraged finance issuance and market volatility as the cause [2]. A full-year MIS decline is not yet visible, so the FY2026 CFG test remains open until the 10-K."
+      },
+      "review_date": "2026-11-26",
+      "committee": null,
+      "model": {
+        "date": "2026-12-03",
+        "pt": 356.2120675946536,
+        "rating": "SELL",
+        "ret": -0.25714212867081726,
+        "price": 485.0,
+        "cur": "USD",
+        "bear": 247.008385065004,
+        "bull": 461.2974373515677
+      },
+      "sentiment": 1,
+      "period_ar": -0.03958980898065123,
+      "stories": [
+        {
+          "title": "AI infrastructure and private credit driving ratings demand",
+          "status": "new",
+          "since": "2026-11-19",
+          "last_update": "2026-11-20"
+        }
+      ],
+      "news_note": {
+        "action": "no action",
+        "note": "Moody's Local expanded into Colombia, extending its domestic ratings coverage across Latin America's six largest economies (+0.1% CAR[0,+1]) [1].",
+        "ticker": "MCO"
+      },
+      "next_earnings": "2027-02-17"
+    },
+    {
+      "ticker": "FICO",
+      "name": "Fair Isaac Corporation",
+      "weight": 0.16545560935822068,
+      "risk_contrib": 0.2365333456315162,
+      "ret_1y": -0.595635653588128,
+      "level": "read",
+      "triggers": [
+        {
+          "level": "read",
+          "code": "risk_concentration",
+          "text": "Share of portfolio risk 23.7% vs weight 16.5%",
+          "source": "portfolio snapshot"
+        },
+        {
+          "level": "read",
+          "code": "news_price_divergence",
+          "text": "Divergence: positive news, stock underperformed (overhang?) (stock vs MSCI ACWI -9.0%)",
+          "source": "news signals 2026-12-03"
+        },
+        {
+          "level": "read",
+          "code": "analyst_negative",
+          "text": "Negative analyst revisions over 90 days",
+          "source": "news signals 2026-12-03"
+        }
+      ],
+      "theses": [],
+      "evidence": {},
+      "review_date": null,
+      "committee": null,
+      "model": {
+        "date": "2026-12-03",
+        "pt": 489.9876411587899,
+        "rating": "SELL",
+        "ret": -0.2607976930893553,
+        "price": 662.86,
+        "cur": "USD",
+        "bear": 324.3889557515445,
+        "bull": 649.270997854517
+      },
+      "sentiment": 6,
+      "period_ar": -0.08963433756408423,
+      "stories": [
+        {
+          "title": "FICO Preferred Program expands across mortgage data platforms",
+          "status": "ongoing",
+          "since": "2026-11-20",
+          "last_update": "2026-12-01"
+        },
+        {
+          "title": "Hawley calls for Justice Department action on FICO",
+          "status": "new",
+          "since": "2026-11-24",
+          "last_update": "2026-11-24"
+        },
+        {
+          "title": "Fannie Mae and Freddie Mac plan to replace FICO mortgage scoring",
+          "status": "new",
+          "since": "2026-11-25",
+          "last_update": "2026-11-25"
+        }
+      ],
+      "news_note": {
+        "action": "review",
+        "note": "FICO won FICO 10T approval for government-backed mortgages, added SoFi Bank to its Preferred Program, and expanded FICO Platform with fraud and AI-agent tools [1]. Yet shares underperformed MSCI ACWI by -9.0% (-3.9% average CAR[0,+1]) [1].",
+        "ticker": "FICO"
+      },
+      "next_earnings": "2027-01-27"
+    },
+    {
+      "ticker": "AVGO",
+      "name": "Broadcom Inc.",
+      "weight": 0.06373289800295497,
+      "risk_contrib": 0.07921782213683864,
+      "ret_1y": -0.021373801869611353,
+      "level": "read",
+      "triggers": [
+        {
+          "level": "read",
+          "code": "news_thesis_alert",
+          "text": "News at risk a thesis: AI demand supports consensus FY2026 revenue of about $106 billion [2]. - SB Energy faces high-teens borrowing rates to finance a Texas data center for OpenAI's Broadcom chips [1].",
+          "source": "news digest 2026-12-03"
+        },
+        {
+          "level": "read",
+          "code": "analyst_negative",
+          "text": "Negative analyst revisions over 90 days",
+          "source": "news signals 2026-12-03"
+        },
+        {
+          "level": "read",
+          "code": "earnings_soon",
+          "text": "Quarterly results expected on 2026-12-09 (in 6 days)",
+          "source": "Yahoo Finance"
+        },
+        {
+          "level": "none",
+          "code": "thesis_strengthened",
+          "text": "Thesis strengthened: T1: AI demand keeps semiconductor revenue growing fast enough to support consensus FY2026 revenue of about $106 billion.",
+          "source": "earnings review 2026-11-26"
+        },
+        {
+          "level": "none",
+          "code": "thesis_strengthened",
+          "text": "Thesis strengthened: T2: Infrastructure software keeps its high margin as the subscription transition continues.",
+          "source": "earnings review 2026-11-26"
+        },
+        {
+          "level": "none",
+          "code": "thesis_strengthened",
+          "text": "Thesis strengthened: T3: Gross margin holds near 68% even as AI rack sales grow, so the margin expansion lasts.",
+          "source": "earnings review 2026-11-26"
+        }
+      ],
+      "theses": [
+        {
+          "thesis": "T1: AI demand keeps semiconductor revenue growing fast enough to support consensus FY2026 revenue of about $106 billion.",
+          "signpost": "Semiconductor revenue growth of at least 40% year on year in the fiscal 2026 10-K, due by early December 2026; interim invalidation below 20% in any quarter or a cut of more than 10% in consensus FY2026 revenue.",
+          "status": "strengthened",
+          "history": {
+            "Q1 FY2026": "strengthened",
+            "Q2 FY2026": "strengthened",
+            "Q3 FY2026": "strengthened"
+          }
+        },
+        {
+          "thesis": "T2: Infrastructure software keeps its high margin as the subscription transition continues.",
+          "signpost": "Software operating income growth of at least 25% in the fiscal 2026 10-K, due by early December 2026; invalidation below 10% growth.",
+          "status": "strengthened",
+          "history": {
+            "Q1 FY2026": "intact",
+            "Q2 FY2026": "intact",
+            "Q3 FY2026": "strengthened"
+          }
+        },
+        {
+          "thesis": "T3: Gross margin holds near 68% even as AI rack sales grow, so the margin expansion lasts.",
+          "signpost": "Reported gross margin of at least 66% in each fiscal 2026 quarter; invalidation below 63%.",
+          "status": "strengthened",
+          "history": {
+            "Q1 FY2026": "intact",
+            "Q2 FY2026": "strengthened",
+            "Q3 FY2026": "strengthened"
+          }
+        },
+        {
+          "thesis": "T4: Earnings estimates keep rising, so the current valuation stays supported by consensus rather than requiring a higher growth rate.",
+          "signpost": "FY2027 EPS consensus holds at or above $19 through the fiscal 2026 10-K, due by early December 2026; invalidation is a cut of more than 10% or a forward P/E above 40x without an earnings upgrade.",
+          "status": "intact",
+          "history": {
+            "Q1 FY2026": "intact",
+            "Q2 FY2026": "intact",
+            "Q3 FY2026": "intact"
+          }
+        }
+      ],
+      "evidence": {
+        "T1: AI demand keeps semiconductor revenue growing fast enough to support consensus FY2026 revenue of about $106 billion.": "Semiconductor revenue grew 52% in Q1, 79% in Q2 and 127% in Q3 [1], each well above the 20% interim invalidation level. Consensus FY2026 revenue is $105,978 million [3], against $105,981 million in the annual baseline [4]. The Q4 guide of $34.8 billion [1] comes on top of nine-month total revenue of $71,089 million [2], so the full year is tracking close to the $106 billion consensus.",
+        "T2: Infrastructure software keeps its high margin as the subscription transition continues.": "Software revenue grew 1% in Q1, 9% in Q2 and 29% in Q3 [1]. The releases reviewed do not disclose software segment operating income, so the 25% signpost cannot yet be tested [1]. The Q3 strengthened status rests on the revenue acceleration and should be re-checked against segment operating income when it is available in the fiscal 2026 10-K [4].",
+        "T3: Gross margin holds near 68% even as AI rack sales grow, so the margin expansion lasts.": "GAAP gross margin was 68% in Q1, 69% in Q2 and 69% in Q3 as stated in the 10-Qs [2], each above the 66% signpost and far above the 63% invalidation level. In Q3, products reached 82% of revenue against 70% a year earlier and gross margin still rose to 69% from 67% [2], which tests the compression the annual filing expected [4]. No gross margin guidance was given for Q4 [1].",
+        "T4: Earnings estimates keep rising, so the current valuation stays supported by consensus rather than requiring a higher": "FY2027 EPS consensus is $19.33 [3], down 1.0% over 90 days, with 2 analysts raising and none cutting in the last 30 days [3]. It sits 1.7% above the $19 floor, and the analyst range runs from $17.47 to $22.44 [3]. FY2026 EPS consensus is $11.65 against $11.62 90 days earlier [3]. At $300.86 the forward P/E is 25.8x on FY2026 [3], well below the 40x invalidation level. All four last quarters beat EPS estimates by 1.3% to 4.4% [3]."
+      },
+      "review_date": "2026-11-26",
+      "committee": null,
+      "model": {
+        "date": "2026-12-03",
+        "pt": 283.4120226436563,
+        "rating": "SELL",
+        "ret": -0.1638552340418163,
+        "price": 342.06,
+        "cur": "USD",
+        "bear": 210.8994152484206,
+        "bull": 352.8444574254083
+      },
+      "sentiment": -1,
+      "period_ar": 0.10892982696525833,
+      "stories": [
+        {
+          "title": "Google TPU order report pressures Broadcom shares",
+          "status": "new",
+          "since": "2026-11-24",
+          "last_update": "2026-11-24"
+        },
+        {
+          "title": "Anthropic IPO investment and lease commitment",
+          "status": "new",
+          "since": "2026-11-25",
+          "last_update": "2026-11-25"
+        },
+        {
+          "title": "Financing terms for Broadcom's OpenAI chips",
+          "status": "new",
+          "since": "2026-12-02",
+          "last_update": "2026-12-02"
+        }
+      ],
+      "news_note": {
+        "action": "review",
+        "ticker": "AVGO",
+        "note": "Reports showed SB Energy faces high-teens borrowing rates to finance a Texas data center for OpenAI's Broadcom chips, raising customer financing questions [1]. Shares still outperformed MSCI ACWI by +10.9% (+0.4% CAR[0,+1]) [1]."
+      },
+      "next_earnings": "2026-12-09"
+    },
+    {
+      "ticker": "MA",
+      "name": "Mastercard Incorporated",
+      "weight": 0.044049073888567325,
+      "risk_contrib": 0.024558459180627303,
+      "ret_1y": 0.3023281522233028,
+      "level": "read",
+      "triggers": [
+        {
+          "level": "read",
+          "code": "news_thesis_alert",
+          "text": "News at risk a thesis: Blended revenue growth stays at or above 13% in FY2026 [2]. - Management flagged a larger FX headwind to Q4 revenue from a stronger dollar despite stable spending [1].",
+          "source": "news digest 2026-12-03"
+        },
+        {
+          "level": "read",
+          "code": "thesis_weakened",
+          "text": "Thesis weakened: T1: Value-added services will keep outgrowing the payment network, so blended revenue growth stays at or above 13% in FY2026.",
+          "source": "earnings review 2026-11-26"
+        },
+        {
+          "level": "none",
+          "code": "analyst_positive",
+          "text": "Positive analyst revisions over 90 days",
+          "source": "news signals 2026-12-03"
+        },
+        {
+          "level": "read",
+          "code": "story_escalating",
+          "text": "Escalating story: Card interchange fee settlement under court review",
+          "source": "news signals 2026-12-03"
+        }
+      ],
+      "theses": [
+        {
+          "thesis": "T1: Value-added services will keep outgrowing the payment network, so blended revenue growth stays at or above 13% in FY2026.",
+          "signpost": "VAS net revenue growth at or above 20% in each 2026 quarterly filing; invalidated by VAS growth below 15% in two consecutive quarters or FY2026 reported revenue growth below 12%.",
+          "status": "weakened",
+          "history": {
+            "Q1 FY2026": "weakened",
+            "Q2 FY2026": "intact",
+            "Q3 FY2026": "weakened"
+          }
+        },
+        {
+          "thesis": "T2: Operating leverage persists: operating margin stays at or above 57% in FY2026 as adjusted opex grows slower than revenue.",
+          "signpost": "Quarterly operating margin at or above 57% and adjusted opex growth below revenue growth in each 2026 10-Q; invalidated by FY2026 operating margin below 55% or adjusted opex growth above revenue growth in two consecutive quarters.",
+          "status": "intact",
+          "history": {
+            "Q1 FY2026": "intact",
+            "Q2 FY2026": "strengthened",
+            "Q3 FY2026": "intact"
+          }
+        },
+        {
+          "thesis": "T3: Returns will lag the cost of capital unless revenue compounds near 13.5% a year, because the current price already assumes that growth.",
+          "signpost": "FY2026 reported revenue growth of at least 13.5% and FY2026 EPS of at least $20.00, confirmed in the FY2026 10-K; invalidated by FY2026 revenue growth below 12% or FY2027 consensus revenue below $41.4 billion.",
+          "status": "intact",
+          "history": {
+            "Q1 FY2026": "intact",
+            "Q2 FY2026": "intact",
+            "Q3 FY2026": "intact"
+          }
+        },
+        {
+          "thesis": "T4: Regulatory action on interchange and switching is the main threat to growth, and tightening in a major market would push growth below consensus.",
+          "signpost": "A new interchange or cross-border switching rule adopted in a major market, or the Regulation II court outcome, reported in quarterly filings.",
+          "status": "intact",
+          "history": {
+            "Q1 FY2026": "intact",
+            "Q2 FY2026": "intact",
+            "Q3 FY2026": "intact"
+          }
+        }
+      ],
+      "evidence": {
+        "T1: Value-added services will keep outgrowing the payment network, so blended revenue growth stays at or above 13% in FY": "Reported VAS growth was 22% in Q1 (signpost met, but 18% currency-neutral), 20% in Q2 and 19% in Q3, so the Q3 signpost was missed [1]. Blended reported net revenue growth was 16%, 14% and 14%, and 15% year to date, above the 13% and 12% thresholds [1][2]. The Q1 status is carried from the thesis log, which recorded it as weakened [4].",
+        "T2: Operating leverage persists: operating margin stays at or above 57% in FY2026 as adjusted opex grows slower than rev": "GAAP operating margin was 58.4%, 60.2% and 59.8%, all above 57%; adjusted opex grew 11%, 11% and 12% against revenue growth of 16%, 14% and 14% [1][2]. Q2 is the strongest quarter, and Q3 was 0.4 points below Q2 on a GAAP basis [1]. The Q2 strengthening is carried from the thesis log [4].",
+        "T3: Returns will lag the cost of capital unless revenue compounds near 13.5% a year, because the current price already a": "Nine-month reported revenue growth is 15%, and consensus FY2026 revenue is $37.4 billion (+14.0%) with EPS of $20.06 [1][3]. Consensus FY2027 revenue is $42.1 billion, above the $41.4 billion invalidation line [3]. The share price rose to $659.97 from $646.59 at the 10-K, and the forward P/E is 32.9x, so the price still assumes the growth [3][4]. The reverse DCF implied growth is 13.8%, above the 13.5% in the baseline (illustrative) [3].",
+        "T4: Regulatory action on interchange and switching is the main threat to growth, and tightening in a major market would ": "The three filings and releases report no new interchange or switching rule adopted in a major market, and no Regulation II court outcome [1][2]. Litigation charges were $0, $82 million and $74 million in the three quarters, $156 million for nine months, against $330 million a year earlier, so the FY2026 litigation invalidation threshold of $504 million is on track to be met [1][2]. Charges were settlements with opted-out US merchants and ATM surcharge complaints, not new rules [2]."
+      },
+      "review_date": "2026-11-26",
+      "committee": null,
+      "model": {
+        "date": "2026-12-03",
+        "pt": 563.507355747873,
+        "rating": "SELL",
+        "ret": -0.14882559675452312,
+        "price": 666.735,
+        "cur": "USD",
+        "bear": 402.39916745034,
+        "bull": 719.285863745003
+      },
+      "sentiment": 0,
+      "period_ar": -0.026095257165063446,
+      "stories": [
+        {
+          "title": "Cyberattack on third-party vendors exposes customer data",
+          "status": "ongoing",
+          "since": "2026-11-19",
+          "last_update": "2026-11-24"
+        },
+        {
+          "title": "Card interchange fee settlement under court review",
+          "status": "escalating",
+          "since": "2026-11-20",
+          "last_update": "2026-11-25"
+        },
+        {
+          "title": "Mastercard reports 14% revenue growth",
+          "status": "new",
+          "since": "2026-11-24",
+          "last_update": "2026-11-24"
+        }
+      ],
+      "news_note": {
+        "note": "UK PSR tightened oversight, requiring 2024-2026 UK financial reports, and management flagged a larger Q4 FX revenue headwind despite healthy spending [1]. Mastercard also authorized a $16 billion buyback and $1.00 quarterly dividend [1].",
+        "ticker": "MA",
+        "action": "no action"
+      },
+      "next_earnings": "2027-01-28"
+    },
+    {
+      "ticker": "V",
+      "name": "Visa Inc.",
+      "weight": 0.03994542276860663,
+      "risk_contrib": 0.021719650061287715,
+      "ret_1y": 0.41392046591807397,
+      "level": "read",
+      "triggers": [
+        {
+          "level": "read",
+          "code": "news_thesis_alert",
+          "text": "News at risk a thesis: Litigation and fee regulation will not dent Visa's volume in FY2027 [2]. - UK PSR tightened oversight, requiring Visa to file 2024-2026 UK financial statements by December 2027 [1].",
+          "source": "news digest 2026-12-03"
+        },
+        {
+          "level": "none",
+          "code": "analyst_positive",
+          "text": "Positive analyst revisions over 90 days",
+          "source": "news signals 2026-12-03"
+        }
+      ],
+      "theses": [],
+      "evidence": {},
+      "review_date": null,
+      "committee": null,
+      "model": {
+        "date": "2026-12-03",
+        "pt": 358.7881942954482,
+        "rating": "SELL",
+        "ret": -0.15922304192312584,
+        "price": 430.42,
+        "cur": "USD",
+        "bear": 261.8343644782,
+        "bull": 452.55718349305965
+      },
+      "sentiment": 2,
+      "period_ar": -0.022445547054856352,
+      "stories": [
+        {
+          "title": "Visa management change disclosed in 8-K",
+          "status": "new",
+          "since": "2026-11-23",
+          "last_update": "2026-11-23"
+        },
+        {
+          "title": "Visa expands partnerships and launches new products",
+          "status": "ongoing",
+          "since": "2026-11-23",
+          "last_update": "2026-12-03"
+        },
+        {
+          "title": "UBS sees tokenized payments benefiting Visa",
+          "status": "new",
+          "since": "2026-11-24",
+          "last_update": "2026-11-24"
+        }
+      ],
+      "news_note": {
+        "note": "Visa completed its $2.4 billion BioCatch acquisition and won processing deals with Arvest Bank, barq, and Everli [1]. However, UK PSR oversight tightened, requiring 2024-2026 financial filings by December 2027 [1].",
+        "ticker": "V",
+        "action": "no action"
+      },
+      "next_earnings": "2027-01-26"
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA Corporation",
+      "weight": 0.03791114495019127,
+      "risk_contrib": 0.048421743289007044,
+      "ret_1y": -0.09549783969283354,
+      "level": "read",
+      "triggers": [
+        {
+          "level": "read",
+          "code": "thesis_weakened",
+          "text": "Thesis weakened: T4: Free cash flow and net cash can absorb the China and customer shocks without strain.",
+          "source": "earnings review 2026-11-26"
+        },
+        {
+          "level": "read",
+          "code": "analyst_negative",
+          "text": "Negative analyst revisions over 90 days",
+          "source": "news signals 2026-12-03"
+        },
+        {
+          "level": "read",
+          "code": "story_escalating",
+          "text": "Escalating story: Lawmaker and California scrutiny of Nvidia",
+          "source": "news signals 2026-12-03"
+        },
+        {
+          "level": "none",
+          "code": "thesis_strengthened",
+          "text": "Thesis strengthened: T3: The stock is priced for a steep growth fade, so returns depend on consensus EPS being delivered.",
+          "source": "earnings review 2026-11-26"
+        }
+      ],
+      "theses": [
+        {
+          "thesis": "T1: Data center demand keeps NVIDIA's growth well above peers through fiscal 2027.",
+          "signpost": "Data Center revenue growth above 50% year over year in each FY2027 quarter reported, and Rubin production shipments starting in the second half of FY2027 [1][3].",
+          "status": "intact",
+          "history": {
+            "Q1 FY2027": "strengthened",
+            "Q2 FY2027": "intact"
+          }
+        },
+        {
+          "thesis": "T2: Gross margin recovers above 72% as Blackwell yields mature and the H20 charge does not recur.",
+          "signpost": "Quarterly gross margin back above 72% by the end of FY2027 (January 2027) [1].",
+          "status": "intact",
+          "history": {
+            "Q1 FY2027": "strengthened",
+            "Q2 FY2027": "intact"
+          }
+        },
+        {
+          "thesis": "T3: The stock is priced for a steep growth fade, so returns depend on consensus EPS being delivered.",
+          "signpost": "FY2027 EPS at or above the $9.67 consensus, and the FY2028 EPS estimate holding above $16 through the FY2027 year-end [3].",
+          "status": "strengthened",
+          "history": {
+            "Q1 FY2027": "intact",
+            "Q2 FY2027": "strengthened"
+          }
+        },
+        {
+          "thesis": "T4: Free cash flow and net cash can absorb the China and customer shocks without strain.",
+          "signpost": "Net cash stays positive in each FY2027 quarter, and any H200 revenue is disclosed in the first half of FY2027 [1][2].",
+          "status": "weakened",
+          "history": {
+            "Q1 FY2027": "intact",
+            "Q2 FY2027": "weakened"
+          }
+        }
+      ],
+      "evidence": {
+        "T1: Data center demand keeps NVIDIA's growth well above peers through fiscal 2027.": "Q1 Data Center revenue was $75.2bn, up 92% year over year [2], well above the 50% signpost. For Q2, total revenue rose 105.9% year over year [3]; the Q2 Data Center segment figure was not in the retrieved text, so it is not verified. The Q2 10-Q states Vera Rubin began production shipments in Q3 FY2027, which is inside H2 FY2027 as the signpost requires [2].",
+        "T2: Gross margin recovers above 72% as Blackwell yields mature and the H20 charge does not recur.": "Gross margin was 74.9% in Q1 against 60.5% a year earlier, with the prior-year $4.5bn H20 charge not recurring [2]. Q2 gross margin was 75.0% against 72.4% a year earlier [3], so the 72% signpost has been met in both quarters. Held, not extended: Q2 was flat on Q1, so the trend is stable rather than rising.",
+        "T3: The stock is priced for a steep growth fade, so returns depend on consensus EPS being delivered.": "FY2027 EPS consensus is $9.67, up 4.0% from $9.30 90 days ago, and FY2028 consensus is $16.61, up 27.7% from $13.00 over 90 days, with 7 upward and 0 downward revisions in the last 30 days [3]. Reverse DCF growth is 25.6% against the invalidation level of growth above 30% [4], and the current EV is $3.54tn [3]. Illustrative only: at the FY2028 consensus EPS, the forward P/E is 9.0x at $149.30 [3]. FY2028 consensus range is wide, from $12.27 to $18.79 [3].",
+        "T4: Free cash flow and net cash can absorb the China and customer shocks without strain.": "Net cash was $68.2bn in Q1 and $24.1bn in Q2, still positive [2][3]. Net cash fell from $43.4bn a year earlier to $24.1bn in Q2, and total debt rose to $38.4bn from $11.0bn at year-end [2][3]. Q2 free cash flow margin was 22.2% against 28.8%, and days sales outstanding rose to 60 from 54 [3]. The Q1 10-Q says no H200 revenue had been generated yet [2]; the Q2 H200 disclosure was not in the retrieved text. The China Hopper shipments were zero in Q1 [2]."
+      },
+      "review_date": "2026-11-26",
+      "committee": null,
+      "model": {
+        "date": "2026-12-03",
+        "pt": 172.47980214935896,
+        "rating": "BUY",
+        "ret": 0.15493423534859502,
+        "price": 150.2,
+        "cur": "USD",
+        "bear": 133.95423265039062,
+        "bull": 208.72624903240785
+      },
+      "sentiment": -2,
+      "period_ar": -0.026375073495290113,
+      "stories": [
+        {
+          "title": "SEC accounting probe and CEO transition",
+          "status": "ongoing",
+          "since": "2026-11-22",
+          "last_update": "2026-11-25"
+        },
+        {
+          "title": "Lawmaker and California scrutiny of Nvidia",
+          "status": "escalating",
+          "since": "2026-11-22",
+          "last_update": "2026-11-25"
+        },
+        {
+          "title": "Rising GPU prices for older Nvidia chips",
+          "status": "new",
+          "since": "2026-11-22",
+          "last_update": "2026-11-22"
+        }
+      ],
+      "news_note": {
+        "ticker": "NVDA",
+        "action": "review",
+        "note": "CEO Jensen Huang testified before the US Senate, acknowledging chips were smuggled into China and that a personal affair continued despite the Megaspeed probe [1]. Shares dipped -0.9% CAR[0,+1] on the day [1]."
+      },
+      "next_earnings": "2027-02-24"
+    },
+    {
+      "ticker": "TSM",
+      "name": "Taiwan Semiconductor Manufactur",
+      "weight": 0.04380141482529258,
+      "risk_contrib": 0.04622223888362845,
+      "ret_1y": 0.3821472059553406,
+      "level": "none",
+      "triggers": [
+        {
+          "level": "none",
+          "code": "thesis_strengthened",
+          "text": "Thesis strengthened: T2: Operating cash flow can fund the 2026 capex plan without a rise in debt, so the balance sheet stays net-cash.",
+          "source": "earnings review 2026-11-25"
+        }
+      ],
+      "theses": [
+        {
+          "thesis": "T1: Advanced-node and HPC mix keeps gross margin near 60% through 2026, so margin is not a cyclical casualty of the capex cycle.",
+          "signpost": "Reported quarterly gross margin at or above 58% in each 2026 quarter, confirmed in Q4 2026 results (early 2027). Invalidated by a gross margin at or below 56.1%, or a fall in 7nm-and-below share of wafer revenue.",
+          "status": "intact",
+          "history": {
+            "Q1 FY2026": "intact",
+            "Q2 FY2026": "strengthened",
+            "Q3 FY2026": "intact"
+          }
+        },
+        {
+          "thesis": "T2: Operating cash flow can fund the 2026 capex plan without a rise in debt, so the balance sheet stays net-cash.",
+          "signpost": "Trailing free cash flow above about NT$1.3 trillion in the Q4 2026 filing, with total debt flat near NT$1.06 trillion. Invalidated by total debt rising materially or net cash falling below NT$2 trillion.",
+          "status": "strengthened",
+          "history": {
+            "Q1 FY2026": "intact",
+            "Q2 FY2026": "intact",
+            "Q3 FY2026": "strengthened"
+          }
+        },
+        {
+          "thesis": "T3: Consensus earnings revisions keep rising, so the stock can grow into its forward multiple rather than rely only on rerating.",
+          "signpost": "FY2027 EPS consensus holding at or above US$23 and at least one more quarterly EPS beat in the Q4 2026 results (early 2027). Invalidated by a quarterly EPS miss, or more estimate cuts than raises over 30 days.",
+          "status": "intact",
+          "history": {
+            "Q1 FY2026": "intact",
+            "Q2 FY2026": "strengthened",
+            "Q3 FY2026": "intact"
+          }
+        }
+      ],
+      "evidence": {
+        "T1: Advanced-node and HPC mix keeps gross margin near 60% through 2026, so margin is not a cyclical casualty of the cape": "Gross margin was 66.2% in Q1, 67.7% in Q2 and 66.4% in Q3, all above the 58% signpost [1][3]. Advanced nodes rose from 74% to 77% to 79% of wafer revenue [1]. Q2 is strengthened because both gross margin and advanced share rose. Q3 is intact because gross margin eased from Q2 with no cause given in the release, though the advanced share still rose.",
+        "T2: Operating cash flow can fund the 2026 capex plan without a rise in debt, so the balance sheet stays net-cash.": "Net cash was NT$2.36 trillion in Q1, NT$2.53 trillion in Q2 and NT$3.03 trillion in Q3, all above the NT$2 trillion limit [2][3]. At Q3 total debt was NT$1.066 trillion, flat against NT$1.065 trillion at FY2025 year end, and trailing free cash flow was NT$1.46 trillion, above the NT$1.3 trillion signpost [2][3]. Q2 is intact because the quarterly free cash flow margin fell to 21.6%, though net cash still rose.",
+        "T3: Consensus earnings revisions keep rising, so the stock can grow into its forward multiple rather than rely only on r": "EPS beat consensus by 4.7% in Q1, 10.9% in Q2 and 1.7% in Q3 [3]. FY2027 consensus is US$23.39, up from US$21.28 90 days ago, but it was US$21.92 30 days ago, so the US$23 signpost was only recently cleared [3]. Revisions were 10 up and 2 down for FY2027 in the last 30 days [3]. Q2 is strengthened by the 10.9% beat; Q3 is intact because the beat narrowed to 1.7% and the signpost headroom is small."
+      },
+      "review_date": "2026-11-25",
+      "committee": null,
+      "model": {
+        "date": "2026-12-03",
+        "pt": 7278.193079532339,
+        "rating": "BUY",
+        "ret": 18.48988064537735,
+        "price": 373.63,
+        "cur": "USD",
+        "bear": 5332.915737032505,
+        "bull": 9152.802014203897
+      },
+      "sentiment": 3,
+      "period_ar": 0.06314592480213443,
+      "stories": [
+        {
+          "title": "Pauses advanced chip shipments to China",
+          "status": "new",
+          "since": "2026-11-21",
+          "last_update": "2026-11-21"
+        },
+        {
+          "title": "Shares jump on Nvidia CEO AI foundry comments",
+          "status": "new",
+          "since": "2026-11-23",
+          "last_update": "2026-11-23"
+        },
+        {
+          "title": "Texas chip plant depends on two tax breaks",
+          "status": "new",
+          "since": "2026-11-24",
+          "last_update": "2026-11-24"
+        }
+      ],
+      "news_note": {
+        "action": "no action",
+        "note": "Proposed US tariffs on Taiwan (15-25%) spared chips, lifting shares +4.2% CAR[0,+1] [1]. TSMC also reached version 0.9 of its A14 process kit (+5.4% CAR[0,+1]) and saw Ayar Labs and MediaTek tape out on COUPE [1].",
+        "ticker": "TSM"
+      },
+      "next_earnings": "2027-01-14"
+    }
+  ],
+  "portfolio": [
+    {
+      "level": "read",
+      "text": "Sector Financial Services at 50.6% is above the 35% sector limit"
+    },
+    {
+      "level": "read",
+      "text": "Sector Technology at 42.2% is above the 35% sector limit"
+    },
+    {
+      "level": "read",
+      "text": "Top five positions hold 77.1% of the portfolio"
+    },
+    {
+      "level": "read",
+      "text": "Last 12 months: portfolio -10.7% vs MSCI ACWI +18.3% (TTWROR)"
+    }
+  ],
+  "gaps": [
+    "FICO: annual report exists but no earnings review yet",
+    "V: annual report exists but no earnings review yet"
+  ],
+  "snapshot_date": "2026-12-03",
+  "news_date": "2026-12-03",
+  "digest_date": "2026-12-03",
+  "performance": {
+    "start": "2017-02-13",
+    "ttwror_pa": 0.16100194172109705,
+    "bench_ttwror_pa": null,
+    "periods": {
+      "YTD": {
+        "ttwror": -0.112387168677624,
+        "bench": 0.18420574491597597,
+        "diff": -0.29659291359359996,
+        "mwr": -0.11270203251528899
+      },
+      "1 year": {
+        "ttwror": -0.1070436676252654,
+        "bench": 0.18325417317429737,
+        "diff": -0.2902978407995628,
+        "mwr": -0.10683645233158501
+      },
+      "3 years": {
+        "ttwror": 0.04579710865556841,
+        "bench": 0.1794409603703826,
+        "diff": -0.1336438517148142,
+        "mwr": 0.045900862814235555
+      },
+      "5 years": {
+        "ttwror": 0.082598107228262,
+        "bench": 0.11131125398963615,
+        "diff": -0.028713146761374153,
+        "mwr": 0.08262220028522582
+      },
+      "Since start": {
+        "ttwror": 0.16100194172109705,
+        "bench": 0.11448672119402747,
+        "diff": 0.04651522052706958,
+        "mwr": 0.16100944030551567
+      }
+    },
+    "mistakes": [
+      {
+        "date": "2023-05-15",
+        "type": "buy",
+        "ticker": "INTU",
+        "impact_eur": -9742.996167398185,
+        "kind": "buy that lagged the index over its holding period"
+      },
+      {
+        "date": "2021-08-16",
+        "type": "buy",
+        "ticker": "AMZN",
+        "impact_eur": -7227.998565776185,
+        "kind": "buy that lagged the index over its holding period"
+      },
+      {
+        "date": "2023-08-14",
+        "type": "buy",
+        "ticker": "SPGI",
+        "impact_eur": -4401.768240714062,
+        "kind": "buy that lagged the index over its holding period"
+      },
+      {
+        "date": "2023-05-15",
+        "type": "sell",
+        "ticker": "AMZN",
+        "impact_eur": -5457.666439280416,
+        "kind": "sale followed by outperformance of the stock (sold too early)"
+      },
+      {
+        "date": "2026-08-14",
+        "type": "sell",
+        "ticker": "MA",
+        "impact_eur": -3852.983594470556,
+        "kind": "sale followed by outperformance of the stock (sold too early)"
+      }
+    ]
+  },
+  "structure": {
+    "sector": {
+      "Financial Services": 0.5062293756592517,
+      "Technology": 0.4220656189607268,
+      "Consumer Cyclical": 0.07170500538002168
+    },
+    "top5": 0.7705600455643873,
+    "effective_n": 6.755202364881873
+  },
+  "sector_cap": 0.35
+}
