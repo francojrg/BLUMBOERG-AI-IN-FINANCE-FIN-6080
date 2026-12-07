@@ -270,5 +270,57 @@
         "current_status": "intact"
       }
     ]
+  },
+  {
+    "date": "2026-12-07",
+    "fyear": "2025",
+    "quarters": [
+      "Q1 FY2026",
+      "Q2 FY2026",
+      "Q3 FY2026"
+    ],
+    "report": "../reports/MA_earnings_multi_claude-haiku-5.5\\MA_multi_quarter_update.pdf",
+    "theses": [
+      {
+        "thesis": "T1: Value-added services keep outgrowing the payment network, so blended revenue growth stays at or above 13% in FY2026.",
+        "signpost": "VAS net revenue growth at or above 20% in each 2026 quarterly filing; invalidated by VAS growth below 15% in two consecutive quarters or FY2026 reported revenue growth below 12%.",
+        "statuses": {
+          "Q1 FY2026": "weakened",
+          "Q2 FY2026": "intact",
+          "Q3 FY2026": "weakened"
+        },
+        "current_status": "weakened"
+      },
+      {
+        "thesis": "T2: Operating leverage persists: operating margin stays at or above 57% in FY2026 as adjusted opex grows slower than revenue.",
+        "signpost": "Quarterly operating margin at or above 57% and adjusted opex growth below revenue growth in each 2026 10-Q; invalidated by FY2026 operating margin below 55% or adjusted opex growth above revenue growth in two consecutive quarters.",
+        "statuses": {
+          "Q1 FY2026": "intact",
+          "Q2 FY2026": "strengthened",
+          "Q3 FY2026": "intact"
+        },
+        "current_status": "intact"
+      },
+      {
+        "thesis": "T3: Returns lag the cost of capital unless revenue compounds near 13.5% a year, because the current price already assumes that growth.",
+        "signpost": "FY2026 reported revenue growth of at least 13.5% and FY2026 EPS of at least $20.00, confirmed in the FY2026 10-K; invalidated by FY2026 revenue growth below 12% or FY2027 consensus revenue below $41.4 billion.",
+        "statuses": {
+          "Q1 FY2026": "intact",
+          "Q2 FY2026": "intact",
+          "Q3 FY2026": "intact"
+        },
+        "current_status": "intact"
+      },
+      {
+        "thesis": "T4: Regulatory action on interchange and switching is the main threat to growth, and tightening in a major market would push growth below consensus.",
+        "signpost": "A new interchange or cross-border switching rule adopted in a major market, or the Regulation II court outcome, reported in quarterly filings.",
+        "statuses": {
+          "Q1 FY2026": "intact",
+          "Q2 FY2026": "intact",
+          "Q3 FY2026": "intact"
+        },
+        "current_status": "intact"
+      }
+    ]
   }
 ]

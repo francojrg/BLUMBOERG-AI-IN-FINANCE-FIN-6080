@@ -4542,5 +4542,145 @@
   "id": "AVGO_earnings_2026-12-04_890f54",
   "pdf": "reports/archive/AVGO/AVGO_earnings_2026-12-04_890f54/AVGO_multi_quarter_update.pdf",
   "args": "reports/archive/AVGO/AVGO_earnings_2026-12-04_890f54/AVGO_multi_quarter_update_build_args.json"
+ },
+ {
+  "ticker": "MA",
+  "kind": "annual",
+  "fy": "2025",
+  "date": "2026-12-07",
+  "fc_matched": 193,
+  "fc_total": 196,
+  "title": "Annual Report FY2025",
+  "headline": "I expect services growth to keep lifting margin: services grew 23% against 12% for the payment network.",
+  "theses": [
+   {
+    "thesis": "Services keep outgrowing the payment network, so services' share of net revenue keeps rising above its 2025 level.",
+    "status": "baseline",
+    "evidence": "Services grew 23% to $13,315 million against 12% for the network; services share rose to 40.6% (derived: 13,315 / 32,791) from 38.5% (derived: 10,832 / 28,167)."
+   },
+   {
+    "thesis": "Revenue growth of about 14% holds through 2027, so the current price is supported by delivery and not by a higher multiple.",
+    "status": "baseline",
+    "evidence": "Consensus growth is 14.0% for FY2026 and 12.6% for FY2027; historical three-year CAGR is 13.8%; reverse DCF implies 14.2%."
+   },
+   {
+    "thesis": "Operating margin holds at or above the 2025 level of 57.6% despite the higher tax rate and rising incentives.",
+    "status": "baseline",
+    "evidence": "Operating margin was 57.6%, up 2.3 points; effective tax rate rose to 19.4% from 15.6%; rebates rose 16% to $20,522 million."
+   },
+   {
+    "thesis": "Buybacks stay within free cash flow, so the rising debt does not fund shareholder returns.",
+    "status": "baseline",
+    "evidence": "Dividends and buybacks equalled 88.1% (derived: (11,727 + 2,756) / 16,433) of 2025 free cash flow; total debt rose to $19,000 million from $18,226 million. Latest quarter total debt was $23,938 million."
+   }
+  ],
+  "filing_date": "2026-02-11",
+  "md5": "28fc2cfc6ffa029f330804b32af9c4f0",
+  "id": "MA_annual_2026-12-07_28fc2c",
+  "pdf": "reports/archive/MA/MA_annual_2026-12-07_28fc2c/MA_2025_annual_report.pdf",
+  "args": "reports/archive/MA/MA_annual_2026-12-07_28fc2c/MA_2025_annual_report_build_args.json"
+ },
+ {
+  "ticker": "MA",
+  "kind": "earnings",
+  "fy": "2025",
+  "date": "2026-12-07",
+  "fc_matched": 188,
+  "fc_total": 188,
+  "title": "Earnings Review bis Q3 FY2026",
+  "quarters": [
+   "Q1 FY2026",
+   "Q2 FY2026",
+   "Q3 FY2026"
+  ],
+  "headline": "Mastercard grew net revenue 14-16% in each FY2026 quarter with rising margins; value-added services slowed to 19% in Q3, so thesis T1 is weakened while the other three stay intact.",
+  "theses": [
+   {
+    "thesis": "T1: Value-added services keep outgrowing the payment network, so blended revenue growth stays at or above 13% in FY2026.",
+    "status": "weakened",
+    "statuses": {
+     "Q1 FY2026": "weakened",
+     "Q2 FY2026": "intact",
+     "Q3 FY2026": "weakened"
+    },
+    "evidence": "Q1 VAS net revenue grew 22% (18% currency-neutral) and blended growth was 16%, so the Q1 figure met the signpost, yet the thesis log records Q1 as weakened; the data I have does not show the reason, so I keep the recorded status. Q2 VAS grew 20%, exactly at the signpost, and the status is intact. Q3 VAS grew 19%, below the 20% signpost, while blended growth of 14% is well above 13%. The invalidation test (VAS below 15% in two quarters) is not met. The Q4 release decides whether the slowdown continues."
+   },
+   {
+    "thesis": "T2: Operating leverage persists: operating margin stays at or above 57% in FY2026 as adjusted opex grows slower than revenue.",
+    "status": "intact",
+    "statuses": {
+     "Q1 FY2026": "intact",
+     "Q2 FY2026": "strengthened",
+     "Q3 FY2026": "intact"
+    },
+    "evidence": "GAAP operating margin was 58.4% in Q1, 60.2% in Q2 and 59.8% in Q3. Adjusted opex grew 11% against revenue growth of 16% in Q1, 11% against 14% in Q2, and 12% against 14% in Q3. Q2 is strengthened because the gap of 3 points was the widest of the three quarters; Q3 narrowed to 2 points, and the 10-Q attributes part of the Q3 result to a lower tax rate, which does not affect operating margin. The scorecard margins (59.1%, 61.7%, 61.0%) differ from the release figures and I use the releases."
+   },
+   {
+    "thesis": "T3: Returns lag the cost of capital unless revenue compounds near 13.5% a year, because the current price already assumes that growth.",
+    "status": "intact",
+    "statuses": {
+     "Q1 FY2026": "intact",
+     "Q2 FY2026": "intact",
+     "Q3 FY2026": "intact"
+    },
+    "evidence": "Nine-month revenue grew 15% reported and 13% currency-neutral, and nine-month diluted EPS was $14.59. The EPS signpost of $20.00 needs Q4 diluted EPS of at least 5.41 (derived: 20.00 - 14.59) against Q3's 5.28. Consensus FY2026 revenue is 37,370.4 million and EPS $20.06. The FY2027 consensus low end of 41,390.4 million sits just under the 41.4 billion invalidation level, while the mean is 42,090.3 million. The margin of safety on both signposts is narrow, so Q4 matters for T3."
+   },
+   {
+    "thesis": "T4: Regulatory action on interchange and switching is the main threat to growth, and tightening in a major market would push growth below consensus.",
+    "status": "intact",
+    "statuses": {
+     "Q1 FY2026": "intact",
+     "Q2 FY2026": "intact",
+     "Q3 FY2026": "intact"
+    },
+    "evidence": "The Q1 to Q3 releases and 10-Q MD&A report no new interchange or switching rule adopted in a major market. The legal items were settlements and provisions: an $82 million provision in Q2 covering the ATM non-discrimination complaints and merchant opt-out claims, and $74 million of settlements with opt-out merchants in Q3. The Q3 10-Q refers back to the 10-K for risk factors and reports no update. Revenue growth stayed at 14-16% reported, so the growth threat has not appeared in the numbers yet."
+   }
+  ],
+  "kpis": [
+   {
+    "name": "Net revenue",
+    "unit": "USD mn",
+    "values": {
+     "Q1 FY2026": 8398,
+     "Q2 FY2026": 9277,
+     "Q3 FY2026": 9807
+    },
+    "good": "up"
+   },
+   {
+    "name": "Operating income",
+    "unit": "USD mn",
+    "values": {
+     "Q1 FY2026": 4907,
+     "Q2 FY2026": 5587,
+     "Q3 FY2026": 5862
+    },
+    "good": "up"
+   },
+   {
+    "name": "Adjusted operating margin",
+    "unit": "%",
+    "values": {
+     "Q1 FY2026": 60.8,
+     "Q2 FY2026": 61.1,
+     "Q3 FY2026": 60.5
+    },
+    "good": "up"
+   },
+   {
+    "name": "Diluted EPS",
+    "unit": "USD",
+    "values": {
+     "Q1 FY2026": 4.35,
+     "Q2 FY2026": 4.97,
+     "Q3 FY2026": 5.28
+    },
+    "good": "up"
+   }
+  ],
+  "md5": "672bd9ae798d54a1c18ea36298e3a491",
+  "id": "MA_earnings_2026-12-07_672bd9",
+  "pdf": "reports/archive/MA/MA_earnings_2026-12-07_672bd9/MA_multi_quarter_update.pdf",
+  "args": "reports/archive/MA/MA_earnings_2026-12-07_672bd9/MA_multi_quarter_update_build_args.json"
  }
 ]

@@ -1,47 +1,32 @@
 {
  "ticker": "MA",
  "fyear": "2025",
- "created": "2026-12-04T12:26",
+ "created": "2026-12-07T14:42",
  "model": "anthropic/claude-haiku-5.5",
- "cost": 0.0012625,
- "annual_report": "../reports/MA_2025_claude-haiku-5.5/MA_2025_annual_report.pdf",
+ "cost": 0.0012958,
+ "annual_report": "../reports/MA_2025_claude-haiku-5.5_pipeline/MA_2025_annual_report.pdf",
  "theses": [
   {
    "id": "T1",
-   "thesis": "Value-added services keep outgrowing the payment network, lifting Mastercard's margins and mix.",
-   "signpost": "VAS net revenue growth at or above 15% excluding acquisitions in each 2026 quarterly report, with gross margin holding at or above its 2025 level of 77.9% (Q2 2026 results and onward).",
-   "short": "VAS outgrowth lifts margins and revenue mix",
+   "thesis": "Services keep outgrowing the payment network, so services' share of net revenue keeps rising above its 2025 level.",
+   "signpost": "FY2026 10-K shows services share above 40.6% and services growth above network growth [1].",
+   "short": "Services outgrow network, lifting services share",
    "milestones": [
     {
      "kpi": "Gross margin",
      "measure": "level",
      "op": ">=",
-     "threshold": 77.9,
+     "threshold": 77.0,
      "unit": "%",
-     "text": "Gross margin holds at or above the 2025 level of 77.9%, as in the VAS signpost (Q2 2026 on"
-    },
-    {
-     "kpi": "Adjusted operating margin",
-     "measure": "level",
-     "op": ">=",
-     "threshold": 59.0,
-     "unit": "%",
-     "text": "Adjusted operating margin stays at or above 59%, showing mix lifting profitability"
+     "text": "Gross margin >= 77% as services mix rises; FY2026 10-K services share above 40.6% and serv"
     }
    ]
   },
   {
    "id": "T2",
-   "thesis": "Earnings momentum continues, so consensus EPS estimates are achievable.",
-   "signpost": "FY2026 reported EPS at or above $20.06 in the February 2027 10-K, and the next quarterly EPS beat continues.",
-   "short": "Earnings momentum keeps consensus EPS achievable",
-   "milestones": []
-  },
-  {
-   "id": "T3",
-   "thesis": "At the current price, the stock returns less than its cost of capital unless revenue growth beats consensus for years.",
-   "signpost": "FY2026 revenue at or above the $37.4 billion consensus, with growth holding near 14% in the February 2027 10-K, and the stock price holding near $635.",
-   "short": "Valuation needs sustained revenue beats above consensus",
+   "thesis": "Revenue growth of about 14% holds through 2027, so the current price is supported by delivery and not by a higher multiple.",
+   "signpost": "FY2026 net revenue of at least $37.05 billion, the low end of consensus, in the FY2026 10-K [3].",
+   "short": "About 14% revenue growth through 2027",
    "milestones": [
     {
      "kpi": "Revenue growth y/y",
@@ -49,7 +34,47 @@
      "op": ">=",
      "threshold": 14.0,
      "unit": "%",
-     "text": "Revenue growth holds at or above 14% YoY, tracking the FY2026 growth signpost"
+     "text": "Revenue growth y/y >= 14% each quarter; FY2026 net revenue at least $37.05 billion, the lo"
+    }
+   ]
+  },
+  {
+   "id": "T3",
+   "thesis": "Operating margin holds at or above the 2025 level of 57.6% despite the higher tax rate and rising incentives.",
+   "signpost": "FY2026 operating margin stays at or above 57.6% in the FY2026 10-K [1].",
+   "short": "Operating margin holds at or above 57.6%",
+   "milestones": [
+    {
+     "kpi": "Operating margin",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 57.6,
+     "unit": "%",
+     "text": "Operating margin >= 57.6% despite higher tax rate and incentives; FY2026 10-K operating ma"
+    },
+    {
+     "kpi": "Adjusted operating margin",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 57.6,
+     "unit": "%",
+     "text": "Adjusted operating margin >= 57.6% on a like-for-like basis excluding one-offs"
+    }
+   ]
+  },
+  {
+   "id": "T4",
+   "thesis": "Buybacks stay within free cash flow, so the rising debt does not fund shareholder returns.",
+   "signpost": "Trailing-twelve-month dividends and buybacks at or below free cash flow in the Q1 2027 report [2].",
+   "short": "Buybacks funded within free cash flow",
+   "milestones": [
+    {
+     "kpi": "Free cash flow margin",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 40.0,
+     "unit": "%",
+     "text": "Free cash flow margin >= 40% so cash generation covers shareholder returns; TTM dividends "
     }
    ]
   }
@@ -58,17 +83,27 @@
   {
    "name": "Revenue growth y/y",
    "unit": "%",
-   "definition": "Percentage change in reported net revenue versus the same quarter a year earlier."
+   "definition": "Net revenue growth versus the same quarter a year earlier, in percent."
   },
   {
    "name": "Gross margin",
    "unit": "%",
-   "definition": "Gross profit as a percentage of net revenue, tracking value-added services mix."
+   "definition": "Gross profit as a percentage of net revenue."
+  },
+  {
+   "name": "Operating margin",
+   "unit": "%",
+   "definition": "GAAP operating income as a percentage of net revenue."
+  },
+  {
+   "name": "Free cash flow margin",
+   "unit": "%",
+   "definition": "Operating cash flow less capital expenditures, as a percentage of net revenue."
   },
   {
    "name": "Adjusted operating margin",
    "unit": "%",
-   "definition": "Operating income excluding one-off items as a percentage of net revenue."
+   "definition": "Operating income excluding non-recurring items, as a percentage of net revenue."
   }
  ]
 }

@@ -182,9 +182,60 @@ def load_records(t):
     return sorted([r for r in out if r and r.get("end")], key=lambda r: r["end"])
 
 
+def record_current(rec, book):
+    """True, wenn der Record gegen das aktuelle Thesis Book geschrieben wurde. Nach einem neuen Annual Report gibt es
+    ein neues Thesis Book; die Thesen-Nummern aelterer Records meinen dann andere Thesen."""
+    if not (book or {}).get("theses"):
+        return True
+    return str(rec.get("book_fy")) in ("None", str(book.get("fyear"))) and \
+        str(rec.get("created") or "9") >= str(book.get("created") or "")
+
+
+def current_theses(book):
+    """Thesen des Thesis Books, die noch gelten (ohne in der Workbench gestrichene)."""
+    return [x for x in (book or {}).get("theses") or [] if not x.get("retired")]
+
+
+def thesis_id(text, book, cut=0.8):
+    """Nummer (T1 ...) der These im Thesis Book, die denselben Text hat wie `text`; None, wenn keine passt.
+    Verglichen wird nur der Wortlaut (auch fruehere Fassungen aus der Workbench), nicht die Nummer: nach einem neuen
+    Annual Report traegt T2 eine andere These als zuvor."""
+    from difflib import SequenceMatcher
+    norm = lambda x: re.sub(r"[^a-z0-9]+", " ", str(x or "").lower()).strip()  # noqa: E731
+    raw = str(text or "")
+    m = re.match(r"\s*T(\d+)\s*[:.\-\u2013]\s*", raw)
+    body = norm(raw[m.end():] if m else raw)
+    best, score = None, 0.0
+    for x in (book or {}).get("theses") or []:
+        for b in [norm(x.get("thesis"))] + [norm(h.get("thesis")) for h in x.get("history") or []]:
+            if not b or not body:
+                continue
+            if body == b or (len(body) > 25 and (b.startswith(body) or body.startswith(b))):
+                sc = 1.0
+            else:
+                sc = SequenceMatcher(None, body, b).ratio()
+            if sc > score:
+                best, score = x.get("id"), sc
+    return best if score >= cut else None
+
+
+def book_is_current(t, book=None):
+    """True, wenn das Thesis Book zum neuesten Annual Report gehoert (dessen Thesen stehen alle im Book)."""
+    book = book if book is not None else (load_book(t) or {})
+    if not book.get("theses"):
+        return False
+    try:
+        th = _theses(_annual(t.upper()))
+    except Exception:
+        return True
+    return all(thesis_id(x["thesis"], book) for x in th) if th else True
+
+
 def missing_releases(t, releases, tenk_period):
-    """Pressemitteilungen seit dem Geschaeftsjahresende (inkl. Q4), fuer die noch kein Quarter Record existiert."""
-    have = {r.get("release_date") for r in load_records(t) if r.get("theses")}     # ohne Thesen-Status = unvollstaendig, neu machen
+    """Pressemitteilungen seit dem Geschaeftsjahresende (inkl. Q4), fuer die kein aktueller Quarter Record existiert.
+    Records ohne Thesen-Status oder aus der Zeit vor dem aktuellen Thesis Book zaehlen als fehlend."""
+    book = load_book(t)
+    have = {r.get("release_date") for r in load_records(t) if r.get("theses") and record_current(r, book)}
     return sorted(d for d in releases if tenk_period and d > str(tenk_period) and d not in have)
 
 
@@ -380,13 +431,20 @@ def review_quarter(t, release_date, fyear, model=None, llm=None):
            "created": datetime.now().isoformat(timespec="minutes"), "model": model, "cost": cost,
            "headline": str(j.get("headline") or "")[:200], "summary": str(j.get("summary") or "")[:1200],
            "guidance": str(j.get("guidance") or "")[:500], "narrative": narrative,
-           "risks": [str(s)[:240] for s in (j.get("risks") or [])][:3], "theses": theses, "kpis": kpis,
+           "risks": [str(s)[:240] for s in (j.get("risks") or [])][:3], "theses": theses,
+           "thesis_texts": [{"id": x["id"], "thesis": x.get("thesis"), "short": x.get("short"),
+                             "milestones": x.get("milestones") or []} for x in book["theses"]], "kpis": kpis,
            "metrics": {k: {"value": v["value"], "year_ago": v["year_ago"], "unit": v["unit"]} for k, v in metrics.items()},
            "metrics_source": msrc,
            "fc": fc, "sources": {"release": rel.get("url"), "release_filed": rel.get("filing_date"),
                                  "tenq": tenq.get("url") if tenq else None}}
     (QREC / t).mkdir(parents=True, exist_ok=True)
     json.dump(rec, open(QREC / t / f"{t}_{label.replace(' ', '_')}.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    try:                                                   # einseitiges PDF des Quartals, ohne Modellaufruf
+        from . import quarter_pdf
+        quarter_pdf.build_file(QREC / t / f"{t}_{label.replace(' ', '_')}.json")
+    except Exception:
+        pass
     return rec
 
 
@@ -434,11 +492,13 @@ def tracker(t, news=None):
     for r in recs:
         out["records"].append({"label": r["label"], "end": r["end"], "headline": r.get("headline"), "summary": r.get("summary"),
                                "guidance": r.get("guidance"), "narrative": r.get("narrative") or [], "risks": r.get("risks") or [],
-                               "fc": r.get("fc") or {}, "release": (r.get("sources") or {}).get("release")})
+                               "fc": r.get("fc") or {}, "release": (r.get("sources") or {}).get("release"),
+                               "stale": not record_current(r, book)})
+    out["stale"] = [r["label"] for r in recs if not record_current(r, book)]
     for th in (book or {}).get("theses") or []:
         tl = []
         for r in recs:
-            same = r.get("book_fy") in (None, book.get("fyear"))      # Thesen eines aelteren Thesis Books nicht mischen
+            same = record_current(r, book)                 # Records eines aelteren Thesis Books nicht mischen
             x = next((y for y in r.get("theses") or [] if y["id"] == th["id"]), None) if same else None
             tl.append({"q": r["label"], "status": x["status"] if x else None, "evidence": x["evidence"] if x else ""})
         ms = []

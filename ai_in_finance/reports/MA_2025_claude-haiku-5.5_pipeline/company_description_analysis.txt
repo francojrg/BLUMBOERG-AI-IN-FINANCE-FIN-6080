@@ -1,0 +1,19 @@
+**Company overview and industry**
+
+Incorporated in Delaware in May 2001, Mastercard is a technology company in the global payments industry. It operates a four-party payments network that switches (authorizes, clears and settles) transactions, and it also offers value-added services. It does not issue cards, extend credit or set the rates charged to account holders. 2025 GAAP net revenue was $32,791 million, up 16% from $28,167 million in 2024, with a GAAP operating margin of 57.6%.
+
+**Core strengths and key products**
+
+Revenue is split between the payment network ($19,476 million, up 12%) and value-added services and solutions ($13,315 million, up 23%). The payment network accounts for 59.4% of net revenue (derived: payment network 19,476 / net revenue 32,791), and value-added services for 40.6% (derived: value-added services 13,315 / net revenue 32,791). Stated advantages include the global network, the franchise model with its settlement guarantee, multi-rail capabilities, and brand recognition. Key products include consumer credit, debit and prepaid programs, commercial payments, Mastercard Move for money movement, security solutions, and open finance.
+
+**Market position, geography and customers**
+
+The filing does not report Mastercard's market share. It names Visa, American Express, JCB, China UnionPay and Discover as general-purpose competitors, and notes that some have more share in certain jurisdictions. Outside the United States, Mastercard-branded GDV grew 10% in 2025 (local currency), against 6% in the United States. No country other than the United States generated more than 10% of net revenue. The five largest customers contributed about $6.9 billion, or 21%, of net revenue, and losing any of them could adversely affect revenue.
+
+**Trends, challenges and strategic response**
+
+Key challenges include real-time account-based payments, government-backed payment systems, stablecoins, interchange regulation (including conflicting U.S. court rulings on the Regulation II cap), and New Zealand's cross-border interchange caps effective May 2026. The 2025 effective tax rate rose to 19.4% from 15.6%, mainly due to the Singapore tax change and the 15% Pillar 2 minimum tax. Litigation provisions were $504 million in 2025. Recent initiatives include Mastercard Agent Pay, Mastercard Threat Intelligence (with Recorded Future), Merchant Cloud, and stablecoin settlement through Mastercard Move. The company returned $17.6 billion to stockholders in 2025, including $11.7 billion of share repurchases.
+
+**Summary**
+
+Mastercard grew 2025 net revenue 16% to $32.8 billion, with value-added services growing faster (23%) than the payment network (12%). Growth outside the United States (10%) outpaced the United States (6%), but five customers supply 21% of revenue. The main pressures are regulation, real-time and digital payment alternatives, and a higher tax rate. The filing gives no market share figures, so market position cannot be measured from it.

@@ -218,10 +218,15 @@ def plan(tickers, today=None, committee_days=30, forecast_days=6, news_days=6, e
                 miss = missing_releases(t, e.get("releases", []), e["tenk_period"])
             except Exception:
                 miss = []
+            if new_report:                         # neue Thesen: jedes Quartal seit dem 10-K neu pruefen
+                miss = sorted(d for d in e.get("releases", []) if d > str(e["tenk_period"]))
             if miss:
                 steps.append({"step": "quarter_review", "ticker": t, "fyear": fy, "releases": miss,
                               "tenk_period": e["tenk_period"],
-                              "reason": f"{len(miss)} quarter(s) without a quarter record (releases {', '.join(miss)})"})
+                              "reason": (f"new annual report with new theses: all {len(miss)} quarter(s) since the "
+                                         "10-K are reviewed against them" if new_report else
+                                         f"{len(miss)} quarter(s) without a current quarter record "
+                                         f"(releases {', '.join(miss)})")})
         new_review = False
         if (rep or new_report) and new_rels:
             steps.append({"step": "earnings_review", "ticker": t, "fyear": fy,

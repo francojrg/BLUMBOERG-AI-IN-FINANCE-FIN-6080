@@ -1,0 +1,51 @@
+**Mastercard (MA): summary of fiscal 2022 to 2025**
+
+Mastercard's fiscal 2025 revenue was 32,791, up 16.4% from 28,167 in fiscal 2024. Its EBITDA margin was 62.3%, its ROIC was 58.2%, and its EV/EBITDA was 25.38. Its weakest points in the period were a fiscal 2023 dip in gross margin and FCF conversion below 1.0, and a gross margin in fiscal 2025 that still trails Visa by 2.5 percentage points (derived: Visa gross margin 80.4 - Mastercard gross margin 77.9). The business improved over the period, but its valuation multiple also reflects expectations that the data here does not measure directly.
+
+Before the comparison, two data limits apply. Visa's series runs from 2023 to 2026, while Mastercard's runs from 2022 to 2025, so year-matched comparisons cover only fiscal 2023 to 2025. American Express reports no gross profit, gross margin, EBITDA, EBITDA margin, ROIC or EV/EBITDA (EV/EBITDA is "n/m" in every year), so its comparison is limited to revenue, revenue growth, FCF conversion and EV/Sales. The data does not state fiscal year-end dates, so I have used the labels as given.
+
+**Revenue and revenue growth**
+
+Mastercard's revenue rose from 22,237 in fiscal 2022 to 25,098 in fiscal 2023, 28,167 in fiscal 2024 and 32,791 in fiscal 2025. Growth was 12.9%, 12.2% and 16.4% in those years. The one slowdown came in fiscal 2024, when growth fell 0.7 percentage points (derived: 12.2 - 12.9). Fiscal 2025 reversed that, with growth 4.2 percentage points above fiscal 2024 (derived: 16.4 - 12.2). Cumulatively, revenue grew 47.5% from fiscal 2022 to fiscal 2025 (derived: revenue 32,791 / 2022 revenue 22,237 - 1). The data does not explain the fiscal 2025 acceleration.
+
+Against competitors, Mastercard grew more slowly than American Express in fiscal 2023 (12.9% against 14.5%) and faster than PayPal (8.2%). In fiscal 2024 its 12.2% growth led Visa (10.0%), American Express (9.0%) and PayPal (6.8%). In fiscal 2025 its 16.4% led Visa (11.3%), American Express (9.5%) and PayPal (4.3%). In absolute terms, Mastercard's fiscal 2025 revenue of 32,791 was below Visa's 40,000, American Express's 72,230 and PayPal's 33,172, so its lead is in growth rather than scale.
+
+**EBITDA margin**
+
+Mastercard's EBITDA margin was 58.2% in fiscal 2022, 59.8% in fiscal 2023, 59.6% in fiscal 2024 and 62.3% in fiscal 2025. The fiscal 2024 dip of 0.2 points (derived: 59.6 - 59.8) was small, and fiscal 2025 added 2.7 points (derived: 62.3 - 59.6). Over the four years the margin rose 4.1 points (derived: 62.3 - 58.2).
+
+Visa's margin is higher. It was 69.3% in fiscal 2023 and 71.2% in fiscal 2024, a gap to Mastercard of 9.5 points and 11.6 points respectively (derived: 69.3 - 59.8; 71.2 - 59.6). In fiscal 2025 Visa's margin fell to 65.0%, which is 6.2 points lower than in fiscal 2024 (derived: 65.0 - 71.2). Visa's fiscal 2025 EBITDA was 26,003, only 1.6% above fiscal 2024 (derived: 26,003 / 25,591 - 1), while its revenue grew 11.3%. That shows Visa's cost base grew faster than its revenue in that year, though the data does not say why. The gap between the two companies therefore narrowed to 2.7 points in fiscal 2025 (derived: 65.0 - 62.3). PayPal's margin was 23.2% in fiscal 2025, far below Mastercard's.
+
+**Gross margin**
+
+Mastercard's gross margin was 76.3% in fiscal 2022, 76.0% in fiscal 2023, 76.3% in fiscal 2024 and 77.9% in fiscal 2025. The fiscal 2023 dip of 0.3 points (derived: 76.0 - 76.3) was the only decline. Gross profit still rose each year, from 16,974 to 25,540, and fiscal 2025 gross profit grew 18.8% (derived: 25,540 / 21,494 - 1). The data does not split out the cost lines behind the margin, so the cause of the fiscal 2023 dip cannot be identified from these figures.
+
+Visa's gross margin was 79.9% in fiscal 2023 and 80.4% in fiscal 2024 and fiscal 2025. Mastercard's gap to Visa was 3.9 points in fiscal 2023 (derived: 79.9 - 76.0) and 4.1 points in fiscal 2024 (derived: 80.4 - 76.3). It narrowed to 2.5 points in fiscal 2025 (derived: 80.4 - 77.9). PayPal's gross margin was about 46% across fiscal 2023 to 2025 and stood at 46.6% in fiscal 2025, so Mastercard's cost structure sits well above PayPal's.
+
+**EV/EBITDA and valuation**
+
+Mastercard's EV/EBITDA was 26.21 in fiscal 2022, 27.01 in fiscal 2023, 29.22 in fiscal 2024 and 25.38 in fiscal 2025. Its fiscal 2025 multiple is 13.1% below the fiscal 2024 level (derived: 25.38 / 29.22 - 1), even though EBITDA grew 21.7% in fiscal 2025 (derived: 20,443 / 16,797 - 1).
+
+Relative to Visa, Mastercard traded at a premium of 30.1% in fiscal 2023 (derived: 27.01 / 20.76 - 1) and 35.6% in fiscal 2024 (derived: 29.22 / 21.54 - 1). In fiscal 2025 the two were level: Mastercard's 25.38 was 0.8% below Visa's 25.58 (derived: 25.38 / 25.58 - 1). Visa's fiscal 2026 multiple of 22.5 is the latest value in the data. Against PayPal, Mastercard's fiscal 2025 multiple of 25.38 is about 3.5 times PayPal's 7.23 (derived: 25.38 / 7.23). American Express's EV/EBITDA is not meaningful in the data, so no comparison is possible there. On EV/Sales, Mastercard's 15.82 in fiscal 2025 sat below Visa's 16.63 and above American Express's 3.65 and PayPal's 1.68.
+
+Illustratively, if the fiscal 2024 to fiscal 2025 EBITDA growth of 21.7% and the multiple change of -13.1% are both applied to the same base, the implied enterprise value grew about 5.7% (derived: 1.217 × 0.869 - 1). This is a rough check only, since the data does not include enterprise value or share price.
+
+**FCF conversion and cash flow**
+
+Mastercard's FCF conversion was 1.02 in fiscal 2022, 0.97 in fiscal 2023, 1.06 in fiscal 2024 and 1.10 in fiscal 2025. Fiscal 2023 is the one year below 1.0, and it is the weakest point in the series. Free cash flow itself rose from 10,098 to 16,433 over the period, an increase of 62.7% (derived: 16,433 / 10,098 - 1), and by 21.0% in fiscal 2025 alone (derived: 16,433 / 13,586 - 1).
+
+In the overlapping years, Mastercard's conversion was above Visa's in fiscal 2024 (1.06 against 0.95) and fiscal 2025 (1.10 against 1.08), and below Visa's 1.14 in fiscal 2023. It was below PayPal's 1.63 and American Express's 1.20 in fiscal 2024, and below American Express's 1.48 in fiscal 2025. PayPal's fiscal 2025 conversion of 1.06 was close to Mastercard's. The data does not define the conversion denominator. Free cash flow of 16,433 is 80.4% of EBITDA of 20,443 (derived: 16,433 / 20,443), so the 1.10 figure must use a different base, and the comparisons above should be read with that in mind.
+
+**ROIC**
+
+Mastercard's ROIC rose in every year: 50.8% in fiscal 2022, 51.6% in fiscal 2023, 54.3% in fiscal 2024 and 58.2% in fiscal 2025. The total increase is 7.4 percentage points (derived: 58.2 - 50.8). The steady rise suggests the company earned more from each unit of invested capital as its earnings grew, though the data does not show the capital base directly.
+
+Visa's ROIC was 31.0% in fiscal 2023, 34.4% in fiscal 2024 and 33.0% in fiscal 2025, then rose to 41.9% in fiscal 2026. Mastercard's fiscal 2025 ROIC was 1.76 times Visa's (derived: 58.2 / 33.0). PayPal's ROIC rose from 8.6% in fiscal 2022 to 18.5% in fiscal 2025, so it remains well below Mastercard. American Express's ROIC is not available in the data. Visa's fiscal 2026 gain of 8.9 points (derived: 41.9 - 33.0) is the largest single-year move in the peer set and is the one to watch for whether Visa closes the gap.
+
+**Conclusion**
+
+Taken together, the metrics show a company whose growth and returns improved over four years. Revenue grew 47.5% between fiscal 2022 and fiscal 2025, EBITDA margin rose 4.1 points, ROIC rose 7.4 points, and free cash flow rose 62.7%. The weak points are real but small: the fiscal 2023 gross-margin and FCF-conversion dip, and a gross margin that still trails Visa by 2.5 points. Against Visa, Mastercard is less profitable at the EBITDA line, but it grew faster in fiscal 2025 and earned a much higher ROIC.
+
+The valuation is harder to judge from these metrics. An EV/EBITDA of 25.38 is in line with Visa's 25.58 and far above PayPal's 7.23. The fiscal 2025 EBITDA growth of 21.7% supports a premium, and the multiple's decline from 29.22 has not been matched by any slowdown in the operating figures. The data does not include share price, enterprise value or forward estimates, so it cannot confirm whether the market price is justified.
+
+The view would be wrong if any of the following occurred: EBITDA margin falls back below 60%, FCF conversion drops below 1.0 again, revenue growth returns to the fiscal 2023 and 2024 range of roughly 12% or less without a clear cause, or ROIC stops rising. A closing of the gross-margin gap to Visa would support the premium, while a continued fall in Visa's EBITDA margin would reduce the case for Mastercard's relative profitability.

@@ -2,12 +2,12 @@
   "ticker_symbol": "MA",
   "fyear": "2025",
   "save_dir": "../reports/MA_earnings_multi_claude-haiku-5.5",
-  "headline": "Mastercard's first three FY2026 quarters: net revenue up 14-16% each quarter, but value-added services growth slipped below the 20% signpost in Q3.",
-  "summary": "Mastercard's first three FY2026 quarters show reported net revenue growth of 16%, 14% and 14%, and GAAP operating margin above the 57% signpost in every quarter [1][2]. Nine-month net revenue rose 15% to $27.5 billion and diluted EPS rose 22% to $14.59 [1]. Value-added services (VAS) grew 22%, 20% and 19% as reported, so the 20% signpost was met in Q1 and Q2 and missed in Q3; on a currency-neutral basis VAS grew 18%, 18% and 19% [1][2]. Adjusted operating expenses grew more slowly than revenue in every quarter, but the gap narrowed from 5 points in Q1 to 2 points in Q3 [1]. Net cash fell to minus $13.5 billion after a $5.0 billion debt issue in June 2026 [2][3]. Consensus FY2026 revenue is $37.4 billion (+14.0%) and EPS is $20.06 [3][4]. Thesis T1 is weakened in Q1 and Q3 and intact in Q2; T2, T3 and T4 remain intact, with T2 strengthened in Q2 [4].",
-  "results_commentary": "Value-added services (VAS) growth is the first problem. It slowed to 19% in Q3 FY2026 from 22% in Q1 and 20% in Q2 [1]. Currency explains most of the reported slowdown: on a currency-neutral basis VAS grew 18% in Q1, 18% in Q2 and 19% in Q3 [1]. Payment network revenue grew 12% in Q1 (8% currency-neutral), 10% in Q2 (8%) and 11% in Q3 (11%) [1]. Rebates and incentives to customers grew faster than network revenue in each quarter, by 23%, 22% and 18%, which the company ties to key drivers and new and renewed deals [1]. Gross dollar volume grew 7%, 8% and 7% on a local-currency basis, so volume held up but more of the network revenue went back to customers. Reported net revenue growth eased from 16% in Q1 to 14% in both Q2 and Q3 [1].\n\nCosts moved the other way. Q1 carried a $202 million restructuring charge in general and administrative expenses, which the company excludes from adjusted figures [1][2]. Adjusted operating expenses grew 11% in Q1, 11% in Q2 and 12% in Q3, so cost growth picked up in Q3 while revenue growth held at 14% [1]. The gap between revenue and adjusted opex growth narrowed from 5 points in Q1 to 3 in Q2 and 2 in Q3 (illustrative, reported basis). GAAP operating margin was 58.4%, 60.2% and 59.8%, and adjusted margin was 60.8%, 61.1% and 60.5% [1]. Q2 was the strongest quarter, and Q3 eased 0.6 points on the adjusted basis. Litigation charges were lower: $0, $82 million and $74 million in the three quarters, against $151 million, $96 million and $83 million a year earlier [2]. The Yahoo scorecard shows a 61.0% Q3 margin, which does not match the release; this update uses the release figure [1][3].\n\nEarnings and cash show the same pattern. Diluted EPS was $4.35, $4.97 and $5.28, against $3.59, $4.07 and $4.34 a year earlier, helped by a share count about 3% lower [1][2]. Q3 EPS beat the $5.17 consensus by 2.7%, the smallest of the last four beats (12.3%, 4.2%, 5.5%, 2.7%) [3]. Cash generation weakened: the Yahoo free cash flow margin was 48.5% in Q3 against 61.7% a year earlier, and net cash moved to minus $13.5 billion from minus $8.3 billion after $5.0 billion of new debt in June 2026 [2][3]. The filings reviewed do not give a cause for the free cash flow decline.",
+  "headline": "Mastercard grew net revenue 14-16% in each FY2026 quarter with rising margins; value-added services slowed to 19% in Q3, so thesis T1 is weakened while the other three stay intact.",
+  "summary": "Over the first three quarters of FY2026, Mastercard grew net revenue 15% reported (13% currency-neutral) to $27,482 million [1][2]. Operating margin reached 59.5% year-to-date against 58.3% a year earlier [1]. The thesis log (the revised thesis set used for this update [4]) shows one weakened thesis at Q3. Value-added services growth slowed from 22% in Q1 to 19% in Q3 [1], below the 20% signpost, while the Q2 reading of 20% met it. Two items need watching. Total debt rose to $23,938 million from $19,000 million at FY2025, and net cash moved to -$13,474 million from -$8,102 million [3][4]. Nine-month buybacks of $11.9 billion and dividends of $2.3 billion [2] were partly funded by a $5.0 billion debt issue in June 2026 [2]. No thesis is broken. T3 has little room: FY2026 consensus EPS of $20.06 [3] is just above the $20.00 signpost.",
+  "results_commentary": "Q1 FY2026 net revenue was $8,398 million, up 16% reported and 12% currency-neutral, against $7,250 million a year earlier [1]. The payment network grew 12% (8% currency-neutral), while payment network rebates and incentives rose 23%, faster than network revenue [1]. Value-added services and solutions grew 22% (18% currency-neutral) [1]. Reported operating expenses rose 13%, including a $202 million restructuring charge. Adjusted operating expenses rose 11%, below revenue growth, and adjusted operating margin was 60.8% against 59.3% [1]. Diluted EPS was $4.35 against $3.59, and adjusted diluted EPS was $4.60 against $3.73 [1].\n\nQ2 FY2026 net revenue was $9,277 million, up 14% reported and 12% currency-neutral [1]. Growth slowed from Q1 because currency added about 4 points in Q1 and 2 points in Q2 (derived: 16% reported minus 12% currency-neutral in Q1; 14% minus 12% in Q2). The payment network grew 10% (8% currency-neutral), and rebates and incentives rose 22%, so the network kept paying more to customers for volume [1]. Value-added services grew 20% (18% currency-neutral) [1]. Adjusted operating margin rose to 61.1% from 59.9%, with adjusted operating expenses up 11% against revenue up 14% [1]. Diluted EPS was $4.97 against $4.07, and the adjusted figure of $5.04 beat the $4.78 consensus estimate by 5.5% [1][3].\n\nQ3 FY2026 net revenue was $9,807 million, up 14% both reported and currency-neutral, so currency no longer reduced growth [1][2]. Currency-neutral growth therefore rose from 12% in Q2 to 14%. The payment network grew 11%, and rebates and incentives rose 18%, again faster than network revenue [1]. Value-added services grew 19%, the slowest quarter of the three and below the 20% signpost [1]. Cross-border volume growth was 11%, down from 12% in Q2, and gross dollar volume growth was 7%, down from 8% [1]. Adjusted operating expenses rose 12%, and adjusted operating margin was 60.5% against 59.8% [1]. The reported tax rate of 19.4% was 2.1 points below the year-ago 21.5%, which the 10-Q attributes to higher net discrete tax benefits [2]. Diluted EPS of $5.28 therefore includes a tax benefit that may not recur. Interest expense on the new debt turned other income unfavourable by $59 million [1]. Adjusted EPS of $5.31 beat the $5.17 estimate by 2.7% [1][3]. Across the three quarters, growth held at 14-16% and margins widened, while services growth and the cost of funding moved the wrong way.",
   "thesis_check": [
     {
-      "thesis": "T1: Value-added services will keep outgrowing the payment network, so blended revenue growth stays at or above 13% in FY2026.",
+      "thesis": "T1: Value-added services keep outgrowing the payment network, so blended revenue growth stays at or above 13% in FY2026.",
       "signpost": "VAS net revenue growth at or above 20% in each 2026 quarterly filing; invalidated by VAS growth below 15% in two consecutive quarters or FY2026 reported revenue growth below 12%.",
       "statuses": {
         "Q1 FY2026": "weakened",
@@ -15,7 +15,7 @@
         "Q3 FY2026": "weakened"
       },
       "current_status": "weakened",
-      "evidence": "Reported VAS growth was 22% in Q1 (signpost met, but 18% currency-neutral), 20% in Q2 and 19% in Q3, so the Q3 signpost was missed [1]. Blended reported net revenue growth was 16%, 14% and 14%, and 15% year to date, above the 13% and 12% thresholds [1][2]. The Q1 status is carried from the thesis log, which recorded it as weakened [4]."
+      "evidence": "Q1 VAS net revenue grew 22% (18% currency-neutral) and blended growth was 16% [1], so the Q1 figure met the signpost, yet the thesis log records Q1 as weakened; the data I have does not show the reason, so I keep the recorded status. Q2 VAS grew 20% [1], exactly at the signpost, and the status is intact. Q3 VAS grew 19% [1], below the 20% signpost, while blended growth of 14% [1] is well above 13%. The invalidation test (VAS below 15% in two quarters) is not met. The Q4 release decides whether the slowdown continues."
     },
     {
       "thesis": "T2: Operating leverage persists: operating margin stays at or above 57% in FY2026 as adjusted opex grows slower than revenue.",
@@ -26,10 +26,10 @@
         "Q3 FY2026": "intact"
       },
       "current_status": "intact",
-      "evidence": "GAAP operating margin was 58.4%, 60.2% and 59.8%, all above 57%; adjusted opex grew 11%, 11% and 12% against revenue growth of 16%, 14% and 14% [1][2]. Q2 is the strongest quarter, and Q3 was 0.4 points below Q2 on a GAAP basis [1]. The Q2 strengthening is carried from the thesis log [4]."
+      "evidence": "GAAP operating margin was 58.4% in Q1, 60.2% in Q2 and 59.8% in Q3 [1]. Adjusted opex grew 11% against revenue growth of 16% in Q1, 11% against 14% in Q2, and 12% against 14% in Q3 [1]. Q2 is strengthened because the gap of 3 points was the widest of the three quarters; Q3 narrowed to 2 points, and the 10-Q attributes part of the Q3 result to a lower tax rate, which does not affect operating margin [2]. The scorecard margins (59.1%, 61.7%, 61.0%) [3] differ from the release figures and I use the releases [1]."
     },
     {
-      "thesis": "T3: Returns will lag the cost of capital unless revenue compounds near 13.5% a year, because the current price already assumes that growth.",
+      "thesis": "T3: Returns lag the cost of capital unless revenue compounds near 13.5% a year, because the current price already assumes that growth.",
       "signpost": "FY2026 reported revenue growth of at least 13.5% and FY2026 EPS of at least $20.00, confirmed in the FY2026 10-K; invalidated by FY2026 revenue growth below 12% or FY2027 consensus revenue below $41.4 billion.",
       "statuses": {
         "Q1 FY2026": "intact",
@@ -37,7 +37,7 @@
         "Q3 FY2026": "intact"
       },
       "current_status": "intact",
-      "evidence": "Nine-month reported revenue growth is 15%, and consensus FY2026 revenue is $37.4 billion (+14.0%) with EPS of $20.06 [1][3]. Consensus FY2027 revenue is $42.1 billion, above the $41.4 billion invalidation line [3]. The share price rose to $659.97 from $646.59 at the 10-K, and the forward P/E is 32.9x, so the price still assumes the growth [3][4]. The reverse DCF implied growth is 13.8%, above the 13.5% in the baseline (illustrative) [3]."
+      "evidence": "Nine-month revenue grew 15% reported and 13% currency-neutral [1], and nine-month diluted EPS was $14.59 [1]. The EPS signpost of $20.00 needs Q4 diluted EPS of at least 5.41 (derived: 20.00 - 14.59) against Q3's 5.28 [1]. Consensus FY2026 revenue is 37,370.4 million and EPS $20.06 [3]. The FY2027 consensus low end of 41,390.4 million sits just under the 41.4 billion invalidation level, while the mean is 42,090.3 million [3]. The margin of safety on both signposts is narrow, so Q4 matters for T3."
     },
     {
       "thesis": "T4: Regulatory action on interchange and switching is the main threat to growth, and tightening in a major market would push growth below consensus.",
@@ -48,11 +48,11 @@
         "Q3 FY2026": "intact"
       },
       "current_status": "intact",
-      "evidence": "The three filings and releases report no new interchange or switching rule adopted in a major market, and no Regulation II court outcome [1][2]. Litigation charges were $0, $82 million and $74 million in the three quarters, $156 million for nine months, against $330 million a year earlier, so the FY2026 litigation invalidation threshold of $504 million is on track to be met [1][2]. Charges were settlements with opted-out US merchants and ATM surcharge complaints, not new rules [2]."
+      "evidence": "The Q1 to Q3 releases and 10-Q MD&A report no new interchange or switching rule adopted in a major market [1][2]. The legal items were settlements and provisions: an $82 million provision in Q2 covering the ATM non-discrimination complaints and merchant opt-out claims [2], and $74 million of settlements with opt-out merchants in Q3 [2]. The Q3 10-Q refers back to the 10-K for risk factors and reports no update [2]. Revenue growth stayed at 14-16% reported, so the growth threat has not appeared in the numbers yet."
     }
   ],
-  "risk_update": "Three risks from the 10-K have shown up in the filings. First, payment network rebates and incentives grew faster than network revenue in every quarter (23%, 22% and 18% year on year), tied to key drivers and new or renewed deals, which narrows the network revenue that reaches the bottom line [1]. Second, litigation has continued: $156 million of charges in the first nine months, mainly from opt-out merchant settlements and ATM surcharge complaints, though this is below the $330 million a year earlier [2]. Third, the balance sheet has moved toward more debt. Mastercard issued $5.0 billion of debt in June 2026, total debt is $23.9 billion against $19.0 billion at year-end, and net cash is minus $13.5 billion [2][3]. The current ratio is 1.0x [3]. A $202 million restructuring charge in Q1 is new, and the planned BVNK acquisition adds the integration risk the 10-K describes [1][2]. Currency reduced reported growth by about 4 points in Q1 and 2 points in Q2 [1]. The filings reviewed do not report a new interchange rule or a Regulation II court outcome, so that risk is unchanged [1][2].",
-  "outlook": "The releases and 10-Qs in the data contain no formal revenue or EPS guidance, so none is cited here. Consensus for FY2026 is revenue of $37.4 billion (+14.0%) and EPS of $20.06, and the 90-day EPS revision is +0.7%, with 29 analysts raising and 3 cutting in the last 30 days [3]. FY2027 consensus is revenue of $42.1 billion (+12.6%) and EPS of $23.18 [3]. Q4 FY2026 must show VAS growth at or above 20% on a reported basis to meet the T1 signpost. Adjusted opex must keep growing slower than revenue, and the Regulation II court outcome and the BVNK closing are the items to track. A reported VAS print below 15% in Q4, or FY2026 revenue growth below 12%, would break T1. Consensus FY2027 revenue falling below $41.4 billion would break T3.",
+  "risk_update": "Regulation (T4) did not materialise in the nine months: no new interchange or switching rule appears in the releases or 10-Q MD&A [1][2]. The litigation charges continued: $156 million in nine months, including a $74 million Q3 settlement [2]. Merchant and surcharge litigation remains open. Rebates and incentives grew faster than payment network net revenue in all three quarters (Q1 23% vs 12%, Q2 22% vs 10%, Q3 18% vs 11%) [1], which is the cost side of the growth in T3. Funding risk rose: total debt went from $19,000 million at FY2025 to $23,938 million [3][4], and net cash fell to -$13,474 million [3]. Nine-month buybacks of $11.9 billion and dividends of $2.3 billion [2] compare with trailing free cash flow of $15,430 million [3], so shareholder returns are running close to free cash flow, and the June 2026 debt issue of $5.0 billion [2] is the item to watch. Services growth, the signpost of T1, is the main thing that slowed. The eased item is the tax rate, which fell on discrete benefits and is not a structural gain. Operating expenses and margin held.",
+  "outlook": "The releases and 10-Q MD&A provided contain no numeric revenue or margin guidance for FY2026, so I rely on consensus. Consensus FY2026 revenue is 37,370.4 million (range 37,051.0 to 37,552.0) and EPS $20.06, up 0.6% over 90 days, with 27 analysts raising and 5 cutting in the last 30 days [3]. FY2027 consensus is 42,090.3 million revenue and EPS $23.19 [3]. The forward P/E is 33.3x for FY2026 at $668.06 [3]. The reverse DCF implies 14.2% growth a year over ten years against consensus 14.0% for FY2026 and 12.6% for FY2027 [3]; it is an illustrative model with an implied return of 6.7% against an 8.8% WACC [3]. What to watch in Q4 FY2026: VAS growth back at or above 20%, rebate growth moving toward network growth, the tax rate without discrete benefits, and total debt against buybacks.",
   "company_kpis": [
     {
       "name": "Net revenue",
@@ -68,39 +68,23 @@
         "Q2 FY2026": 8133,
         "Q3 FY2026": 8602
       },
-      "source": "[1][2]"
+      "source": "Earnings releases Q1-Q3 FY2026 [1]"
     },
     {
-      "name": "Adjusted operating expenses",
+      "name": "Operating income",
       "unit": "USD mn",
-      "good_direction": "down",
-      "values": {
-        "Q1 FY2026": 3289,
-        "Q2 FY2026": 3608,
-        "Q3 FY2026": 3872
-      },
-      "prior_values": {
-        "Q1 FY2026": 2950,
-        "Q2 FY2026": 3260,
-        "Q3 FY2026": 3459
-      },
-      "source": "[2]"
-    },
-    {
-      "name": "GAAP operating margin",
-      "unit": "%",
       "good_direction": "up",
       "values": {
-        "Q1 FY2026": 58.4,
-        "Q2 FY2026": 60.2,
-        "Q3 FY2026": 59.8
+        "Q1 FY2026": 4907,
+        "Q2 FY2026": 5587,
+        "Q3 FY2026": 5862
       },
       "prior_values": {
-        "Q1 FY2026": 57.2,
-        "Q2 FY2026": 58.7,
-        "Q3 FY2026": 58.8
+        "Q1 FY2026": 4149,
+        "Q2 FY2026": 4777,
+        "Q3 FY2026": 5061
       },
-      "source": "[1][2]"
+      "source": "Earnings releases Q1-Q3 FY2026 [1]"
     },
     {
       "name": "Adjusted operating margin",
@@ -116,23 +100,23 @@
         "Q2 FY2026": 59.9,
         "Q3 FY2026": 59.8
       },
-      "source": "[1][2]"
+      "source": "Earnings releases Q1-Q3 FY2026 [1]; 10-Q non-GAAP reconciliations [2]"
     },
     {
-      "name": "Adjusted diluted EPS",
+      "name": "Diluted EPS",
       "unit": "USD",
       "good_direction": "up",
       "values": {
-        "Q1 FY2026": 4.6,
-        "Q2 FY2026": 5.04,
-        "Q3 FY2026": 5.31
+        "Q1 FY2026": 4.35,
+        "Q2 FY2026": 4.97,
+        "Q3 FY2026": 5.28
       },
       "prior_values": {
-        "Q1 FY2026": 3.73,
-        "Q2 FY2026": 4.15,
-        "Q3 FY2026": 4.38
+        "Q1 FY2026": 3.59,
+        "Q2 FY2026": 4.07,
+        "Q3 FY2026": 4.34
       },
-      "source": "[1][2]"
+      "source": "Earnings releases Q1-Q3 FY2026 [1]"
     }
   ]
 }

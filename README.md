@@ -102,7 +102,7 @@ A detailed guide in German is in [`ai_in_finance/INSTALLATION.md`](ai_in_finance
 
 ![Company research](ai_in_finance/docs/img/08_company_research.png)
 
-**Company page.** Eight tabs per company: Overview, Theses, Earnings, KPIs, News, Ratings & Forecast, Valuation & Peers, Downloads. The overview shows the latest results, the key takeaways and the reasons behind the current status.
+**Company page.** Eight tabs per company: Overview, Theses, Earnings, KPIs, News, Ratings & Forecast, Valuation & Peers, Downloads. The overview shows the latest results, the key takeaways and the reasons behind the current status. Reports are listed with their latest version; earlier runs are kept under "Earlier versions". Each quarter record is also available as a one-page PDF, set from the stored record without a model call. A rebuilt annual report sets new theses: quarter records written before it count as missing and are reviewed again, the earnings review is built only with exactly the current theses, and the page marks a review that still rates earlier ones.
 
 ![Company page: overview](ai_in_finance/docs/img/09_company_page.png)
 
@@ -194,6 +194,7 @@ BLUMBOERG-AI-IN-FINANCE-FIN-6080
 │   │   ├── pipeline.py                decides what is due and runs the agents in order
 │   │   ├── report_agent.py            annual report agent
 │   │   ├── thesis_tracker.py          thesis book and quarter records
+│   │   ├── quarter_pdf.py             one-page PDF per quarter record (no model call)
 │   │   ├── earnings_reviewer_multi.py earnings review over several quarters
 │   │   ├── news_tracker.py            news rating, stories, weekly digest
 │   │   ├── reads.py                   curated reads, podcasts and videos

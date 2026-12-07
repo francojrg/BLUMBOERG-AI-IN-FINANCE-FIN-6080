@@ -168,6 +168,14 @@ def company_items(t):
     if (AIF / "reports" / "thesis_books" / f"{t}.json").exists():
         items.append(_item("Quarter Records", "Thesis book and quarter records", "md", f"{t}_thesis_book.md",
                            lambda: thesis_md(t)))
+    try:                                                   # je Quartal eine Seite als PDF (lib/quarter_pdf.py)
+        from . import quarter_pdf as qp
+        for x in reversed(qp.ensure(t)):
+            if x.get("pdf"):
+                items.append(_item("Quarter Records", f"Quarter record {x['label']}", "pdf", Path(x["pdf"]).name,
+                                   _read(x["pdf"])))
+    except Exception:
+        pass
     try:
         from . import earnings_preview as ep
         for p in sorted(glob.glob(str(ep.DIR / f"{t}_*.json")), reverse=True)[:2]:

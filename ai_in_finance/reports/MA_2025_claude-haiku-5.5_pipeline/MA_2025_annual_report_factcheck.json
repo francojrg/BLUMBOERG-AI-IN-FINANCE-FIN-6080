@@ -1,0 +1,4515 @@
+{
+  "context_kinds": [
+    "pct",
+    "plain",
+    "multiple"
+  ],
+  "context_matched": 171,
+  "context_match_rate": 0.872,
+  "number_only": [
+    {
+      "kind": "pct",
+      "text": "14%",
+      "value": 14.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...23% against 12% for the payment network  . The price needs about 14% growth for a decade; the implied return of 6.7%...",
+      "section": "Key Takeaways",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "14 %",
+        "snippet": "5,349 9 % 50 % 2,134 11 % Commercial Credit and Debit 1,405 11 % 13 % 174 14 %"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "6.7%",
+      "value": 6.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...price needs about 14% growth for a decade; the implied return of 6.7% sits below the 8.8% WACC  . The 19.4% tax rate...",
+      "section": "Key Takeaways",
+      "source": "[2][3] Liquidity and consensus",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "hl": "6.7%",
+        "snippet": "...assuming consensus revenue for two years, growth fading to 2.5% by year 10 and the same margin path yields 6.7% per year (-2.1 percentage points vs the WACC)."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "14.0%",
+      "value": 14.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...growth of 14.2% a year for ten years, against consensus growth of 14.0% for FY2026 and 12.6% for FY2027, and a 13.8%...",
+      "section": "Investment Summary",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "14 %",
+        "snippet": "5,349 9 % 50 % 2,134 11 % Commercial Credit and Debit 1,405 11 % 13 % 174 14 %"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "12.6%",
+      "value": 12.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...for ten years, against consensus growth of 14.0% for FY2026 and 12.6% for FY2027, and a 13.8% historical three-year...",
+      "section": "Investment Summary",
+      "source": "[2][3] Liquidity and consensus",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "hl": "12.6%",
+        "snippet": "- FY2027E: revenue $42,090.3 million (range $41,390.4 million to $42,830.1 million, 39 analysts), growth +12.6%; EPS $23.19 (range $22.56 to $23.84); forward P/E 28.8x; EV/Sales 14.1x"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "6.7%",
+      "value": 6.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...today's growth pace to hold for a decade. The implied return of 6.7% is below the 8.8% WACC used in the model; this...",
+      "section": "Investment Summary",
+      "source": "[2][3] Liquidity and consensus",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "hl": "6.7%",
+        "snippet": "...assuming consensus revenue for two years, growth fading to 2.5% by year 10 and the same margin path yields 6.7% per year (-2.1 percentage points vs the WACC)."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "19.4%",
+      "value": 19.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...32,791) and operating margin was 57.6%  . Operating cash flow rose 19.4% to $17.6 billion  . Growth is spread across...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "19.4 %",
+        "snippet": "...% 55.8 % 2.3 ppt (0.5) ppt Income tax expense $ 3,610 $ 2,380 $ 2,444 52% (3)% Effective income tax rate 19.4 % 15.6 % 17.9 % 3.8 ppt (2.3) ppt Net income $ 14,968 $ 12,874 $ 11,195 16% 15% Diluted earnings per share $..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "537.74",
+      "value": 537.74,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...price is 24.2% above the filing-date close (derived: 668.06 / 537.74 - 1)  . These consensus figures are dated after...",
+      "section": "Market Position",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "537",
+        "snippet": "$ 7,251 $ 6,673 $ 6,022 9% 11% Professional fees 537 549 495 (2)% 11% Data processing and telecommunications 1,272 1,119 1,008 14% 11%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "12.3%",
+      "value": 12.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...consecutive quarterly EPS results beat consensus, the largest by 12.3% for the quarter ending            ($4.76 against...",
+      "section": "Operating Results",
+      "source": "[2] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Revenue Growth 2024: 12.2%"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "32,791",
+      "value": 32791.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...was $14,968 million, a net margin of 45.6% (derived: 14,968 / 32,791)  . Litigation provisions were $504 million  ....",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "32,791",
+        "snippet": "Net revenue $ 32,791 $ 28,167 $ 25,098 16% 12% Operating expenses $ 13,894 $ 12,585 $ 11,090 10% 13% Operating income $ 18,897 $..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "11,727",
+      "value": 11727.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...$16.4 billion  . Dividends and buybacks equalled 88.1% (derived: (11,727 + 2,756) / 16,433) of free cash flow  . Total...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "11,727",
+        "snippet": "Remaining authorization at December 31, 2024 $ 15,188 Dollar-value of shares repurchased in 2025 $ 11,727 Remaining authorization at December 31, 2025 $ 17,461 Shares repurchased in 2025 21.1 Average price paid per..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "4.3%",
+      "value": 4.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...Mastercard, against 11.3% for Visa, 9.5% for American Express and 4.3% for PayPal  . Mastercard's ROIC was 58.2%,...",
+      "section": "Competitors Analysis",
+      "source": "[2][3] Liquidity and consensus",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "hl": "4.2%",
+        "snippet": "- Quarter ending 2026-03-31: EPS $4.60 vs estimate $4.41 (surprise +4.2%)"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "1.6%",
+      "value": 1.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...was 2.5 points (derived: 80.4 - 77.9)  . Visa's EBITDA rose only 1.6% in fiscal 2025 while its revenue grew 11.3%, and...",
+      "section": "Competitors Analysis",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "1.5 %",
+        "snippet": "...% $ 14,968 $ 16.52 (Gains) losses on equity investments ** ** 88 (0.1) % 90 0.10 Litigation provisions (504) 1.5 % ** 0.3 % 357 0.39 Adjusted - Non-GAAP $ 13,389 59.2 % $ (232) 19.6 % $ 15,415 $ 17.01"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "14.2%",
+      "value": 14.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...peer. The question is whether the growth in the reverse DCF, 14.2% a year for ten years, can be delivered  . Visa's...",
+      "section": "Competitors Analysis",
+      "source": "[2][3] Liquidity and consensus",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "hl": "14.2%",
+        "snippet": "- The current enterprise value of $595,458.9 million implies revenue growth of 14.2% per year for 10 years (FY2025 revenue $32,791.0 million -> about $123,406.2 million in FY2035), assuming the..."
+      }
+    },
+    {
+      "kind": "multiple",
+      "text": "0.9x",
+      "value": 0.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...with full financials. PayPal (PYPL) is closest in revenue at 0.9x Mastercard's and runs a digital payments network...",
+      "section": "Competitors Analysis",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "0.9)",
+        "snippet": "...3.8 ppt 16 % 19 % (Gains) losses on equity investments ** ** (0.1) ppt — % — % Litigation provisions 2 % (0.9) ppt (0.2) ppt (2) % (2) %"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "2.5",
+      "value": 2.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...was 77.9% against Visa's 80.4%  . The gross-margin gap to Visa was 2.5 points (derived: 80.4 - 77.9)  . Visa's EBITDA...",
+      "section": "Competitors Analysis",
+      "source": "[2][3] Liquidity and consensus",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "hl": "2.55",
+        "snippet": "- Beneish M-Score: -2.55 (below -1.78: no statistical warning sign)"
+      },
+      "has_formula": true
+    },
+    {
+      "kind": "plain",
+      "text": "7.23",
+      "value": 7.23,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...25.38 in fiscal 2025, close to Visa's 25.58 and far above PayPal's 7.23  . Visa's fiscal 2026 EV/EBITDA is 22.5 in the...",
+      "section": "Competitors Analysis",
+      "source": "[4] Peer data",
+      "context_ok": false,
+      "evidence": {
+        "source": "[4] Peer data",
+        "origin": null,
+        "hl": null,
+        "snippet": "PYPL EV/EBITDA 2025: 7.23"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "14.0%",
+      "value": 14.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...by delivery and not by a higher multiple. Consensus growth is 14.0% for FY2026 and 12.6% for FY2027; historical...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "14 %",
+        "snippet": "5,349 9 % 50 % 2,134 11 % Commercial Credit and Debit 1,405 11 % 13 % 174 14 %"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "12.6%",
+      "value": 12.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...not by a higher multiple. Consensus growth is 14.0% for FY2026 and 12.6% for FY2027; historical three-year CAGR is 13.8%;...",
+      "section": "Investment Thesis",
+      "source": "[2][3] Liquidity and consensus",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "hl": "12.6%",
+        "snippet": "- FY2027E: revenue $42,090.3 million (range $41,390.4 million to $42,830.1 million, 39 analysts), growth +12.6%; EPS $23.19 (range $22.56 to $23.84); forward P/E 28.8x; EV/Sales 14.1x"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "57.6%",
+      "value": 57.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...or above 57.6% in the FY2026       . Operating margin falls below 57.6%, or rebates grow faster than net revenue for two...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "57.6 %",
+        "snippet": "...$ 13,894 $ 12,585 $ 11,090 10% 13% Operating income $ 18,897 $ 15,582 $ 14,008 21% 11% Operating margin 57.6 % 55.3 % 55.8 % 2.3 ppt (0.5) ppt Income tax expense $ 3,610 $ 2,380 $ 2,444 52% (3)% Effective income tax..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "10,832",
+      "value": 10832.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...share rose to 40.6% (derived: 13,315 / 32,791) from 38.5% (derived: 10,832 / 28,167)  . FY2026      shows services share...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "10,832",
+        "snippet": "...($ in millions) Payment network $ 19,476 $ 17,335 $ 15,824 12% 10% Value-added services and solutions 13,315 10,832 9,274 23% 17% Total net revenue $ 32,791 $ 28,167 $ 25,098 16% 12%"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "28,167",
+      "value": 28167.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...to 40.6% (derived: 13,315 / 32,791) from 38.5% (derived: 10,832 / 28,167)  . FY2026      shows services share above 40.6%...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "28,167",
+        "snippet": "Net revenue $ 32,791 $ 28,167 $ 25,098 16% 12% Operating expenses $ 13,894 $ 12,585 $ 11,090 10% 13% Operating income $ 18,897 $ 15,582 $..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "11,727",
+      "value": 11727.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...returns. Dividends and buybacks equalled 88.1% (derived: (11,727 + 2,756) / 16,433) of 2025 free cash flow; total...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "11,727",
+        "snippet": "Remaining authorization at December 31, 2024 $ 15,188 Dollar-value of shares repurchased in 2025 $ 11,727 Remaining authorization at December 31, 2025 $ 17,461 Shares repurchased in 2025 21.1 Average price paid per..."
+      }
+    }
+  ],
+  "total_claims": 196,
+  "matched": 193,
+  "match_rate": 0.985,
+  "by_kind": {
+    "pct": {
+      "total": 94,
+      "matched": 93,
+      "context_matched": 80
+    },
+    "money": {
+      "total": 58,
+      "matched": 58,
+      "context_matched": 58
+    },
+    "plain": {
+      "total": 40,
+      "matched": 38,
+      "context_matched": 30
+    },
+    "multiple": {
+      "total": 4,
+      "matched": 4,
+      "context_matched": 3
+    }
+  },
+  "by_source": {
+    "[1] 10-K": 118,
+    "[2] Yahoo Finance": 32,
+    "[2][3] Liquidity and consensus": 23,
+    "[4] Peer data": 12,
+    "Calculated from sourced figures (formula checked)": 8
+  },
+  "derivations": [
+    {
+      "claim": "77.9%",
+      "formula": "gross profit 25,540 / net revenue 32,791",
+      "computed": 77.89,
+      "ok": true,
+      "note": "",
+      "section": "Business Overview",
+      "inputs_found": true
+    },
+    {
+      "claim": "24.2%",
+      "formula": "668.06 / 537.74 - 1",
+      "computed": 24.23,
+      "ok": true,
+      "note": "",
+      "section": "Market Position",
+      "inputs_found": true
+    },
+    {
+      "claim": "77.9%",
+      "formula": "gross profit 25,540 / net revenue 32,791",
+      "computed": 77.89,
+      "ok": true,
+      "note": "",
+      "section": "Operating Results",
+      "inputs_found": true
+    },
+    {
+      "claim": "45.6%",
+      "formula": "14,968 / 32,791",
+      "computed": 45.65,
+      "ok": true,
+      "note": "",
+      "section": "Operating Results",
+      "inputs_found": true
+    },
+    {
+      "claim": "88.1%",
+      "formula": "(11,727 + 2,756) / 16,433",
+      "computed": 88.13,
+      "ok": true,
+      "note": "",
+      "section": "Operating Results",
+      "inputs_found": true
+    },
+    {
+      "claim": "1.03",
+      "formula": "current assets 23,558 / current liabilities 22,762",
+      "computed": 1.035,
+      "ok": true,
+      "note": "",
+      "section": "Risk Assessment",
+      "inputs_found": true
+    },
+    {
+      "claim": "2.46x",
+      "formula": "total debt 19,000 / stockholders' equity 7,737",
+      "computed": 2.456,
+      "ok": true,
+      "note": "",
+      "section": "Risk Assessment",
+      "inputs_found": true
+    },
+    {
+      "claim": "2.5",
+      "formula": "80.4 - 77.9",
+      "computed": 2.5,
+      "ok": true,
+      "note": "",
+      "section": "Competitors Analysis",
+      "inputs_found": false
+    },
+    {
+      "claim": "40.6%",
+      "formula": "13,315 / 32,791",
+      "computed": 40.61,
+      "ok": true,
+      "note": "",
+      "section": "Investment Thesis",
+      "inputs_found": true
+    },
+    {
+      "claim": "38.5%",
+      "formula": "10,832 / 28,167",
+      "computed": 38.46,
+      "ok": true,
+      "note": "",
+      "section": "Investment Thesis",
+      "inputs_found": true
+    },
+    {
+      "claim": "88.1%",
+      "formula": "(11,727 + 2,756) / 16,433",
+      "computed": 88.13,
+      "ok": true,
+      "note": "",
+      "section": "Investment Thesis",
+      "inputs_found": true
+    }
+  ],
+  "derived_summary": {
+    "formulas": 11,
+    "correct": 11,
+    "wrong": 0,
+    "unreadable": 0,
+    "inputs_missing": 1,
+    "accepted_by_formula": 8,
+    "unsourced_without_formula": 3
+  },
+  "unmatched": [
+    {
+      "kind": "plain",
+      "text": "80.4",
+      "value": 80.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...80.4%  . The gross-margin gap to Visa was 2.5 points (derived: 80.4 - 77.9)  . Visa's EBITDA rose only 1.6% in...",
+      "section": "Competitors Analysis",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "plain",
+      "text": "77.9",
+      "value": 77.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": ".... The gross-margin gap to Visa was 2.5 points (derived: 80.4 - 77.9)  . Visa's EBITDA rose only 1.6% in fiscal 2025...",
+      "section": "Competitors Analysis",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "40.6%",
+      "value": 40.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...10,832 / 28,167)  . FY2026      shows services share above 40.6% and services growth above network growth  ....",
+      "section": "Investment Thesis",
+      "source": null,
+      "context_ok": null
+    }
+  ],
+  "name_issues": [],
+  "claims": [
+    {
+      "kind": "pct",
+      "text": "23%",
+      "value": 23.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "I expect services growth to keep lifting margin: services grew 23% against 12% for the payment network  . The price...",
+      "section": "Key Takeaways",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "payment",
+          "servic",
+          "network"
+        ],
+        "hl": "23%",
+        "snippet": "...Payment network $ 19,476 $ 17,335 $ 15,824 12% 10% Value-added services and solutions 13,315 10,832 9,274 23% 17% Total net revenue $ 32,791 $ 28,167 $ 25,098 16% 12%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "12%",
+      "value": 12.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...services growth to keep lifting margin: services grew 23% against 12% for the payment network  . The price needs about...",
+      "section": "Key Takeaways",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "payment",
+          "servic",
+          "network"
+        ],
+        "hl": "12%",
+        "snippet": "2025 2024 2023 2025 2024 ($ in millions) Payment network $ 19,476 $ 17,335 $ 15,824 12% 10% Value-added services and solutions 13,315 10,832 9,274 23% 17% Total net revenue $ 32,791 $ 28,167 $..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "14%",
+      "value": 14.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...23% against 12% for the payment network  . The price needs about 14% growth for a decade; the implied return of 6.7%...",
+      "section": "Key Takeaways",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "14 %",
+        "snippet": "5,349 9 % 50 % 2,134 11 % Commercial Credit and Debit 1,405 11 % 13 % 174 14 %"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "6.7%",
+      "value": 6.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...price needs about 14% growth for a decade; the implied return of 6.7% sits below the 8.8% WACC  . The 19.4% tax rate...",
+      "section": "Key Takeaways",
+      "source": "[2][3] Liquidity and consensus",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "hl": "6.7%",
+        "snippet": "...assuming consensus revenue for two years, growth fading to 2.5% by year 10 and the same margin path yields 6.7% per year (-2.1 percentage points vs the WACC)."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "8.8%",
+      "value": 8.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...14% growth for a decade; the implied return of 6.7% sits below the 8.8% WACC  . The 19.4% tax rate and 16% rebate growth...",
+      "section": "Key Takeaways",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "context_words": [
+          "wacc"
+        ],
+        "hl": "8.8%",
+        "snippet": "...million in FY2035), assuming the free cash flow margin moves from 50.1% to 45.0% by year 10, a WACC of 8.8% (10y US Treasury (^TNX) 5.0% + beta 0.75 x 5.0% equity risk premium) and 2.5% terminal growth."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "19.4%",
+      "value": 19.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...decade; the implied return of 6.7% sits below the 8.8% WACC  . The 19.4% tax rate and 16% rebate growth are the main...",
+      "section": "Key Takeaways",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "rate",
+          "tax"
+        ],
+        "hl": "19.4 %",
+        "snippet": "...% 55.8 % 2.3 ppt (0.5) ppt Income tax expense $ 3,610 $ 2,380 $ 2,444 52% (3)% Effective income tax rate 19.4 % 15.6 % 17.9 % 3.8 ppt (2.3) ppt Net income $ 14,968 $ 12,874 $ 11,195 16% 15% Diluted earnings per share $..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "16%",
+      "value": 16.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...return of 6.7% sits below the 8.8% WACC  . The 19.4% tax rate and 16% rebate growth are the main drags on earnings I...",
+      "section": "Key Takeaways",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "rate",
+          "tax",
+          "income"
+        ],
+        "hl": "15.6 %",
+        "snippet": "...% 2.3 ppt (0.5) ppt Income tax expense $ 3,610 $ 2,380 $ 2,444 52% (3)% Effective income tax rate 19.4 % 15.6 % 17.9 % 3.8 ppt (2.3) ppt Net income $ 14,968 $ 12,874 $ 11,195 16% 15% Diluted earnings per share $ 16.52 $..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "21%",
+      "value": 21.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...am watching  . Interchange regulation and five customers supplying 21% of revenue are the main risks to the investment...",
+      "section": "Key Takeaways",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "customer",
+          "revenue"
+        ],
+        "hl": "21%",
+        "snippet": "...our five largest customers. In 2025, the net revenue from these customers was approximately $6.9 billion, or 21%, of total net revenue. The loss of any of these customers or their significant card programs could adversely..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$32.8 billion",
+      "value": 32.8,
+      "unit": "billion",
+      "money_mn": 32800.0,
+      "decimals": 1,
+      "context": "Mastercard grew net revenue 16.4% to $32.8 billion in 2025, with value-added services up 23% and...",
+      "section": "Investment Summary",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "32.8B",
+        "snippet": "GAAP Net revenue Net income Diluted EPS $32.8B $15.0B $16.52 up 16% up 16% up 19% Non-GAAP 1 (currency-neutral growth rate)"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$16.4 billion",
+      "value": 16.4,
+      "unit": "billion",
+      "money_mn": 16400.0,
+      "decimals": 1,
+      "context": "...up 12%  . Operating margin rose to 57.6% and free cash flow reached $16.4 billion, but the effective tax rate rose to 19.4% and...",
+      "section": "Investment Summary",
+      "source": "[2] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Free Cash Flow 2025-12-31: 16,433,000,000 USD"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$668.06",
+      "value": 668.06,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...rose to 19.4% and rebates grew faster than network revenue  .  At $668.06, the reverse DCF implies revenue growth of 14.2%...",
+      "section": "Investment Summary",
+      "source": "[2][3] Liquidity and consensus",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "hl": "668.06",
+        "snippet": "- Forward multiples use the current share price of $668.06 and the current enterprise value. EPS methodology: normalized."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$731.08",
+      "value": 731.08,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...not a price target  . Consensus rating is Buy with a mean target of $731.08  . The main risks are interchange regulation,...",
+      "section": "Investment Summary",
+      "source": "[2] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": "731.08",
+        "snippet": "731.08 (range 550.00 - 800.00), current consensus as of 2026-12-07, not as of 2026-02-11"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "16.4%",
+      "value": 16.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "Mastercard grew net revenue 16.4% to $32.8 billion in 2025, with value-added...",
+      "section": "Investment Summary",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": null,
+        "snippet": "Revenue Growth 2025: 16.4%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "23%",
+      "value": 23.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...16.4% to $32.8 billion in 2025, with value-added services up 23% and the payment network up 12%  . Operating...",
+      "section": "Investment Summary",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "value-added",
+          "payment",
+          "servic",
+          "network"
+        ],
+        "hl": "23%",
+        "snippet": "...Payment network $ 19,476 $ 17,335 $ 15,824 12% 10% Value-added services and solutions 13,315 10,832 9,274 23% 17% Total net revenue $ 32,791 $ 28,167 $ 25,098 16% 12%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "12%",
+      "value": 12.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...2025, with value-added services up 23% and the payment network up 12%  . Operating margin rose to 57.6% and free cash...",
+      "section": "Investment Summary",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "value-added",
+          "payment",
+          "servic",
+          "network"
+        ],
+        "hl": "12%",
+        "snippet": "2025 2024 2023 2025 2024 ($ in millions) Payment network $ 19,476 $ 17,335 $ 15,824 12% 10% Value-added services and solutions 13,315 10,832 9,274 23% 17% Total net revenue $ 32,791 $ 28,167 $..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "57.6%",
+      "value": 57.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...up 23% and the payment network up 12%  . Operating margin rose to 57.6% and free cash flow reached $16.4 billion, but...",
+      "section": "Investment Summary",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "operating"
+        ],
+        "hl": "57.6 %",
+        "snippet": "...$ 13,894 $ 12,585 $ 11,090 10% 13% Operating income $ 18,897 $ 15,582 $ 14,008 21% 11% Operating margin 57.6 % 55.3 % 55.8 % 2.3 ppt (0.5) ppt Income tax expense $ 3,610 $ 2,380 $ 2,444 52% (3)% Effective income tax..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "19.4%",
+      "value": 19.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...cash flow reached $16.4 billion, but the effective tax rate rose to 19.4% and rebates grew faster than network revenue...",
+      "section": "Investment Summary",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "effective",
+          "rate",
+          "tax"
+        ],
+        "hl": "19.4 %",
+        "snippet": "...% 55.8 % 2.3 ppt (0.5) ppt Income tax expense $ 3,610 $ 2,380 $ 2,444 52% (3)% Effective income tax rate 19.4 % 15.6 % 17.9 % 3.8 ppt (2.3) ppt Net income $ 14,968 $ 12,874 $ 11,195 16% 15% Diluted earnings per share $..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "14.2%",
+      "value": 14.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...revenue  .  At $668.06, the reverse DCF implies revenue growth of 14.2% a year for ten years, against consensus growth...",
+      "section": "Investment Summary",
+      "source": "[2][3] Liquidity and consensus",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "context_words": [
+          "imply",
+          "revenue"
+        ],
+        "hl": "14.2%",
+        "snippet": "- The current enterprise value of $595,458.9 million implies revenue growth of 14.2% per year for 10 years (FY2025 revenue $32,791.0 million -> about $123,406.2 million in FY2035), assuming the..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "14.0%",
+      "value": 14.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...growth of 14.2% a year for ten years, against consensus growth of 14.0% for FY2026 and 12.6% for FY2027, and a 13.8%...",
+      "section": "Investment Summary",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "14 %",
+        "snippet": "5,349 9 % 50 % 2,134 11 % Commercial Credit and Debit 1,405 11 % 13 % 174 14 %"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "12.6%",
+      "value": 12.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...for ten years, against consensus growth of 14.0% for FY2026 and 12.6% for FY2027, and a 13.8% historical three-year...",
+      "section": "Investment Summary",
+      "source": "[2][3] Liquidity and consensus",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "hl": "12.6%",
+        "snippet": "- FY2027E: revenue $42,090.3 million (range $41,390.4 million to $42,830.1 million, 39 analysts), growth +12.6%; EPS $23.19 (range $22.56 to $23.84); forward P/E 28.8x; EV/Sales 14.1x"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "13.8%",
+      "value": 13.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...consensus growth of 14.0% for FY2026 and 12.6% for FY2027, and a 13.8% historical three-year CAGR  . The current price...",
+      "section": "Investment Summary",
+      "source": "[2][3] Liquidity and consensus",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "context_words": [
+          "historical",
+          "cagr"
+        ],
+        "hl": "13.8%",
+        "snippet": "- For comparison: historical 3-year revenue CAGR 13.8%. Compare the implied growth with the consensus growth above and with the historical growth. This is a..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "6.7%",
+      "value": 6.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...today's growth pace to hold for a decade. The implied return of 6.7% is below the 8.8% WACC used in the model; this...",
+      "section": "Investment Summary",
+      "source": "[2][3] Liquidity and consensus",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "hl": "6.7%",
+        "snippet": "...assuming consensus revenue for two years, growth fading to 2.5% by year 10 and the same margin path yields 6.7% per year (-2.1 percentage points vs the WACC)."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "8.8%",
+      "value": 8.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...pace to hold for a decade. The implied return of 6.7% is below the 8.8% WACC used in the model; this is illustrative,...",
+      "section": "Investment Summary",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "context_words": [
+          "wacc"
+        ],
+        "hl": "8.8%",
+        "snippet": "...million in FY2035), assuming the free cash flow margin moves from 50.1% to 45.0% by year 10, a WACC of 8.8% (10y US Treasury (^TNX) 5.0% + beta 0.75 x 5.0% equity risk premium) and 2.5% terminal growth."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "21%",
+      "value": 21.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...and account-based competitors, and five customers that supply 21% of revenue  .",
+      "section": "Investment Summary",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "customer",
+          "revenue"
+        ],
+        "hl": "21%",
+        "snippet": "...our five largest customers. In 2025, the net revenue from these customers was approximately $6.9 billion, or 21%, of total net revenue. The loss of any of these customers or their significant card programs could adversely..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$32,791 million",
+      "value": 32791.0,
+      "unit": "million",
+      "money_mn": 32791.0,
+      "decimals": 0,
+      "context": "...or set the rates charged to cardholders  . Net revenue for 2025 was $32,791 million, up 16.4% from $28,167 million in 2024  . The...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "32,791",
+        "snippet": "Net revenue $ 32,791 $ 28,167 $ 25,098 16% 12% Operating expenses $ 13,894 $ 12,585 $ 11,090 10% 13% Operating income $ 18,897 $..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$28,167 million",
+      "value": 28167.0,
+      "unit": "million",
+      "money_mn": 28167.0,
+      "decimals": 0,
+      "context": ".... Net revenue for 2025 was $32,791 million, up 16.4% from $28,167 million in 2024  . The Payment Network segment reported...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "28,167",
+        "snippet": "Net revenue $ 32,791 $ 28,167 $ 25,098 16% 12% Operating expenses $ 13,894 $ 12,585 $ 11,090 10% 13% Operating income $ 18,897 $ 15,582 $..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$19,476 million",
+      "value": 19476.0,
+      "unit": "million",
+      "money_mn": 19476.0,
+      "decimals": 0,
+      "context": "...$28,167 million in 2024  . The Payment Network segment reported $19,476 million, up 12% from $17,335 million, and Value-Added...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "19,476",
+        "snippet": "2025 2024 2023 2025 2024 ($ in millions) Payment network $ 19,476 $ 17,335 $ 15,824 12% 10% Value-added services and solutions 13,315 10,832 9,274 23% 17% Total net revenue $..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$17,335 million",
+      "value": 17335.0,
+      "unit": "million",
+      "money_mn": 17335.0,
+      "decimals": 0,
+      "context": ".... The Payment Network segment reported $19,476 million, up 12% from $17,335 million, and Value-Added Services and Solutions reported...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "17,335",
+        "snippet": "2025 2024 2023 2025 2024 ($ in millions) Payment network $ 19,476 $ 17,335 $ 15,824 12% 10% Value-added services and solutions 13,315 10,832 9,274 23% 17% Total net revenue $ 32,791 $..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$13,315 million",
+      "value": 13315.0,
+      "unit": "million",
+      "money_mn": 13315.0,
+      "decimals": 0,
+      "context": "...$17,335 million, and Value-Added Services and Solutions reported $13,315 million, up 23% from $10,832 million  . Acquisitions...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "13,315",
+        "snippet": "...2024 ($ in millions) Payment network $ 19,476 $ 17,335 $ 15,824 12% 10% Value-added services and solutions 13,315 10,832 9,274 23% 17% Total net revenue $ 32,791 $ 28,167 $ 25,098 16% 12%"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$10,832 million",
+      "value": 10832.0,
+      "unit": "million",
+      "money_mn": 10832.0,
+      "decimals": 0,
+      "context": "...Services and Solutions reported $13,315 million, up 23% from $10,832 million  . Acquisitions added 3 percentage points to...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "10,832",
+        "snippet": "...($ in millions) Payment network $ 19,476 $ 17,335 $ 15,824 12% 10% Value-added services and solutions 13,315 10,832 9,274 23% 17% Total net revenue $ 32,791 $ 28,167 $ 25,098 16% 12%"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$17.6 billion",
+      "value": 17.6,
+      "unit": "billion",
+      "money_mn": 17600.0,
+      "decimals": 1,
+      "context": "...and operating margin was 57.6%  . Operating cash flow rose 19.4% to $17.6 billion  . Growth is spread across geographies:...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "17.6B",
+        "snippet": "...net income Adjusted diluted EPS $32.8B $15.4B $17.01 up 15% up 13% up 15% $14.5B $11.7B Repurchased shares $17.6B in capital returned to stockholders"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$12,021 million",
+      "value": 12021.0,
+      "unit": "million",
+      "money_mn": 12021.0,
+      "decimals": 0,
+      "context": "...outside the United States  . Cross-border assessments rose 18% to $12,021 million  . The cost of growth shows in rebates and...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "12,021",
+        "snippet": "($ in millions) Domestic assessments $ 11,029 $ 10,245 $ 9,566 8% 8% 7% 9% Cross-border assessments 12,021 10,181 8,409 18% 17% 21% 22% Transaction processing assessments 15,930 13,602 12,067 17% 16% 13% 14% Other..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$20,522 million",
+      "value": 20522.0,
+      "unit": "million",
+      "money_mn": 20522.0,
+      "decimals": 0,
+      "context": "...in rebates and incentives paid to customers, which rose 16% to $20,522 million, faster than network revenue  .  Recent...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "20,522 million",
+        "snippet": "...reflecting growth trends across all of our key drivers. Net revenue from our payment network included $20,522 million of rebates and incentives provided to customers, which increased 16%, on both an as-reported and..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$17.6 billion",
+      "value": 17.6,
+      "unit": "billion",
+      "money_mn": 17600.0,
+      "decimals": 1,
+      "context": "...of services growth, together with pricing  . The company returned $17.6 billion to stockholders in 2025, including $11.7 billion...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "17.6B",
+        "snippet": "...net income Adjusted diluted EPS $32.8B $15.4B $17.01 up 15% up 13% up 15% $14.5B $11.7B Repurchased shares $17.6B in capital returned to stockholders"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$11.7 billion",
+      "value": 11.7,
+      "unit": "billion",
+      "money_mn": 11700.0,
+      "decimals": 1,
+      "context": "...company returned $17.6 billion to stockholders in 2025, including $11.7 billion of share repurchases  . Valuation and consensus...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "11.7B",
+        "snippet": "...net revenue Adjusted net income Adjusted diluted EPS $32.8B $15.4B $17.01 up 15% up 13% up 15% $14.5B $11.7B Repurchased shares $17.6B in capital returned to stockholders"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "16.4%",
+      "value": 16.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...to cardholders  . Net revenue for 2025 was $32,791 million, up 16.4% from $28,167 million in 2024  . The Payment...",
+      "section": "Business Overview",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": null,
+        "snippet": "Revenue Growth 2025: 16.4%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "12%",
+      "value": 12.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...in 2024  . The Payment Network segment reported $19,476 million, up 12% from $17,335 million, and Value-Added Services...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "value-added",
+          "payment",
+          "servic",
+          "network"
+        ],
+        "hl": "12%",
+        "snippet": "2025 2024 2023 2025 2024 ($ in millions) Payment network $ 19,476 $ 17,335 $ 15,824 12% 10% Value-added services and solutions 13,315 10,832 9,274 23% 17% Total net revenue $ 32,791 $ 28,167 $..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "23%",
+      "value": 23.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...and Value-Added Services and Solutions reported $13,315 million, up 23% from $10,832 million  . Acquisitions added 3...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "solution",
+          "value-added",
+          "servic"
+        ],
+        "hl": "23%",
+        "snippet": "...Payment network $ 19,476 $ 17,335 $ 15,824 12% 10% Value-added services and solutions 13,315 10,832 9,274 23% 17% Total net revenue $ 32,791 $ 28,167 $ 25,098 16% 12%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "21%",
+      "value": 21.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...points to services growth; currency-neutral services growth was 21%  .  The model carries high margins. Gross margin...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "currency-neutral",
+          "servic"
+        ],
+        "hl": "21%",
+        "snippet": "Net revenue from our value-added services and solutions increased 23%, or 21% on a currency-neutral basis, in 2025 versus the prior year, which included a 3 percentage point increase..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "77.9%",
+      "value": 77.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...growth was 21%  .  The model carries high margins. Gross margin was 77.9% (derived: gross profit 25,540 / net revenue...",
+      "section": "Business Overview",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "gross"
+        ],
+        "hl": null,
+        "snippet": "Gross Margin 2025: 77.9%"
+      },
+      "has_formula": true
+    },
+    {
+      "kind": "pct",
+      "text": "57.6%",
+      "value": 57.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...gross profit 25,540 / net revenue 32,791) and operating margin was 57.6%  . Operating cash flow rose 19.4% to $17.6...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "revenue",
+          "operating",
+          "income",
+          "net"
+        ],
+        "hl": "57.6 %",
+        "snippet": "...$ 13,894 $ 12,585 $ 11,090 10% 13% Operating income $ 18,897 $ 15,582 $ 14,008 21% 11% Operating margin 57.6 % 55.3 % 55.8 % 2.3 ppt (0.5) ppt Income tax expense $ 3,610 $ 2,380 $ 2,444 52% (3)% Effective income tax..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "19.4%",
+      "value": 19.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...32,791) and operating margin was 57.6%  . Operating cash flow rose 19.4% to $17.6 billion  . Growth is spread across...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "19.4 %",
+        "snippet": "...% 55.8 % 2.3 ppt (0.5) ppt Income tax expense $ 3,610 $ 2,380 $ 2,444 52% (3)% Effective income tax rate 19.4 % 15.6 % 17.9 % 3.8 ppt (2.3) ppt Net income $ 14,968 $ 12,874 $ 11,195 16% 15% Diluted earnings per share $..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "10%",
+      "value": 10.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...across geographies: Mastercard-branded gross dollar volume grew 10% outside the United States in local currency,...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "stat",
+          "united"
+        ],
+        "hl": "10%",
+        "snippet": "9% 9% 8% 11% United States 6% 6% 7% 7% Worldwide less United States 10% 10% 9% 12%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "6%",
+      "value": 6.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...grew 10% outside the United States in local currency, against 6% in the United States, and about 71% of 2025...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "stat",
+          "united"
+        ],
+        "hl": "6%",
+        "snippet": "9% 9% 8% 11% United States 6% 6% 7% 7% Worldwide less United States 10% 10% 9% 12%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "71%",
+      "value": 71.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...in local currency, against 6% in the United States, and about 71% of 2025 revenue came from outside the United...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": "71%",
+        "snippet": "During 2025, approximately 71% of our revenue was generated from activities outside the U.S., which could be transacted in a non-functional..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "18%",
+      "value": 18.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...from outside the United States  . Cross-border assessments rose 18% to $12,021 million  . The cost of growth shows...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "assessment",
+          "cross-border"
+        ],
+        "hl": "18%",
+        "snippet": "...Domestic assessments $ 11,029 $ 10,245 $ 9,566 8% 8% 7% 9% Cross-border assessments 12,021 10,181 8,409 18% 17% 21% 22% Transaction processing assessments 15,930 13,602 12,067 17% 16% 13% 14% Other network..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "16%",
+      "value": 16.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...shows in rebates and incentives paid to customers, which rose 16% to $20,522 million, faster than network revenue...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "incentiv",
+          "rebat",
+          "customer"
+        ],
+        "hl": "16%",
+        "snippet": "...payment network included $20,522 million of rebates and incentives provided to customers, which increased 16%, on both an as-reported and currency-neutral basis, in 2025 versus the prior year, primarily due to an..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "3",
+      "value": 3.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...$13,315 million, up 23% from $10,832 million  . Acquisitions added 3 percentage points to services growth;...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "3",
+        "snippet": "...and Analysis of Financial Condition and Results of Operations - Revenue” in Part II, Item 7 and Note 3 (Revenue) to the consolidated financial statements included in Part II, Item 8 for more detail about our..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "25,540",
+      "value": 25540.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...carries high margins. Gross margin was 77.9% (derived: gross profit 25,540 / net revenue 32,791) and operating margin was...",
+      "section": "Business Overview",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "gross",
+          "income"
+        ],
+        "hl": null,
+        "snippet": "Gross Profit 2025-12-31: 25,540,000,000 USD"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "32,791",
+      "value": 32791.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...Gross margin was 77.9% (derived: gross profit 25,540 / net revenue 32,791) and operating margin was 57.6%  . Operating...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "revenue",
+          "operating",
+          "income",
+          "net"
+        ],
+        "hl": "32,791",
+        "snippet": "Net revenue $ 32,791 $ 28,167 $ 25,098 16% 12% Operating expenses $ 13,894 $ 12,585 $ 11,090 10% 13% Operating income $ 18,897 $..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$12,021 million",
+      "value": 12021.0,
+      "unit": "million",
+      "money_mn": 12021.0,
+      "decimals": 0,
+      "context": "...6% in the United States, and cross-border assessments rose 18% to $12,021 million  .  Customers are large and concentrated. The...",
+      "section": "Market Position",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "12,021",
+        "snippet": "($ in millions) Domestic assessments $ 11,029 $ 10,245 $ 9,566 8% 8% 7% 9% Cross-border assessments 12,021 10,181 8,409 18% 17% 21% 22% Transaction processing assessments 15,930 13,602 12,067 17% 16% 13% 14% Other..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$6.9 billion",
+      "value": 6.9,
+      "unit": "billion",
+      "money_mn": 6900.0,
+      "decimals": 1,
+      "context": "...and concentrated. The five largest customers contributed about $6.9 billion, or 21%, of net revenue, and the filing states...",
+      "section": "Market Position",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "6.9 billion",
+        "snippet": "...among our five largest customers. In 2025, the net revenue from these customers was approximately $6.9 billion, or 21%, of total net revenue. The loss of any of these customers or their significant card programs could..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$537.74",
+      "value": 537.74,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...on the network's pricing  .  Market valuation: the share closed at $537.74 on the filing date, within a 52-week range of...",
+      "section": "Market Position",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "537",
+        "snippet": "$ 7,251 $ 6,673 $ 6,022 9% 11% Professional fees 537 549 495 (2)% 11% Data processing and telecommunications 1,272 1,119 1,008 14% 11%"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$460.65",
+      "value": 460.65,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...closed at $537.74 on the filing date, within a 52-week range of $460.65 to $597.14, with a market capitalisation of...",
+      "section": "Market Position",
+      "source": "[2] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": "460.65",
+        "snippet": "460.65 - 597.14"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$597.14",
+      "value": 597.14,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...at $537.74 on the filing date, within a 52-week range of $460.65 to $597.14, with a market capitalisation of $480,509.5...",
+      "section": "Market Position",
+      "source": "[2] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": "597.14",
+        "snippet": "460.65 - 597.14"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$480,509.5 million",
+      "value": 480509.5,
+      "unit": "million",
+      "money_mn": 480509.5,
+      "decimals": 1,
+      "context": "...range of $460.65 to $597.14, with a market capitalisation of $480,509.5 million  . The consensus reference price is $668.06, and...",
+      "section": "Market Position",
+      "source": "[2] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": "480509.50",
+        "snippet": "480509.50"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$668.06",
+      "value": 668.06,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...of $480,509.5 million  . The consensus reference price is $668.06, and the consensus rating is Buy with a mean...",
+      "section": "Market Position",
+      "source": "[2][3] Liquidity and consensus",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "hl": "668.06",
+        "snippet": "- Forward multiples use the current share price of $668.06 and the current enterprise value. EPS methodology: normalized."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$731.08",
+      "value": 731.08,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...is $668.06, and the consensus rating is Buy with a mean target of $731.08 (range $550.00 to $800.00)  . The reference price...",
+      "section": "Market Position",
+      "source": "[2] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": "731.08",
+        "snippet": "731.08 (range 550.00 - 800.00), current consensus as of 2026-12-07, not as of 2026-02-11"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$550.00",
+      "value": 550.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...the consensus rating is Buy with a mean target of $731.08 (range $550.00 to $800.00)  . The reference price is 24.2%...",
+      "section": "Market Position",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "549",
+        "snippet": "$ 7,251 $ 6,673 $ 6,022 9% 11% Professional fees 537 549 495 (2)% 11% Data processing and telecommunications 1,272 1,119 1,008 14% 11%"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$800.00)",
+      "value": 800.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...rating is Buy with a mean target of $731.08 (range $550.00 to $800.00)  . The reference price is 24.2% above the...",
+      "section": "Market Position",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "799",
+        "snippet": "...$ 8,927 11 % 14 % Advertising and marketing 929 815 825 14 % (1) % Depreciation and amortization 1,143 897 799 27 % 12 % Provision for litigation 504 680 539 (26) % 26 % Total operating expenses 13,894 12,585 11,090 10 %..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "71%",
+      "value": 71.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...jurisdictions  . Revenue is spread across geographies: about 71% of 2025 revenue came from outside the United...",
+      "section": "Market Position",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": "71%",
+        "snippet": "During 2025, approximately 71% of our revenue was generated from activities outside the U.S., which could be transacted in a non-functional..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "10%",
+      "value": 10.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...and no country other than the United States generated more than 10% of net revenue  . Mastercard-branded gross...",
+      "section": "Market Position",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "stat",
+          "united",
+          "revenue",
+          "net"
+        ],
+        "hl": "10%",
+        "snippet": "No individual country, other than the United States, g enerated more than 10% of net revenue in any such period. A significant portion of our net revenue is concentrated among our five..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "10%",
+      "value": 10.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...10% of net revenue  . Mastercard-branded gross dollar volume grew 10% outside the United States in local currency,...",
+      "section": "Market Position",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "revenue",
+          "net"
+        ],
+        "hl": "10%",
+        "snippet": "Net revenue $ 32,791 $ 28,167 $ 25,098 16% 12% Operating expenses $ 13,894 $ 12,585 $ 11,090 10% 13% Operating income $ 18,897 $ 15,582 $ 14,008 21% 11% Operating margin 57.6 % 55.3 % 55.8 % 2.3 ppt (0.5)..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "6%",
+      "value": 6.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...grew 10% outside the United States in local currency, against 6% in the United States, and cross-border...",
+      "section": "Market Position",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "stat",
+          "united"
+        ],
+        "hl": "6%",
+        "snippet": "9% 9% 8% 11% United States 6% 6% 7% 7% Worldwide less United States 10% 10% 9% 12%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "18%",
+      "value": 18.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...against 6% in the United States, and cross-border assessments rose 18% to $12,021 million  .  Customers are large and...",
+      "section": "Market Position",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "assessment",
+          "cross-border",
+          "united"
+        ],
+        "hl": "18%",
+        "snippet": "...Domestic assessments $ 11,029 $ 10,245 $ 9,566 8% 8% 7% 9% Cross-border assessments 12,021 10,181 8,409 18% 17% 21% 22% Transaction processing assessments 15,930 13,602 12,067 17% 16% 13% 14% Other network..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "21%",
+      "value": 21.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...The five largest customers contributed about $6.9 billion, or 21%, of net revenue, and the filing states that...",
+      "section": "Market Position",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "customer",
+          "revenue",
+          "net"
+        ],
+        "hl": "21%",
+        "snippet": "...our five largest customers. In 2025, the net revenue from these customers was approximately $6.9 billion, or 21%, of total net revenue. The loss of any of these customers or their significant card programs could adversely..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "24.2%",
+      "value": 24.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...of $731.08 (range $550.00 to $800.00)  . The reference price is 24.2% above the filing-date close (derived: 668.06 /...",
+      "section": "Market Position",
+      "source": "Calculated from sourced figures (formula checked)",
+      "context_ok": null,
+      "has_formula": true,
+      "derived": true
+    },
+    {
+      "kind": "plain",
+      "text": "668.06",
+      "value": 668.06,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": ".... The reference price is 24.2% above the filing-date close (derived: 668.06 / 537.74 - 1)  . These consensus figures are...",
+      "section": "Market Position",
+      "source": "[2][3] Liquidity and consensus",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "context_words": [
+          "price"
+        ],
+        "hl": "668.06",
+        "snippet": "- Forward multiples use the current share price of $668.06 and the current enterprise value. EPS methodology: normalized."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "537.74",
+      "value": 537.74,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...price is 24.2% above the filing-date close (derived: 668.06 / 537.74 - 1)  . These consensus figures are dated after...",
+      "section": "Market Position",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "537",
+        "snippet": "$ 7,251 $ 6,673 $ 6,022 9% 11% Professional fees 537 549 495 (2)% 11% Data processing and telecommunications 1,272 1,119 1,008 14% 11%"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$32,791 million",
+      "value": 32791.0,
+      "unit": "million",
+      "money_mn": 32791.0,
+      "decimals": 0,
+      "context": "Net revenue rose 16.4% to $32,791 million in 2025, from $28,167 million in 2024  ....",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "32,791",
+        "snippet": "Net revenue $ 32,791 $ 28,167 $ 25,098 16% 12% Operating expenses $ 13,894 $ 12,585 $ 11,090 10% 13% Operating income $ 18,897 $..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$28,167 million",
+      "value": 28167.0,
+      "unit": "million",
+      "money_mn": 28167.0,
+      "decimals": 0,
+      "context": "Net revenue rose 16.4% to $32,791 million in 2025, from $28,167 million in 2024  . Value-added services and solutions...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "28,167",
+        "snippet": "Net revenue $ 32,791 $ 28,167 $ 25,098 16% 12% Operating expenses $ 13,894 $ 12,585 $ 11,090 10% 13% Operating income $ 18,897 $ 15,582 $..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$13,315 million",
+      "value": 13315.0,
+      "unit": "million",
+      "money_mn": 13315.0,
+      "decimals": 0,
+      "context": "...million in 2024  . Value-added services and solutions grew 23% to $13,315 million, while the Payment Network grew 12% to $19,476...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "13,315",
+        "snippet": "...2024 ($ in millions) Payment network $ 19,476 $ 17,335 $ 15,824 12% 10% Value-added services and solutions 13,315 10,832 9,274 23% 17% Total net revenue $ 32,791 $ 28,167 $ 25,098 16% 12%"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$19,476 million",
+      "value": 19476.0,
+      "unit": "million",
+      "money_mn": 19476.0,
+      "decimals": 0,
+      "context": "...grew 23% to $13,315 million, while the Payment Network grew 12% to $19,476 million  . Currency-neutral services growth was 21%, and...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "19,476",
+        "snippet": "2025 2024 2023 2025 2024 ($ in millions) Payment network $ 19,476 $ 17,335 $ 15,824 12% 10% Value-added services and solutions 13,315 10,832 9,274 23% 17% Total net revenue $..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$20,522 million",
+      "value": 20522.0,
+      "unit": "million",
+      "money_mn": 20522.0,
+      "decimals": 0,
+      "context": "...network: rebates and incentives paid to customers rose 16% to $20,522 million, faster than the segment's revenue  . Operating...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "20,522 million",
+        "snippet": "...reflecting growth trends across all of our key drivers. Net revenue from our payment network included $20,522 million of rebates and incentives provided to customers, which increased 16%, on both an as-reported and..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$13,894 million",
+      "value": 13894.0,
+      "unit": "million",
+      "money_mn": 13894.0,
+      "decimals": 0,
+      "context": "...faster than the segment's revenue  . Operating expenses rose 10% to $13,894 million, or 14% on an adjusted basis, still below...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "13,894",
+        "snippet": "Net revenue $ 32,791 $ 28,167 $ 25,098 16% 12% Operating expenses $ 13,894 $ 12,585 $ 11,090 10% 13% Operating income $ 18,897 $ 15,582 $ 14,008 21% 11% Operating margin 57.6 % 55.3 %..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$14,968 million",
+      "value": 14968.0,
+      "unit": "million",
+      "money_mn": 14968.0,
+      "decimals": 0,
+      "context": "...tax change and the 15% Pillar 2 minimum tax  . Net income was $14,968 million, a net margin of 45.6% (derived: 14,968 /...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "14,968",
+        "snippet": "...3,610 $ 2,380 $ 2,444 52% (3)% Effective income tax rate 19.4 % 15.6 % 17.9 % 3.8 ppt (2.3) ppt Net income $ 14,968 $ 12,874 $ 11,195 16% 15% Diluted earnings per share $ 16.52 $ 13.89 $ 11.83 19% 17% Diluted weighted-average..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$504 million",
+      "value": 504.0,
+      "unit": "million",
+      "money_mn": 504.0,
+      "decimals": 0,
+      "context": "...of 45.6% (derived: 14,968 / 32,791)  . Litigation provisions were $504 million  . Diluted EPS rose 19% to $16.52, helped by a...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "504 million",
+        "snippet": "• During 2025, we recorded pre-tax charges of $504 million ($357 million after tax, or $0.39 per diluted share), primarily as a result of a change in estimate related..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$16.52",
+      "value": 16.52,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": ".... Litigation provisions were $504 million  . Diluted EPS rose 19% to $16.52, helped by a 2% lower share count  . The filing...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "16.52",
+        "snippet": "GAAP Net revenue Net income Diluted EPS $32.8B $15.0B $16.52 up 16% up 16% up 19% Non-GAAP 1 (currency-neutral growth rate)"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$17.6 billion",
+      "value": 17.6,
+      "unit": "billion",
+      "money_mn": 17600.0,
+      "decimals": 1,
+      "context": "...kept pace with earnings. Operating cash flow rose 19.4% to $17.6 billion, above net income of $15.0 billion, and free...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "17.6B",
+        "snippet": "...net income Adjusted diluted EPS $32.8B $15.4B $17.01 up 15% up 13% up 15% $14.5B $11.7B Repurchased shares $17.6B in capital returned to stockholders"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$15.0 billion",
+      "value": 15.0,
+      "unit": "billion",
+      "money_mn": 15000.0,
+      "decimals": 1,
+      "context": "...cash flow rose 19.4% to $17.6 billion, above net income of $15.0 billion, and free cash flow was $16.4 billion  ....",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "15.0B",
+        "snippet": "GAAP Net revenue Net income Diluted EPS $32.8B $15.0B $16.52 up 16% up 16% up 19% Non-GAAP 1 (currency-neutral growth rate)"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$16.4 billion",
+      "value": 16.4,
+      "unit": "billion",
+      "money_mn": 16400.0,
+      "decimals": 1,
+      "context": "...billion, above net income of $15.0 billion, and free cash flow was $16.4 billion  . Dividends and buybacks equalled 88.1%...",
+      "section": "Operating Results",
+      "source": "[2] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Free Cash Flow 2025-12-31: 16,433,000,000 USD"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$19,000 million",
+      "value": 19000.0,
+      "unit": "million",
+      "money_mn": 19000.0,
+      "decimals": 0,
+      "context": "...(11,727 + 2,756) / 16,433) of free cash flow  . Total debt rose to $19,000 million from $18,226 million, while equity grew to...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "19.0 billion",
+        "snippet": "...related to the 2019 USD Notes matured and was paid. Our total debt outstanding at December 31, 2025 was $19.0 billion, with the earliest maturity of $750 million of principal occurring in November 2026."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$18,226 million",
+      "value": 18226.0,
+      "unit": "million",
+      "money_mn": 18226.0,
+      "decimals": 0,
+      "context": "...of free cash flow  . Total debt rose to $19,000 million from $18,226 million, while equity grew to $7,737 million  ....",
+      "section": "Operating Results",
+      "source": "[2] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Total Debt 2024-12-31: 18,226,000,000 USD"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$7,737 million",
+      "value": 7737.0,
+      "unit": "million",
+      "money_mn": 7737.0,
+      "decimals": 0,
+      "context": "...rose to $19,000 million from $18,226 million, while equity grew to $7,737 million  . Consensus, dated after the     , expects...",
+      "section": "Operating Results",
+      "source": "[2] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Common Stock Equity 2025-12-31: 7,737,000,000 USD"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$37,370.4 million",
+      "value": 37370.4,
+      "unit": "million",
+      "money_mn": 37370.4,
+      "decimals": 1,
+      "context": ".... Consensus, dated after the     , expects FY2026 revenue of $37,370.4 million (growth of +14.0%) and normalized EPS of $20.06,...",
+      "section": "Operating Results",
+      "source": "[2][3] Liquidity and consensus",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "hl": "37,370.4 million",
+        "snippet": "- FY2026E: revenue $37,370.4 million (range $37,051.0 million to $37,552.0 million, 40 analysts), growth +14.0%; EPS $20.06 (range $19.91 to..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$20.06",
+      "value": 20.06,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...of $37,370.4 million (growth of +14.0%) and normalized EPS of $20.06, which is not the same basis as the GAAP diluted...",
+      "section": "Operating Results",
+      "source": "[2][3] Liquidity and consensus",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "hl": "20.06",
+        "snippet": "...revenue $37,370.4 million (range $37,051.0 million to $37,552.0 million, 40 analysts), growth +14.0%; EPS $20.06 (range $19.91 to $20.40); forward P/E 33.3x; EV/Sales 15.9x"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$16.52",
+      "value": 16.52,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...of $20.06, which is not the same basis as the GAAP diluted EPS of $16.52  . Four consecutive quarterly EPS results beat...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "16.52",
+        "snippet": "GAAP Net revenue Net income Diluted EPS $32.8B $15.0B $16.52 up 16% up 16% up 19% Non-GAAP 1 (currency-neutral growth rate)"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$4.76",
+      "value": 4.76,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...consensus, the largest by 12.3% for the quarter ending            ($4.76 against $4.24)  .",
+      "section": "Operating Results",
+      "source": "[2][3] Liquidity and consensus",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "hl": "4.76",
+        "snippet": "- Quarter ending 2025-12-31: EPS $4.76 vs estimate $4.24 (surprise +12.3%)"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$4.24)",
+      "value": 4.24,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...largest by 12.3% for the quarter ending            ($4.76 against $4.24)  .",
+      "section": "Operating Results",
+      "source": "[2][3] Liquidity and consensus",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "hl": "4.24",
+        "snippet": "- Quarter ending 2025-12-31: EPS $4.76 vs estimate $4.24 (surprise +12.3%)"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "16.4%",
+      "value": 16.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "Net revenue rose 16.4% to $32,791 million in 2025, from $28,167 million...",
+      "section": "Operating Results",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": null,
+        "snippet": "Revenue Growth 2025: 16.4%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "23%",
+      "value": 23.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...$28,167 million in 2024  . Value-added services and solutions grew 23% to $13,315 million, while the Payment Network...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "solution",
+          "value-added",
+          "payment",
+          "servic",
+          "network"
+        ],
+        "hl": "23%",
+        "snippet": "...Payment network $ 19,476 $ 17,335 $ 15,824 12% 10% Value-added services and solutions 13,315 10,832 9,274 23% 17% Total net revenue $ 32,791 $ 28,167 $ 25,098 16% 12%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "12%",
+      "value": 12.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...grew 23% to $13,315 million, while the Payment Network grew 12% to $19,476 million  . Currency-neutral services...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "payment",
+          "network"
+        ],
+        "hl": "12%",
+        "snippet": "2025 2024 2023 2025 2024 ($ in millions) Payment network $ 19,476 $ 17,335 $ 15,824 12% 10% Value-added services and solutions 13,315 10,832 9,274 23% 17% Total net revenue $ 32,791 $ 28,167 $..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "21%",
+      "value": 21.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...grew 12% to $19,476 million  . Currency-neutral services growth was 21%, and acquisitions added 3 percentage points  ....",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "currency-neutral",
+          "servic"
+        ],
+        "hl": "21%",
+        "snippet": "Net revenue from our value-added services and solutions increased 23%, or 21% on a currency-neutral basis, in 2025 versus the prior year, which included a 3 percentage point increase..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "16%",
+      "value": 16.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...the payment network: rebates and incentives paid to customers rose 16% to $20,522 million, faster than the segment's...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "incentiv",
+          "rebat",
+          "customer"
+        ],
+        "hl": "16%",
+        "snippet": "...payment network included $20,522 million of rebates and incentives provided to customers, which increased 16%, on both an as-reported and currency-neutral basis, in 2025 versus the prior year, primarily due to an..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "10%",
+      "value": 10.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...faster than the segment's revenue  . Operating expenses rose 10% to $13,894 million, or 14% on an adjusted basis,...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "expens",
+          "operating"
+        ],
+        "hl": "10%",
+        "snippet": "Net revenue $ 32,791 $ 28,167 $ 25,098 16% 12% Operating expenses $ 13,894 $ 12,585 $ 11,090 10% 13% Operating income $ 18,897 $ 15,582 $ 14,008 21% 11% Operating margin 57.6 % 55.3 % 55.8 % 2.3 ppt (0.5)..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "14%",
+      "value": 14.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...revenue  . Operating expenses rose 10% to $13,894 million, or 14% on an adjusted basis, still below revenue growth...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "expens",
+          "operating",
+          "adjusted"
+        ],
+        "hl": "14%",
+        "snippet": "$ 32,791 $ 28,167 $ 25,098 16% 15% 12% 13% Adjusted operating expenses $ 13,389 $ 11,714 $ 10,551 14% 14% 11% 11% Adjusted operating margin 59.2 % 58.4 % 58.0 % 0.8 ppt 0.7 ppt 0.4 ppt 0.7 ppt Adjusted..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "57.6%",
+      "value": 57.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...basis, still below revenue growth  .  Operating margin reached 57.6%, up 2.3 points  . Gross margin was 77.9%...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "operating"
+        ],
+        "hl": "57.6 %",
+        "snippet": "...$ 13,894 $ 12,585 $ 11,090 10% 13% Operating income $ 18,897 $ 15,582 $ 14,008 21% 11% Operating margin 57.6 % 55.3 % 55.8 % 2.3 ppt (0.5) ppt Income tax expense $ 3,610 $ 2,380 $ 2,444 52% (3)% Effective income tax..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "77.9%",
+      "value": 77.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "....  Operating margin reached 57.6%, up 2.3 points  . Gross margin was 77.9% (derived: gross profit 25,540 / net revenue...",
+      "section": "Operating Results",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "gross"
+        ],
+        "hl": null,
+        "snippet": "Gross Margin 2025: 77.9%"
+      },
+      "has_formula": true
+    },
+    {
+      "kind": "pct",
+      "text": "19.4%",
+      "value": 19.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": ".... The tax line pulled the other way: the effective tax rate rose to 19.4% from 15.6%, mainly because of the Singapore tax...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "effective",
+          "rate",
+          "tax"
+        ],
+        "hl": "19.4 %",
+        "snippet": "...% 55.8 % 2.3 ppt (0.5) ppt Income tax expense $ 3,610 $ 2,380 $ 2,444 52% (3)% Effective income tax rate 19.4 % 15.6 % 17.9 % 3.8 ppt (2.3) ppt Net income $ 14,968 $ 12,874 $ 11,195 16% 15% Diluted earnings per share $..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "15.6%",
+      "value": 15.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...pulled the other way: the effective tax rate rose to 19.4% from 15.6%, mainly because of the Singapore tax change and...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "effective",
+          "rate",
+          "tax"
+        ],
+        "hl": "15.6 %",
+        "snippet": "...% 2.3 ppt (0.5) ppt Income tax expense $ 3,610 $ 2,380 $ 2,444 52% (3)% Effective income tax rate 19.4 % 15.6 % 17.9 % 3.8 ppt (2.3) ppt Net income $ 14,968 $ 12,874 $ 11,195 16% 15% Diluted earnings per share $ 16.52 $..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "15%",
+      "value": 15.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...from 15.6%, mainly because of the Singapore tax change and the 15% Pillar 2 minimum tax  . Net income was $14,968...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "singapore",
+          "minimum",
+          "tax"
+        ],
+        "hl": "15%",
+        "snippet": "...in 2024, primarily due to a change in the net tax effect of our Singapore operations, which includes the 15% global minimum tax rate (Pillar 2 Rules) that took effect in 2025. Additionally, a change in our geographic..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "45.6%",
+      "value": 45.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...2 minimum tax  . Net income was $14,968 million, a net margin of 45.6% (derived: 14,968 / 32,791)  . Litigation...",
+      "section": "Operating Results",
+      "source": "Calculated from sourced figures (formula checked)",
+      "context_ok": null,
+      "has_formula": true,
+      "derived": true
+    },
+    {
+      "kind": "pct",
+      "text": "19%",
+      "value": 19.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": ".... Litigation provisions were $504 million  . Diluted EPS rose 19% to $16.52, helped by a 2% lower share count  ....",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "pershare"
+        ],
+        "hl": "19%",
+        "snippet": "GAAP Net revenue Net income Diluted EPS $32.8B $15.0B $16.52 up 16% up 16% up 19% Non-GAAP 1 (currency-neutral growth rate)"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "2%",
+      "value": 2.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...were $504 million  . Diluted EPS rose 19% to $16.52, helped by a 2% lower share count  . The filing does not...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "pershare"
+        ],
+        "hl": "2)%",
+        "snippet": "...earnings per share $ 16.52 $ 13.89 $ 11.83 19% 17% Diluted weighted-average shares outstanding 906 927 946 (2)% (2)% Note: Table may not sum due to rounding."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "19.4%",
+      "value": 19.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...generation kept pace with earnings. Operating cash flow rose 19.4% to $17.6 billion, above net income of $15.0...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "income",
+          "net"
+        ],
+        "hl": "19.4 %",
+        "snippet": "...% 55.8 % 2.3 ppt (0.5) ppt Income tax expense $ 3,610 $ 2,380 $ 2,444 52% (3)% Effective income tax rate 19.4 % 15.6 % 17.9 % 3.8 ppt (2.3) ppt Net income $ 14,968 $ 12,874 $ 11,195 16% 15% Diluted earnings per share $..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "88.1%",
+      "value": 88.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...free cash flow was $16.4 billion  . Dividends and buybacks equalled 88.1% (derived: (11,727 + 2,756) / 16,433) of free...",
+      "section": "Operating Results",
+      "source": "Calculated from sourced figures (formula checked)",
+      "context_ok": null,
+      "has_formula": true,
+      "derived": true
+    },
+    {
+      "kind": "pct",
+      "text": "14.0%",
+      "value": 14.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...the     , expects FY2026 revenue of $37,370.4 million (growth of +14.0%) and normalized EPS of $20.06, which is not the...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": "14%",
+        "snippet": "...11% ** ** 1% (1)% 12 % 10 % Value-added services and solutions 18% 17% 3% —% 2% (1)% 23 % 17 % Net revenue 14% 13% 1% —% 1% (1)% 16 % 12 %"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "12.3%",
+      "value": 12.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...consecutive quarterly EPS results beat consensus, the largest by 12.3% for the quarter ending            ($4.76 against...",
+      "section": "Operating Results",
+      "source": "[2] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Revenue Growth 2024: 12.2%"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "3",
+      "value": 3.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": ".... Currency-neutral services growth was 21%, and acquisitions added 3 percentage points  . The weaker line is the cost...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "acquisition",
+          "servic"
+        ],
+        "hl": "3)",
+        "snippet": "...our security and digital and authentication solutions, and consumer acquisition and engagement services, (3) pricing and (4) our business and market insights."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "2.3",
+      "value": 2.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...still below revenue growth  .  Operating margin reached 57.6%, up 2.3 points  . Gross margin was 77.9% (derived: gross...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "operating"
+        ],
+        "hl": "2.3",
+        "snippet": "...$ 11,090 10% 13% Operating income $ 18,897 $ 15,582 $ 14,008 21% 11% Operating margin 57.6 % 55.3 % 55.8 % 2.3 ppt (0.5) ppt Income tax expense $ 3,610 $ 2,380 $ 2,444 52% (3)% Effective income tax rate 19.4 % 15.6 %..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "25,540",
+      "value": 25540.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...up 2.3 points  . Gross margin was 77.9% (derived: gross profit 25,540 / net revenue 32,791)  . The tax line pulled the...",
+      "section": "Operating Results",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "gross",
+          "income"
+        ],
+        "hl": null,
+        "snippet": "Gross Profit 2025-12-31: 25,540,000,000 USD"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "32,791",
+      "value": 32791.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": ".... Gross margin was 77.9% (derived: gross profit 25,540 / net revenue 32,791)  . The tax line pulled the other way: the...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "revenue",
+          "income",
+          "net"
+        ],
+        "hl": "32.8B",
+        "snippet": "GAAP Net revenue Net income Diluted EPS $32.8B $15.0B $16.52 up 16% up 16% up 19% Non-GAAP 1 (currency-neutral growth rate)"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "2",
+      "value": 2.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...mainly because of the Singapore tax change and the 15% Pillar 2 minimum tax  . Net income was $14,968 million, a...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "minimum",
+          "pillar",
+          "tax"
+        ],
+        "hl": "2",
+        "snippet": "...in the net tax effect of our Singapore operations, which includes the 15% global minimum tax rate (Pillar 2 Rules) that took effect in 2025. Additionally, a change in our geographic mix of earnings contributed to the..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "14,968",
+      "value": 14968.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": ".... Net income was $14,968 million, a net margin of 45.6% (derived: 14,968 / 32,791)  . Litigation provisions were $504...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "income",
+          "net"
+        ],
+        "hl": "14,968",
+        "snippet": "...3,610 $ 2,380 $ 2,444 52% (3)% Effective income tax rate 19.4 % 15.6 % 17.9 % 3.8 ppt (2.3) ppt Net income $ 14,968 $ 12,874 $ 11,195 16% 15% Diluted earnings per share $ 16.52 $ 13.89 $ 11.83 19% 17% Diluted weighted-average..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "32,791",
+      "value": 32791.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...was $14,968 million, a net margin of 45.6% (derived: 14,968 / 32,791)  . Litigation provisions were $504 million  ....",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "32,791",
+        "snippet": "Net revenue $ 32,791 $ 28,167 $ 25,098 16% 12% Operating expenses $ 13,894 $ 12,585 $ 11,090 10% 13% Operating income $ 18,897 $..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "11,727",
+      "value": 11727.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...$16.4 billion  . Dividends and buybacks equalled 88.1% (derived: (11,727 + 2,756) / 16,433) of free cash flow  . Total...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "11,727",
+        "snippet": "Remaining authorization at December 31, 2024 $ 15,188 Dollar-value of shares repurchased in 2025 $ 11,727 Remaining authorization at December 31, 2025 $ 17,461 Shares repurchased in 2025 21.1 Average price paid per..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "2,756",
+      "value": 2756.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": ".... Dividends and buybacks equalled 88.1% (derived: (11,727 + 2,756) / 16,433) of free cash flow  . Total debt rose...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "dividend",
+          "cashflow"
+        ],
+        "hl": "2,756",
+        "snippet": "Cash dividend, per share $ 3.04 $ 2.64 $ 2.28 Cash dividends paid $ 2,756 $ 2,448 $ 2,158"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "16,433",
+      "value": 16433.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": ".... Dividends and buybacks equalled 88.1% (derived: (11,727 + 2,756) / 16,433) of free cash flow  . Total debt rose to $19,000...",
+      "section": "Operating Results",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "free",
+          "cashflow"
+        ],
+        "hl": null,
+        "snippet": "Free Cash Flow 2025-12-31: 16,433,000,000 USD"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$23,938 million",
+      "value": 23938.0,
+      "unit": "million",
+      "money_mn": 23938.0,
+      "decimals": 0,
+      "context": ".... The latest quarter, which is after the     , shows total debt of $23,938 million and net cash of -$13,474 million  . Debt is...",
+      "section": "Risk Assessment",
+      "source": "[2] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Total Capitalization 2024-12-31: 23,961,000,000 USD"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "-$13,474 million",
+      "value": 13474.0,
+      "unit": "million",
+      "money_mn": 13474.0,
+      "decimals": 0,
+      "context": "...after the     , shows total debt of $23,938 million and net cash of -$13,474 million  . Debt is rising while shareholder returns...",
+      "section": "Risk Assessment",
+      "source": "[2] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Normalized EBITDA 2022-12-31: 13,495,000,000 USD"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "21%",
+      "value": 21.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...says may not materialise  . The five largest customers supply about 21% of net revenue  . Cross-border revenue depends...",
+      "section": "Risk Assessment",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "customer",
+          "revenue",
+          "net"
+        ],
+        "hl": "21%",
+        "snippet": "...our five largest customers. In 2025, the net revenue from these customers was approximately $6.9 billion, or 21%, of total net revenue. The loss of any of these customers or their significant card programs could adversely..."
+      }
+    },
+    {
+      "kind": "multiple",
+      "text": "2.46x",
+      "value": 2.46,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...assets 23,558 / current liabilities 22,762), debt-to-equity was 2.46x (derived: total debt 19,000 / stockholders'...",
+      "section": "Risk Assessment",
+      "source": "Calculated from sourced figures (formula checked)",
+      "context_ok": null,
+      "has_formula": true,
+      "derived": true
+    },
+    {
+      "kind": "plain",
+      "text": "1.03",
+      "value": 1.03,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...risk is moderate on the      figures. The current ratio was 1.03 (derived: current assets 23,558 / current...",
+      "section": "Risk Assessment",
+      "source": "Calculated from sourced figures (formula checked)",
+      "context_ok": null,
+      "has_formula": true,
+      "derived": true
+    },
+    {
+      "kind": "plain",
+      "text": "23,558",
+      "value": 23558.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...figures. The current ratio was 1.03 (derived: current assets 23,558 / current liabilities 22,762), debt-to-equity...",
+      "section": "Risk Assessment",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "asset"
+        ],
+        "hl": null,
+        "snippet": "Current Assets 2025-12-31: 23,558,000,000 USD"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "22,762",
+      "value": 22762.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...was 1.03 (derived: current assets 23,558 / current liabilities 22,762), debt-to-equity was 2.46x (derived: total debt...",
+      "section": "Risk Assessment",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "liability"
+        ],
+        "hl": null,
+        "snippet": "Current Liabilities 2025-12-31: 22,762,000,000 USD"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "19,000",
+      "value": 19000.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...liabilities 22,762), debt-to-equity was 2.46x (derived: total debt 19,000 / stockholders' equity 7,737), and tangible book...",
+      "section": "Risk Assessment",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "debt"
+        ],
+        "hl": "19.0 billion",
+        "snippet": "...related to the 2019 USD Notes matured and was paid. Our total debt outstanding at December 31, 2025 was $19.0 billion, with the earliest maturity of $750 million of principal occurring in November 2026."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "7,737",
+      "value": 7737.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...was 2.46x (derived: total debt 19,000 / stockholders' equity 7,737), and tangible book value was -7,377  . Quality...",
+      "section": "Risk Assessment",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "stockholder",
+          "equity"
+        ],
+        "hl": null,
+        "snippet": "Stockholders Equity 2025-12-31: 7,737,000,000 USD"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "-7,377",
+      "value": 7377.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...19,000 / stockholders' equity 7,737), and tangible book value was -7,377  . Quality screens show a Piotroski F-Score of 9...",
+      "section": "Risk Assessment",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "book",
+          "value",
+          "tangible"
+        ],
+        "hl": null,
+        "snippet": "Tangible Book Value 2025-12-31: -7,377,000,000 USD"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "9",
+      "value": 9.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...value was -7,377  . Quality screens show a Piotroski F-Score of 9 of 9, an Altman Z-Score of 11.52 and a Beneish...",
+      "section": "Risk Assessment",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "context_words": [
+          "piotroski",
+          "z-score",
+          "f-score",
+          "altman"
+        ],
+        "hl": "9",
+        "snippet": "- Piotroski F-Score: 9 of 9 available criteria"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "9",
+      "value": 9.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...was -7,377  . Quality screens show a Piotroski F-Score of 9 of 9, an Altman Z-Score of 11.52 and a Beneish...",
+      "section": "Risk Assessment",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "context_words": [
+          "piotroski",
+          "z-score",
+          "f-score",
+          "altman"
+        ],
+        "hl": "9",
+        "snippet": "- Piotroski F-Score: 9 of 9 available criteria"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "11.52",
+      "value": 11.52,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...screens show a Piotroski F-Score of 9 of 9, an Altman Z-Score of 11.52 and a Beneish M-Score of -2.55, with no...",
+      "section": "Risk Assessment",
+      "source": "[2][3] Liquidity and consensus",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "context_words": [
+          "piotroski",
+          "z-score",
+          "f-score",
+          "altman"
+        ],
+        "hl": "11.52",
+        "snippet": "- Altman Z-Score: 11.52 (safe zone; >2.99 safe, <1.81 distress; designed for manufacturers, less reliable for young growth companies)"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "-2.55",
+      "value": 2.55,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...of 9 of 9, an Altman Z-Score of 11.52 and a Beneish M-Score of -2.55, with no statistical warning sign  . The latest...",
+      "section": "Risk Assessment",
+      "source": "[2][3] Liquidity and consensus",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "context_words": [
+          "beneish",
+          "warning",
+          "m-score",
+          "statistical"
+        ],
+        "hl": "2.55",
+        "snippet": "- Beneish M-Score: -2.55 (below -1.78: no statistical warning sign)"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$668.06",
+      "value": 668.06,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...trades at 33.3x forward earnings and 15.9x forward EV/Sales at the $668.06 reference price  . The relative multiple to Visa...",
+      "section": "Competitors Analysis",
+      "source": "[2][3] Liquidity and consensus",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "hl": "668.06",
+        "snippet": "- Forward multiples use the current share price of $668.06 and the current enterprise value. EPS methodology: normalized."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "16.4%",
+      "value": 16.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...and returns, and behind on margin. Fiscal 2025 revenue growth was 16.4% for Mastercard, against 11.3% for Visa, 9.5% for...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": null,
+        "snippet": "Revenue Growth 2025: 16.4%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "11.3%",
+      "value": 11.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...Fiscal 2025 revenue growth was 16.4% for Mastercard, against 11.3% for Visa, 9.5% for American Express and 4.3% for...",
+      "section": "Competitors Analysis",
+      "source": "[4] Peer data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[4] Peer data",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": null,
+        "snippet": "V Revenue Growth 2025: 11.3%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "9.5%",
+      "value": 9.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...revenue growth was 16.4% for Mastercard, against 11.3% for Visa, 9.5% for American Express and 4.3% for PayPal  ....",
+      "section": "Competitors Analysis",
+      "source": "[4] Peer data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[4] Peer data",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": null,
+        "snippet": "AXP Revenue Growth 2025: 9.5%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "4.3%",
+      "value": 4.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...Mastercard, against 11.3% for Visa, 9.5% for American Express and 4.3% for PayPal  . Mastercard's ROIC was 58.2%,...",
+      "section": "Competitors Analysis",
+      "source": "[2][3] Liquidity and consensus",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "hl": "4.2%",
+        "snippet": "- Quarter ending 2026-03-31: EPS $4.60 vs estimate $4.41 (surprise +4.2%)"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "58.2%",
+      "value": 58.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...for American Express and 4.3% for PayPal  . Mastercard's ROIC was 58.2%, against 33.0% for Visa in fiscal 2025  . Its...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "roic"
+        ],
+        "hl": null,
+        "snippet": "ROIC 2025: 58.2%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "33.0%",
+      "value": 33.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...Express and 4.3% for PayPal  . Mastercard's ROIC was 58.2%, against 33.0% for Visa in fiscal 2025  . Its EBITDA margin was...",
+      "section": "Competitors Analysis",
+      "source": "[4] Peer data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[4] Peer data",
+        "origin": null,
+        "context_words": [
+          "roic"
+        ],
+        "hl": null,
+        "snippet": "V ROIC 2025: 33.0%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "62.3%",
+      "value": 62.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...against 33.0% for Visa in fiscal 2025  . Its EBITDA margin was 62.3% against Visa's 65.0%, and its gross margin was...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "ebitda"
+        ],
+        "hl": null,
+        "snippet": "EBITDA Margin 2025: 62.3%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "65.0%",
+      "value": 65.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...Visa in fiscal 2025  . Its EBITDA margin was 62.3% against Visa's 65.0%, and its gross margin was 77.9% against Visa's...",
+      "section": "Competitors Analysis",
+      "source": "[4] Peer data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[4] Peer data",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "ebitda"
+        ],
+        "hl": null,
+        "snippet": "V EBITDA Margin 2025: 65.0%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "77.9%",
+      "value": 77.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...margin was 62.3% against Visa's 65.0%, and its gross margin was 77.9% against Visa's 80.4%  . The gross-margin gap to...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "gross"
+        ],
+        "hl": null,
+        "snippet": "Gross Margin 2025: 77.9%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "80.4%",
+      "value": 80.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...against Visa's 65.0%, and its gross margin was 77.9% against Visa's 80.4%  . The gross-margin gap to Visa was 2.5 points...",
+      "section": "Competitors Analysis",
+      "source": "[4] Peer data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[4] Peer data",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "gross"
+        ],
+        "hl": null,
+        "snippet": "V Gross Margin 2024: 80.4%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "1.6%",
+      "value": 1.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...was 2.5 points (derived: 80.4 - 77.9)  . Visa's EBITDA rose only 1.6% in fiscal 2025 while its revenue grew 11.3%, and...",
+      "section": "Competitors Analysis",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "1.5 %",
+        "snippet": "...% $ 14,968 $ 16.52 (Gains) losses on equity investments ** ** 88 (0.1) % 90 0.10 Litigation provisions (504) 1.5 % ** 0.3 % 357 0.39 Adjusted - Non-GAAP $ 13,389 59.2 % $ (232) 19.6 % $ 15,415 $ 17.01"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "11.3%",
+      "value": 11.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": ".... Visa's EBITDA rose only 1.6% in fiscal 2025 while its revenue grew 11.3%, and its EBITDA margin fell from 71.2% to 65.0%;...",
+      "section": "Competitors Analysis",
+      "source": "[4] Peer data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[4] Peer data",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": null,
+        "snippet": "V Revenue Growth 2025: 11.3%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "71.2%",
+      "value": 71.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...2025 while its revenue grew 11.3%, and its EBITDA margin fell from 71.2% to 65.0%; the peer data does not give the reason...",
+      "section": "Competitors Analysis",
+      "source": "[4] Peer data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[4] Peer data",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "ebitda"
+        ],
+        "hl": null,
+        "snippet": "V EBITDA Margin 2024: 71.2%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "65.0%",
+      "value": 65.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...its revenue grew 11.3%, and its EBITDA margin fell from 71.2% to 65.0%; the peer data does not give the reason  ....",
+      "section": "Competitors Analysis",
+      "source": "[4] Peer data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[4] Peer data",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "ebitda"
+        ],
+        "hl": null,
+        "snippet": "V EBITDA Margin 2025: 65.0%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "14.2%",
+      "value": 14.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...peer. The question is whether the growth in the reverse DCF, 14.2% a year for ten years, can be delivered  . Visa's...",
+      "section": "Competitors Analysis",
+      "source": "[2][3] Liquidity and consensus",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "hl": "14.2%",
+        "snippet": "- The current enterprise value of $595,458.9 million implies revenue growth of 14.2% per year for 10 years (FY2025 revenue $32,791.0 million -> about $123,406.2 million in FY2035), assuming the..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "41.9%",
+      "value": 41.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...year for ten years, can be delivered  . Visa's fiscal 2026 ROIC of 41.9% is the one peer figure that could narrow...",
+      "section": "Competitors Analysis",
+      "source": "[4] Peer data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[4] Peer data",
+        "origin": null,
+        "context_words": [
+          "roic"
+        ],
+        "hl": null,
+        "snippet": "V ROIC 2026: 41.9%"
+      }
+    },
+    {
+      "kind": "multiple",
+      "text": "0.9x",
+      "value": 0.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...with full financials. PayPal (PYPL) is closest in revenue at 0.9x Mastercard's and runs a digital payments network...",
+      "section": "Competitors Analysis",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "0.9)",
+        "snippet": "...3.8 ppt 16 % 19 % (Gains) losses on equity investments ** ** (0.1) ppt — % — % Litigation provisions 2 % (0.9) ppt (0.2) ppt (2) % (2) %"
+      }
+    },
+    {
+      "kind": "multiple",
+      "text": "33.3x",
+      "value": 33.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...22.5 in the peer data  . On FY2026 consensus, Mastercard trades at 33.3x forward earnings and 15.9x forward EV/Sales at...",
+      "section": "Competitors Analysis",
+      "source": "[2][3] Liquidity and consensus",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "context_words": [
+          "forward",
+          "revenue"
+        ],
+        "hl": "33.3",
+        "snippet": "...million to $37,552.0 million, 40 analysts), growth +14.0%; EPS $20.06 (range $19.91 to $20.40); forward P/E 33.3x; EV/Sales 15.9x"
+      }
+    },
+    {
+      "kind": "multiple",
+      "text": "15.9x",
+      "value": 15.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...FY2026 consensus, Mastercard trades at 33.3x forward earnings and 15.9x forward EV/Sales at the $668.06 reference price...",
+      "section": "Competitors Analysis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "context_words": [
+          "forward",
+          "revenue"
+        ],
+        "hl": "15.9",
+        "snippet": "...million, 40 analysts), growth +14.0%; EPS $20.06 (range $19.91 to $20.40); forward P/E 33.3x; EV/Sales 15.9x"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "2.5",
+      "value": 2.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...was 77.9% against Visa's 80.4%  . The gross-margin gap to Visa was 2.5 points (derived: 80.4 - 77.9)  . Visa's EBITDA...",
+      "section": "Competitors Analysis",
+      "source": "[2][3] Liquidity and consensus",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "hl": "2.55",
+        "snippet": "- Beneish M-Score: -2.55 (below -1.78: no statistical warning sign)"
+      },
+      "has_formula": true
+    },
+    {
+      "kind": "plain",
+      "text": "80.4",
+      "value": 80.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...80.4%  . The gross-margin gap to Visa was 2.5 points (derived: 80.4 - 77.9)  . Visa's EBITDA rose only 1.6% in...",
+      "section": "Competitors Analysis",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "plain",
+      "text": "77.9",
+      "value": 77.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": ".... The gross-margin gap to Visa was 2.5 points (derived: 80.4 - 77.9)  . Visa's EBITDA rose only 1.6% in fiscal 2025...",
+      "section": "Competitors Analysis",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "plain",
+      "text": "25.38",
+      "value": 25.38,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...in the peer data  .  On valuation, Mastercard's EV/EBITDA was 25.38 in fiscal 2025, close to Visa's 25.58 and far...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "ebitda"
+        ],
+        "hl": null,
+        "snippet": "EV/EBITDA 2025: 25.38"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "25.58",
+      "value": 25.58,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...Mastercard's EV/EBITDA was 25.38 in fiscal 2025, close to Visa's 25.58 and far above PayPal's 7.23  . Visa's fiscal...",
+      "section": "Competitors Analysis",
+      "source": "[4] Peer data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[4] Peer data",
+        "origin": null,
+        "context_words": [
+          "ebitda"
+        ],
+        "hl": null,
+        "snippet": "V EV/EBITDA 2025: 25.58"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "7.23",
+      "value": 7.23,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...25.38 in fiscal 2025, close to Visa's 25.58 and far above PayPal's 7.23  . Visa's fiscal 2026 EV/EBITDA is 22.5 in the...",
+      "section": "Competitors Analysis",
+      "source": "[4] Peer data",
+      "context_ok": false,
+      "evidence": {
+        "source": "[4] Peer data",
+        "origin": null,
+        "hl": null,
+        "snippet": "PYPL EV/EBITDA 2025: 7.23"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "22.5",
+      "value": 22.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...and far above PayPal's 7.23  . Visa's fiscal 2026 EV/EBITDA is 22.5 in the peer data  . On FY2026 consensus,...",
+      "section": "Competitors Analysis",
+      "source": "[4] Peer data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[4] Peer data",
+        "origin": null,
+        "context_words": [
+          "ebitda"
+        ],
+        "hl": null,
+        "snippet": "V EV/EBITDA 2026: 22.5"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$13,315 million",
+      "value": 13315.0,
+      "unit": "million",
+      "money_mn": 13315.0,
+      "decimals": 0,
+      "context": "...net revenue keeps rising above its 2025 level. Services grew 23% to $13,315 million against 12% for the network; services share rose...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "13,315",
+        "snippet": "...2024 ($ in millions) Payment network $ 19,476 $ 17,335 $ 15,824 12% 10% Value-added services and solutions 13,315 10,832 9,274 23% 17% Total net revenue $ 32,791 $ 28,167 $ 25,098 16% 12%"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$37.05 billion",
+      "value": 37.05,
+      "unit": "billion",
+      "money_mn": 37050.0,
+      "decimals": 2,
+      "context": "...13.8%; reverse DCF implies 14.2%  . FY2026 net revenue of at least $37.05 billion, the low end of consensus, in the FY2026       ....",
+      "section": "Investment Thesis",
+      "source": "[2][3] Liquidity and consensus",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "hl": "37,051.0 million",
+        "snippet": "- FY2026E: revenue $37,370.4 million (range $37,051.0 million to $37,552.0 million, 40 analysts), growth +14.0%; EPS $20.06 (range $19.91 to $20.40); forward P/E 33.3x;..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$20,522 million",
+      "value": 20522.0,
+      "unit": "million",
+      "money_mn": 20522.0,
+      "decimals": 0,
+      "context": "...effective tax rate rose to 19.4% from 15.6%; rebates rose 16% to $20,522 million  . FY2026 operating margin stays at or above...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "20,522 million",
+        "snippet": "...reflecting growth trends across all of our key drivers. Net revenue from our payment network included $20,522 million of rebates and incentives provided to customers, which increased 16%, on both an as-reported and..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$19,000 million",
+      "value": 19000.0,
+      "unit": "million",
+      "money_mn": 19000.0,
+      "decimals": 0,
+      "context": "...+ 2,756) / 16,433) of 2025 free cash flow; total debt rose to $19,000 million from $18,226 million  . Latest quarter total...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "19.0 billion",
+        "snippet": "...related to the 2019 USD Notes matured and was paid. Our total debt outstanding at December 31, 2025 was $19.0 billion, with the earliest maturity of $750 million of principal occurring in November 2026."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$18,226 million",
+      "value": 18226.0,
+      "unit": "million",
+      "money_mn": 18226.0,
+      "decimals": 0,
+      "context": "...of 2025 free cash flow; total debt rose to $19,000 million from $18,226 million  . Latest quarter total debt was $23,938 million...",
+      "section": "Investment Thesis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Total Debt 2024-12-31: 18,226,000,000 USD"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$23,938 million",
+      "value": 23938.0,
+      "unit": "million",
+      "money_mn": 23938.0,
+      "decimals": 0,
+      "context": "...million from $18,226 million  . Latest quarter total debt was $23,938 million  . Trailing-twelve-month dividends and buybacks...",
+      "section": "Investment Thesis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Total Capitalization 2024-12-31: 23,961,000,000 USD"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "23%",
+      "value": 23.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...of net revenue keeps rising above its 2025 level. Services grew 23% to $13,315 million against 12% for the network;...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "servic",
+          "network"
+        ],
+        "hl": "23%",
+        "snippet": "...Payment network $ 19,476 $ 17,335 $ 15,824 12% 10% Value-added services and solutions 13,315 10,832 9,274 23% 17% Total net revenue $ 32,791 $ 28,167 $ 25,098 16% 12%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "12%",
+      "value": 12.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...above its 2025 level. Services grew 23% to $13,315 million against 12% for the network; services share rose to 40.6%...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "servic",
+          "network"
+        ],
+        "hl": "12%",
+        "snippet": "2025 2024 2023 2025 2024 ($ in millions) Payment network $ 19,476 $ 17,335 $ 15,824 12% 10% Value-added services and solutions 13,315 10,832 9,274 23% 17% Total net revenue $ 32,791 $ 28,167 $..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "40.6%",
+      "value": 40.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...$13,315 million against 12% for the network; services share rose to 40.6% (derived: 13,315 / 32,791) from 38.5% (derived:...",
+      "section": "Investment Thesis",
+      "source": "Calculated from sourced figures (formula checked)",
+      "context_ok": null,
+      "has_formula": true,
+      "derived": true
+    },
+    {
+      "kind": "pct",
+      "text": "38.5%",
+      "value": 38.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...services share rose to 40.6% (derived: 13,315 / 32,791) from 38.5% (derived: 10,832 / 28,167)  . FY2026      shows...",
+      "section": "Investment Thesis",
+      "source": "Calculated from sourced figures (formula checked)",
+      "context_ok": null,
+      "has_formula": true,
+      "derived": true
+    },
+    {
+      "kind": "pct",
+      "text": "40.6%",
+      "value": 40.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...10,832 / 28,167)  . FY2026      shows services share above 40.6% and services growth above network growth  ....",
+      "section": "Investment Thesis",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "14%",
+      "value": 14.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...in FY2026, reported in the FY2026       . Revenue growth of about 14% holds through 2027, so the current price is...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": "14%",
+        "snippet": "...11% ** ** 1% (1)% 12 % 10 % Value-added services and solutions 18% 17% 3% —% 2% (1)% 23 % 17 % Net revenue 14% 13% 1% —% 1% (1)% 16 % 12 %"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "14.0%",
+      "value": 14.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...by delivery and not by a higher multiple. Consensus growth is 14.0% for FY2026 and 12.6% for FY2027; historical...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "14 %",
+        "snippet": "5,349 9 % 50 % 2,134 11 % Commercial Credit and Debit 1,405 11 % 13 % 174 14 %"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "12.6%",
+      "value": 12.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...not by a higher multiple. Consensus growth is 14.0% for FY2026 and 12.6% for FY2027; historical three-year CAGR is 13.8%;...",
+      "section": "Investment Thesis",
+      "source": "[2][3] Liquidity and consensus",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "hl": "12.6%",
+        "snippet": "- FY2027E: revenue $42,090.3 million (range $41,390.4 million to $42,830.1 million, 39 analysts), growth +12.6%; EPS $23.19 (range $22.56 to $23.84); forward P/E 28.8x; EV/Sales 14.1x"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "13.8%",
+      "value": 13.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...for FY2026 and 12.6% for FY2027; historical three-year CAGR is 13.8%; reverse DCF implies 14.2%  . FY2026 net revenue...",
+      "section": "Investment Thesis",
+      "source": "[2][3] Liquidity and consensus",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "context_words": [
+          "historical",
+          "cagr"
+        ],
+        "hl": "13.8%",
+        "snippet": "- For comparison: historical 3-year revenue CAGR 13.8%. Compare the implied growth with the consensus growth above and with the historical growth. This is a..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "14.2%",
+      "value": 14.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...FY2027; historical three-year CAGR is 13.8%; reverse DCF implies 14.2%  . FY2026 net revenue of at least $37.05...",
+      "section": "Investment Thesis",
+      "source": "[2][3] Liquidity and consensus",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "context_words": [
+          "imply"
+        ],
+        "hl": "14.2%",
+        "snippet": "- The current enterprise value of $595,458.9 million implies revenue growth of 14.2% per year for 10 years (FY2025 revenue $32,791.0 million -> about $123,406.2 million in FY2035), assuming the..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "12%",
+      "value": 12.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...end of consensus, in the FY2026       . FY2026 revenue growth below 12%, reported in the FY2026       . Operating margin...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": "12%",
+        "snippet": "Net revenue $ 32,791 $ 28,167 $ 25,098 16% 12% Operating expenses $ 13,894 $ 12,585 $ 11,090 10% 13% Operating income $ 18,897 $ 15,582 $ 14,008 21% 11%..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "57.6%",
+      "value": 57.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...FY2026       . Operating margin holds at or above the 2025 level of 57.6% despite the higher tax rate and rising...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "tax",
+          "operating"
+        ],
+        "hl": "57.6 %",
+        "snippet": "...$ 13,894 $ 12,585 $ 11,090 10% 13% Operating income $ 18,897 $ 15,582 $ 14,008 21% 11% Operating margin 57.6 % 55.3 % 55.8 % 2.3 ppt (0.5) ppt Income tax expense $ 3,610 $ 2,380 $ 2,444 52% (3)% Effective income tax..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "57.6%",
+      "value": 57.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...the higher tax rate and rising incentives. Operating margin was 57.6%, up 2.3 points; effective tax rate rose to 19.4%...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "operating"
+        ],
+        "hl": "57.6 %",
+        "snippet": "...$ 13,894 $ 12,585 $ 11,090 10% 13% Operating income $ 18,897 $ 15,582 $ 14,008 21% 11% Operating margin 57.6 % 55.3 % 55.8 % 2.3 ppt (0.5) ppt Income tax expense $ 3,610 $ 2,380 $ 2,444 52% (3)% Effective income tax..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "19.4%",
+      "value": 19.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...margin was 57.6%, up 2.3 points; effective tax rate rose to 19.4% from 15.6%; rebates rose 16% to $20,522 million...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "effective",
+          "rate",
+          "tax"
+        ],
+        "hl": "19.4 %",
+        "snippet": "...% 55.8 % 2.3 ppt (0.5) ppt Income tax expense $ 3,610 $ 2,380 $ 2,444 52% (3)% Effective income tax rate 19.4 % 15.6 % 17.9 % 3.8 ppt (2.3) ppt Net income $ 14,968 $ 12,874 $ 11,195 16% 15% Diluted earnings per share $..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "15.6%",
+      "value": 15.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...was 57.6%, up 2.3 points; effective tax rate rose to 19.4% from 15.6%; rebates rose 16% to $20,522 million  . FY2026...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "effective",
+          "rate",
+          "tax"
+        ],
+        "hl": "15.6 %",
+        "snippet": "...% 2.3 ppt (0.5) ppt Income tax expense $ 3,610 $ 2,380 $ 2,444 52% (3)% Effective income tax rate 19.4 % 15.6 % 17.9 % 3.8 ppt (2.3) ppt Net income $ 14,968 $ 12,874 $ 11,195 16% 15% Diluted earnings per share $ 16.52 $..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "16%",
+      "value": 16.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...points; effective tax rate rose to 19.4% from 15.6%; rebates rose 16% to $20,522 million  . FY2026 operating margin...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "rebat"
+        ],
+        "hl": "16%",
+        "snippet": "...payment network included $20,522 million of rebates and incentives provided to customers, which increased 16%, on both an as-reported and currency-neutral basis, in 2025 versus the prior year, primarily due to an..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "57.6%",
+      "value": 57.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...16% to $20,522 million  . FY2026 operating margin stays at or above 57.6% in the FY2026       . Operating margin falls...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "operating"
+        ],
+        "hl": "57.6 %",
+        "snippet": "...$ 13,894 $ 12,585 $ 11,090 10% 13% Operating income $ 18,897 $ 15,582 $ 14,008 21% 11% Operating margin 57.6 % 55.3 % 55.8 % 2.3 ppt (0.5) ppt Income tax expense $ 3,610 $ 2,380 $ 2,444 52% (3)% Effective income tax..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "57.6%",
+      "value": 57.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...or above 57.6% in the FY2026       . Operating margin falls below 57.6%, or rebates grow faster than net revenue for two...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "57.6 %",
+        "snippet": "...$ 13,894 $ 12,585 $ 11,090 10% 13% Operating income $ 18,897 $ 15,582 $ 14,008 21% 11% Operating margin 57.6 % 55.3 % 55.8 % 2.3 ppt (0.5) ppt Income tax expense $ 3,610 $ 2,380 $ 2,444 52% (3)% Effective income tax..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "88.1%",
+      "value": 88.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...does not fund shareholder returns. Dividends and buybacks equalled 88.1% (derived: (11,727 + 2,756) / 16,433) of 2025...",
+      "section": "Investment Thesis",
+      "source": "Calculated from sourced figures (formula checked)",
+      "context_ok": null,
+      "has_formula": true,
+      "derived": true
+    },
+    {
+      "kind": "plain",
+      "text": "13,315",
+      "value": 13315.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...against 12% for the network; services share rose to 40.6% (derived: 13,315 / 32,791) from 38.5% (derived: 10,832 / 28,167)...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "servic"
+        ],
+        "hl": "13,315",
+        "snippet": "...2024 ($ in millions) Payment network $ 19,476 $ 17,335 $ 15,824 12% 10% Value-added services and solutions 13,315 10,832 9,274 23% 17% Total net revenue $ 32,791 $ 28,167 $ 25,098 16% 12%"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "32,791",
+      "value": 32791.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...for the network; services share rose to 40.6% (derived: 13,315 / 32,791) from 38.5% (derived: 10,832 / 28,167)  . FY2026...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "servic"
+        ],
+        "hl": "32,791",
+        "snippet": "...$ 17,335 $ 15,824 12% 10% Value-added services and solutions 13,315 10,832 9,274 23% 17% Total net revenue $ 32,791 $ 28,167 $ 25,098 16% 12%"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "10,832",
+      "value": 10832.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...share rose to 40.6% (derived: 13,315 / 32,791) from 38.5% (derived: 10,832 / 28,167)  . FY2026      shows services share...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "10,832",
+        "snippet": "...($ in millions) Payment network $ 19,476 $ 17,335 $ 15,824 12% 10% Value-added services and solutions 13,315 10,832 9,274 23% 17% Total net revenue $ 32,791 $ 28,167 $ 25,098 16% 12%"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "28,167",
+      "value": 28167.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...to 40.6% (derived: 13,315 / 32,791) from 38.5% (derived: 10,832 / 28,167)  . FY2026      shows services share above 40.6%...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "28,167",
+        "snippet": "Net revenue $ 32,791 $ 28,167 $ 25,098 16% 12% Operating expenses $ 13,894 $ 12,585 $ 11,090 10% 13% Operating income $ 18,897 $ 15,582 $..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "2.3",
+      "value": 2.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...tax rate and rising incentives. Operating margin was 57.6%, up 2.3 points; effective tax rate rose to 19.4% from...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "operating"
+        ],
+        "hl": "2.3",
+        "snippet": "...$ 11,090 10% 13% Operating income $ 18,897 $ 15,582 $ 14,008 21% 11% Operating margin 57.6 % 55.3 % 55.8 % 2.3 ppt (0.5) ppt Income tax expense $ 3,610 $ 2,380 $ 2,444 52% (3)% Effective income tax rate 19.4 % 15.6 %..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "11,727",
+      "value": 11727.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...returns. Dividends and buybacks equalled 88.1% (derived: (11,727 + 2,756) / 16,433) of 2025 free cash flow; total...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "11,727",
+        "snippet": "Remaining authorization at December 31, 2024 $ 15,188 Dollar-value of shares repurchased in 2025 $ 11,727 Remaining authorization at December 31, 2025 $ 17,461 Shares repurchased in 2025 21.1 Average price paid per..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "2,756",
+      "value": 2756.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...returns. Dividends and buybacks equalled 88.1% (derived: (11,727 + 2,756) / 16,433) of 2025 free cash flow; total debt...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "dividend",
+          "cashflow"
+        ],
+        "hl": "2,756",
+        "snippet": "Cash dividend, per share $ 3.04 $ 2.64 $ 2.28 Cash dividends paid $ 2,756 $ 2,448 $ 2,158"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "16,433",
+      "value": 16433.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...Dividends and buybacks equalled 88.1% (derived: (11,727 + 2,756) / 16,433) of 2025 free cash flow; total debt rose to...",
+      "section": "Investment Thesis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "free",
+          "cashflow"
+        ],
+        "hl": null,
+        "snippet": "Free Cash Flow 2025-12-31: 16,433,000,000 USD"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$19476.0 million",
+      "value": 19476.0,
+      "unit": "million",
+      "money_mn": 19476.0,
+      "decimals": 1,
+      "context": "Payment Network: $19476.0 million, prior $17335.0 million; Value-Added Services...",
+      "section": "Segment table",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "19,476",
+        "snippet": "2025 2024 2023 2025 2024 ($ in millions) Payment network $ 19,476 $ 17,335 $ 15,824 12% 10% Value-added services and solutions 13,315 10,832 9,274 23% 17% Total net revenue $..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$17335.0 million",
+      "value": 17335.0,
+      "unit": "million",
+      "money_mn": 17335.0,
+      "decimals": 1,
+      "context": "Payment Network: $19476.0 million, prior $17335.0 million; Value-Added Services and Solutions: $13315.0...",
+      "section": "Segment table",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "17,335",
+        "snippet": "2025 2024 2023 2025 2024 ($ in millions) Payment network $ 19,476 $ 17,335 $ 15,824 12% 10% Value-added services and solutions 13,315 10,832 9,274 23% 17% Total net revenue $ 32,791 $..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$13315.0 million",
+      "value": 13315.0,
+      "unit": "million",
+      "money_mn": 13315.0,
+      "decimals": 1,
+      "context": "...prior $17335.0 million; Value-Added Services and Solutions: $13315.0 million, prior $10832.0 million",
+      "section": "Segment table",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "13,315",
+        "snippet": "...2024 ($ in millions) Payment network $ 19,476 $ 17,335 $ 15,824 12% 10% Value-added services and solutions 13,315 10,832 9,274 23% 17% Total net revenue $ 32,791 $ 28,167 $ 25,098 16% 12%"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$10832.0 million",
+      "value": 10832.0,
+      "unit": "million",
+      "money_mn": 10832.0,
+      "decimals": 1,
+      "context": "...Value-Added Services and Solutions: $13315.0 million, prior $10832.0 million",
+      "section": "Segment table",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "10,832",
+        "snippet": "...($ in millions) Payment network $ 19,476 $ 17,335 $ 15,824 12% 10% Value-added services and solutions 13,315 10,832 9,274 23% 17% Total net revenue $ 32,791 $ 28,167 $ 25,098 16% 12%"
+      }
+    }
+  ],
+  "peer_tickers": [
+    "V",
+    "AXP",
+    "PYPL"
+  ],
+  "build_round": 2,
+  "self_correct": true,
+  "round1": {
+    "total_claims": 206,
+    "matched": 189,
+    "match_rate": 0.917,
+    "name_issues": 0
+  }
+}

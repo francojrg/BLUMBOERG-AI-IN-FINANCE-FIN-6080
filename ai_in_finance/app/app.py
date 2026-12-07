@@ -1502,6 +1502,7 @@ def page_research():
     elif tab == "theses":
         thesis_workbench_section(t, wb_cards)
         _co_triggers(t, render_company({**payload, "part": "theses"}, key=f"company_th_{t}"))
+        quarter_pdf_row(t)
     elif tab == "earnings":
         earnings_history_section(t)
     elif tab == "kpis":
@@ -1520,14 +1521,20 @@ def page_research():
         downloads_section(t)
         with st.expander("Rebuild reports"):
             st.caption("Rewrite the annual report and earnings review with the current agents, even if no "
-                       "new filing exists (e.g. after a fix). Takes about 12 minutes, costs about $0.15.")
+                       "new filing exists (e.g. after a fix). Takes about 12 minutes, costs about $0.15. "
+                       "A new annual report sets new theses: the quarter records are then reviewed again, and the "
+                       "earnings review should be rebuilt as well (Both).")
             what = st.segmented_control("Scope", ["Both", "Annual Report", "Earnings Review"], default="Both",
                                         key=f"rebuild_{t}", label_visibility="collapsed")
             if st.button("Rebuild", key=f"rebuild_go_{t}", icon=":material/refresh:"):
-                steps = {"Annual Report": ["annual_report"], "Earnings Review": ["earnings_review"]}.get(
+                force = {"Annual Report": ["annual_report"], "Earnings Review": ["earnings_review"]}.get(
                     what or "Both", ["annual_report", "earnings_review"])
+                # Quarter Records gehoeren dazu: ein neuer Annual Report setzt neue Thesen, gegen die jedes Quartal
+                # neu geprueft wird; die Earnings Review uebernimmt deren Status.
+                steps = [s for s in ("annual_report", "quarter_review", "earnings_review")
+                         if s in force or s == "quarter_review"]
                 _start_company_run(t, steps=steps, label=f"{t}: rebuild reports",
-                                   extra={"plan_args": {"force": steps}})
+                                   extra={"plan_args": {"force": force}})
 
 
 CO_TABS = ["overview", "theses", "earnings", "kpis", "news", "ratings", "valuation", "downloads"]
@@ -2283,6 +2290,27 @@ def committee_section(t):
                 st.caption(f"File not readable: {ex}")
 
 
+def quarter_pdf_row(t):
+    """Quarter Records als einseitige PDFs: lib/quarter_pdf.py setzt sie ohne Modellaufruf aus den gespeicherten Records."""
+    try:
+        from lib import quarter_pdf as qp
+        items = [x for x in qp.ensure(t) if x.get("pdf")]
+    except Exception:
+        items = []
+    if not items:
+        return
+    with st.container(border=True, key=f"qpdf_box_{t}"):
+        st.markdown("**Quarter records as PDF** <span class='small'>· one page per quarter: results, guidance, status "
+                    "and evidence per thesis · set from the stored record without a model call</span>",
+                    unsafe_allow_html=True)
+        cols = st.columns(max(4, len(items)))
+        for c, x in zip(cols, reversed(items)):
+            c.download_button(x["label"], lambda p=x["pdf"]: Path(p).read_bytes(), file_name=Path(x["pdf"]).name,
+                              mime="application/pdf", key=f"qpdf_{t}_{x['label']}", icon=":material/picture_as_pdf:",
+                              width="stretch", help=("Judged against earlier theses - review the quarter again. "
+                                                     if x.get("stale") else "") + str(x.get("headline") or ""))
+
+
 def downloads_section(t):
     """Alle Agent-Ergebnisse dieser Firma einzeln und als ZIP (lib/downloads.py)."""
     from lib import downloads as dl
@@ -2311,16 +2339,29 @@ def downloads_section(t):
 
 
 def _wb_enrich(t, payload):
-    """Thesen der Firmenseite mit Workbench-Daten (ID, offen, letzte Entscheidung) ergaenzen; neue Thesen anhaengen."""
+    """Thesen der Firmenseite mit Workbench-Daten (ID, offen, letzte Entscheidung) ergaenzen; neue Thesen anhaengen.
+    Massgeblich sind die Thesen des Thesis Books. Bewertet die letzte Earnings Review noch andere Thesen (aelterer
+    Annual Report), stehen diese in payload["theses_old"] und nicht mehr zwischen den aktuellen."""
+    from lib import thesis_tracker as tt
     from lib import thesis_workbench as tw
+    rows, old = list(payload.get("theses") or []), []
+    try:
+        book = tt.load_book(t) or {}
+        if book.get("theses") and tt.book_is_current(t, book):
+            ids = [tt.thesis_id(r.get("thesis"), book) for r in rows]
+            old = [r for r, i in zip(rows, ids) if not i]
+            rows = [{**r, "_tid": i} for r, i in zip(rows, ids) if i]
+    except Exception:
+        rows, old = list(payload.get("theses") or []), []
+    payload = {**payload, "theses": rows, "theses_old": old}
     try:
         cs = tw.cards(t, payload)
     except Exception:
         return payload, []
-    rows = list(payload.get("theses") or [])
     for r in rows:
         k = tw._norm(r.get("thesis"))
-        c = next((c for c in cs if k in [tw._norm(c["thesis"])] + [tw._norm(h.get("thesis")) for h in c["history"]]), None)
+        c = next((c for c in cs if r.get("_tid") and c["id"] == r["_tid"]), None) or \
+            next((c for c in cs if k in [tw._norm(c["thesis"])] + [tw._norm(h.get("thesis")) for h in c["history"]]), None)
         if c:
             r.update({"wb_id": c["id"], "wb_open": c["open"], "status": c["status"], "thesis": c["thesis"],
                       "signpost": c["signpost"] or r.get("signpost"),

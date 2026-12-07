@@ -1,0 +1,7 @@
+## Segment 1: Payment Network
+
+Net revenue was $19,476 million in 2025, up 12% from $17,335 million in 2024, an increase of $2,141 million (derived: 19,476 - 17,335). The growth came from domestic and cross-border volume and more switched transactions; cross-border assessments rose 18% to $12,021 million. Segment share of net revenue was 59.4% (derived: 19,476 / 32,791). Segment profit is not disclosed.
+
+## Segment 2: Value-Added Services and Solutions
+
+Net revenue was $13,315 million in 2025, up 23% from $10,832 million, an increase of $2,483 million (derived: 13,315 - 10,832). Acquisitions added 3 percentage points, and currency-neutral growth was 21%. Drivers included security, digital and authentication, and consumer acquisition services, plus pricing. Segment share rose to 40.6% (derived: 13,315 / 32,791) from 38.5% (derived: 10,832 / 28,167).

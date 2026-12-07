@@ -120,6 +120,7 @@ export default function(component){
  h+=`<div class="card" data-sec="th"><div class="ch"><div><h3>Investment theses${ii('Written by the Annual Report agent from the 10-K (3–4 theses, each with a signpost to watch). Every Earnings Review rates each thesis per quarter: strengthened, intact, weakened or broken.')}</h3><div class="meta">status per quarter from the earnings reviews · click shows evidence and signpost</div></div>
   <div class="legend" style="margin:0">${['strengthened','intact','weakened','broken'].map(s=>`<span class="qc s-${s}">${TH[s]}</span>`).join('')}</div></div>`;
  if(!(D.theses||[]).length) h+=`<div class="empty">No theses yet – run the Annual Report agent first.</div>`;
+ if((D.theses_old||[]).length) h+=`<div class="vnote" style="margin:0 0 10px"><b>The latest earnings review${D.earnings_date?' ('+fmtDate(D.earnings_date)+')':''} still rates ${D.theses_old.length} earlier ${D.theses_old.length===1?'thesis':'theses'}.</b> The annual report${D.annual_date?' of '+fmtDate(D.annual_date):''} set the theses shown here; they have no status yet. Rebuild the earnings review (Downloads → Rebuild reports) to rate them.<details style="margin-top:4px"><summary style="cursor:pointer;color:var(--acc)">Earlier theses</summary>${D.theses_old.map(t=>`<div class="sm mut" style="margin-top:4px">${esc(t.thesis)} · last status: ${esc(t.status||'–')}</div>`).join('')}</details></div>`;
  (D.theses||[]).forEach((t,i)=>{h+=`<div class="th-row${t.wb_open?' wbo':''}" data-i="${i}"><div><div style="font-weight:500">${esc(t.thesis)}</div>${t.signpost?`<div class="sm mut clamp" style="-webkit-line-clamp:1">Signpost: ${esc(t.signpost)}</div>`:''}${t.wb_last?`<div class="sm mut">Decision ${esc(t.wb_last)}</div>`:''}</div>
    <div class="qchips">${allQ.map(q=>{const s=(t.statuses||{})[q];return s?`<span class="qc s-${s}" title="${esc(q)}: ${esc(TH[s]||s)}">${esc(q.replace(' FY',' '))}</span>`:`<span class="qc" style="background:var(--soft);color:var(--faint)">${esc(q.replace(' FY',' '))}</span>`}).join('')}
     <span class="pill s-${t.status||'baseline'}" style="min-width:86px;text-align:center;margin-left:6px">${esc(TH[t.status]||t.status||'–')}</span>${t.wb_id?`<button class="btn wbb${t.wb_open?' pri':''}" data-id="${esc(t.wb_id)}" style="height:30px;margin-left:8px;padding:0 10px">${t.wb_open?'Resolve':'Discuss'}</button>`:''}</div>
@@ -142,7 +143,7 @@ export default function(component){
  h+=`</div>`;
  // Thesis Tracker
  {const TR=D.tracker||{};const Q=TR.quarters||[];
-  const stc=s=>s?`<span class="qc s-${s}">${esc(TH[s]||s)}</span>`:'<span class="qc s-baseline">no record</span>';
+  const stc=s=>s?`<span class="qc s-${s}">${esc(TH[s]||s)}</span>`:`<span class="qc s-baseline">${(TR.stale||[]).length?'not reviewed yet':'no record'}</span>`;
   const dot=s=>({strengthened:'#1D9E75',intact:'#5DCAA5',weakened:'#EF9F27',broken:'#E24B4A'})[s]||'var(--line2)';
   h+=`<div class="card c12" data-sec="th"><div class="ch"><div><h3>Thesis tracker${ii('Each thesis from the annual report gets 1–3 measurable milestones (the thesis book). Every quarter – including Q4 – is reviewed separately from its own 8-K press release and 10-Q: KPIs with the same names each quarter, guidance, management messages and a status per thesis, all fact-checked. Python checks the milestones; a note appears when the model’s status and the milestones disagree. Early warnings are negative news since the last quarter.')}</h3>
    <div class="meta">${TR.book?`thesis book FY${esc(TR.fyear||'')} · ${Q.length} quarter record${Q.length===1?'':'s'}${Q.length?' ('+esc(Q[0])+' → '+esc(Q[Q.length-1])+')':''}`:'no thesis book yet'}</div></div>
@@ -150,6 +151,7 @@ export default function(component){
   if(!TR.book) h+=`<div class="empty">The thesis book turns the annual report’s theses into measurable milestones (one model call, about 0.3 cents). After that, every quarter since the 10-K is reviewed separately.</div>`;
   else{
    if(!Q.length) h+=`<div class="sm mut" style="margin-bottom:10px">No quarter records yet – “Review missing quarters” reviews every quarter since the 10-K separately (about 1–2 minutes and 2–4 cents per quarter, runs in the background).</div>`;
+   if((TR.stale||[]).length) h+=`<div class="vnote" style="margin:0 0 10px"><b>${TR.stale.length} quarter record${TR.stale.length===1?' was':'s were'} judged against earlier theses.</b> The annual report has been rebuilt since and set the theses shown here, so no status is shown for ${esc(TR.stale.join(', '))}. “Review missing quarters” reviews ${TR.stale.length===1?'it':'them'} against the current theses (about 0.3 cents per quarter).</div>`;
    (TR.theses||[]).forEach(T=>{
     h+=`<div class="trth" style="border-top:1px solid var(--line);padding:12px 2px">
      <div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap"><b style="font-weight:600">${esc(T.id)} · ${esc(T.short)}</b>${stc(T.status)}
@@ -166,7 +168,7 @@ export default function(component){
     h+=`</div>`});
    if((TR.records||[]).length){h+=`<div style="border-top:1px solid var(--line);padding-top:12px;margin-top:4px"><div class="sm mut" style="margin-bottom:6px">Quarter by quarter (newest first; click to open)</div>`;
     [...TR.records].reverse().forEach((r,i)=>{const fc=r.fc||{};
-     h+=`<details class="trq" ${i===0?'open':''} style="border:1px solid var(--line);border-radius:10px;padding:8px 12px;margin:6px 0"><summary style="cursor:pointer"><b style="font-weight:600">${esc(r.label)}</b> <span class="sm mut">quarter ended ${esc(fmtDate(r.end))}${fc.total?` · fact check ${fc.matched}/${fc.total}`:''}</span> · ${esc(r.headline||'')}</summary>
+     h+=`<details class="trq" ${i===0?'open':''} style="border:1px solid var(--line);border-radius:10px;padding:8px 12px;margin:6px 0"><summary style="cursor:pointer"><b style="font-weight:600">${esc(r.label)}</b>${r.stale?' <span class="qc s-baseline">earlier theses</span>':''} <span class="sm mut">quarter ended ${esc(fmtDate(r.end))}${fc.total?` · fact check ${fc.matched}/${fc.total}`:''}</span> · ${esc(r.headline||'')}</summary>
       <div class="sm" style="margin-top:8px;line-height:1.55">${esc(r.summary||'')}</div>
       ${r.guidance?`<div class="sm" style="margin-top:6px"><b style="font-weight:600">Guidance:</b> ${esc(r.guidance)}</div>`:''}
       ${(r.narrative||[]).length?`<div class="sm" style="margin-top:6px"><b style="font-weight:600">Management:</b><ul style="margin:4px 0 0 18px;padding:0">${r.narrative.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`:''}
@@ -177,12 +179,16 @@ export default function(component){
   }
   h+=`</div>`}
  h+=`</div>`}
- function REPORTS_HTML(mini){return `<div class="card c12${mini?' rmini':''}"${mini?' data-sec="ov"':''}><div class="ch"><div><h3>Reports${ii('Every Annual Report and Earnings Review run is archived with its date. Open shows the PDF or the text with fact-check colours; tick two reports of the same kind to compare theses and KPIs.')}</h3><div class="meta">every run is archived with its date · tick two reports of the same kind to compare</div></div></div>
-  <div class="rgrid2">${(D.reports||[]).map((r,i)=>{const fc=r.fc_total?r.fc_matched/r.fc_total:null;return `<div class="rtile" data-i="${i}">
+ function RTILE(r,i){const fc=r.fc_total?r.fc_matched/r.fc_total:null;return `<div class="rtile" data-i="${i}">
    <div style="display:flex;justify-content:space-between;align-items:center"><span class="pill" style="background:${r.kind==='annual'?'var(--accbg)':'var(--soft)'};color:${r.kind==='annual'?'var(--acc)':'var(--mut)'}">${r.kind==='annual'?'Annual Report':'Earnings Review'}</span><span class="sm mut">${fmtDate(r.date)}</span></div>
    <div style="font-weight:500">${esc(String(r.title||'').replace(' bis ',' to '))}</div><div class="sm mut clamp">${esc(r.headline)}</div>
    ${fc!=null?`<div class="sm mut" style="display:flex;align-items:center;gap:8px"><div class="bar" style="width:80px;height:6px"><i style="width:${fc*100}%;background:var(--ok)"></i></div>${r.fc_matched}/${r.fc_total} numbers found in sources</div>`:''}
-   <div style="display:flex;justify-content:space-between;align-items:center;margin-top:2px"><label class="chk"><input type="checkbox" data-c="${i}"> compare</label><button class="btn" data-o="${esc(r.id)}" style="height:30px;font-size:calc(15px*var(--bfs,1))">Open</button></div></div>`}).join('')||'<div class="empty">No reports yet.</div>'}</div>
+   <div style="display:flex;justify-content:space-between;align-items:center;margin-top:2px"><label class="chk"><input type="checkbox" data-c="${i}"> compare</label><button class="btn" data-o="${esc(r.id)}" style="height:30px;font-size:calc(15px*var(--bfs,1))">Open</button></div></div>`}
+ function REPORTS_HTML(mini){const seen={},cur=[],old=[];   // je Report-Art nur die neueste Fassung offen zeigen
+  (D.reports||[]).forEach((r,i)=>{const k=r.kind==='annual'?'a'+(r.fy||''):'e';(seen[k]?old:cur).push(RTILE(r,i));seen[k]=1});
+  return `<div class="card c12${mini?' rmini':''}"${mini?' data-sec="ov"':''}><div class="ch"><div><h3>Reports${ii('Every Annual Report and Earnings Review run is archived with its date. Open shows the PDF or the text with fact-check colours; tick two reports of the same kind to compare theses and KPIs.')}</h3><div class="meta">latest version of each report · earlier runs are kept under “Earlier versions” · tick two of the same kind to compare</div></div></div>
+  <div class="rgrid2">${cur.join('')||'<div class="empty">No reports yet.</div>'}</div>
+  ${old.length?`<details class="rold" style="margin-top:12px"><summary class="sm" style="cursor:pointer;color:var(--acc)">Earlier versions (${old.length})</summary><div class="rgrid2" style="margin-top:10px">${old.join('')}</div></details>`:''}
   <div id="cmp" style="margin-top:14px"></div></div>`}
  root.innerHTML=h;
  {const keep={overview:'ov',theses:'th',numbers:'num'}[PART];      // Reiter: nur die eigenen Abschnitte

@@ -146,6 +146,18 @@ def get_thesis_log(ticker_symbol: Annotated[str, "ticker symbol"]) -> str:
     if not log:
         return "No earlier thesis log: this is the first earnings update since the annual report."
     last = log[-1]
+    try:                                       # anderer Thesensatz als im Thesis Book? Dann gilt das Protokoll nicht mehr
+        from . import thesis_tracker as tt
+        book = tt.load_book(ticker_symbol.upper()) or {}
+        cur = tt.current_theses(book)
+        if cur and tt.book_is_current(ticker_symbol, book) and \
+                any(not tt.thesis_id(x.get("thesis"), book) for x in last.get("theses") or []):
+            return (f"THESIS LOG: the {len(log)} earlier update(s), latest from {last['date']}, judged an earlier set of "
+                    "theses. The annual report has been rebuilt since and its theses replaced them, so the earlier "
+                    "statuses do not apply and are not shown. Check exactly the current theses, with this numbering "
+                    "and wording:\n" + "\n".join(f"- {x['id']}: {x['thesis']}" for x in cur))
+    except Exception:
+        pass
     lines = [f"THESIS LOG: {len(log)} earlier update(s); latest from {last['date']} covering {', '.join(last['quarters'])} "
              "(cite as [4]):"]
     for t in last["theses"]:
@@ -563,6 +575,24 @@ def build_multi_quarter_update(
                        "current_status": cur if cur in STATUSES else "intact", "evidence": str(x.get("evidence", ""))})
     if not thesis:
         problems.append("thesis_check is empty")
+    try:                                       # genau die aktuellen Thesen (Thesis Book), sonst kein Bericht
+        from . import thesis_tracker as _tt
+        _book = _tt.load_book(t) or {}
+        _cur = _tt.current_theses(_book) if _tt.book_is_current(t, _book) else []
+    except Exception:
+        _book, _cur = {}, []
+    if _cur and thesis:
+        _got = {}
+        for x in thesis:
+            _got.setdefault(_tt.thesis_id(x["thesis"], _book), x)
+        if None in _got or len(thesis) != len(_cur) or any(x["id"] not in _got for x in _cur):
+            problems.append("thesis_check must contain exactly the current investment theses, one entry each, with "
+                            "this numbering and wording (earlier updates judged other theses; do not carry those "
+                            "forward): " + " | ".join(f"{x['id']}: {x['thesis']}" for x in _cur))
+        else:
+            for x in _cur:
+                _got[x["id"]]["thesis"] = f"{x['id']}: {x['thesis']}"
+            thesis = [_got[x["id"]] for x in _cur]
     if problems:
         return "PDF NOT generated. Problems: " + "; ".join(problems) + ". Fix them and call build_multi_quarter_update again."
     diffs = apply_record_statuses(t, thesis, labels)       # ein Stand: Status aus den Quarter Records
