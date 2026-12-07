@@ -1,0 +1,201 @@
+{
+ "ticker": "V",
+ "label": "Q4 FY2026",
+ "end": "2026-09-30",
+ "release_date": "2026-10-27",
+ "fyear": "2026",
+ "book_fy": "2026",
+ "created": "2026-12-04T15:52",
+ "model": "anthropic/claude-haiku-5.5",
+ "cost": 0.002582,
+ "headline": "Visa Q4 FY2026: revenue growth 13.2% and all thesis milestones met; operating margin slips to 63.7%",
+ "summary": "Q4 FY2026 revenue rose 13.2% y/y to 12,139.0 (release: $12.1B, +13%). Gross margin was 82.2% and free cash flow margin 56.8%, both up year on year. Operating margin fell to 63.7% from 65.7% as non-GAAP operating expenses grew 12%. Net margin was 49.4%. Payments volume grew 9% and cross-border volume excluding intra-Europe grew 14%. Other revenue rose 40%. Q4 buybacks were $4.0B, with $24.4B of authorization remaining. All thesis milestones were met, and no thesis is broken.",
+ "guidance": "No guidance change. The release gives no FY2027 outlook. It notes the BioCatch acquisition ($2.4B cash, expected to close by end of fiscal Q2 2027) and a 16% quarterly dividend increase to $0.780.",
+ "narrative": [
+  "Management describes FY2026 as a milestone year, with record net revenue of $46B, up 15%.",
+  "Management says Visa is moving with technology shifts and positions trust as the next growth vector.",
+  "Payments volume, cross-border volume and processed transactions all grew strongly in the fiscal fourth quarter.",
+  "Non-GAAP operating expense growth was driven mainly by marketing and personnel spending.",
+  "Shareholder returns totalled $25.6B for FY2026, and the board raised the quarterly dividend 16%."
+ ],
+ "risks": [
+  "Non-GAAP operating expenses grew 12% against 13.2% revenue growth, compressing operating margin from 65.7% to 63.7%.",
+  "FY2026 litigation charges of $1.7B are close to the $2.0B FY2027 provision threshold, and the Q4 escrow deposit of $405M adds to legal exposure.",
+  "Cash and short-term investments fell to 14,083.0 from 18,997.0, net debt widened to (7,988.0) from (6,174.0), and the current ratio dropped to 0.97x from 1.08x, ahead of the $2.4B BioCatch cash outlay."
+ ],
+ "theses": [
+  {
+   "id": "T1",
+   "status": "strengthened",
+   "evidence": "Q4 revenue growth of 13.2% is above the 10% proxy milestone, and Other revenue grew 40% while service revenue grew 14% to $5.3B. The signpost is met with room to spare."
+  },
+  {
+   "id": "T2",
+   "status": "intact",
+   "evidence": "Free cash flow margin of 56.8% clears the 50% milestone. FY2026 buybacks were $20.5B, below the $22B FY2027 ceiling, and Q4 buybacks ran at $4.0B. The FY2027 10-K test remains open."
+  },
+  {
+   "id": "T3",
+   "status": "intact",
+   "evidence": "Revenue growth of 13.2% clears the 12% milestone, and operating margin of 63.7% clears the 60% milestone. Operating margin is down from 65.7%, and the $51.1B consensus implies about 11.3% growth on FY2026 revenue of $45.9B (derived: 51.1/45.9-1)."
+  },
+  {
+   "id": "T4",
+   "status": "intact",
+   "evidence": "Gross margin of 82.2% and operating margin of 63.7% clear the 75% and 60% milestones. The Q4 litigation special item was $469M, and the FY2026 total of $1.7B is below the $2.0B FY2027 threshold. The release does not address U.S. debit interchange regulation."
+  }
+ ],
+ "kpis": [
+  {
+   "name": "Revenue growth y/y",
+   "unit": "%",
+   "value": 13.2,
+   "prior": null,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "release"
+  },
+  {
+   "name": "Gross margin",
+   "unit": "%",
+   "value": 82.2,
+   "prior": 81.5,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "release"
+  },
+  {
+   "name": "Operating margin",
+   "unit": "%",
+   "value": 63.7,
+   "prior": 65.7,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "release"
+  },
+  {
+   "name": "Net margin",
+   "unit": "%",
+   "value": 49.4,
+   "prior": 47.5,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "release"
+  },
+  {
+   "name": "Free cash flow margin",
+   "unit": "%",
+   "value": 56.8,
+   "prior": 54.5,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "release"
+  }
+ ],
+ "metrics": {
+  "Revenue": {
+   "value": 12139.0,
+   "year_ago": 10724.0,
+   "unit": "mn"
+  },
+  "Revenue growth y/y": {
+   "value": 0.13194703468854896,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Gross margin": {
+   "value": 0.8217316088639921,
+   "year_ago": 0.8152741514360313,
+   "unit": "pct"
+  },
+  "Operating margin": {
+   "value": 0.6372847845786309,
+   "year_ago": 0.657497202536367,
+   "unit": "pct"
+  },
+  "Opex in % of revenue": {
+   "value": 0.18444682428536124,
+   "year_ago": 0.15777694889966432,
+   "unit": "pct"
+  },
+  "Net margin": {
+   "value": 0.494439410165582,
+   "year_ago": 0.4746363297277135,
+   "unit": "pct"
+  },
+  "Free cash flow margin": {
+   "value": 0.5678391959798995,
+   "year_ago": 0.5454121596419247,
+   "unit": "pct"
+  },
+  "Days sales outstanding": {
+   "value": 28.104374330669742,
+   "year_ago": 26.526109660574413,
+   "unit": "days"
+  },
+  "Diluted EPS": {
+   "value": null,
+   "year_ago": null,
+   "unit": "usd"
+  },
+  "Cash and short-term investments": {
+   "value": 14083.0,
+   "year_ago": 18997.0,
+   "unit": "mn"
+  },
+  "Net cash (debt)": {
+   "value": -7988.0,
+   "year_ago": -6174.0,
+   "unit": "mn"
+  },
+  "Current ratio": {
+   "value": 0.9651133341775358,
+   "year_ago": 1.0775507874914403,
+   "unit": "x"
+  },
+  "Share count": {
+   "value": 1869.005957,
+   "year_ago": 1925.199951,
+   "unit": "mn"
+  }
+ },
+ "fc": {
+  "matched": 42,
+  "total": 49,
+  "unmatched": [
+   {
+    "section": "Theses",
+    "text": "$51.1B"
+   },
+   {
+    "section": "Theses",
+    "text": "50%"
+   },
+   {
+    "section": "Theses",
+    "text": "60%"
+   },
+   {
+    "section": "Theses",
+    "text": "11.3%"
+   },
+   {
+    "section": "Theses",
+    "text": "75%"
+   },
+   {
+    "section": "Theses",
+    "text": "60%"
+   },
+   {
+    "section": "Theses",
+    "text": "51.1"
+   }
+  ]
+ },
+ "sources": {
+  "release": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000126/q42026earningsrelease.htm",
+  "release_filed": "2026-10-27",
+  "tenq": null
+ }
+}

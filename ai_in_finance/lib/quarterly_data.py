@@ -108,7 +108,11 @@ def _period_metrics(inc, bs, cf, col, prev_rev=None, days=91):
         d["Free cash flow margin"] = f / rev if f is not None else None
         ar = _row(bs, AR, col) if bs is not None and col in bs.columns else None
         d["Days sales outstanding"] = ar / rev * days if ar is not None else None
-    d["Diluted EPS"] = _row(inc, EPS, col)
+    eps = _row(inc, EPS, col)
+    if eps is None:                                   # Yahoo liefert die EPS-Zeile nicht immer: Gewinn / verwaesserte Aktien
+        ni_, sh_ = _row(inc, NI, col), _row(inc, ["Diluted Average Shares", "Basic Average Shares"], col)
+        eps = ni_ / sh_ if ni_ is not None and sh_ else None
+    d["Diluted EPS"] = eps
     if bs is not None and col in bs.columns:
         cash, debt = _row(bs, CASH, col), _row(bs, DEBT, col)
         d["Cash and short-term investments"] = cash / 1e6 if cash is not None else None
@@ -429,6 +433,33 @@ def _trend(metric, values):
     return "improving" if verdict == "better" else "deteriorating"
 
 
+def _scorecard_history(symbol):
+    """Quartalsreihe der App-Scorecard: Yahoo und SEC-XBRL zusammengefuehrt, reicht weiter zurueck als Yahoo allein
+    (dort meist nur fuenf Quartale). Rueckgabe {Stichtag: Kennzahlen}; ohne Netz der gespeicherte Stand."""
+    try:
+        from . import scorecard as scd
+        try:
+            d = scd.refresh(symbol)
+        except Exception:
+            d = scd.load(symbol)
+        return {q["end"]: q.get("m") or {} for q in (d or {}).get("quarters") or [] if q.get("end")}
+    except Exception:
+        return {}
+
+
+def _near(hist, ts, tol):
+    """Eintrag der Historie, dessen Stichtag hoechstens tol Tage von ts entfernt ist: (Stichtag, Kennzahlen) oder None."""
+    best = None
+    for end, m in hist.items():
+        dd = abs((pd.Timestamp(end) - pd.Timestamp(ts)).days)
+        if dd <= tol and (best is None or dd < best[0]):
+            best = (dd, end, m)
+    return (best[1], best[2]) if best else None
+
+
+HIST_FILL = ("Revenue", "Revenue growth y/y", "Gross margin", "Operating margin", "Net margin", "Diluted EPS")
+
+
 def multi_quarter_scorecard(symbol, fyear):
     """
     Alle Quartale seit dem Geschaeftsjahresende des 10-K: je Kennzahl Wert pro Quartal mit Vorjahresvergleich,
@@ -459,6 +490,22 @@ def multi_quarter_scorecard(symbol, fyear):
         per_q.append(_period_metrics(qi, qb, qc, q, prev_rev=_row(qi, REV, q4) if q4 is not None else None))
         per_ya.append(_period_metrics(qi, qb, qc, q4, prev_rev=_row(qi, REV, q8) if q8 is not None else None)
                       if q4 is not None else {})
+    # Luecken aus der laengeren Historie fuellen: Vorjahresquartale (Wachstum, Pfeile, YTD) und fehlendes EPS
+    ya_end = [str(pd.Timestamp(_year_ago(qcols, q)).date()) if _year_ago(qcols, q) is not None else None for q in since]
+    hist = _scorecard_history(symbol)
+    filled = False
+    for i, q in enumerate(since):
+        h = _near(hist, q, 20)
+        hy = _near(hist, pd.Timestamp(q) - pd.Timedelta(days=365), 45)
+        for k in HIST_FILL:
+            if h and per_q[i].get(k) is None and h[1].get(k) is not None:
+                per_q[i][k], filled = h[1][k], True
+            if hy and per_ya[i].get(k) is None and hy[1].get(k) is not None:
+                per_ya[i][k], filled = hy[1][k], True
+        if hy and ya_end[i] is None:
+            ya_end[i] = hy[0]
+        if per_q[i].get("Revenue growth y/y") is None and per_q[i].get("Revenue") and per_ya[i].get("Revenue"):
+            per_q[i]["Revenue growth y/y"] = per_q[i]["Revenue"] / per_ya[i]["Revenue"] - 1
     fyd = {}
     if ai is not None:
         acols = sorted(c for c in ai.columns if _row(ai, REV, c) and pd.Timestamp(c) <= fy_end)
@@ -484,6 +531,16 @@ def multi_quarter_scorecard(symbol, fyear):
                 if all(v is not None for v in f1 + f0):
                     ytd["Free cash flow margin"] = (sum(f1) / r1, sum(f0) / r0)
             ytd["_revenue"] = (r1 / 1e6, r0 / 1e6)
+    if "Revenue growth y/y" not in ytd:                      # Yahoo reichte nicht zurueck: YTD aus der gefuellten Reihe
+        r1s, r0s = [p.get("Revenue") for p in per_q], [p.get("Revenue") for p in per_ya]
+        if all(r1s) and all(r0s):
+            r1, r0 = sum(r1s), sum(r0s)
+            ytd["Revenue growth y/y"] = (r1 / r0 - 1, None)
+            for metric in ("Gross margin", "Operating margin", "Net margin"):
+                a1, a0 = [p.get(metric) for p in per_q], [p.get(metric) for p in per_ya]
+                if all(v is not None for v in a1 + a0):
+                    ytd[metric] = (sum(a * r for a, r in zip(a1, r1s)) / r1, sum(a * r for a, r in zip(a0, r0s)) / r0)
+            ytd["_revenue"] = (r1, r0)
     for metric, unit, good, thr in METRICS:
         cells = []
         for n_, b_ in zip(per_q, per_ya):
@@ -499,9 +556,8 @@ def multi_quarter_scorecard(symbol, fyear):
                 ytd_cell = {"value": y[0], "year_ago": y[1], "verdict": verdict}
         out["rows"].append({"metric": metric, "unit": unit, "good": good, "fy": fyd.get(metric), "quarters": cells,
                             "ytd": ytd_cell, "trend": _trend(metric, [c["value"] for c in cells])})
-    out.update({"quarters": [{"label": l, "end": str(pd.Timestamp(q).date()),
-                              "year_ago_end": str(pd.Timestamp(c).date()) if c is not None else None}
-                             for l, q, c in zip(labels, since, ya_cols)],
+    out.update({"quarters": [{"label": l, "end": str(pd.Timestamp(q).date()), "year_ago_end": e}
+                             for l, q, e in zip(labels, since, ya_end)], "history_used": filled,
                 "fy": f"FY{fy}", "fy_end": str(fy_end.date()), "ytd_revenue": ytd.get("_revenue")})
     return out
 
@@ -511,7 +567,9 @@ def multi_scorecard_text(symbol, fyear):
     if sc["error"]:
         return f"Multi-quarter scorecard not available: {sc['error']}."
     qs = ", ".join(f"{q['label']} (ended {q['end']})" for q in sc["quarters"])
-    lines = [f"MULTI-QUARTER SCORECARD for {symbol.upper()} (Yahoo Finance statements; cite as [3]). Quarters since the "
+    lines = [f"MULTI-QUARTER SCORECARD for {symbol.upper()} (Yahoo Finance statements"
+             + ("; year-ago values that Yahoo no longer shows come from SEC XBRL data" if sc.get("history_used") else "")
+             + "; cite as [3]). Quarters since the "
              f"{sc['fy']} 10-K (fiscal year end {sc['fy_end']}): {qs}. Each quarter is compared with the same quarter a "
              "year earlier; verdict from a shareholder's view; trend = first vs. latest quarter."]
     if sc.get("ytd_revenue"):
@@ -526,6 +584,24 @@ def multi_scorecard_text(symbol, fyear):
                (f"; YTD {fmt_val(r['ytd']['value'], u)}" if r["ytd"] else ""))
         lines.append(f"- {r['metric']}: {sc['fy']} {fmt_val(r['fy'], u)}; {qtxt}{ytd}; trend {r['trend']}")
     return "\n".join(lines)
+
+
+def _ex99_from_index(base, acc, h, html=None):
+    """Dateien mit Dokumenttyp EX-99.x aus der Dokumentenliste einer Einreichung (<accession>-index.htm), EX-99.1 zuerst."""
+    import requests
+    if html is None:
+        try:
+            html = requests.get(f"{base}/{acc}-index.htm", headers=h, timeout=30).text
+        except Exception:
+            return []
+    out = []
+    for row in re.findall(r"<tr[^>]*>(.*?)</tr>", html, re.S | re.I):
+        cells = [re.sub(r"<[^>]+>", " ", c).strip() for c in re.findall(r"<td[^>]*>(.*?)</td>", row, re.S | re.I)]
+        typ = next((c for c in cells if re.fullmatch(r"EX-99(\.\d+)?", c, re.I)), None)
+        href = re.search(r'href="([^"]+\.(?:htm|html|txt))"', row, re.I)
+        if typ and href:
+            out.append((typ.upper(), href.group(1).split("/")[-1]))
+    return [f for _, f in sorted(out)]
 
 
 def _fetch_exhibit99(cik, h, fdate, acc, symbol, max_chars, form="8-K"):
@@ -550,6 +626,13 @@ def _fetch_exhibit99(cik, h, fdate, acc, symbol, max_chars, form="8-K"):
         except Exception as e:
             return {"error": f"filing index not readable ({e})", "filing_date": fdate}
     ex = [f for f in files if re.search(r"ex(hibit)?[^0-9/]{0,2}99", f, re.I) and f.lower().endswith((".htm", ".html", ".txt"))]
+    guessed = False
+    if not ex and not form.startswith("6-K"):       # Dateiname ohne "ex99": Dokumenttyp aus der Dokumentenliste lesen
+        ex = _ex99_from_index(base, acc, h)
+        if not ex:                                  # zuletzt: groesstes HTML-Dokument ausser dem 8-K selbst
+            cand = sorted([f for f in files if f.lower().endswith((".htm", ".html")) and "index" not in f.lower()
+                           and not re.match(r"R\d+\.htm", f) and not re.search(r"8-?k", f, re.I)], key=lambda f: -sizes.get(f, 0))
+            ex, guessed = cand[:1], True
     if not ex and form.startswith("6-K"):          # 6-K: Mitteilung steht oft im Hauptdokument oder einem Anhang
         ex = sorted([f for f in files if f.lower().endswith((".htm", ".html")) and "index" not in f.lower()
                      and not re.match(r"R\d+\.htm", f)], key=lambda f: -sizes.get(f, 0))[:1]
@@ -564,6 +647,8 @@ def _fetch_exhibit99(cik, h, fdate, acc, symbol, max_chars, form="8-K"):
         return {"error": f"exhibit {url} is (almost) empty", "filing_date": fdate}
     if form.startswith("6-K") and not _looks_like_results(text):
         return {"error": f"6-K filed {fdate} does not look like a results release", "filing_date": fdate}
+    if guessed and not _looks_like_results(text):
+        return {"error": f"{form} filed {fdate} has no exhibit 99 document", "filing_date": fdate}
     cache.parent.mkdir(parents=True, exist_ok=True)
     cache.write_text(text, encoding="utf-8")
     cache.with_suffix(".url").write_text(url, encoding="utf-8")

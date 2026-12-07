@@ -1278,6 +1278,9 @@ def _build_pdf(pdf_path, title, texts, items, stats, watchlist, fc, analyst=None
     content += heading("Appendix: Automated Fact Check") + [Paragraph(
         f"Every number in the agent's text was compared with the collected data [1]: {fc['matched']} of "
         f"{fc['total_claims']} found ({rate}).", small)]
+    from finrobot.functional import reportlab as _rl
+    content += _rl.unverified_note(fc, small)
+    _rl.apply_unverified(fc)                             # nicht belegte Zahlen im Text mit Stern kennzeichnen
     gen = date.today().strftime("%d %B %Y")
 
     def deco(canv, d):
@@ -1460,6 +1463,9 @@ def run_news_tracker(llm_config, classifier_config=None, watchlist=None, days=7,
     items = [s for s in load_store() if s["id"] in ids]
     print("Stories werden aktualisiert ...")
     stories = track_stories(items, classifier_config or llm_config, client=classifier_client, workers=workers)
+    # Der Story-Speicher gilt fuer alle Depots. In diesen Digest gehoeren nur die Positionen dieses Laufs, sonst
+    # stehen Titel eines anderen Depots unter "Developing stories" und "Portfolio themes".
+    stories = [x for x in stories if x.get("ticker") in tick]
     themes = portfolio_themes(stories, stats["start"], classifier_config or llm_config, client=classifier_client)
     items = [s for s in load_store() if s["id"] in ids]
     print("Analystenaktionen werden geladen ...")

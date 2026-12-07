@@ -1,0 +1,161 @@
+{
+ "ticker": "MA",
+ "label": "Q1 FY2026",
+ "end": "2026-03-31",
+ "release_date": "2026-04-30",
+ "fyear": "2025",
+ "book_fy": "2025",
+ "created": "2026-12-04T12:27",
+ "model": "anthropic/claude-haiku-5.5",
+ "cost": 0.0030602,
+ "headline": "Mastercard Q1 2026: revenue up 16%, adjusted operating margin 60.8%; all three theses intact, with currency and rebates to watch.",
+ "summary": "Q1 2026 net revenue rose 16% to $8,398 million (12% currency-neutral), with VAS net revenue up 22% (18% currency-neutral). Adjusted operating margin reached 60.8% versus 59.3%, and adjusted diluted EPS was $4.60 versus $3.73. Payment network rebates and incentives grew 23%, outpacing payment network revenue growth of 12%. GAAP operating margin was 58.4% after a $202 million restructuring charge. The computed gross margin of 75.7% sits below the 77.9% level, but the T1 gross margin test starts in Q2 2026.",
+ "guidance": "no guidance change",
+ "narrative": [
+  "Management says Mastercard is diversified and delivering, with net revenue up 16% in the quarter.",
+  "Value-added services and solutions grew 22%, driven by security, digital authentication, business insights and consumer engagement services, plus pricing.",
+  "Management is advancing agentic commerce through Mastercard Agent Pay and expanding stablecoin solutions via the planned BVNK acquisition.",
+  "The restructuring charge is intended to free savings for reinvestment in long-term growth opportunities.",
+  "The company returned capital through $4.0 billion of buybacks and $777 million of dividends, with $11.7 billion of authorization remaining."
+ ],
+ "risks": [
+  "Payment network rebates and incentives rose 23% (19% currency-neutral), well ahead of payment network revenue growth of 12%, which could pressure network economics.",
+  "Currency-neutral revenue growth of 12% versus reported 16% shows a sizeable FX tailwind that may not persist.",
+  "The $202 million restructuring charge and G&A growth (up to $3,039 million from $2,523 million) show cost pressure that could weigh on margins if savings are slow to arrive."
+ ],
+ "theses": [
+  {
+   "id": "T1",
+   "status": "intact",
+   "evidence": "VAS net revenue grew 22% reported and 18% currency-neutral, above the 15% signpost, and adjusted operating margin of 60.8% is above the 59% milestone. The computed gross margin of 75.7% is below 77.9%, but that metric is a third-party derivation and the milestone applies from Q2 2026, so it is not yet a test."
+  },
+  {
+   "id": "T2",
+   "status": "intact",
+   "evidence": "Adjusted diluted EPS was $4.60, up 23% from $3.73, but the data provided contains no quarterly consensus EPS, so the quarterly beat cannot be verified. The FY2026 EPS signpost of $20.06 is not yet testable."
+  },
+  {
+   "id": "T3",
+   "status": "intact",
+   "evidence": "Reported revenue growth of 16% is above the 14% signpost, although currency-neutral growth of 12% is below it. The currency gap is a one-off effect that does not break the thesis. No share price was provided, so the $635 reference could not be checked."
+  }
+ ],
+ "kpis": [
+  {
+   "name": "Revenue growth y/y",
+   "unit": "%",
+   "value": 16.0,
+   "prior": null,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "release"
+  },
+  {
+   "name": "Adjusted operating margin",
+   "unit": "%",
+   "value": 60.8,
+   "prior": 59.3,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "release"
+  }
+ ],
+ "metrics": {
+  "Revenue": {
+   "value": 8398.0,
+   "year_ago": null,
+   "unit": "mn"
+  },
+  "Revenue growth y/y": {
+   "value": null,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Gross margin": {
+   "value": 0.7574422481543225,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Operating margin": {
+   "value": 0.591212193379376,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Opex in % of revenue": {
+   "value": 0.16623005477494643,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Net margin": {
+   "value": 0.4622529173612765,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Free cash flow margin": {
+   "value": 0.3172183853298404,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Days sales outstanding": {
+   "value": 51.14551083591331,
+   "year_ago": null,
+   "unit": "days"
+  },
+  "Diluted EPS": {
+   "value": null,
+   "year_ago": null,
+   "unit": "usd"
+  },
+  "Cash and short-term investments": {
+   "value": 8219.0,
+   "year_ago": null,
+   "unit": "mn"
+  },
+  "Net cash (debt)": {
+   "value": -10741.0,
+   "year_ago": null,
+   "unit": "mn"
+  },
+  "Current ratio": {
+   "value": 0.9809889247405599,
+   "year_ago": null,
+   "unit": "x"
+  },
+  "Share count": {
+   "value": 886.895925,
+   "year_ago": null,
+   "unit": "mn"
+  }
+ },
+ "fc": {
+  "matched": 30,
+  "total": 35,
+  "unmatched": [
+   {
+    "section": "Summary",
+    "text": "77.9%"
+   },
+   {
+    "section": "Theses",
+    "text": "$20.06"
+   },
+   {
+    "section": "Theses",
+    "text": "$635"
+   },
+   {
+    "section": "Theses",
+    "text": "77.9%"
+   },
+   {
+    "section": "Theses",
+    "text": "14%"
+   }
+  ]
+ },
+ "sources": {
+  "release": "https://www.sec.gov/Archives/edgar/data/1141391/000114139126000029/ma03312026-exx991xearnings.htm",
+  "release_filed": "2026-04-30",
+  "tenq": "https://www.sec.gov/Archives/edgar/data/1141391/000114139126000031/ma-20260331.htm"
+ }
+}

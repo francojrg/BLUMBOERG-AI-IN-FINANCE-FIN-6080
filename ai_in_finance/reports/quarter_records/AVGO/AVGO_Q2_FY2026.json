@@ -1,0 +1,174 @@
+{
+ "ticker": "AVGO",
+ "label": "Q2 FY2026",
+ "end": "2026-04-30",
+ "release_date": "2026-06-03",
+ "fyear": "2025",
+ "book_fy": "2025",
+ "created": "2026-12-04T12:24",
+ "model": "anthropic/claude-haiku-5.5",
+ "cost": 0.0029449,
+ "headline": "AI semiconductor surge lifts Broadcom revenue 48%; Q3 guided to $29.4B; software growth lags",
+ "summary": "Revenue rose 48% y/y to $22,187M. Semiconductor revenue grew 79% to $15,009M, and AI semiconductor revenue grew 143% to $10.8B. Infrastructure software grew 9% to $7,178M. GAAP gross margin was 69% per the 10-Q (derived 69.5% = 15,415/22,187), up from 68%. Free cash flow was $10,262M, 46% of revenue (derived year-ago 42.7% = 6,411/15,004). Operating income was $10,788M, 49% of revenue. The release gives the quarter end as May 3, 2026, not April 30 as briefed; this analysis uses the release period.",
+ "guidance": "New Q3 FY2026 guidance (no prior guidance in inputs to compare): revenue of approximately $29.4B (+84% y/y), non-GAAP operating income about 67% of revenue, Adjusted EBITDA about 68% of revenue, and AI semiconductor revenue of $16.0B (>200% y/y).",
+ "narrative": [
+  "AI semiconductor revenue accelerated and came in above management's forecast, driven by custom AI accelerators and AI networking.",
+  "Management expects AI semiconductor revenue to more than triple year on year to $16.0B in Q3.",
+  "Strong operating leverage is expected to keep non-GAAP operating margin stable at about 67% in Q3.",
+  "Record free cash flow of $10,262M was generated, and the company paid a $0.65 dividend and repurchased $600M of stock."
+ ],
+ "risks": [
+  "Customer concentration is rising: one distributor customer accounted for 42% of net revenue versus 29% a year earlier, and top five end customers rose to about 45% from 40%.",
+  "Software growth slowed to 9%, which weakens the subscription-margin case in T2.",
+  "Q3 guidance implies a very steep ramp (+84% y/y), so results depend heavily on sustained AI demand and execution."
+ ],
+ "theses": [
+  {
+   "id": "T1",
+   "status": "strengthened",
+   "evidence": "Semiconductor revenue grew 79% y/y to $15,009M, and AI revenue grew 143% to $10.8B, above forecast. Q3 guidance implies AI revenue above 200% growth to $16.0B, well above the 40% FY2026 signpost, though the 10-K test is not yet due."
+  },
+  {
+   "id": "T2",
+   "status": "weakened",
+   "evidence": "Infrastructure software revenue grew only 9% y/y to $7,178M, and the release does not disclose segment operating income, so the 25% operating income signpost cannot be tested this quarter. The weak software growth keeps the thesis under watch."
+  },
+  {
+   "id": "T3",
+   "status": "intact",
+   "evidence": "GAAP gross margin was 69% in Q2 per the 10-Q, above the 66% threshold and up from 68% a year earlier. Derived 69.5% = 15,415/22,187 confirms the level."
+  },
+  {
+   "id": "T4",
+   "status": "intact",
+   "evidence": "No FY2027 EPS consensus data was provided, so this cannot be verified directly. Q2 non-GAAP diluted EPS was $2.44 (+54% y/y), and Q3 revenue guidance of +84% y/y supports rising estimates, but the $19 test remains unconfirmed."
+  }
+ ],
+ "kpis": [
+  {
+   "name": "GAAP gross margin (as stated in 10-Q)",
+   "unit": "%",
+   "value": 69.0,
+   "prior": 68.0,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "10-Q"
+  },
+  {
+   "name": "Revenue growth y/y",
+   "unit": "%",
+   "value": 48.0,
+   "prior": null,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "release"
+  },
+  {
+   "name": "Free cash flow margin",
+   "unit": "%",
+   "value": 46.0,
+   "prior": 42.7,
+   "good_direction": "up",
+   "verified": "no",
+   "source": "release"
+  }
+ ],
+ "metrics": {
+  "Revenue": {
+   "value": 22187.0,
+   "year_ago": null,
+   "unit": "mn"
+  },
+  "Revenue growth y/y": {
+   "value": null,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Gross margin": {
+   "value": 0.6947762203091901,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Operating margin": {
+   "value": 0.4894307477351602,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Opex in % of revenue": {
+   "value": 0.20534547257402982,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Net margin": {
+   "value": 0.4196150899175193,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Free cash flow margin": {
+   "value": 0.46252309911209266,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Days sales outstanding": {
+   "value": 44.419254518411684,
+   "year_ago": null,
+   "unit": "days"
+  },
+  "Diluted EPS": {
+   "value": null,
+   "year_ago": null,
+   "unit": "usd"
+  },
+  "Cash and short-term investments": {
+   "value": 19628.0,
+   "year_ago": null,
+   "unit": "mn"
+  },
+  "Net cash (debt)": {
+   "value": -45279.0,
+   "year_ago": null,
+   "unit": "mn"
+  },
+  "Current ratio": {
+   "value": 2.2379917294030327,
+   "year_ago": null,
+   "unit": "x"
+  },
+  "Share count": {
+   "value": 4758.0,
+   "year_ago": null,
+   "unit": "mn"
+  }
+ },
+ "fc": {
+  "matched": 46,
+  "total": 51,
+  "unmatched": [
+   {
+    "section": "Summary",
+    "text": "42.7%"
+   },
+   {
+    "section": "Guidance",
+    "text": "200%"
+   },
+   {
+    "section": "Theses",
+    "text": "$19"
+   },
+   {
+    "section": "Theses",
+    "text": "200%"
+   },
+   {
+    "section": "Theses",
+    "text": "25%"
+   }
+  ]
+ },
+ "sources": {
+  "release": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000051/avgo-05032026x8kxex99.htm",
+  "release_filed": "2026-06-03",
+  "tenq": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000054/avgo-20260503.htm"
+ }
+}

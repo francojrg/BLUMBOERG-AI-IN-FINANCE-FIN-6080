@@ -1,0 +1,117 @@
+{
+ "ticker": "V",
+ "fyear": "2026",
+ "created": "2026-12-04T12:36",
+ "model": "anthropic/claude-haiku-5.5",
+ "cost": 0.0011858,
+ "annual_report": "../reports/V_2026_claude-haiku-5.5_pipeline/V_2026_annual_report.pdf",
+ "theses": [
+  {
+   "id": "T1",
+   "thesis": "Value-added services will keep Visa's revenue growth near or above 11% even if transaction growth slows.",
+   "signpost": "VAS revenue growth stays in double digits in each quarter reported through June 30, 2027.",
+   "short": "Value-added services keep growth near or above 11%",
+   "milestones": [
+    {
+     "kpi": "Revenue growth y/y",
+     "measure": "yoy",
+     "op": ">=",
+     "threshold": 10.0,
+     "unit": "%",
+     "text": "Revenue growth >= 10% YoY each quarter through June 30, 2027 (proxy for VAS double-digit g"
+    }
+   ]
+  },
+  {
+   "id": "T2",
+   "thesis": "Buybacks will be trimmed toward free cash flow, because shareholder returns currently exceed the cash generated.",
+   "signpost": "FY2027 buybacks at or below $22 billion, reported in the FY2027 10-K (about November 2027).",
+   "short": "Buybacks trimmed toward free cash flow",
+   "milestones": [
+    {
+     "kpi": "Free cash flow margin",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 50.0,
+     "unit": "%",
+     "text": "Free cash flow margin >= 50% each quarter, supporting FY2027 buybacks at or below $22B"
+    }
+   ]
+  },
+  {
+   "id": "T3",
+   "thesis": "At the current price, returns will lag the cost of capital unless Visa beats consensus growth for a decade.",
+   "signpost": "FY2027 revenue at or above the $51.1 billion consensus, reported in the November 2027 10-K.",
+   "short": "Returns lag cost of capital unless growth beats consensus",
+   "milestones": [
+    {
+     "kpi": "Revenue growth y/y",
+     "measure": "yoy",
+     "op": ">=",
+     "threshold": 12.0,
+     "unit": "%",
+     "text": "Revenue growth >= 12% YoY, consistent with FY2027 revenue at or above the $51.1B consensus"
+    },
+    {
+     "kpi": "Operating margin",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 60.0,
+     "unit": "%",
+     "text": "Operating margin >= 60%, so growth converts to earnings above the cost of capital"
+    }
+   ]
+  },
+  {
+   "id": "T4",
+   "thesis": "Litigation and fee regulation will not dent Visa's volume in FY2027.",
+   "signpost": "Litigation provision at or below $2.0 billion in FY2027, and no enacted U.S. debit interchange cap by September 30, 2027.",
+   "short": "Litigation and fee rules leave volume intact",
+   "milestones": [
+    {
+     "kpi": "Gross margin",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 75.0,
+     "unit": "%",
+     "text": "Gross margin >= 75%, showing no fee-driven margin hit; supports litigation provision <= $2"
+    },
+    {
+     "kpi": "Operating margin",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 60.0,
+     "unit": "%",
+     "text": "Operating margin >= 60%, showing litigation charges stay contained; no enacted U.S. debit "
+    }
+   ]
+  }
+ ],
+ "kpis": [
+  {
+   "name": "Revenue growth y/y",
+   "unit": "%",
+   "definition": "Quarterly total net revenue versus the same quarter a year earlier, in percent."
+  },
+  {
+   "name": "Gross margin",
+   "unit": "%",
+   "definition": "Gross profit as a percentage of net revenue for the quarter."
+  },
+  {
+   "name": "Operating margin",
+   "unit": "%",
+   "definition": "Operating income as a percentage of net revenue for the quarter."
+  },
+  {
+   "name": "Net margin",
+   "unit": "%",
+   "definition": "Net income as a percentage of net revenue for the quarter."
+  },
+  {
+   "name": "Free cash flow margin",
+   "unit": "%",
+   "definition": "Operating cash flow minus capital expenditures, as a percentage of net revenue."
+  }
+ ]
+}

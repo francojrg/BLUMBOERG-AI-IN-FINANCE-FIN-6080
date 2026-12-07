@@ -1,0 +1,152 @@
+{
+ "ticker": "AVGO",
+ "label": "Q3 FY2026",
+ "end": "2026-07-31",
+ "release_date": "2026-09-02",
+ "fyear": "2025",
+ "book_fy": "2025",
+ "created": "2026-12-04T15:46",
+ "model": "anthropic/claude-haiku-5.5",
+ "cost": 0.0030269,
+ "headline": "AVGO Q3 FY2026: revenue up 86%, AI semis up 221%, margins higher; software thesis still unproven.",
+ "summary": "Revenue was $29,591m, up 85.5% y/y (derived: 29,591 / 15,952 - 1). Semiconductor revenue was $20,839m (+127%) and AI semiconductor revenue $16.7bn (+221%). Infrastructure software was $8,752m (+29%). GAAP gross margin was 69.1% vs 67.1%, from Yahoo Finance; the 10-Q cost lines were truncated in the inputs. FCF was $13,665m, a 46.2% margin (derived: 13,665 / 29,591) vs 44.0%. Assumption: the release gives the quarter end as 2 Aug 2026, not the 31 Jul 2026 in the brief. Software operating income and FY2027 EPS consensus were not in the inputs.",
+ "guidance": "Q4 FY2026 guidance was given: revenue of about $34.8bn (+93% y/y) and non-GAAP operating income of about 66% of revenue. The release also guides AI semiconductor revenue to $21.7bn (+236% y/y). Prior guidance was not in the inputs, so no change can be confirmed.",
+ "narrative": [
+  "Demand for custom AI accelerators and networking is described as very strong, with the AI semiconductor momentum continuing into Q4.",
+  "Management expects to hold non-GAAP operating margin at about 66% in Q4, flat year on year.",
+  "The AI XPV platform, with financial partners funding customer AI infrastructure, is designed to support more than 20 GW of compute through 2028.",
+  "Record revenue, operating profit and free cash flow were reported in Q3, alongside $5.6bn of senior notes repurchased."
+ ],
+ "risks": [],
+ "theses": [
+  {
+   "id": "T1",
+   "status": "strengthened",
+   "evidence": "Semiconductor revenue was $20,839m, up 127% y/y (derived vs $9,166m), and AI semiconductor revenue grew 221%, with Q4 guided to +236%. The 10-K signpost (at least 40%) is not due until December, but the quarterly run-rate is far above it."
+  },
+  {
+   "id": "T2",
+   "status": "weakened",
+   "evidence": "Software revenue grew 29% to $8,752m, but software operating income was not disclosed in the inputs, so the at-least-25% operating income signpost cannot be checked. Subscriptions and services revenue grew only about 11% (derived"
+  }
+ ],
+ "kpis": [
+  {
+   "name": "GAAP gross margin (as stated in 10-Q)",
+   "unit": "%",
+   "value": 69.1,
+   "prior": 67.1,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "10-Q"
+  },
+  {
+   "name": "Revenue growth y/y",
+   "unit": "%",
+   "value": 85.5,
+   "prior": null,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "release"
+  },
+  {
+   "name": "Free cash flow margin",
+   "unit": "%",
+   "value": 46.2,
+   "prior": 44.0,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "release"
+  }
+ ],
+ "metrics": {
+  "Revenue": {
+   "value": 29591.0,
+   "year_ago": 15952.0,
+   "unit": "mn"
+  },
+  "Revenue growth y/y": {
+   "value": 0.8550025075225678,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Gross margin": {
+   "value": 0.6912912709945591,
+   "year_ago": 0.6709503510531595,
+   "unit": "pct"
+  },
+  "Operating margin": {
+   "value": 0.5426649994930891,
+   "year_ago": 0.38076730190571717,
+   "unit": "pct"
+  },
+  "Opex in % of revenue": {
+   "value": 0.14862627150147004,
+   "year_ago": 0.2901830491474423,
+   "unit": "pct"
+  },
+  "Net margin": {
+   "value": 0.44229664424994086,
+   "year_ago": 0.25952858575727183,
+   "unit": "pct"
+  },
+  "Free cash flow margin": {
+   "value": 0.46179581629549527,
+   "year_ago": 0.440320962888666,
+   "unit": "pct"
+  },
+  "Days sales outstanding": {
+   "value": 42.15258017640499,
+   "year_ago": 37.04576228686059,
+   "unit": "days"
+  },
+  "Diluted EPS": {
+   "value": null,
+   "year_ago": null,
+   "unit": "usd"
+  },
+  "Cash and short-term investments": {
+   "value": 23975.0,
+   "year_ago": 10718.0,
+   "unit": "mn"
+  },
+  "Net cash (debt)": {
+   "value": -35444.0,
+   "year_ago": -53511.0,
+   "unit": "mn"
+  },
+  "Current ratio": {
+   "value": 2.503743161531817,
+   "year_ago": 1.4965277777777777,
+   "unit": "x"
+  },
+  "Share count": {
+   "value": 4774.0,
+   "year_ago": 4722.0,
+   "unit": "mn"
+  }
+ },
+ "fc": {
+  "matched": 32,
+  "total": 35,
+  "unmatched": [
+   {
+    "section": "Theses",
+    "text": "40%"
+   },
+   {
+    "section": "Theses",
+    "text": "-25%"
+   },
+   {
+    "section": "Theses",
+    "text": "11%"
+   }
+  ]
+ },
+ "sources": {
+  "release": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000076/avgo-08022026x8kxex99.htm",
+  "release_filed": "2026-09-02",
+  "tenq": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/avgo-20260802.htm"
+ }
+}

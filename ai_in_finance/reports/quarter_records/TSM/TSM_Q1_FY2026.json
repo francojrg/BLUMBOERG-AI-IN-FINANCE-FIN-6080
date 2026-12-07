@@ -1,0 +1,175 @@
+{
+ "ticker": "TSM",
+ "label": "Q1 FY2026",
+ "end": "2026-03-31",
+ "release_date": "2026-04-16",
+ "fyear": "2025",
+ "book_fy": "2025",
+ "created": "2026-12-04T12:35",
+ "model": "anthropic/claude-haiku-5.5",
+ "cost": 0.0018762,
+ "headline": "TSMC Q1 2026: 66.2% gross margin and 74% advanced-node share clear thesis thresholds; theses hold.",
+ "summary": "Q1 2026 revenue was NT$1,134,103 million, up 35.1% year over year, and net income was NT$572,480 million, up 58.3%, with diluted EPS of NT$22.08. Gross margin was 66.2% and operating margin 58.1%. Advanced nodes (7nm and below) were 74% of wafer revenue. Derived: Q1 2025 gross margin was 58.8% (493,395 / 839,254). Yahoo Finance shows net cash of 2,361,828.0 (NT$ million).",
+ "guidance": "New Q2 2026 guidance: revenue US$39.0–40.2 billion, gross margin 65.5–67.5%, operating margin 56.5–58.5%, assuming 1 US$ = 31.7 NT$.",
+ "narrative": [
+  "Management says Q1 was supported by strong demand for leading-edge process technologies.",
+  "Management expects Q2 2026 to be supported by continued strong demand for leading-edge processes.",
+  "Management's Q2 outlook calls for revenue of US$39.0–40.2 billion with margins in the 65.5–67.5% gross and 56.5–58.5% operating ranges.",
+  "Management's Q2 guidance is built on an exchange-rate assumption of 31.7 NT$ per US$."
+ ],
+ "risks": [
+  "Exchange-rate sensitivity: revenue grew 40.6% in US$ but 35.1% in NT$, and Q2 guidance rests on a 31.7 NT$/US$ assumption.",
+  "Concentration in leading-edge nodes: 3nm, 5nm and 7nm together account for 74% of wafer revenue, so any slowdown in that demand would hit margins."
+ ],
+ "theses": [
+  {
+   "id": "T1",
+   "status": "strengthened",
+   "evidence": "Gross margin of 66.2% is well above the 58% signpost, and advanced nodes at 74% exceed the 70% milestone. Q2 gross margin guidance of 65.5–67.5% keeps the margin well above the threshold."
+  },
+  {
+   "id": "T2",
+   "status": "intact",
+   "evidence": "Computed free cash flow margin of 30.6% (Yahoo Finance, not company-disclosed) is well above the 20% milestone. Net cash of 2,361,828.0 supports the net-cash balance sheet. No FCF or total-debt figure was disclosed in the release, so the NT$1.3 trillion signpost cannot be tested yet."
+  },
+  {
+   "id": "T3",
+   "status": "intact",
+   "evidence": "Q1 diluted EPS of NT$22.08 rose 58.3% year over year, with net income up 58.3%. No FY2027 consensus data was provided, so the US$23 signpost cannot be verified this quarter."
+  }
+ ],
+ "kpis": [
+  {
+   "name": "Gross margin",
+   "unit": "%",
+   "value": 66.2,
+   "prior": 58.8,
+   "good_direction": "up",
+   "verified": "partial",
+   "source": "release"
+  },
+  {
+   "name": "Advanced nodes (7nm and below) share of wafer revenue",
+   "unit": "%",
+   "value": 74.0,
+   "prior": null,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "release"
+  }
+ ],
+ "metrics": {
+  "Revenue": {
+   "value": 1134103.44,
+   "year_ago": null,
+   "unit": "mn"
+  },
+  "Revenue growth y/y": {
+   "value": null,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Gross margin": {
+   "value": 0.6624575805889452,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Operating margin": {
+   "value": 0.5810306500789734,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Opex in % of revenue": {
+   "value": 0.08142693050997182,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Net margin": {
+   "value": 0.5047861877572649,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Free cash flow margin": {
+   "value": 0.306206845647166,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Days sales outstanding": {
+   "value": 28.705134914324923,
+   "year_ago": null,
+   "unit": "days"
+  },
+  "Diluted EPS": {
+   "value": null,
+   "year_ago": null,
+   "unit": "usd"
+  },
+  "Cash and short-term investments": {
+   "value": 3452596.669,
+   "year_ago": null,
+   "unit": "mn"
+  },
+  "Net cash (debt)": {
+   "value": 2361827.954,
+   "year_ago": null,
+   "unit": "mn"
+  },
+  "Current ratio": {
+   "value": 2.4882622700724473,
+   "year_ago": null,
+   "unit": "x"
+  },
+  "Share count": {
+   "value": 25932.37,
+   "year_ago": null,
+   "unit": "mn"
+  }
+ },
+ "fc": {
+  "matched": 31,
+  "total": 40,
+  "unmatched": [
+   {
+    "section": "Summary",
+    "text": "58.8%"
+   },
+   {
+    "section": "Guidance",
+    "text": "65.5"
+   },
+   {
+    "section": "Guidance",
+    "text": "56.5"
+   },
+   {
+    "section": "Management",
+    "text": "65.5"
+   },
+   {
+    "section": "Management",
+    "text": "56.5"
+   },
+   {
+    "section": "Theses",
+    "text": "US$23"
+   },
+   {
+    "section": "Theses",
+    "text": "70%"
+   },
+   {
+    "section": "Theses",
+    "text": "20%"
+   },
+   {
+    "section": "Theses",
+    "text": "65.5"
+   }
+  ]
+ },
+ "sources": {
+  "release": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000199/a1q26e_withguidancexfinal.htm",
+  "release_filed": "2026-04-16",
+  "tenq": null
+ }
+}

@@ -1,0 +1,179 @@
+{
+ "ticker": "NVDA",
+ "label": "Q2 FY2027",
+ "end": "2026-07-31",
+ "release_date": "2026-08-26",
+ "fyear": "2026",
+ "book_fy": "2026",
+ "created": "2026-12-06T13:57",
+ "model": "anthropic/claude-haiku-5.5",
+ "cost": 0.0030734,
+ "headline": "NVIDIA's Q2 FY27 growth and margins beat prior-year levels, but cash cushion and guarantees rose sharply, weakening T4.",
+ "summary": "Revenue reached $96,221 million, up 106% y/y and 18% q/q, with Data Center at $89,023 million (+117% y/y). Gross margin was 75.0% versus 72.4% a year earlier, and operating margin was 66.2% (derived: 63,734/96,221). Free cash flow margin fell to 22.2% from 28.8%, operating cash flow dropped to $24.1 billion from $50.3 billion in Q1, and DSO rose to 60 days. Net cash fell to 24,118 from 43,393 a year earlier, while supply commitments reached $279 billion and maximum guarantee exposure $108.5 billion.",
+ "guidance": "Q3 FY27 guidance was given: revenue $108.0 billion plus or minus 2%, GAAP and non-GAAP gross margin 74.0% plus or minus 50 basis points, GAAP opex about $9.2 billion and non-GAAP about $9.0 billion, no China Data Center compute revenue assumed, and FY27 tax rate 16.0% to 18.0%. No prior guidance was provided for comparison.",
+ "narrative": [
+  "Data Center growth was driven by the ramp of Blackwell Ultra, and Blackwell remains the vast majority of revenue.",
+  "Vera Rubin began production shipments in Q3 FY27, and inventory was built to prepare for its introduction.",
+  "Supply and capacity commitments rose from $119 billion to $279 billion, mainly for memory, to secure supply for several years.",
+  "NVIDIA entered land, power and shell guarantees, including up to $105 billion for the SB Energy PORTS-Pike campus serving OpenAI, to support customer data center buildouts.",
+  "Hopper shipments to China were less than 1% of Data Center revenue, and no China Data Center compute revenue is assumed in the Q3 outlook."
+ ],
+ "risks": [
+  "Off-balance-sheet exposure: up to $108.5 billion in maximum gross guarantees, mostly tied to the OpenAI-leased PORTS-Pike campus, is large relative to $56.6 billion of cash and securities.",
+  "Working capital and cash conversion: DSO rose to 60 from 45 sequentially and the free cash flow margin fell to"
+ ],
+ "theses": [
+  {
+   "id": "T1",
+   "status": "strengthened",
+   "evidence": "Data Center revenue grew 117% y/y to $89,023 million, well above the 50% signpost. The 10-Q states Vera Rubin began production shipments in Q3 FY27, which falls in the second half of FY27 as required."
+  },
+  {
+   "id": "T2",
+   "status": "strengthened",
+   "evidence": "Gross margin was 75.0% versus the 72% threshold, up from 72.4% a year earlier, and flat q/q from 74.9%. The release attributes the gain to Blackwell Ultra mix, and Q3 is guided to 74.0%."
+  },
+  {
+   "id": "T3",
+   "status": "intact",
+   "evidence": "Non-GAAP diluted EPS was $1.87 in Q1 and $2.22 in Q2, a first-half total of $4.09 (derived), but FY27 consensus of $9.67 and FY28 estimates are not in the provided data, so the signpost cannot yet be fully tested. Nothing in the quarter changed the growth-fade pricing assumption."
+  },
+  {
+   "id": "T4",
+   "status": "weakened",
+   "evidence": "Net cash stayed positive at 24,118, but it fell from 43,393 a year earlier and operating cash flow fell to $24.1 billion from $50.3 billion in Q1. Guarantees of $108.5 billion, commitments of $366 billion, and no explicit H200 revenue disclosure weaken the cushion against shocks."
+  }
+ ],
+ "kpis": [
+  {
+   "name": "Revenue growth y/y",
+   "unit": "%",
+   "value": 105.9,
+   "prior": null,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "release"
+  },
+  {
+   "name": "Gross margin",
+   "unit": "%",
+   "value": 75.0,
+   "prior": 72.4,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "release"
+  },
+  {
+   "name": "Operating margin",
+   "unit": "%",
+   "value": 66.2,
+   "prior": 60.8,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "release"
+  },
+  {
+   "name": "Free cash flow margin",
+   "unit": "%",
+   "value": 22.2,
+   "prior": 28.8,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "release"
+  }
+ ],
+ "metrics": {
+  "Revenue": {
+   "value": 96221.0,
+   "year_ago": 46743.0,
+   "unit": "mn"
+  },
+  "Revenue growth y/y": {
+   "value": 1.0585114348672526,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Gross margin": {
+   "value": 0.7497531723844068,
+   "year_ago": 0.724236784117408,
+   "unit": "pct"
+  },
+  "Operating margin": {
+   "value": 0.6623710000935347,
+   "year_ago": 0.6084333483088377,
+   "unit": "pct"
+  },
+  "Opex in % of revenue": {
+   "value": 0.08738217229087206,
+   "year_ago": 0.11580343580857026,
+   "unit": "pct"
+  },
+  "Net margin": {
+   "value": 0.6203219671381507,
+   "year_ago": 0.5652611086151937,
+   "unit": "pct"
+  },
+  "Free cash flow margin": {
+   "value": 0.22240467257667246,
+   "year_ago": 0.2881714909184263,
+   "unit": "pct"
+  },
+  "Days sales outstanding": {
+   "value": 59.63738684902464,
+   "year_ago": 54.13704725841302,
+   "unit": "days"
+  },
+  "Diluted EPS": {
+   "value": null,
+   "year_ago": null,
+   "unit": "usd"
+  },
+  "Cash and short-term investments": {
+   "value": 62469.0,
+   "year_ago": 53991.0,
+   "unit": "mn"
+  },
+  "Net cash (debt)": {
+   "value": 24118.0,
+   "year_ago": 43393.0,
+   "unit": "mn"
+  },
+  "Current ratio": {
+   "value": 4.588949069016016,
+   "year_ago": 4.2140000824504265,
+   "unit": "x"
+  },
+  "Share count": {
+   "value": 24147.0,
+   "year_ago": 24347.0,
+   "unit": "mn"
+  }
+ },
+ "fc": {
+  "matched": 45,
+  "total": 49,
+  "unmatched": [
+   {
+    "section": "Theses",
+    "text": "$4.09"
+   },
+   {
+    "section": "Theses",
+    "text": "$9.67"
+   },
+   {
+    "section": "Theses",
+    "text": "$366 billion"
+   },
+   {
+    "section": "Theses",
+    "text": "50%"
+   }
+  ]
+ },
+ "sources": {
+  "release": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000073/q2fy27cfocommentary.htm",
+  "release_filed": "2026-08-26",
+  "tenq": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm"
+ }
+}

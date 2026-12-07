@@ -4429,5 +4429,118 @@
   "id": "NVDA_earnings_2026-11-26_96def6",
   "pdf": "reports/archive/NVDA/NVDA_earnings_2026-11-26_96def6/NVDA_multi_quarter_update.pdf",
   "args": "reports/archive/NVDA/NVDA_earnings_2026-11-26_96def6/NVDA_multi_quarter_update_build_args.json"
+ },
+ {
+  "ticker": "AVGO",
+  "kind": "earnings",
+  "fy": "2025",
+  "date": "2026-12-04",
+  "fc_matched": 171,
+  "fc_total": 171,
+  "title": "Earnings Review bis Q3 FY2026",
+  "quarters": [
+   "Q1 FY2026",
+   "Q2 FY2026",
+   "Q3 FY2026"
+  ],
+  "headline": "Through Q3 FY2026, AI semiconductor growth accelerated to 127% and gross margin held near 69%, while software growth stayed too weak to test thesis T2.",
+  "theses": [
+   {
+    "thesis": "T1: AI demand keeps semiconductor revenue growing fast enough to support consensus FY2026 revenue of about $106 billion.",
+    "status": "strengthened",
+    "statuses": {
+     "Q1 FY2026": "strengthened",
+     "Q2 FY2026": "strengthened",
+     "Q3 FY2026": "strengthened"
+    },
+    "evidence": "Semiconductor revenue grew 52% to $12,515 million in Q1, 79% to $15,009 million in Q2 and 127% to $20,839 million in Q3; each quarter is above the 40% signpost and above the 20% interim floor. Consensus FY2026 revenue is $105,966.2 million, growth +65.9%, so the FY2026 consensus cut test is not triggered."
+   },
+   {
+    "thesis": "T2: Infrastructure software keeps its high margin as the subscription transition continues.",
+    "status": "weakened",
+    "statuses": {
+     "Q1 FY2026": "weakened",
+     "Q2 FY2026": "weakened",
+     "Q3 FY2026": "weakened"
+    },
+    "evidence": "Infrastructure software revenue grew 1% to $6,796 million in Q1, 9% to $7,178 million in Q2 and 29% to $8,752 million in Q3; software operating income was not disclosed in any quarter, so the 25% signpost cannot be tested. Tracker statuses are weakened in all three quarters; earlier thesis log entries (intact, intact, strengthened) differ and are superseded by the binding tracker records."
+   },
+   {
+    "thesis": "T3: Gross margin holds near 68% even as AI rack sales grow, so the margin expansion lasts.",
+    "status": "intact",
+    "statuses": {
+     "Q1 FY2026": "intact",
+     "Q2 FY2026": "intact",
+     "Q3 FY2026": "intact"
+    },
+    "evidence": "GAAP gross margin was 68.1% in Q1, 69.5% (69.0% as stated in the 10-Q) in Q2 and 69.1% in Q3, against 68.0%, 68.0% and 67.1% a year earlier. Q3 status is set by this update because the tracker record for Q3 was truncated; the margin is 3.1 points above the 66% signpost (derived), but Q4 guidance of about 66% non-GAAP operating margin, flat y/y, leaves no room for expansion."
+   },
+   {
+    "thesis": "T4: Earnings estimates keep rising, so the current valuation stays supported by consensus rather than requiring a higher growth rate.",
+    "status": "intact",
+    "statuses": {
+     "Q1 FY2026": "intact",
+     "Q2 FY2026": "intact",
+     "Q3 FY2026": "intact"
+    },
+    "evidence": "FY2027 EPS consensus is $19.27, against $19.32 90 days ago (-0.3%), with 0 raised and 2 cut in the last 30 days; headroom over the $19 signpost is 1.4% (derived). Forward P/E is 16.3x on FY2027 and 26.9x on FY2026, well below the 40x invalidation level. Q3 non-GAAP EPS of $3.32 beat the $3.24 estimate."
+   }
+  ],
+  "kpis": [
+   {
+    "name": "Total net revenue",
+    "unit": "USD mn",
+    "values": {
+     "Q1 FY2026": 19311,
+     "Q2 FY2026": 22187,
+     "Q3 FY2026": 29591
+    },
+    "good": "up"
+   },
+   {
+    "name": "Semiconductor solutions revenue",
+    "unit": "USD mn",
+    "values": {
+     "Q1 FY2026": 12515,
+     "Q2 FY2026": 15009,
+     "Q3 FY2026": 20839
+    },
+    "good": "up"
+   },
+   {
+    "name": "Infrastructure software revenue",
+    "unit": "USD mn",
+    "values": {
+     "Q1 FY2026": 6796,
+     "Q2 FY2026": 7178,
+     "Q3 FY2026": 8752
+    },
+    "good": "up"
+   },
+   {
+    "name": "GAAP gross margin (as stated)",
+    "unit": "%",
+    "values": {
+     "Q1 FY2026": 68.1,
+     "Q2 FY2026": 69,
+     "Q3 FY2026": 69.1
+    },
+    "good": "up"
+   },
+   {
+    "name": "GAAP operating income",
+    "unit": "USD mn",
+    "values": {
+     "Q1 FY2026": 8563,
+     "Q2 FY2026": 10788,
+     "Q3 FY2026": 15955
+    },
+    "good": "up"
+   }
+  ],
+  "md5": "890f5463a7a9df0373cfc0df7602147d",
+  "id": "AVGO_earnings_2026-12-04_890f54",
+  "pdf": "reports/archive/AVGO/AVGO_earnings_2026-12-04_890f54/AVGO_multi_quarter_update.pdf",
+  "args": "reports/archive/AVGO/AVGO_earnings_2026-12-04_890f54/AVGO_multi_quarter_update_build_args.json"
  }
 ]

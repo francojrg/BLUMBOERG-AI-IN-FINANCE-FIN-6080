@@ -1,0 +1,163 @@
+{
+ "ticker": "MCO",
+ "label": "Q3 FY2026",
+ "end": "2026-09-30",
+ "release_date": "2026-10-21",
+ "fyear": "2025",
+ "book_fy": "2025",
+ "created": "2026-12-06T13:57",
+ "model": "anthropic/claude-haiku-5.5",
+ "cost": 0.0076326,
+ "headline": "Q3 FY2026: revenue +1%, operating margin 44.8% still above signpost; CFG issuance down 8%; capital returns outpace FCF.",
+ "summary": "Revenue rose 1% to $2,023m (0.8% derived: 2,023/2,007-1), with MA up 3% and MIS down 1%. Corporate Finance fell 8% as high-yield and leveraged-loan issuance dropped. Operating margin was 44.8% (906/2,023 derived), down 90 bps, as operating and SG&A expenses rose 2%. The Yahoo-based operating margin of 46.1% uses a different basis. Free cash flow margin was 33.0% (computed from Yahoo statements). Year-to-date capital returns of $3.1bn exceeded FCF of $2.2bn, and net debt widened to (5,871.0) from (5,104.0).",
+ "guidance": "No guidance change. Full-year 2026 guidance was reaffirmed on 2026-10-21, including revenue up in the high-single-digit percent range, operating margin of 44% to 45%, free cash flow of $2.7 to $2.9 billion and Diluted EPS of $16.00 to $16.50.",
+ "narrative": [
+  "Revenue grew 1% reported and 3% organic constant currency, with MA growing while MIS declined on lower leveraged finance issuance.",
+  "Investment-grade issuance rose 18%, supported by AI-related and hyperscaler financing and by public, project and infrastructure finance.",
+  "Operating expense growth reflected technology infrastructure and AI usage costs and higher incentive compensation, partly offset by divestitures.",
+  "Capital return reached $3.1bn year-to-date, including $2.6bn of buybacks, and a $1.03 quarterly dividend was declared.",
+  "Full-year 2026 guidance was reaffirmed with no changes."
+ ],
+ "risks": [
+  "Operating expense growth (2%) is outpacing revenue growth (1%), which threatens the operating leverage behind T1.",
+  "Capital returns exceed free cash flow and net debt is rising, so deleveraging may stall if buybacks continue at this pace.",
+  "Leveraged finance and high-yield issuance declines could persist and weigh on MIS transaction revenue."
+ ],
+ "theses": [
+  {
+   "id": "T1",
+   "status": "intact",
+   "evidence": "The FY2026 signpost (operating margin above 43.4%) is met at 44.8% against 44-45% guidance, but the mechanism weakened: operating and SG&A expenses rose 2% versus 1% revenue growth, and margin fell 90 bps from 45.7%."
+  },
+  {
+   "id": "T2",
+   "status": "strengthened",
+   "evidence": "Revenue growth of 0.8% (derived) sits well below the 9% threshold that would challenge the thesis, and organic constant currency growth was 3%. Reaffirmed guidance is only high-single-digit for the full year."
+  },
+  {
+   "id": "T3",
+   "status": "weakened",
+   "evidence": "The 33.0% FCF margin clears the 30% milestone, but year-to-date buybacks plus dividends of $3.1bn exceeded FCF of $2.2bn, and net debt widened to (5,871.0) from (5,104.0). The payout signpost is missed; a second miss in the FY2026 10-K would make the thesis broken."
+  },
+  {
+   "id": "T4",
+   "status": "weakened",
+   "evidence": "Corporate Finance revenue fell 8% (530 vs 576) against the FY2026 signpost of at least 5% growth, with high-yield revenue down 40% and leveraged loans down 27%. The cyclical exposure this thesis describes is showing up in MIS earnings."
+  }
+ ],
+ "kpis": [
+  {
+   "name": "Operating margin",
+   "unit": "%",
+   "value": 44.8,
+   "prior": 45.7,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "release"
+  },
+  {
+   "name": "Revenue growth y/y",
+   "unit": "%",
+   "value": 0.8,
+   "prior": null,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "release"
+  },
+  {
+   "name": "Free cash flow margin",
+   "unit": "%",
+   "value": 33.0,
+   "prior": 32.8,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "release"
+  }
+ ],
+ "metrics": {
+  "Revenue": {
+   "value": 2023.0,
+   "year_ago": 2007.0,
+   "unit": "mn"
+  },
+  "Revenue growth y/y": {
+   "value": 0.007972097658196287,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Gross margin": {
+   "value": 0.7409787444389521,
+   "year_ago": 0.7548579970104634,
+   "unit": "pct"
+  },
+  "Operating margin": {
+   "value": 0.4611962432031636,
+   "year_ago": 0.4678624813153961,
+   "unit": "pct"
+  },
+  "Opex in % of revenue": {
+   "value": 0.2797825012357884,
+   "year_ago": 0.28699551569506726,
+   "unit": "pct"
+  },
+  "Net margin": {
+   "value": 0.3628274839347504,
+   "year_ago": 0.3218734429496761,
+   "unit": "pct"
+  },
+  "Free cash flow margin": {
+   "value": 0.33020266930301534,
+   "year_ago": 0.3278525161933234,
+   "unit": "pct"
+  },
+  "Days sales outstanding": {
+   "value": 82.31833910034602,
+   "year_ago": 80.43547583457898,
+   "unit": "days"
+  },
+  "Diluted EPS": {
+   "value": null,
+   "year_ago": null,
+   "unit": "usd"
+  },
+  "Cash and short-term investments": {
+   "value": 1621.0,
+   "year_ago": 2259.0,
+   "unit": "mn"
+  },
+  "Net cash (debt)": {
+   "value": -5871.0,
+   "year_ago": -5104.0,
+   "unit": "mn"
+  },
+  "Current ratio": {
+   "value": 1.287020109689214,
+   "year_ago": 1.8403361344537814,
+   "unit": "x"
+  },
+  "Share count": {
+   "value": 172.424082,
+   "year_ago": 178.4,
+   "unit": "mn"
+  }
+ },
+ "fc": {
+  "matched": 52,
+  "total": 54,
+  "unmatched": [
+   {
+    "section": "Theses",
+    "text": "43.4%"
+   },
+   {
+    "section": "Theses",
+    "text": "30%"
+   }
+  ]
+ },
+ "sources": {
+  "release": "https://www.sec.gov/Archives/edgar/data/1059556/000162828026066594/a3q26earningsrelease.htm",
+  "release_filed": "2026-10-21",
+  "tenq": "https://www.sec.gov/Archives/edgar/data/1059556/000162828026066731/mco-20260930.htm"
+ }
+}

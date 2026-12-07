@@ -1,0 +1,178 @@
+{
+ "ticker": "ASML",
+ "label": "Q3 FY2026",
+ "end": "2026-09-30",
+ "release_date": "2026-10-14",
+ "fyear": "2025",
+ "book_fy": "2025",
+ "created": "2026-12-04T12:23",
+ "model": "anthropic/claude-haiku-5.5",
+ "cost": 0.0056499,
+ "headline": "ASML Q3 2026: revenue up 55.2% y/y, gross margin 57.5%, demand exceeds 2027–28 supply; T1 and T2 strengthened.",
+ "summary": "Q3 2026 net sales were €11,662m, up from €9,326m in Q2 and 55.2% above the year-ago 7,516.0 (derived from Yahoo figures). Gross margin was 57.5% as reported (Yahoo computes 57.4%), operating margin 44.4%, and net income €4,960m, with basic EPS of €12.95 versus €7.59 in Q2. New system units rose to 113 from 86, and Installed Base Management sales reached €3,289m. Cash and short-term investments were €12,735m. Consensus EPS, share price and largest-customer share were not in the sources.",
+ "guidance": "Q4 2026 net sales guided to €14.2–15.2bn with gross margin around 57%; FY2026 net sales guided to €44–45bn (the €34–39bn range in the thesis signpost appears stale) with gross margin around 56%. Management also said planned 2027 and 2028 supply will not fully meet customer demand, and it is investigating capacity above the previously communicated 30% increase for 2028.",
+ "narrative": [
+  "Record Q3 sales were driven by strong execution of the ramp-up, with Installed Base Management sales above guidance.",
+  "Customer demand forecasts for the short and medium term are rising, driven mainly by views on AI-related investment size and duration.",
+  "Some customers want to place orders for 2029 and 2030, which gives management strong demand visibility.",
+  "Planned supply for 2027 and 2028 will not fully meet customer demand, so ASML is investigating capacity increases for 2028.",
+  "ASML bought back about €4.1bn of shares in Q3 and declared a 2026 interim dividend of €1.88 per share."
+ ],
+ "risks": [
+  "Planned supply for 2027–2028 falls short of demand, so execution or capacity delays could limit growth or raise costs.",
+  "Revenue depends on AI-related capex forecasts that customers are raising, so a change in that spending would hit the order outlook."
+ ],
+ "theses": [
+  {
+   "id": "T1",
+   "status": "strengthened",
+   "evidence": "Revenue growth of 55.2% y/y is far above the 15% milestone, and Q4 guidance of €14.2–15.2bn plus the 2027–28 supply shortfall point to sustained expansion. The FY2026 signpost range of €34–39bn is superseded by the €44–45bn guidance."
+  },
+  {
+   "id": "T2",
+   "status": "strengthened",
+   "evidence": "Gross margin of 57.5% is above the 50% milestone with 7.5 points of room and above the company's own guidance. The EPS-beat-consensus part of the signpost cannot be verified because consensus data was not provided."
+  },
+  {
+   "id": "T3",
+   "status": "intact",
+   "evidence": "The largest-customer share is disclosed in the 20-F, not in this quarter's release, so there is no new evidence on concentration. Order visibility into 2029–2030 is broad-based in the release and does not indicate a single-customer dependency change."
+  },
+  {
+   "id": "T4",
+   "status": "weakened",
+   "evidence": "Both bear milestones were missed: revenue growth of 55.2% is well above the 15% threshold, and the free cash flow margin of 97.3% is above the 20% threshold. The share price and FY2027 consensus were not provided, so the valuation test cannot be completed."
+  }
+ ],
+ "kpis": [
+  {
+   "name": "Revenue growth y/y",
+   "unit": "%",
+   "value": 55.2,
+   "prior": null,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "release"
+  },
+  {
+   "name": "Gross margin",
+   "unit": "%",
+   "value": 57.5,
+   "prior": 51.6,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "release"
+  },
+  {
+   "name": "Free cash flow margin",
+   "unit": "%",
+   "value": 97.3,
+   "prior": 3.2,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "release"
+  }
+ ],
+ "metrics": {
+  "Revenue": {
+   "value": 11662.0,
+   "year_ago": 7516.0,
+   "unit": "mn"
+  },
+  "Revenue growth y/y": {
+   "value": 0.5516232038318254,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Gross margin": {
+   "value": 0.5744983707768822,
+   "year_ago": 0.5162719531665779,
+   "unit": "pct"
+  },
+  "Operating margin": {
+   "value": 0.4435602812553593,
+   "year_ago": 0.3284193720063864,
+   "unit": "pct"
+  },
+  "Opex in % of revenue": {
+   "value": 0.1309380895215229,
+   "year_ago": 0.1878525811601916,
+   "unit": "pct"
+  },
+  "Net margin": {
+   "value": 0.4253472817698508,
+   "year_ago": 0.28266365087812667,
+   "unit": "pct"
+  },
+  "Free cash flow margin": {
+   "value": 0.9732807408677757,
+   "year_ago": 0.032424161788185205,
+   "unit": "pct"
+  },
+  "Days sales outstanding": {
+   "value": 72.20072028811525,
+   "year_ago": 64.94828366152208,
+   "unit": "days"
+  },
+  "Diluted EPS": {
+   "value": null,
+   "year_ago": null,
+   "unit": "usd"
+  },
+  "Cash and short-term investments": {
+   "value": 12735.1,
+   "year_ago": 5128.2,
+   "unit": "mn"
+  },
+  "Net cash (debt)": {
+   "value": 10772.1,
+   "year_ago": 2423.5,
+   "unit": "mn"
+  },
+  "Current ratio": {
+   "value": 1.4867271916897886,
+   "year_ago": 1.308006803676482,
+   "unit": "x"
+  },
+  "Share count": {
+   "value": 385.417742,
+   "year_ago": 388.147674,
+   "unit": "mn"
+  }
+ },
+ "fc": {
+  "matched": 29,
+  "total": 35,
+  "unmatched": [
+   {
+    "section": "Guidance",
+    "text": "€34"
+   },
+   {
+    "section": "Theses",
+    "text": "€34"
+   },
+   {
+    "section": "Theses",
+    "text": "15%"
+   },
+   {
+    "section": "Theses",
+    "text": "50%"
+   },
+   {
+    "section": "Theses",
+    "text": "15%"
+   },
+   {
+    "section": "Theses",
+    "text": "20%"
+   }
+  ]
+ },
+ "sources": {
+  "release": "https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/pressreleasefinancialresul.htm",
+  "release_filed": "2026-10-14",
+  "tenq": null
+ }
+}

@@ -13,6 +13,7 @@ Beide Varianten sind unabhaengig: eigene Datei, eigenes Notebook, eigener Ausgab
 """
 import json
 import os
+import re
 from datetime import date
 from textwrap import dedent
 from typing import Annotated, List
@@ -33,6 +34,109 @@ _ROUNDS = {}
 def _fy_end(ticker, fyear):
     sc = qd.multi_quarter_scorecard(ticker, fyear)
     return sc.get("fy_end"), sc
+
+
+# --------------------------------------------------------------- Quarter Records als Grundlage
+# Seit dem 4.12.2026 stuetzt sich das Update auf die Quarter Records des Thesis Trackers: deren Status je Quartal ist
+# verbindlich (ein Stand fuer Tracker und Earnings Review), und der Agent liest nur noch das neueste Quartal im
+# Volltext. Ohne Records laeuft alles wie zuvor. Abschalten: Umgebungsvariable BLUMBOERG_REVIEW_FROM_RECORDS=0.
+def _records(ticker):
+    """(Thesis Book, {Quartalslabel: vollstaendiger Quarter Record}); leer, wenn abgeschaltet oder nichts vorhanden.
+    Records, die aelter sind als das Thesis Book, zaehlen nicht: ihre Thesen-Nummern koennen andere Thesen meinen."""
+    if os.environ.get("BLUMBOERG_REVIEW_FROM_RECORDS", "1") == "0":
+        return {}, {}
+    try:
+        from . import thesis_tracker as tt
+        book = tt.load_book(ticker.upper()) or {}
+        recs = {r["label"]: r for r in tt.load_records(ticker.upper())
+                if r.get("theses") and r.get("label") and str(r.get("book_fy")) == str(book.get("fyear"))
+                and str(r.get("created") or "9") >= str(book.get("created") or "")}
+        return (book, recs) if book.get("theses") else ({}, {})
+    except Exception:
+        return {}, {}
+
+
+def _thesis_id(text, book):
+    """Nummer der These im Thesis Book (T1 ...) zu einem Thesentext des Agenten; None, wenn keine sicher passt."""
+    from difflib import SequenceMatcher
+    norm = lambda x: re.sub(r"[^a-z0-9]+", " ", str(x or "").lower()).strip()
+    raw = str(text or "")
+    m = re.match(r"\s*T(\d+)\s*[:.\-–]\s*", raw)
+    body = norm(raw[m.end():] if m else raw)
+    best, score = None, 0.0
+    for x in book.get("theses") or []:
+        b = norm(x.get("thesis"))
+        if body and (body == b or (len(body) > 25 and (b.startswith(body) or body.startswith(b)))):
+            sc = 1.0
+        else:
+            sc = SequenceMatcher(None, body, b).ratio()
+        if m and x.get("id") == f"T{m.group(1)}":
+            sc += 0.2                                      # gleiche Nummer stuetzt, ersetzt aber nicht den Textvergleich
+        if sc > score:
+            best, score = x.get("id"), sc
+    return best if score >= 0.75 else None
+
+
+def apply_record_statuses(ticker, thesis, labels):
+    """Status je Quartal aus den Quarter Records in den Thesen-Check uebernehmen. Rueckgabe: Abweichungen als Text."""
+    book, recs = _records(ticker)
+    diffs = []
+    for x in thesis if recs else []:
+        tid = _thesis_id(x.get("thesis"), book)
+        if not tid:
+            continue
+        took = []
+        for lab in labels:
+            st = next((str(y.get("status") or "").lower().strip() for y in (recs.get(lab) or {}).get("theses") or []
+                       if y.get("id") == tid), None)
+            if st not in STATUSES:
+                continue
+            if x["statuses"].get(lab) != st:
+                diffs.append(f"{tid} in {lab}: the quarter record says {st}, you wrote {x['statuses'].get(lab)}")
+                x["statuses"][lab] = st
+            took.append(lab)
+        x["from_records"] = took
+        if x["statuses"].get(labels[-1]) in STATUSES:
+            x["current_status"] = x["statuses"][labels[-1]]
+    return diffs
+
+
+def get_quarter_records(
+    ticker_symbol: Annotated[str, "ticker symbol"],
+    fyear: Annotated[str, "fiscal year of the annual report baseline, e.g. '2025'"],
+) -> str:
+    """Quarter records of the thesis tracker: for each quarter since the annual report, the status and evidence per
+    thesis, guidance, management's key points and KPIs, each written from that quarter's press release and 10-Q.
+    The statuses are binding for the update."""
+    book, recs = _records(ticker_symbol)
+    if not recs:
+        return "No quarter records for this company: judge every quarter yourself from the releases and 10-Qs."
+    sc = qd.multi_quarter_scorecard(ticker_symbol.upper(), fyear)
+    labels = [q["label"] for q in sc.get("quarters") or []]
+    short = {x["id"]: x.get("thesis") or "" for x in book.get("theses") or []}
+    out = ["QUARTER RECORDS of the thesis tracker (cite the underlying release as [1] and the 10-Q as [2]). "
+           "The thesis statuses below are binding: copy them into thesis_check for these quarters."]
+    for lab in sorted(recs, key=lambda l: recs[l].get("end") or ""):
+        r = recs[lab]
+        note = "" if lab in labels else " (reported with the annual report; context only, not a column of this update)"
+        lines = [f"=== {lab}, quarter ended {r.get('end')}, release filed {r.get('release_date')}{note} ===",
+                 f"Headline: {r.get('headline') or '-'}", f"Summary: {r.get('summary') or '-'}",
+                 f"Guidance: {r.get('guidance') or '-'}"]
+        if r.get("narrative"):
+            lines.append("Management: " + " | ".join(str(n) for n in r["narrative"][:5]))
+        if r.get("risks"):
+            lines.append("New risks: " + " | ".join(str(n) for n in r["risks"][:4]))
+        for y in r.get("theses") or []:
+            lines.append(f"{y.get('id')} [{y.get('status')}] {short.get(y.get('id'), '')[:110]} -> {y.get('evidence') or ''}")
+        ks = [f"{k.get('name')}: {k.get('value')} {k.get('unit') or ''}"
+              + (f" (year ago {k.get('prior')})" if k.get("prior") is not None else "") for k in r.get("kpis") or []]
+        if ks:
+            lines.append("KPIs: " + "; ".join(ks))
+        out.append("\n".join(lines))
+    miss = [l for l in labels if l not in recs]
+    if miss:
+        out.append(f"No record for {', '.join(miss)}: judge these quarters yourself from the release and the 10-Q.")
+    return "\n\n".join(out)
 
 
 # --------------------------------------------------------------- Tools
@@ -68,10 +172,16 @@ def get_earnings_releases(
     if not fy_end:
         return "Fiscal year end not found; cannot select the releases."
     rels = qd.earnings_releases_since(ticker_symbol, fy_end)
+    _, recs = _records(ticker_symbol)
+    covered = {str(r.get("release_date")) for r in recs.values() if (r.get("sources") or {}).get("release")}
+    latest = max((str(r.get("filing_date") or "") for r in rels if not r.get("error")), default="")
     parts = []
     for r in rels:
         if r.get("error"):
             parts.append(f"(release not available: {r['error']})")
+        elif str(r.get("filing_date")) in covered and str(r.get("filing_date")) != latest:
+            parts.append(f"(release filed {r['filing_date']}: covered by the quarter record, see get_quarter_records; "
+                         "text omitted)")
         else:
             parts.append(f"=== EARNINGS RELEASE filed {r['filing_date']} ({r.get('url', '')}; cite as [1]) ===\n{r['text']}")
     return "\n\n".join(parts)
@@ -92,8 +202,15 @@ def get_10q_mdna(
     if not qs:
         return ("No Form 10-Q filed since the annual report (foreign private issuers that file a 20-F publish no 10-Q; "
                 "use the quarterly 6-K releases instead).")
+    _, recs = _records(ticker_symbol)
+    covered = {str(r.get("end")) for r in recs.values() if (r.get("sources") or {}).get("tenq")}
+    latest = max((str(q.get("report_date") or "") for q in qs), default="")
     out = []
     for q in qs:
+        if str(q.get("report_date")) in covered and str(q.get("report_date")) != latest:
+            out.append(f"(Form 10-Q for the quarter ended {q['report_date']}: covered by the quarter record, see "
+                       "get_quarter_records; text omitted)")
+            continue
         secs = "\n\n".join(f"[{k}]\n{v}" for k, v in q["sections"].items())
         out.append(f"=== FORM 10-Q, quarter ended {q['report_date']} (filed {q['filing_date']}; cite as [2]) ===\n{secs}")
     return "\n\n".join(out)
@@ -133,6 +250,7 @@ def evaluate_kpis_multi(kpis, labels, sources):
 # --------------------------------------------------------------- PDF
 def _build_pdf(ticker, fyear, pdf_path, headline, summary, results, thesis, risks, outlook, sc, kpis, rels, tenqs,
                baseline, fc, labels):
+    from finrobot.functional import reportlab as _rl
     from reportlab.lib import colors
     from reportlab.lib.enums import TA_JUSTIFY
     from reportlab.lib.pagesizes import A4
@@ -226,8 +344,10 @@ def _build_pdf(ticker, fyear, pdf_path, headline, summary, results, thesis, risk
     # Scorecard ueber alle Quartale
     if sc.get("rows"):
         nq = len(labels)
-        hdr = ["Metric", sc.get("fy", "FY")] + [f"{q['label']}<br/><font size=6>vs {q['year_ago_end'] or 'n/a'}</font>"
-                                                for q in sc["quarters"]] + ["YTD vs PY", "Trend"]
+        show_ytd = any(r.get("ytd") for r in sc["rows"])     # ohne Vorjahreswerte gibt es keine YTD-Spalte
+        hdr = ["Metric", sc.get("fy", "FY")] + [q["label"] + (f"<br/><font size=6>vs {q['year_ago_end']}</font>"
+                                                             if q.get("year_ago_end") else "")
+                                                for q in sc["quarters"]] + (["YTD vs PY"] if show_ytd else []) + ["Trend"]
         rows = [[Paragraph(h_, cell_w if i == 0 else cell_wr) for i, h_ in enumerate(hdr)]]
         for r in sc["rows"]:
             u = r["unit"]
@@ -241,15 +361,19 @@ def _build_pdf(ticker, fyear, pdf_path, headline, summary, results, thesis, risk
             ytd_txt = ("n/a" if not ytd else
                        (colored(f"{qd.fmt_val(ytd['value'], u)} vs {qd.fmt_val(ytd['year_ago'], u)}", ytd["verdict"])
                         if ytd["year_ago"] is not None else qd.fmt_val(ytd["value"], u)))
-            rows.append([Paragraph(r["metric"] + (" (USD mn)" if u == "mn" else ""), cell),
+            unit_lab = " (mn)" if r["metric"] == "Share count" else (" (USD mn)" if u == "mn" else "")
+            rows.append([Paragraph(r["metric"] + unit_lab, cell),
                          Paragraph(qd.fmt_val(r["fy"], u), cell_r)] + qcells +
-                        [Paragraph(ytd_txt, cell_r), Paragraph(colored(r["trend"], r["trend"]), cell_r)])
-        w_metric, w_fy, w_ytd, w_tr = usable * 0.25, usable * 0.10, usable * 0.17, usable * 0.12
+                        ([Paragraph(ytd_txt, cell_r)] if show_ytd else []) +
+                        [Paragraph(colored(r["trend"], r["trend"]), cell_r)])
+        w_metric, w_fy, w_ytd, w_tr = usable * 0.25, usable * 0.10, (usable * 0.17 if show_ytd else 0), usable * 0.12
         w_q = (usable - w_metric - w_fy - w_ytd - w_tr) / max(nq, 1)
-        tb = Table(rows, colWidths=[w_metric, w_fy] + [w_q] * nq + [w_ytd, w_tr], repeatRows=1)
+        tb = Table(rows, colWidths=[w_metric, w_fy] + [w_q] * nq + ([w_ytd] if show_ytd else []) + [w_tr], repeatRows=1)
         tb.setStyle(line)
         content += [KeepTogether([exhibit(f"Scorecard: every quarter since the {sc.get('fy', 'FY')} 10-K"), tb,
-                                  source("Yahoo Finance quarterly and annual statements [3], own calculations. Arrows: each "
+                                  source("Yahoo Finance quarterly and annual statements [3]"
+                                         + ("; year-ago values that Yahoo no longer shows are from SEC XBRL data"
+                                            if sc.get("history_used") else "") + ", own calculations. Arrows: each "
                                          "quarter vs. the same quarter a year earlier, green = better and red = worse for "
                                          "shareholders. YTD vs PY: sum of the quarters vs. the same quarters a year earlier "
                                          "(only where all year-ago quarters are available). Trend: first vs. latest quarter.")])]
@@ -284,12 +408,12 @@ def _build_pdf(ticker, fyear, pdf_path, headline, summary, results, thesis, risk
     hdr = ["Thesis (annual report)", "Signpost"] + labels + ["Evidence"]
     rows = [[Paragraph(h_, cell_w) for h_ in hdr]]
     for t_ in thesis:
-        st_cell = ParagraphStyle("StM", parent=cell, fontSize=7)
+        st_cell = ParagraphStyle("StM", parent=cell, fontSize=6.5)      # "strengthened" muss in die Spalte passen
         sts = [Paragraph(f"<font color='{SC.get(t_['statuses'].get(l_, ''), '#5A6472')}'><b>{t_['statuses'].get(l_, '-')}</b></font>",
                          st_cell) for l_ in labels]
         rows.append([Paragraph(escape(t_["thesis"]), cell), Paragraph(escape(t_.get("signpost", "") or "-"), cell)] + sts +
-                    [Paragraph(escape(t_["evidence"]), cell)])
-    w_t, w_s, w_st = usable * 0.22, usable * 0.16, usable * (0.12 if len(labels) <= 2 else 0.105)
+                    [_rl.markable(t_["evidence"], cell)])
+    w_t, w_s, w_st = usable * 0.21, usable * 0.15, usable * (0.12 if len(labels) <= 2 else 0.115)
     tt = Table(rows, colWidths=[w_t, w_s] + [w_st] * len(labels) + [usable - w_t - w_s - w_st * len(labels)], repeatRows=1)
     tt.setStyle(TableStyle(line.getCommands() + [("VALIGN", (0, 0), (-1, -1), "TOP")]))
     content += [KeepTogether(heading("Thesis check") + [
@@ -319,7 +443,8 @@ def _build_pdf(ticker, fyear, pdf_path, headline, summary, results, thesis, risk
     rate = f"{fc['match_rate'] * 100:.0f}%" if fc["match_rate"] is not None else "n/a"
     content += heading("Appendix: Automated Fact Check") + [
         Paragraph("Every number in the text was compared with the sources [1]-[4] (within rounding). 'Not found' does not "
-                  "automatically mean wrong (e.g. derived figures) and requires manual review.", small), Spacer(1, 4)]
+                  "automatically mean wrong (e.g. derived figures) and requires manual review.", small)] + \
+        _rl.unverified_note(fc, small) + [Spacer(1, 4)]
     rows = [[Paragraph("Summary", cell_w), ""], [Paragraph("Numeric claims checked", cell), Paragraph(str(fc["total_claims"]), cell_r)],
             [Paragraph("Found in sources", cell), Paragraph(f"{fc['matched']} ({rate})", cell_r)]]
     for src_, n_ in fc["by_source"].items():
@@ -335,6 +460,7 @@ def _build_pdf(ticker, fyear, pdf_path, headline, summary, results, thesis, risk
         t_ = Table(rows, colWidths=[usable * 0.18, usable * 0.12, usable * 0.70], repeatRows=1)
         t_.setStyle(TableStyle(line.getCommands() + [("VALIGN", (0, 0), (-1, -1), "TOP")]))
         content += [Spacer(1, 6), Paragraph("Figures not found in the sources (manual review)", exh), t_]
+    content += _rl.derivation_flowables(fc, cell, small, line, usable, exh)
 
     gen = date.today().strftime("%d %B %Y")
 
@@ -372,6 +498,7 @@ def _build_pdf(ticker, fyear, pdf_path, headline, summary, results, thesis, risk
         canv.restoreState()
 
     doc = SimpleDocTemplate(pdf_path, pagesize=A4, leftMargin=m, rightMargin=m, topMargin=1.6 * cm, bottomMargin=1.6 * cm)
+    _rl.apply_unverified(fc)                             # nicht belegte Zahlen im Text mit Stern kennzeichnen
     doc.build(content, onFirstPage=_first, onLaterPages=_later)
 
 
@@ -438,6 +565,7 @@ def build_multi_quarter_update(
         problems.append("thesis_check is empty")
     if problems:
         return "PDF NOT generated. Problems: " + "; ".join(problems) + ". Fix them and call build_multi_quarter_update again."
+    diffs = apply_record_statuses(t, thesis, labels)       # ein Stand: Status aus den Quarter Records
 
     os.makedirs(save_dir, exist_ok=True)
     pdf_path = os.path.join(save_dir, f"{t}_multi_quarter_update.pdf")
@@ -503,14 +631,22 @@ def build_multi_quarter_update(
     unv = [k["name"] for k in kpis if k["verified"] != "yes"]
     if unv:
         msg += f" KPI values not (fully) found in the releases or 10-Qs: {', '.join(unv)}."
-    if fc["build_round"] == 1 and (fc["unmatched"] or unv) and os.environ.get("FINROBOT_SELF_CORRECT", "1") != "0":
+    if diffs:
+        msg += (" Thesis statuses were set to those of the quarter records (binding): " + "; ".join(diffs[:10]) + ".")
+    if fc["build_round"] == 1 and (fc["unmatched"] or unv or diffs) and os.environ.get("FINROBOT_SELF_CORRECT", "1") != "0":
         items = [f"- [{u['section']}] {u['text']}: \"{' '.join(str(u.get('context', '')).split()).strip('. ')[:170]}\""
+                 + (f" -> CALCULATION ERROR: {u['derivation_error']}" if u.get("derivation_error") else "")
                  for u in fc["unmatched"][:25]]
         intro = ("these figures were not found in the sources:\n" + "\n".join(items) if items
-                 else "all text figures were found, but some KPI values were not (see above).")
+                 else "all text figures were found, but some KPI values were not (see above)." if unv
+                 else "all text figures were found.")
+        if diffs:
+            intro += ("\n\nAlso rewrite the evidence of the theses listed above so that it explains the status of the "
+                      "quarter record, and pass exactly those statuses.")
         msg += ("\n\nSELF-CHECK (one revision round): " + intro
-                + "\n\nCorrect each to the value in your sources, remove it, or keep it only if it is a correct calculation "
-                  "from source figures. Then call build_multi_quarter_update exactly once more with the revised texts. "
+                + "\n\nCorrect each to the value in your sources, remove it, or, if it is your own calculation from "
+                  "source figures, keep it and write the calculation directly after it in the form "
+                  "(derived: name value / name value) so that it can be recalculated. Then call build_multi_quarter_update exactly once more with the revised texts. "
                   "After that, reply TERMINATE.")
     else:  # finale Version: Thesen-Protokoll fortschreiben
         qd.append_thesis_log(t, {"date": date.today().isoformat(), "fyear": fyear, "quarters": labels,
@@ -525,7 +661,8 @@ def build_multi_quarter_update(
 SYSTEM = """ROLE
 You are a senior equity research analyst writing an earnings and thesis update that covers every quarter since the
 company's annual report. Explain how the business developed quarter by quarter, judge each investment thesis per
-quarter against its signpost, and keep every number traceable to the sources.
+quarter against its signpost, and keep every number traceable to the sources. Where the thesis tracker holds a
+quarter record, its thesis status for that quarter is binding and your job is to explain the course across quarters.
 
 [[INVESTOR_PROFILE]]
 
@@ -547,18 +684,22 @@ INPUTS AND TOOLS (in this order)
 1. get_annual_report_baseline (theses with signposts) and get_thesis_log (statuses from earlier updates, if any).
    Theses the investor revised, added or retired in the thesis workbench are listed there; follow them.
 2. get_multi_quarter_scorecard (fyear {fyear}): note the exact quarter labels (e.g. "Q1 FY2026") and the trends.
-3. get_earnings_releases and get_10q_mdna (fyear {fyear}): drivers per quarter, guidance changes, new risks, and the
+3. get_quarter_records (fyear {fyear}): the thesis tracker's record of each quarter, written from that quarter's
+   release and 10-Q: status and evidence per thesis, guidance, management's points and KPIs.
+4. get_earnings_releases and get_10q_mdna (fyear {fyear}): full text of the latest quarter and of any quarter without
+   a record. Take from the records and these texts the drivers per quarter, guidance changes, new risks, and the
    company-specific KPIs (those in the signposts plus the company's own key business metrics) for every quarter and
    the same quarter a year earlier, exactly as stated.
-4. get_consensus_and_liquidity ({ticker}, {fyear}): revisions, surprises, liquidity, valuation.
-5. build_multi_quarter_update with save_dir "{save_dir}".
+5. get_consensus_and_liquidity ({ticker}, {fyear}): revisions, surprises, liquidity, valuation.
+6. build_multi_quarter_update with save_dir "{save_dir}".
 
 [[KPI_PLAYBOOK]]
 
 JUDGEMENT
 - Results commentary: quarter by quarter, what accelerated, held or deteriorated, and why.
-- Thesis check: apply the status scale to every quarter label. If the thesis log has earlier statuses, keep them
-  consistent unless new evidence justifies a change.
+- Thesis check: for every quarter with a quarter record, copy the record's status and write evidence that explains
+  it and the change from the quarter before. For quarters without a record apply the status scale yourself; if the
+  thesis log has earlier statuses, keep them consistent unless new evidence justifies a change.
 
 OUTPUT (passed to build_multi_quarter_update; field names are fixed)
 headline, summary, results_commentary, thesis_check (per thesis: signpost, a status for every quarter label,
@@ -574,8 +715,9 @@ def build_multi_reviewer(llm_config, max_rounds=30):
         name="User_Proxy", human_input_mode="NEVER", max_consecutive_auto_reply=max_rounds,
         is_termination_msg=lambda x: str(x.get("content") or "").rstrip().rstrip("*.").endswith("TERMINATE"),
         code_execution_config=False)
-    register_toolkits([get_annual_report_baseline, get_thesis_log, get_multi_quarter_scorecard, get_earnings_releases,
-                       get_10q_mdna, get_consensus_and_liquidity, build_multi_quarter_update], analyst, proxy)
+    register_toolkits([get_annual_report_baseline, get_thesis_log, get_multi_quarter_scorecard, get_quarter_records,
+                       get_earnings_releases, get_10q_mdna, get_consensus_and_liquidity, build_multi_quarter_update],
+                      analyst, proxy)
     return analyst, proxy
 
 

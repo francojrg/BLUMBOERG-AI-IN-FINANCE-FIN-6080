@@ -1,0 +1,185 @@
+{
+ "ticker": "AMZN",
+ "label": "Q1 FY2026",
+ "end": "2026-03-31",
+ "release_date": "2026-04-29",
+ "fyear": "2025",
+ "book_fy": "2025",
+ "created": "2026-12-04T12:21",
+ "model": "anthropic/claude-haiku-5.5",
+ "cost": 0.003031,
+ "headline": "AWS accelerates to 28%, but capex rises again and T2's free cash flow recovery case breaks as 2026 spending grows.",
+ "summary": "Net sales rose 17% to $181.5 billion (15% excluding FX). AWS grew 28% to $37.6 billion, with operating income of $14.2 billion (37.8% margin, derived). Consolidated operating margin was 13.1%, derived from $23.9 billion operating income. Net margin of 16.7% included $16.8 billion of pre-tax Anthropic gains. Cash capex nearly doubled to $43.2 billion from $24.3 billion, and trailing-twelve-month free cash flow fell to $1.2 billion from $25.9 billion. Prior-year margins (11.8% operating, 11.0% net) are derived from release figures.",
+ "guidance": "No numeric guidance given in the provided text. The 10-Q states cash capital expenditures are expected to increase in 2026, which is a change from the T2 premise that capex peaks in 2026.",
+ "narrative": [
+  "AWS growth of 28% is the fastest in 15 quarters, and management cites AI demand, chips revenue above a $20 billion run rate, and large customer commitments from OpenAI and Anthropic.",
+  "Management attributes the free cash flow decline to AI infrastructure investment, with purchases of property and equipment up $59.3 billion year over year on a trailing-twelve-month basis.",
+  "Management expects capex to rise further in 2026, primarily for technology infrastructure supporting AWS.",
+  "Management highlights strong retail momentum, with unit growth of 15% in Stores and advertising revenue above $70 billion trailing twelve months.",
+  "Management attributes part of the earnings strength to non-operating Anthropic investment gains of $16.8 billion pre-tax."
+ ],
+ "risks": [
+  "Capex and free cash flow: rising AI infrastructure spending"
+ ],
+ "theses": [
+  {
+   "id": "T1",
+   "status": "strengthened",
+   "evidence": "AWS sales grew 28% (signpost at least 18%) and AWS operating margin was 37.8% (14.2/37.6, derived; signpost at least 35%), both with room to spare. Large OpenAI and Anthropic commitments add forward support."
+  },
+  {
+   "id": "T2",
+   "status": "broken",
+   "evidence": "Cash capex rose to $43.2 billion from $24.3 billion, and management expects capex to increase in 2026, so the signpost of slowing capex growth is missed. Trailing-twelve-month free cash flow fell to $1.2 billion from $25.9 billion. This is the second consecutive quarter the signpost was missed, with no one-off explanation."
+  },
+  {
+   "id": "T3",
+   "status": "intact",
+   "evidence": "Revenue grew 17% to $181.5 billion, above the 12% milestone, but 2 points of the growth came from FX (15% ex-FX). The FY2026 $829 billion consensus check comes with the February 2027 10-K, so it cannot be tested yet."
+  },
+  {
+   "id": "T4",
+   "status": "intact",
+   "evidence": "Operating margin of 13.1% (milestone at least 10%) and net margin of 16.7% (milestone at least 8%) both meet milestones. Net margin excluding the $16.8 billion Anthropic gain is roughly 7.4% (derived, pre-tax basis), so it is near the 8% milestone. The provided 10-Q text is truncated, so no new settlement or tax reserve above $2.5 billion can be confirmed or ruled out."
+  }
+ ],
+ "kpis": [
+  {
+   "name": "Revenue growth y/y",
+   "unit": "%",
+   "value": 17.0,
+   "prior": null,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "release"
+  },
+  {
+   "name": "Operating margin",
+   "unit": "%",
+   "value": 13.1,
+   "prior": 11.8,
+   "good_direction": "up",
+   "verified": "partial",
+   "source": "release"
+  },
+  {
+   "name": "Net margin",
+   "unit": "%",
+   "value": 16.7,
+   "prior": 11.0,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "release"
+  }
+ ],
+ "metrics": {
+  "Revenue": {
+   "value": 181519.0,
+   "year_ago": null,
+   "unit": "mn"
+  },
+  "Revenue growth y/y": {
+   "value": null,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Gross margin": {
+   "value": 0.5181606333221316,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Operating margin": {
+   "value": 0.13140222235688825,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Opex in % of revenue": {
+   "value": 0.3867584109652433,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Net margin": {
+   "value": 0.16667676661947234,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Free cash flow margin": {
+   "value": -0.10010522314468458,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Days sales outstanding": {
+   "value": 37.86607462579675,
+   "year_ago": null,
+   "unit": "days"
+  },
+  "Diluted EPS": {
+   "value": null,
+   "year_ago": null,
+   "unit": "usd"
+  },
+  "Cash and short-term investments": {
+   "value": 143089.0,
+   "year_ago": null,
+   "unit": "mn"
+  },
+  "Net cash (debt)": {
+   "value": -66799.0,
+   "year_ago": null,
+   "unit": "mn"
+  },
+  "Current ratio": {
+   "value": 1.1771531122552548,
+   "year_ago": null,
+   "unit": "x"
+  },
+  "Share count": {
+   "value": 10754.251799,
+   "year_ago": null,
+   "unit": "mn"
+  }
+ },
+ "fc": {
+  "matched": 40,
+  "total": 48,
+  "unmatched": [
+   {
+    "section": "Summary",
+    "text": "37.8%"
+   },
+   {
+    "section": "Summary",
+    "text": "11.8%"
+   },
+   {
+    "section": "Theses",
+    "text": "$829 billion"
+   },
+   {
+    "section": "Theses",
+    "text": "37.8%"
+   },
+   {
+    "section": "Theses",
+    "text": "35%"
+   },
+   {
+    "section": "Theses",
+    "text": "8%"
+   },
+   {
+    "section": "Theses",
+    "text": "7.4%"
+   },
+   {
+    "section": "Theses",
+    "text": "8%"
+   }
+  ]
+ },
+ "sources": {
+  "release": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000012/amzn-20260331xex991.htm",
+  "release_filed": "2026-04-29",
+  "tenq": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000014/amzn-20260331.htm"
+ }
+}

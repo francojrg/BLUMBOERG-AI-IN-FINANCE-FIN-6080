@@ -386,6 +386,144 @@ def _check_number(c, sources):
     return None
 
 
+# ------------------------------------------------------------------ Vom Modell berechnete Zahlen nachrechnen
+# Schreibregel der Agenten (lib/style.py): "67.9% (derived: non-GAAP operating income 20,095 / revenue 29,591)".
+# Python liest die Formel, rechnet sie nach und prueft, ob die Eingaben in den Quellen stehen. Stimmt beides, gilt die
+# Zahl als belegt (Quelle DERIVED_LABEL); stimmt die Rechnung nicht, gilt sie als nicht belegt und geht in die
+# Selbstkorrektur. Das Sprachmodell rechnet weiter selbst, aber jede so markierte Rechnung wird kontrolliert.
+DERIVED_LABEL = "Calculated from sourced figures (formula checked)"
+_DERIVED = re.compile(r"\(\s*derived\s*:\s*((?:[^()]|\([^()]*\))*)\)", re.I)
+_SCALE = {"thousand": 1e3, "million": 1e6, "mn": 1e6, "billion": 1e9, "bn": 1e9, "trillion": 1e12, "tn": 1e12}
+_TOKEN = re.compile(rf"(?P<num>(?:{CURRENCY})?\s?(?P<n>{NUM})(?P<u>\s?(?:%|trillion|million|billion|thousand|tn|mn|bn)(?![a-z])"
+                    rf"|x(?![a-z0-9]))?)|(?P<op>[+*/()])|(?P<minus>-)", re.I)
+
+
+def _formula_tokens(f):
+    """Formeltext -> [("n", Wert, Einheit) | ("o", Zeichen)]; Woerter (die Namen der Eingaben) fallen weg."""
+    f = f.replace("×", " * ").replace("÷", " / ").replace("−", "-").replace("–", "-")
+    f = re.sub(r"\([^()\d]*\)", " ", f)                              # Klammern ohne Zahl gehoeren zum Namen
+    f = re.sub(r"(?<=[\d%)])\s+x\s+(?=[\d($])", " * ", f)            # "3 x 4"
+    toks = []
+    for m in _TOKEN.finditer(f):
+        if m.group("num"):
+            a, b = m.start("n"), m.end("n")
+            if a and f[a - 1].isalpha():                             # Q3, FY2026: Teil des Namens
+                continue
+            if f[b:b + 2].upper() in ("-K", "-Q", "-F"):             # 10-K, 10-Q, 20-F
+                continue
+            toks.append(("n", _to_float(m.group("n")), (m.group("u") or "").strip().lower()))
+        elif m.group("op"):
+            toks.append(("o", m.group("op")))
+        else:
+            a = m.start()
+            prev, nxt = f[a - 1:a], f[a + 1:a + 2]
+            if prev.isalpha() or (nxt.isalpha() and not prev.isspace()):   # non-GAAP, year-on-year
+                continue
+            if prev == "" or prev.isspace() or prev.isdigit() or prev in ")%":
+                toks.append(("o", "-"))
+    out = []
+    for t in toks:                                                   # Jahreszahl vor einer Zahl ist Teil des Namens
+        if t[0] == "n" and out and out[-1][0] == "n":
+            p = out[-1]
+            if not p[2] and float(p[1]).is_integer() and 1990 <= p[1] <= 2040:
+                out[-1] = t
+                continue
+            if not t[2] and float(t[1]).is_integer() and 1990 <= t[1] <= 2040:
+                continue
+            return None
+        out.append(t)
+    return out
+
+
+def _eval_tokens(toks, pct_fraction):
+    import ast as _ast
+    parts = []
+    for t in toks:
+        if t[0] == "n":
+            parts.append(repr(t[1] * _SCALE.get(t[2], 1.0) * (0.01 if (t[2] == "%" and pct_fraction) else 1.0)))
+        else:
+            parts.append(t[1])
+    expr = " ".join(parts)
+
+    def ev(n):
+        if isinstance(n, _ast.Expression):
+            return ev(n.body)
+        if isinstance(n, _ast.Constant) and isinstance(n.value, (int, float)):
+            return float(n.value)
+        if isinstance(n, _ast.UnaryOp) and isinstance(n.op, (_ast.USub, _ast.UAdd)):
+            return -ev(n.operand) if isinstance(n.op, _ast.USub) else ev(n.operand)
+        if isinstance(n, _ast.BinOp) and isinstance(n.op, (_ast.Add, _ast.Sub, _ast.Mult, _ast.Div)):
+            a, b = ev(n.left), ev(n.right)
+            return a + b if isinstance(n.op, _ast.Add) else a - b if isinstance(n.op, _ast.Sub) else \
+                a * b if isinstance(n.op, _ast.Mult) else a / b
+        raise ValueError("unsupported")
+    return ev(_ast.parse(expr, mode="eval"))
+
+
+def find_derivations(text):
+    """Alle "(derived: ...)" im Text mit der Zahl davor. Je Fund: claim (Zahl wie geschrieben), formula, computed,
+    ok (True = Rechnung ergibt die Zahl, False = ergibt etwas anderes, None = Formel nicht lesbar)."""
+    out, prev_end = [], 0
+    text = str(text)
+    for m in _DERIVED.finditer(text):
+        formula = " ".join(m.group(1).split())
+        win = text[max(prev_end, m.start() - 110):m.start()]          # nur der Text seit der letzten Formel
+        prev_end = m.end()
+        before = sorted(extract_claims(win), key=lambda c: win.rfind(c["text"]))   # die Zahl direkt vor der Formel
+        d = {"claim": before[-1]["text"] if before else None, "formula": formula[:200], "computed": None, "ok": None,
+             "note": ""}
+        out.append(d)
+        if not before:
+            d["note"] = "no figure before the formula"
+            continue
+        c = before[-1]
+        toks = _formula_tokens(formula)
+        if not toks or sum(t[0] == "n" for t in toks) < 2 or not any(t[0] == "o" and t[1] in "+-*/" for t in toks):
+            d["note"] = "formula not readable (needs two named inputs and + - * /)"
+            continue
+        results = []
+        for frac in (False, True):
+            try:
+                results.append(_eval_tokens(toks, frac))
+            except Exception:
+                pass
+        if not results:
+            d["note"] = "formula not readable"
+            continue
+        v = c["value"]
+        tol = max(0.6 * 10 ** (-c["decimals"]), 0.0015 * abs(v))
+        cands = [r * f for r in results for f in (1, 100, 0.01, 1e-3, 1e-6, 1e-9, 1e3, 1e6, 1e9)]
+        best = min(cands, key=lambda x: abs(abs(x) - abs(v)))
+        d["ok"] = abs(abs(best) - abs(v)) <= tol + 1e-12
+        shown = best if d["ok"] else min((r * f for r in results for f in (1, 100, 0.01)), key=lambda x: abs(abs(x) - abs(v)))
+        d["computed"] = round(abs(shown), max(c["decimals"], 1) + 1)
+        if not d["ok"]:
+            d["note"] = f"the formula gives {d['computed']:g}, not {c['text']}"
+    return out
+
+
+def apply_derivations(sections, results, sources):
+    """Formeln der Abschnitte pruefen und das Ergebnis an den betroffenen Zahlen vermerken (results wird geaendert)."""
+    derivs = []
+    for title, text in sections:
+        for d in find_derivations(text):
+            d["section"] = title
+            ins = extract_claims(d["formula"])
+            d["inputs_found"] = all(_check_number(c, sources) is not None for c in ins) if ins else None
+            derivs.append(d)
+            for r in results:
+                if r["section"] != title or r["text"] != d["claim"] or "derived" not in str(r.get("context", "")).lower():
+                    continue
+                r["has_formula"] = True
+                if d["ok"] and d["inputs_found"] is not False:
+                    if r["source"] is None:
+                        r["source"], r["derived"] = DERIVED_LABEL, True
+                elif d["ok"] is False:
+                    r["source"], r["derivation_error"] = None, d["note"]
+                    r.pop("evidence", None)
+    return derivs
+
+
 # ------------------------------------------------------------------ Namen
 def check_names(text, ticker_names):
     """Prueft 'Name (TICKER)'-Muster gegen die bekannten Firmennamen."""
@@ -425,10 +563,12 @@ def run_fact_check(sections, sources, ticker_names=None, context_kinds=CONTEXT_K
                 if ev:
                     c["evidence"] = ev
             results.append(c)
-            k = by_kind.setdefault(c["kind"], [0, 0, 0])
-            k[0] += 1
-            k[1] += c["source"] is not None
-            k[2] += c["source"] is not None and c.get("context_ok") is not False
+    derivations = apply_derivations(sections, results, sources)       # "(derived: a / b)" nachrechnen
+    for c in results:
+        k = by_kind.setdefault(c["kind"], [0, 0, 0])
+        k[0] += 1
+        k[1] += c["source"] is not None
+        k[2] += c["source"] is not None and c.get("context_ok") is not False
     names = []
     if ticker_names:
         for title, text in sections:
@@ -447,7 +587,18 @@ def run_fact_check(sections, sources, ticker_names=None, context_kinds=CONTEXT_K
         "matched": matched,
         "match_rate": round(matched / total, 3) if total else None,
         "by_kind": {k: {"total": v[0], "matched": v[1], "context_matched": v[2]} for k, v in by_kind.items()},
-        "by_source": {s.label: sum(r["source"] == s.label for r in results) for s in sources},
+        "by_source": {**{s.label: sum(r["source"] == s.label for r in results) for s in sources},
+                      **({DERIVED_LABEL: sum(r["source"] == DERIVED_LABEL for r in results)}
+                         if any(r["source"] == DERIVED_LABEL for r in results) else {})},
+        "derivations": derivations,
+        # Wird die Schreibregel befolgt? Von den Zahlen, die nicht direkt in einer Quelle stehen: wie viele tragen eine
+        # Formel, wie viele Formeln stimmen, wie viele Zahlen bleiben ohne Formel (Stern im PDF).
+        "derived_summary": {
+            "formulas": len(derivations), "correct": sum(d["ok"] is True for d in derivations),
+            "wrong": sum(d["ok"] is False for d in derivations), "unreadable": sum(d["ok"] is None for d in derivations),
+            "inputs_missing": sum(d.get("inputs_found") is False for d in derivations),
+            "accepted_by_formula": sum(r["source"] == DERIVED_LABEL for r in results),
+            "unsourced_without_formula": sum(r["source"] is None and not r.get("has_formula") for r in results)},
         "unmatched": [r for r in results if r["source"] is None],
         "name_issues": names,
         "claims": results,

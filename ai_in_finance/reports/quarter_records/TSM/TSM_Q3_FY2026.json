@@ -1,0 +1,160 @@
+{
+ "ticker": "TSM",
+ "label": "Q3 FY2026",
+ "end": "2026-09-30",
+ "release_date": "2026-10-15",
+ "fyear": "2025",
+ "book_fy": "2025",
+ "created": "2026-12-04T12:35",
+ "model": "anthropic/claude-haiku-5.5",
+ "cost": 0.0020596,
+ "headline": "TSMC Q3 2026: 66.4% gross margin and 79% advanced-node share keep the margin thesis strengthened; cash generation solid.",
+ "summary": "Q3 FY2026 revenue rose 50.9% y/y to NT$1,494,243 million. Gross margin was 66.4% (year-ago 59.5%) and operating margin 58.7% (year-ago 50.6%). Advanced technologies (7nm and below) were 79% of wafer revenue. EPS was NT$29.43, up 68.7% y/y and 8.0% q/q. Net cash of 3,028,664.4 (Yahoo Finance data) rose from 1,779,495.4 a year earlier. Q4 guidance points to continued strength. Consensus EPS data was not provided, so the T3 check is incomplete.",
+ "guidance": "Q4 2026 guidance: revenue US$52.3–54.3 billion, gross profit margin 65–67%, and operating profit margin 56.5–58.5%, based on an exchange rate assumption of 1 US$ = 31.8 NT$. No prior guidance was provided in the data, so a change cannot be confirmed.",
+ "narrative": [
+  "Demand for leading-edge process technologies remained strong in the quarter.",
+  "Management expects Q4 2026 to be supported by continued strong leading-edge demand.",
+  "The steep ramp-up of 2-nanometer technology is a key driver for the next quarter.",
+  "Q4 2026 margin guidance was set on a 31.8 NT$ per US$ exchange rate assumption."
+ ],
+ "risks": [
+  "Q4 gross margin guidance of 65–67% sits slightly below the Q3 level of 66.4%, so margin may ease.",
+  "Results are sensitive to the NT$ exchange rate; the guidance assumes 31.8 NT$ per US$.",
+  "The steep 2-nanometer ramp-up could pressure execution and costs if it slips."
+ ],
+ "theses": [
+  {
+   "id": "T1",
+   "status": "strengthened",
+   "evidence": "Gross margin of 66.4% is well above the 58% signpost, and advanced nodes were 79% of wafer revenue against a 70% milestone. Q4 gross margin guidance of 65–67% also stays above 58%. Q4 2026 confirmation is still pending."
+  },
+  {
+   "id": "T2",
+   "status": "intact",
+   "evidence": "Yahoo-derived free cash flow margin of 31.5% (computed by the data provider, not company-disclosed) is above the 20% milestone, and net cash rose to 3,028,664.4 from 1,779,495.4. Total debt was not provided, so the flat-debt condition cannot be verified this quarter."
+  },
+  {
+   "id": "T3",
+   "status": "intact",
+   "evidence": "EPS of NT$29.43 rose 68.7% y/y and 8.0% q/q. No FY2027 EPS consensus or consensus beat data was provided, so the signpost cannot be verified and the status is unchanged."
+  }
+ ],
+ "kpis": [
+  {
+   "name": "Gross margin",
+   "unit": "%",
+   "value": 66.4,
+   "prior": 59.5,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "release"
+  },
+  {
+   "name": "Advanced nodes (7nm and below) share of wafer revenue",
+   "unit": "%",
+   "value": 79.0,
+   "prior": null,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "release"
+  }
+ ],
+ "metrics": {
+  "Revenue": {
+   "value": 1494243.284,
+   "year_ago": 989918.318,
+   "unit": "mn"
+  },
+  "Revenue growth y/y": {
+   "value": 0.5094611917263259,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Gross margin": {
+   "value": 0.6641345894782686,
+   "year_ago": 0.594536759547064,
+   "unit": "pct"
+  },
+  "Operating margin": {
+   "value": 0.5865388992439333,
+   "year_ago": 0.5057842358262129,
+   "unit": "pct"
+  },
+  "Opex in % of revenue": {
+   "value": 0.07759569023433537,
+   "year_ago": 0.08875252372085107,
+   "unit": "pct"
+  },
+  "Net margin": {
+   "value": 0.5106694673957791,
+   "year_ago": 0.45690780620548127,
+   "unit": "pct"
+  },
+  "Free cash flow margin": {
+   "value": 0.3154125523243777,
+   "year_ago": 0.13979511186295676,
+   "unit": "pct"
+  },
+  "Days sales outstanding": {
+   "value": 0.5008626580516055,
+   "year_ago": 28.081561509199183,
+   "unit": "days"
+  },
+  "Diluted EPS": {
+   "value": null,
+   "year_ago": null,
+   "unit": "usd"
+  },
+  "Cash and short-term investments": {
+   "value": 4094652.764,
+   "year_ago": 2804928.287,
+   "unit": "mn"
+  },
+  "Net cash (debt)": {
+   "value": 3028664.402,
+   "year_ago": 1779495.422,
+   "unit": "mn"
+  },
+  "Current ratio": {
+   "value": 2.584138383724542,
+   "year_ago": 2.692999038776054,
+   "unit": "x"
+  },
+  "Share count": {
+   "value": 25932.370067,
+   "year_ago": 25932.615521,
+   "unit": "mn"
+  }
+ },
+ "fc": {
+  "matched": 30,
+  "total": 35,
+  "unmatched": [
+   {
+    "section": "Guidance",
+    "text": "65"
+   },
+   {
+    "section": "Guidance",
+    "text": "56.5"
+   },
+   {
+    "section": "Theses",
+    "text": "70%"
+   },
+   {
+    "section": "Theses",
+    "text": "20%"
+   },
+   {
+    "section": "Theses",
+    "text": "65"
+   }
+  ]
+ },
+ "sources": {
+  "release": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000726/a3q26e_withguidancexfinal.htm",
+  "release_filed": "2026-10-15",
+  "tenq": null
+ }
+}

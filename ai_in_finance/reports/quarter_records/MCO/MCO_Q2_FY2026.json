@@ -1,0 +1,173 @@
+{
+ "ticker": "MCO",
+ "label": "Q2 FY2026",
+ "end": "2026-06-30",
+ "release_date": "2026-07-22",
+ "fyear": "2025",
+ "book_fy": "2025",
+ "created": "2026-12-04T15:49",
+ "model": "anthropic/claude-haiku-5.5",
+ "cost": 0.006407599999999999,
+ "headline": "Strong Q2 growth and margins, but buybacks now exceed free cash flow and revenue growth sits above the T2 signpost.",
+ "summary": "MCO Q2 2026 revenue was 2185 million, up 15 percent from 1898 million (16 percent organic constant currency). Operating margin rose to 47.9 from 43.1 while operating and SG&A expenses grew 5 percent. MIS revenue grew 25 percent, with Corporate Finance up 27 percent, and MA grew 4 percent (8 percent organic constant currency). Results include a 181 million pre-tax divestiture gain. H1 shareholder returns of about 2500 million equal roughly 163 percent of year-to-date free cash flow of 1532 million (derived: 2500/1532). Free cash flow margin is not disclosed for the quarter.",
+ "guidance": "Full-year operating margin guidance narrowed to 44 to 45 percent from approximately 45 percent. Share repurchase guidance raised to up to 3.0 billion from approximately 2.5 billion. Free cash flow guidance lowered to 2.7 to 2.9 billion from 2.8 to 3.0 billion. Revenue growth guidance reaffirmed in the high-single-digit range.",
+ "narrative": [
+  "Operating leverage continued, with revenue growing far faster than operating and SG&A expenses.",
+  "Issuance strength in leveraged finance, investment grade and data-center related project finance drove MIS growth.",
+  "Capital returns are being accelerated, with buybacks raised even as free cash flow guidance was trimmed.",
+  "The divestiture gain and restructuring costs affect reported EPS, so management points to adjusted EPS guidance of 16.50 to 17.00."
+ ],
+ "risks": [
+  "Buybacks and dividends are running well above free cash flow, slowing further debt reduction.",
+  "Strong issuance-driven MIS growth may reverse if leveraged and AI-related financing cools, given the cyclical nature of the business.",
+  "Reported Q2 earnings include a one-time 181 million divestiture gain, which flatters GAAP results."
+ ],
+ "theses": [
+  {
+   "id": "T1",
+   "status": "strengthened",
+   "evidence": "Operating margin reached 47.9 versus 43.1 a year earlier, with expenses up 5 percent against revenue up 15 percent. Full-year operating margin guidance of 44 to 45 percent stays above the 43.4 signpost, although the top end was trimmed."
+  },
+  {
+   "id": "T2",
+   "status": "weakened",
+   "evidence": "Q2 revenue growth of 15 percent sits well above the 9 percent threshold that would support the thesis. Full-year guidance of high-single-digit growth is reaffirmed, so the 9 percent signpost is now at risk rather than clearly met."
+  },
+  {
+   "id": "T3",
+   "status": "weakened",
+   "evidence": "H1 returns of about 2500 million were roughly 163 percent of year-to-date free cash flow of 1532 million (derived). Raised buybacks and trimmed free cash flow guidance put the buyback plus dividend at or below free cash flow signpost at risk. The invalidation condition is not met."
+  },
+  {
+   "id": "T4",
+   "status": "intact",
+   "evidence": "Corporate Finance revenue grew 27 percent in Q2, far above the 5 percent signpost. The quarter shows no sign yet of the cyclical issuance downturn the thesis anticipates, so the exposure remains in place but is not yet tested."
+  }
+ ],
+ "kpis": [
+  {
+   "name": "Operating margin",
+   "unit": "%",
+   "value": 47.9,
+   "prior": 43.1,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "release"
+  },
+  {
+   "name": "Revenue growth y/y",
+   "unit": "%",
+   "value": 15.0,
+   "prior": null,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "release"
+  }
+ ],
+ "metrics": {
+  "Revenue": {
+   "value": 2185.0,
+   "year_ago": null,
+   "unit": "mn"
+  },
+  "Revenue growth y/y": {
+   "value": null,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Gross margin": {
+   "value": 0.7629290617848971,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Operating margin": {
+   "value": 0.49336384439359265,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Opex in % of revenue": {
+   "value": 0.26956521739130435,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Net margin": {
+   "value": 0.40183066361556063,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Free cash flow margin": {
+   "value": 0.3148741418764302,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Days sales outstanding": {
+   "value": 79.92173913043479,
+   "year_ago": null,
+   "unit": "days"
+  },
+  "Diluted EPS": {
+   "value": null,
+   "year_ago": null,
+   "unit": "usd"
+  },
+  "Cash and short-term investments": {
+   "value": 1496.0,
+   "year_ago": null,
+   "unit": "mn"
+  },
+  "Net cash (debt)": {
+   "value": -6026.0,
+   "year_ago": null,
+   "unit": "mn"
+  },
+  "Current ratio": {
+   "value": 1.1904334828101644,
+   "year_ago": null,
+   "unit": "x"
+  },
+  "Share count": {
+   "value": 173.180984,
+   "year_ago": null,
+   "unit": "mn"
+  }
+ },
+ "fc": {
+  "matched": 35,
+  "total": 42,
+  "unmatched": [
+   {
+    "section": "Summary",
+    "text": "nt (8"
+   },
+   {
+    "section": "Summary",
+    "text": "43.1"
+   },
+   {
+    "section": "Guidance",
+    "text": "45"
+   },
+   {
+    "section": "Guidance",
+    "text": "45"
+   },
+   {
+    "section": "Theses",
+    "text": "43.1"
+   },
+   {
+    "section": "Theses",
+    "text": "45"
+   },
+   {
+    "section": "Theses",
+    "text": "43.4"
+   }
+  ]
+ },
+ "sources": {
+  "release": "https://www.sec.gov/Archives/edgar/data/1059556/000162828026049104/a2q26earningsrelease.htm",
+  "release_filed": "2026-07-22",
+  "tenq": "https://www.sec.gov/Archives/edgar/data/1059556/000162828026049398/mco-20260630.htm"
+ }
+}

@@ -1,0 +1,212 @@
+{
+ "ticker": "SPGI",
+ "label": "Q3 FY2026",
+ "end": "2026-09-30",
+ "release_date": "2026-10-27",
+ "fyear": "2025",
+ "book_fy": "2025",
+ "created": "2026-12-06T13:59",
+ "model": "anthropic/claude-haiku-5.5",
+ "cost": 0.0058433,
+ "headline": "Q3 FY2026 margins and FCF improved, but buybacks far exceed quarterly FCF and net debt keeps rising",
+ "summary": "Revenue rose 7 percent to 3678.0 (derived 6.8 percent from 3678.0 versus 3443.0). Reported operating margin reached 53.2, helped by a 200.0 gain on disposition. Excluding that gain, the margin is 47.7 (derived: (1956.0 minus 200.0) divided by 3678.0), up from 45.0. Free cash flow margin improved to 31.5 from 25.8, implying about 1159 of quarterly FCF (derived: 31.5 percent times 3678.0). Q3 buybacks of 2.6 billion far exceeded that. Net debt widened to (11024.0) from (10194.0), a derived 8.1 percent rise. Adjusted diluted EPS grew 9 percent to 4.58.",
+ "guidance": "Full-year 2026 revenue growth was raised to 7.4 to 8.4 percent from 5.9 to 7.9 percent, and adjusted diluted EPS was raised to 17.70 to 17.95 from 17.50 to 17.75. GAAP diluted EPS was lowered to 16.25 to 16.50 mainly due to lower expected disposition gains, and GAAP operating margin expansion was narrowed to 310 to 335 basis points.",
+ "narrative": [
+  "Management says demand for benchmarks and proprietary data drove a very strong quarter across credit, equity and commodities markets.",
+  "Management has started a strategic review, including possible separation, of Capital IQ and associated data businesses, while keeping Ratings and Enterprise Solutions.",
+  "Management reiterated plans to repurchase more than 7 billion of shares in 2026, after more than 4 billion year to date.",
+  "Management expects higher revenue from Ratings and Indices to lift full-year growth, with continued expense discipline supporting adjusted margin expansion.",
+  "Management says the Mobility spin-off completed July 1 and prior periods are recast to continuing operations."
+ ],
+ "risks": [
+  "The proposed separation of Capital IQ and associated data businesses could change the group's earnings mix and the thesis basis for Market Intelligence.",
+  "Dependence on disposal gains is rising: GAAP EPS guidance was cut because expected gains were lowered, and current ratio fell to 0.74 from 0.97.",
+  "Higher taxes partly offset adjusted net income growth, and net debt continues to widen as shareholder payouts exceed free cash flow."
+ ],
+ "theses": [
+  {
+   "id": "T1",
+   "status": "intact",
+   "evidence": "Indices drove revenue growth on higher asset-linked fees from larger ETF and mutual fund AUM, but no asset-linked fee growth rate was disclosed. The 10 percent signpost can only be checked in the FY2026 10-K."
+  },
+  {
+   "id": "T2",
+   "status": "weakened",
+   "evidence": "The FCF margin milestone of 30 percent was met at 31.5, but Q3 buybacks of 2.6 billion plus the 0.97 quarterly dividend far exceed derived quarterly FCF of about 1159, and net debt rose 8.1 percent derived. Payouts still exceed cash generation."
+  },
+  {
+   "id": "T3",
+   "status": "weakened",
+   "evidence": "Q3 revenue growth of 6.8 percent derived is just below the 7 percent milestone, though raised full-year guidance of 7.4 to 8.4 percent meets it. No consensus EPS data was provided, so the 17.94 signpost cannot be checked."
+  },
+  {
+   "id": "T4",
+   "status": "strengthened",
+   "evidence": "Operating margin excluding disposition gains was 47.7 derived, and reported margin was 53.2, both well above the 40 percent thresholds. Supervision-related costs are not separately disclosed in the data provided."
+  }
+ ],
+ "kpis": [
+  {
+   "name": "Revenue growth y/y",
+   "unit": "%",
+   "value": 6.8,
+   "prior": null,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "10-Q"
+  },
+  {
+   "name": "Operating margin",
+   "unit": "%",
+   "value": 47.7,
+   "prior": 45.0,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "10-Q"
+  },
+  {
+   "name": "Operating margin (reported)",
+   "unit": "%",
+   "value": 53.2,
+   "prior": 45.0,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "release"
+  },
+  {
+   "name": "Free cash flow margin",
+   "unit": "%",
+   "value": 31.5,
+   "prior": 25.8,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "10-Q"
+  }
+ ],
+ "metrics": {
+  "Revenue": {
+   "value": 3678.0,
+   "year_ago": 3443.0,
+   "unit": "mn"
+  },
+  "Revenue growth y/y": {
+   "value": 0.06825442927679348,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Gross margin": {
+   "value": 0.7188689505165851,
+   "year_ago": 0.7136218414173686,
+   "unit": "pct"
+  },
+  "Operating margin": {
+   "value": 0.47743338771071236,
+   "year_ago": 0.4498983444670346,
+   "unit": "pct"
+  },
+  "Opex in % of revenue": {
+   "value": 0.24143556280587275,
+   "year_ago": 0.26372349695033404,
+   "unit": "pct"
+  },
+  "Net margin": {
+   "value": 0.33713974986405654,
+   "year_ago": 0.34156259076386875,
+   "unit": "pct"
+  },
+  "Free cash flow margin": {
+   "value": 0.3145731375747689,
+   "year_ago": 0.25849549811211153,
+   "unit": "pct"
+  },
+  "Days sales outstanding": {
+   "value": 76.67455138662316,
+   "year_ago": 75.48533255881499,
+   "unit": "days"
+  },
+  "Diluted EPS": {
+   "value": null,
+   "year_ago": null,
+   "unit": "usd"
+  },
+  "Cash and short-term investments": {
+   "value": 2441.0,
+   "year_ago": 1672.0,
+   "unit": "mn"
+  },
+  "Net cash (debt)": {
+   "value": -11024.0,
+   "year_ago": -10194.0,
+   "unit": "mn"
+  },
+  "Current ratio": {
+   "value": 0.7359486120669878,
+   "year_ago": 0.9743236257108392,
+   "unit": "x"
+  },
+  "Share count": {
+   "value": 289.9,
+   "year_ago": 303.4,
+   "unit": "mn"
+  }
+ },
+ "fc": {
+  "matched": 30,
+  "total": 49,
+  "unmatched": [
+   {
+    "section": "Summary",
+    "text": "6.8"
+   },
+   {
+    "section": "Summary",
+    "text": "53.2"
+   },
+   {
+    "section": "Summary",
+    "text": "47.7"
+   },
+   {
+    "section": "Summary",
+    "text": "31.5"
+   },
+   {
+    "section": "Summary",
+    "text": "25.8"
+   },
+   {
+    "section": "Summary",
+    "text": "31.5"
+   },
+   {
+    "section": "Summary",
+    "text": "8.1"
+   },
+   {
+    "section": "Guidance",
+    "text": "7.4"
+   },
+   {
+    "section": "Guidance",
+    "text": "8.4"
+   },
+   {
+    "section": "Guidance",
+    "text": "5.9"
+   },
+   {
+    "section": "Guidance",
+    "text": "7.9"
+   },
+   {
+    "section": "Theses",
+    "text": "31.5"
+   }
+  ]
+ },
+ "sources": {
+  "release": "https://www.sec.gov/Archives/edgar/data/64040/000006404026000053/spgi3q2026-earningsrelease.htm",
+  "release_filed": "2026-10-27",
+  "tenq": "https://www.sec.gov/Archives/edgar/data/64040/000006404026000058/spgi-20260930.htm"
+ }
+}

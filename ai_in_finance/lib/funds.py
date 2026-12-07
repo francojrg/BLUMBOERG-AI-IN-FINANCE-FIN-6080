@@ -33,11 +33,14 @@ KEEP_Q = 5                      # Quartale je Fonds im Zwischenspeicher
 CHECK_H = 12                    # SEC hoechstens alle 12 Stunden je Fonds neu fragen
 
 # Startliste: konzentrierte, bekannte Fonds. "match" muss im SEC-Namen zur CIK vorkommen (Schutz vor falscher CIK).
+NO_PAGE = "no public letters page (letters go to the fund’s investors); add a letter by link or file below"
 DEFAULTS = [
-    {"id": "valleyforge", "name": "Valley Forge Capital", "manager": "Dev Kantesaria", "cik": 1697868, "match": "VALLEY FORGE"},
-    {"id": "tci", "name": "TCI Fund Management", "manager": "Chris Hohn", "cik": 1647251, "match": "TCI"},
+    {"id": "valleyforge", "name": "Valley Forge Capital", "manager": "Dev Kantesaria", "cik": 1697868, "match": "VALLEY FORGE",
+     "letters_note": NO_PAGE},
+    {"id": "tci", "name": "TCI Fund Management", "manager": "Chris Hohn", "cik": 1647251, "match": "TCI",
+     "letters_note": NO_PAGE},
     {"id": "pershing", "name": "Pershing Square", "manager": "Bill Ackman", "cik": 1336528, "match": "PERSHING",
-     "letters_url": "https://pershingsquareholdings.com/materials/",
+     "letters_url": "https://pershingsquareholdings.com/materials/", "reports": True,
      "seeds": [{"title": "Pershing Square Holdings 2025 Annual Report",
                 "url": "https://assets.pershingsquareholdings.com/wp-content/uploads/2026/02/18175039/Pershing-Square-Holdings-Ltd.-2025-Annual-Report.pdf"}]},
     {"id": "fundsmith", "name": "Fundsmith", "manager": "Terry Smith", "cik": 1569205, "match": "FUNDSMITH",
@@ -47,28 +50,35 @@ DEFAULTS = [
                {"title": "Fundsmith Equity Fund semi-annual letter 2025",
                 "url": "https://www.fundsmith.co.uk/media/bvgden5v/2025-fef-semi-annual-letter-to-shareholders.pdf"}]},
     {"id": "giverny", "name": "Giverny Capital", "manager": "François Rochon", "cik": 1641864, "match": "GIVERNY",
-     "seeds": [{"title": "Giverny Capital Asset Management letter Q4 2025",
-                "url": "https://imonkey-files.s3-us-west-1.amazonaws.com/4Q25-Giverny%20Capital%20Asset%20Management.pdf"}]},
+     "letters_url": "https://givernycapital.com/en/letters-to-our-partners/"},
     {"id": "berkshire", "name": "Berkshire Hathaway", "manager": "Warren Buffett, Greg Abel", "cik": 1067983,
      "match": "BERKSHIRE", "letters_url": "https://www.berkshirehathaway.com/letters/letters.html"},
-    {"id": "akre", "name": "Akre Capital", "manager": "Akre Capital Management", "cik": 1112520, "match": "AKRE"},
-    {"id": "greenlight", "name": "Greenlight Capital", "manager": "David Einhorn", "cik": 1489933, "match": "DME"},
+    {"id": "akre", "name": "Akre Capital", "manager": "Akre Capital Management", "cik": 1112520, "match": "AKRE",
+     "letters_url": "https://www.akrefund.com/documents-and-forms/"},
+    {"id": "greenlight", "name": "Greenlight Capital", "manager": "David Einhorn", "cik": 1489933, "match": "DME",
+     "letters_note": NO_PAGE},
     {"id": "thirdpoint", "name": "Third Point", "manager": "Dan Loeb", "cik": 1040273, "match": "THIRD POINT",
-     "letters_url": "https://www.thirdpointlimited.com/resources/portfolio-updates"},
+     "letters_note": NO_PAGE},
     {"id": "vltava", "name": "Vltava Fund", "manager": "Daniel Gladiš", "cik": None,
-     "seeds": [{"title": "Vltava Fund letter Q1 2026", "url": "https://imonkey-files.s3-us-west-1.amazonaws.com/1Q_89_dopis_en.pdf"},
-               {"title": "Vltava Fund letter Q4 2025", "url": "https://imonkey-files.s3-us-west-1.amazonaws.com/88_dopis_en.pdf"}]},
+     "letters_url": "https://www.vltavafund.com/dopisy-akcionarum"},
     {"id": "oaktree", "name": "Oaktree (memos)", "manager": "Howard Marks", "cik": None,
      "letters_url": "https://www.oaktreecapital.com/insights/memos"},
 ]
 
 # CUSIP -> Ticker, wo der Namensabgleich mit der SEC-Liste falsch traefe (ADRs, umbenannte Firmen)
 FIXED = {"N07059210": "ASML", "874039100": "TSM", "30303M102": "META", "461202103": "INTU", "294429105": "EFX",
-         "02079K305": "GOOGL", "02079K107": "GOOG", "084670702": "BRK-B", "084670108": "BRK-A"}
+         "02079K305": "GOOGL", "02079K107": "GOOG", "084670702": "BRK-B", "084670108": "BRK-A",
+         # vom Namensabgleich falsch zugeordnet (Pruefung vom 4.12.2026): GE Aerospace -> GEV, Bank of America -> BBD,
+         # Seaport Entertainment -> SPTX
+         "369604301": "GE", "060505104": "BAC", "812215200": "SEG",
+         # vom Namensabgleich nicht gefunden (abgekuerzte Namen im 13F)
+         "674599105": "OXY", "55616P104": "M", "23331A109": "DHI", "48251W104": "KKR", "67103H107": "ORLY",
+         "N20944109": "CNH", "571903202": "MAR", "872540109": "TJX", "45168D104": "IDXX", "45780R101": "IBP",
+         "254687106": "DIS", "06417N103": "OZK", "866966104": "SUNB", "46090E103": "QQQ", "N3168P101": "FER",
+         "136375102": "CNI", "071705107": "BLCO"}
 DROP_WORDS = {"INC", "INCORPORATED", "CORP", "CORPORATION", "CO", "COM", "LTD", "LIMITED", "PLC", "NV", "N.V.", "SA",
               "HLDG", "HLDGS", "HOLDING", "HOLDINGS", "GROUP", "THE", "CL", "A", "B", "C", "NEW", "DEL", "&", "AND"}
 STATUS = STORE / "status.json"
-RADAR = STORE / "radar.json"
 STALE_DAYS = 120                # 13F aelter als das juengste Quartal der Liste plus diese Tage gilt als veraltet
 STATUS_LABEL = {"new": "new position", "added": "added", "reduced": "reduced", "sold": "sold out",
                 "unchanged": "unchanged", "held": "held"}
@@ -346,6 +356,10 @@ def snapshot(fund):
         return {"error": (c or {}).get("error"), "rows": [], "period": None} if c else None
     cur = c["quarters"][-1]
     prev = c["quarters"][-2] if len(c["quarters"]) > 1 else None
+    for q in (cur, prev):                                 # feste Zuordnungen auch auf frueher abgelegte Zeilen anwenden
+        for r in (q or {}).get("rows") or []:
+            if r.get("cusip") in FIXED:
+                r["t"] = FIXED[r["cusip"]]
     rows = _diff(cur, prev)
     held = [r for r in rows if r["status"] != "sold"]
     scale = 1000.0 if cur["period"] < "2022-10-01" else 1.0             # frueher in Tausend USD gemeldet
@@ -447,10 +461,27 @@ def research_line(ticker):
 
 # =============================================================== Investor Letters
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36"
-LET_RE = re.compile(r"letter|shareholder|annual|semi|interim|review|quarter|\bq[1-4]\b|\b[1-4]q|memo|report|commentary|dopis|ltr", re.I)
+# Als Brief gilt nur, was sich so nennt (Linktext, Dateiname oder Pfad). Berichte nur bei Fonds mit "reports".
+LET_RE = re.compile(r"letter|(?<![a-z])ltr(?![a-z])|\bmemos?\b|commentar|dopis|portfolio review|"
+                    r"to (?:our |the )?(?:shareholders|partners|co-investors|clients|investors|unitholders)", re.I)
+REPORT_RE = re.compile(r"annual report|interim report|semi[- ]annual report|half[- ]year(?:ly)? report|"
+                       r"interim financial statements", re.I)
 LANG_RE = re.compile(r"lettre|lettera|carta\b|brief\b|jaarlijkse|halfjaar|semestr|annuale|anual\b|aktion", re.I)
-SKIP_RE = re.compile(r"factsheet|fact-sheet|kiid|kid\b|prospectus|proxy|privacy|terms|application|form\b|notice of|"
-                     r"presentation|press|cookie|notice to|unaudited|general meeting|\bagm\b|circular|result of|voting", re.I)
+SKIP_RE = re.compile(r"factsheet|fact-sheet|kiid|kid\b|prospectus|proxy|privacy|terms (?:of|and|&)|application|\bform\b|"
+                     r"notice of|presentation|\bpress\b|cookie|notice to|unaudited|general meeting|\bagm\b|circular|result of|voting|"
+                     r"audited|financial statements|stewardship|sustainab|\btax\b|manual|morningstar|sfdr|newsletter|"
+                     r"subscribe|sign[- ]?up|mailing list|replay|webcast|transcript|podcast|video", re.I)
+ASSET_RE = re.compile(r"\.(?:jpe?g|png|gif|svg|css|js|xml|zip|mp[34]|docx?|xlsx?|pptx?)$", re.I)
+
+
+def is_letter(blob, fund=None):
+    """Nennt sich das Dokument Brief, Memo oder Kommentar? Jahres- und Halbjahresberichte nur, wo der Brief darin steht."""
+    blob = str(blob)
+    if LANG_RE.search(blob):
+        return False
+    if (fund or {}).get("reports") and REPORT_RE.search(blob) and not re.search(r"(?<!un)audited", blob, re.I):
+        return True
+    return bool(LET_RE.search(blob)) and not SKIP_RE.search(blob)
 
 
 def letters(fund=None):
@@ -498,6 +529,9 @@ def _period(text):
     yy = re.search(r"(?<![0-9a-z])([1-4])q(\d\d)(?!\d)|(?<![0-9a-z])q([1-4])[ _-]?'?(\d\d)(?!\d)", s, re.I)
     if not y and yy:
         y = [2000 + int(yy.group(2) or yy.group(4))]
+    sl = re.search(r"(?<![\d/.])([1-4])/(20[0-3]\d)(?!\d)", s)        # "3/2026" = drittes Quartal 2026
+    if sl:
+        return int(sl.group(2)), int(sl.group(1))
     q = re.search(r"(?<![0-9a-z])q([1-4])(?!\d)|(?<![0-9a-z])([1-4])q|\b(first|second|third|fourth) quarter", s, re.I)
     qn = 0
     if q:
@@ -525,8 +559,44 @@ def _guess_date(y, q):
     return {1: f"{y}-04-30", 2: f"{y}-07-31", 3: f"{y}-10-31", 4: f"{y + 1}-01-31", 0: f"{y}-12-31"}[q]
 
 
+def _host(u):
+    return re.sub(r"^www\.", "", (urlparse(u).netloc or "").lower())
+
+
+def _letter_page(href, text, page_url):
+    """Verweist der Link auf eine Brief-Seite desselben Fonds (Brief als Webseite statt als PDF)?"""
+    u, p = urlparse(href), urlparse(page_url)
+    segs, psegs = [x for x in u.path.split("/") if x], [x for x in p.path.split("/") if x]
+    if _host(href) != _host(page_url) or not segs or ASSET_RE.search(u.path) or len(text) < 8:
+        return False
+    if segs == psegs or (psegs and segs[-1].lower() == psegs[-1].lower()):       # die Uebersicht selbst, andere Sprache
+        return False
+    words = lambda x: re.sub(r"[-_+]+", " ", unquote(x))
+    if SKIP_RE.search(f"{text} {words(segs[-1])}") or LANG_RE.search(text):
+        return False
+    key = LET_RE.search(words(p.path))                    # nennt die Uebersicht ihre Art (memos, letters, dopisy)?
+    if key and key.group(0).lower().rstrip("s")[:5] not in f"{words(u.path)} {text}".lower():
+        return False                                      # dann nur Links derselben Art, nicht alles andere der Seite
+    child = bool(psegs) and bool(key) and u.path.lower().startswith(p.path.lower().rstrip("/") + "/")
+    named = bool(LET_RE.search(words(" ".join(segs[:-1]))))
+    dated = bool(LET_RE.search(f"{text} {words(segs[-1])}")) and bool(_period(f"{text} {words(segs[-1])}")[0])
+    return child or named or dated
+
+
+def _nice_title(fund, text, fname):
+    if len(text) >= 8 and not re.fullmatch(r"(?:download|read more|view|open|click here|english)(?: (?:the )?(?:pdf|letter))?",
+                                           text.strip(), re.I):
+        return text[:140]
+    f = re.sub(r"\s+\d$", "", fname).strip()
+    first = re.findall(r"[a-z]+", fund["name"].lower())[:1]
+    if first and first[0] in f.lower():
+        return (f.title() if f == f.lower() else f)[:140]
+    return f"{fund['name']} {f}".strip()[:140]
+
+
 def letter_candidates(fund, page=None):
-    """Briefe von der Uebersichtsseite des Fonds (PDF-Links, sonst Artikel-Links), neueste zuerst."""
+    """Briefe von der Uebersichtsseite des Fonds, neueste zuerst: PDF-Links, PDF-Adressen im Seitenquelltext und
+    Briefe, die der Fonds als eigene Webseite veroeffentlicht. Nichts von fremden Seiten, keine Nachrichten."""
     url = fund.get("letters_url")
     if not url:
         return []
@@ -535,38 +605,60 @@ def letter_candidates(fund, page=None):
         b, _ = _fetch(url, timeout=20)
         page = b.decode("utf-8", errors="replace")
     out, seen = [], set()
-    for i, m in enumerate(re.finditer(r"<a\b[^>]*href=[\"']([^\"'#]+)[\"'][^>]*>(.*?)</a>", page, re.I | re.S)):
-        href = urljoin(url, _h.unescape(m.group(1)).strip())
-        if not urlparse(href).path.lower().endswith(".pdf") or href in seen:
-            continue
-        text = _h.unescape(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", m.group(2)))).strip()
-        fname = re.sub(r"[-_ ]+", " ", unquote(Path(urlparse(href).path).stem))
+
+    def add(href, text, i, article=False):
+        key = href.split("#")[0].rstrip("/")
+        if key in seen:
+            return
+        fname = re.sub(r"[-_+ ]+", " ", unquote(Path(urlparse(href).path.rstrip("/")).stem))
         blob = f"{text} {fname}"
-        if SKIP_RE.search(blob) or not LET_RE.search(blob) or LANG_RE.search(blob):
-            continue
-        seen.add(href)
+        if article:
+            if not _letter_page(href, text, url):
+                return
+        elif not is_letter(blob, fund):
+            return
         y, q = _period(text)                              # Jahr zuerst aus dem Linktext, dann aus dem Dateinamen
         if not y:
             y, q = _period(fname)
-        title = text if len(text) >= 8 else f"{fund['name']} {fname}".strip()
-        when = _url_date(href) or _guess_date(y, q)
-        out.append({"url": href, "title": title[:140], "year": y, "q": q, "pos": i, "date": when})
-    if not out:                                           # Seite mit Artikeln statt PDFs (z. B. Memos)
+        if article and y and any(not c["article"] and (c["year"], c["q"]) == (y, q) for c in out):
+            return                                        # derselbe Brief liegt schon als PDF vor
+        seen.add(key)
+        out.append({"url": href, "title": _nice_title(fund, text, fname), "year": y, "q": q, "pos": i,
+                    "date": _url_date(href) or _guess_date(y, q), "article": article})
+
+    links = []
+    for i, m in enumerate(re.finditer(r"<a\b[^>]*href=[\"']([^\"'#]+)[\"'][^>]*>(.*?)</a>", page, re.I | re.S)):
+        href = urljoin(url, _h.unescape(m.group(1)).strip())
+        text = _h.unescape(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", m.group(2)))).strip()
+        text = re.sub(r"\s+", " ", re.sub(r"\[/?[a-z][\w-]*[^\]]*\]", " ", text)).strip()   # Platzhalter wie [wpml-string …]
+        links.append((href, text, i))
+    for href, text, i in links:                           # 1. PDF-Links
+        if urlparse(href).path.lower().endswith(".pdf"):
+            add(href, text, i)
+    raw = page.replace("\\/", "/").replace("\\u002F", "/")  # 2. PDF-Adressen im Quelltext (eingebettete Listen)
+    for j, m in enumerate(re.finditer(r"https?://[^\s\"'<>\\)]+?\.pdf", raw, re.I)):
+        add(_h.unescape(m.group(0)), "", 5000 + j)
+    for href, text, i in links:                           # 3. Briefe als Webseite des Fonds
+        if href.lower().startswith("http") and not urlparse(href).path.lower().endswith(".pdf"):
+            add(href, text, i, article=True)
+    if not out:                                           # 4. Artikel-Liste ohne einfache Links (z. B. Memos)
         try:
             from .insights import parse_page
             for i, x in enumerate(parse_page(page, url)[:12]):
+                if not _letter_page(x["url"], x["title"], url):
+                    continue
                 y, q = _period(x["title"] + " " + x["url"])
                 out.append({"url": x["url"], "title": x["title"][:140], "year": y or int((x.get("date") or "0000")[:4] or 0),
-                            "q": q, "pos": i, "date": (x.get("date") or "")[:10] or _url_date(x["url"]) or None, "article": True})
+                            "q": q, "pos": i, "date": (x.get("date") or "")[:10] or _url_date(x["url"]) or None,
+                            "article": True, "page_date": bool(x.get("date"))})
         except Exception:
             pass
-    if any(c.get("date") for c in out):                   # neueste zuerst; ohne Datum in der Reihenfolge der Seite
-        out.sort(key=lambda c: (c.get("date") or "", -c["pos"]), reverse=True)
-    else:
-        out.sort(key=lambda c: (-c["year"], -c["q"], c["pos"]))
-    if any(c.get("date") for c in out):
-        out = [c for c in out if c.get("date")]
-    return [c for i, c in enumerate(out) if i == 0 or not c.get("date") or c["date"][:4] >= str(date.today().year - 1)]
+    # Neueste zuerst. Briefe ohne erkennbares Datum bleiben in der Reihenfolge der Seite (bei Brief-Seiten immer,
+    # bei PDFs nur, wenn keiner ein Datum hat); aeltere als das Vorjahr nur, wenn es sonst nichts gibt.
+    dated = sorted([c for c in out if c.get("date")], key=lambda c: (c["date"], -c["pos"]), reverse=True)
+    undated = sorted([c for c in out if not c.get("date") and (c["article"] or not dated)], key=lambda c: c["pos"])
+    recent = [c for c in dated if c["date"][:4] >= str(date.today().year - 1)]
+    return recent + undated if recent or undated else dated[:1]
 
 
 def _pdf_text(data):
@@ -589,10 +681,20 @@ def _pdf_text(data):
     return "\n\n".join(pages), len(pages), when
 
 
+def _page_date(data):
+    """Veroeffentlichungsdatum aus dem Quelltext einer Brief-Seite (time/pubdate/datePublished), sonst None."""
+    s = data[:400_000].decode("utf-8", errors="replace") if isinstance(data, bytes) else str(data)[:400_000]
+    m = (re.search(r"(?:datePublished|article:published_time)[^0-9]{1,40}(20[0-3]\d-[01]\d-[0-3]\d)", s)
+         or re.search(r"(20[0-3]\d-[01]\d-[0-3]\d)T[0-9:.]+Z?\"?\s*pubdate", s)
+         or re.search(r"<time[^>]*datetime=[\"'](20[0-3]\d-[01]\d-[0-3]\d)", s))
+    return m.group(1) if m and m.group(1) <= date.today().isoformat() else None
+
+
 def _html_text(data):
     import html as _h
     s = data.decode("utf-8", errors="replace")
-    s = re.sub(r"(?is)<(script|style|nav|header|footer|noscript|svg)[^>]*>.*?</\1>", " ", s)
+    s = re.sub(r"(?is)<(script|style|nav|header|footer|noscript|svg|select)[^>]*>.*?</\1>", " ", s)
+    s = re.sub(r"(?is)<form[^>]*>(.*?)</form>", lambda m: " " if len(m.group(1)) < 20000 else m.group(1), s)  # Anmeldeformulare
     m = re.search(r"(?is)<(article|main)[^>]*>(.*?)</\1>", s)
     s = m.group(2) if m else s
     s = re.sub(r"(?i)<(br|/p|/div|/h[1-6]|/li)[^>]*>", "\n", s)
@@ -623,7 +725,8 @@ def store_letter(fund, title, url=None, data=None, ctype="", filename=None, when
         text = _html_text(data)
     text = re.sub(r"[ \t]+\n", "\n", text).strip()
     if len(text) < 600:
-        raise RuntimeError("no readable text in this document (scanned PDF or blocked page)")
+        raise RuntimeError("no readable text (scanned PDF)" if is_pdf else
+                           "the page shows the letter in a viewer or behind a form; download the PDF there and add it below")
     (d / f"{lid}.txt").write_text(text, encoding="utf-8")
     y, q = _period(title)
     if not y:
@@ -633,13 +736,19 @@ def store_letter(fund, title, url=None, data=None, ctype="", filename=None, when
         guess = None
     if when and guess and not _url_date(url) and abs((date.fromisoformat(when) - date.fromisoformat(guess)).days) > 200:
         when = guess                                      # PDF-Angabe passt nicht zum Zeitraum im Titel (neu erzeugte Datei)
-    when = when or _url_date(url) or guess
-    if not when and not is_pdf and url:                   # Artikel ohne Datum: auf der Seite nachsehen
+    when = when or _url_date(url)
+    if not when and not is_pdf:                           # Brief als Webseite: Datum im Quelltext, sonst auf der Seite
+        when = _page_date(data)
+    if not when and not is_pdf and url:
         try:
             from .insights import article_date
             when = str((article_date(url) or (None,))[0] or "")[:10] or None
         except Exception:
             when = None
+        if when and (when > date.today().isoformat() or (guess and abs(
+                (date.fromisoformat(when) - date.fromisoformat(guess)).days) > 200)):
+            when = None                                   # Datum der Seite passt nicht zum Zeitraum im Titel
+    when = when or guess
     dated = bool(when)
     when = when or date.today().isoformat()
     _put({"id": lid, "fund": fund["id"], "fund_name": fund["name"], "title": str(title).strip()[:140], "url": url,
@@ -664,6 +773,13 @@ def _fix_dates():
             except Exception:
                 when = None
             x["date"], x["dated"], ch = (when if when and when <= today else str(x.get("added") or today)[:10]), bool(when), True
+        if not x.get("dated") and not x.get("pdf"):       # Brief-Seite ohne Datum: im abgelegten Text nachsehen
+            try:
+                when = _page_date((LETTERS / x["fund"] / f"{x['id']}.txt").read_text(encoding="utf-8")[:1500])
+            except Exception:
+                when = None
+            if when:
+                x["date"], x["dated"], ch = when, True, True
         if x.get("dated") or not x.get("url") or (x.get("date_tries") or 0) >= 3:
             continue
         when = _url_date(x["url"])
@@ -687,8 +803,9 @@ def _fix_dates():
         _save(LINDEX, d)
 
 
-def refresh_letters(only=None, per_fund=3, log=None):
-    """Neue Briefe suchen und ablegen (kein Sprachmodell). Rueckgabe: {fund_id: Meldung}."""
+def refresh_letters(only=None, per_fund=4, log=None):
+    """Neue Briefe auf den Seiten der Fonds suchen und ablegen (kein Sprachmodell, keine Nachrichtensuche).
+    Rueckgabe: {fund_id: Meldung}."""
     try:
         _fix_dates()
     except Exception:
@@ -703,25 +820,30 @@ def refresh_letters(only=None, per_fund=3, log=None):
             try:
                 found = letter_candidates(f)[:per_fund]
                 cands = found + [s for s in cands if s["url"] not in {c["url"] for c in found}]
-                msg.append(f"{len(found)} on the letters page")
+                msg.append(f"{len(found)} on the fund’s letters page" if found else
+                           "the fund’s page lists no letter the app can read (add one by link or file below)")
             except Exception as ex:
-                msg.append(f"letters page not readable ({str(ex)[:80]})")
+                e = str(ex)
+                msg.append("the fund’s site refuses automated requests (403); open the page yourself and add the "
+                           "letter by link or file below" if "403" in e else f"letters page not readable ({e[:80]})")
+        elif not cands:
+            res[f["id"]] = f.get("letters_note") or "no letters page set; enter one on the right or add a letter below"
+            continue
         new = 0
         for c in cands[:per_fund + 2]:
             if _lid(c["url"]) in hidden:
                 continue
             try:
                 _, added = store_letter(f, c["title"], url=c["url"],
-                                        when=c.get("date") if c.get("article") or _url_date(c["url"]) else None)
+                                        when=c.get("date") if c.get("page_date") or _url_date(c["url"]) else None)
                 new += int(added)
             except Exception as ex:
-                msg.append(f"{c['title'][:40]}: {str(ex)[:70]}")
-        if cands or f.get("letters_url"):
-            res[f["id"]] = f"{new} new" + (" · " + "; ".join(msg) if msg else "")
-            if log:
-                log(f"{f['name']}: {res[f['id']]}")
+                msg.append(f"{c['title'][:40]}: {str(ex)[:130]}")
+        res[f["id"]] = f"{new} new" + (" · " + "; ".join(msg) if msg else "")
+        if log:
+            log(f"{f['name']}: {res[f['id']]}")
     st = _load(STATUS, {}) or {}
-    st["letters"] = {**(st.get("letters") or {}), **res}
+    st["letters"] = res if not only else {**(st.get("letters") or {}), **res}
     st["ts"] = datetime.now().isoformat(timespec="minutes")
     _save(STATUS, st)
     return res
@@ -742,49 +864,6 @@ def refresh_all(force=False, log=None):
             if log:
                 log(f"{f['name']}: {out[f['id']]}")
     out["letters"] = refresh_letters(log=log)
-    try:
-        r = radar(refresh=True)
-        if log:
-            log(f"Letter radar: {sum(len(v) for v in r.values())} recent reports about letters of your funds")
-    except Exception as ex:
-        if log:
-            log(f"Letter radar not updated ({str(ex)[:80]})")
-    return out
-
-
-def radar(refresh=False, days=150):
-    """Meldungen der letzten Monate ueber neue Briefe der Fonds (Google News). Zeigt, dass ein neuer Brief erschienen
-    ist, auch wenn die App ihn nicht selbst findet. Rueckgabe: {fund_id: [{title, url, source, date}]}."""
-    c = _load(RADAR, {}) or {}
-    if not refresh:
-        return c.get("items") or {}
-    from .reads import _google
-    out = {}
-    for f in funds():
-        name = f["name"].split(" (")[0]
-        words = [w for w in re.findall(r"[a-z]+", name.lower()) if w not in ("capital", "fund", "management", "the")]
-        if not words:
-            continue
-        hits = _google(f'"{name}" letter', days=days, n=30)
-        keep = [h for h in hits if words[0] in h["title"].lower()
-                and re.search(r"letter|commentary|memo\b|annual report|portfolio review", h["title"], re.I)]
-        keep.sort(key=lambda h: h.get("date") or "", reverse=True)
-        out[f["id"]] = [{"title": h["title"][:160], "url": h["url"], "source": h["source"], "date": h.get("date")} for h in keep[:4]]
-    _save(RADAR, {"ts": time.time(), "items": out})
-    return out
-
-
-def newer_reports():
-    """Je Fonds die Meldungen, die juenger sind als der neueste abgelegte Brief (plus 20 Tage Abstand)."""
-    R = radar()
-    out = []
-    for f in funds():
-        mine = [x["date"] for x in letters(f["id"]) if x.get("date")]
-        last = max(mine) if mine else "0000-00-00"
-        for h in R.get(f["id"]) or []:
-            if h.get("date") and (not mine or (date.fromisoformat(h["date"]) - date.fromisoformat(last)).days > 20):
-                out.append({"fund": f["name"], "fund_id": f["id"], **h})
-    out.sort(key=lambda h: h["date"], reverse=True)
     return out
 
 

@@ -1,0 +1,173 @@
+{
+ "ticker": "MCO",
+ "label": "Q4 FY2025",
+ "end": "2025-12-31",
+ "release_date": "2026-02-18",
+ "fyear": "2025",
+ "book_fy": "2025",
+ "created": "2026-12-04T15:49",
+ "model": "anthropic/claude-haiku-5.5",
+ "cost": 0.005563,
+ "headline": "Q4 2025 revenue rose 13 percent on record MIS issuance; FY2026 issuance guidance points to slower growth and a Corporate Finance signpost at risk.",
+ "summary": "Q4 2025 revenue was $1.9 billion, up 13 percent y/y, with MIS up 17 percent on record fourth-quarter issuance and MA up 9 percent. Reported Q4 operating margin was 40.8 percent, and FY2025 operating margin was 43.4 percent. Yahoo-computed Q4 figures (operating margin 42.1, free cash flow margin 41.1) differ from the release and are not company-disclosed. FY2025 free cash flow was $2,575 million on $7.7 billion revenue, about 33.4 percent (derived: 2575 / 7700). Total debt of $7 billion is below the $7.35 billion signpost. Q4 diluted EPS was $3.41, up 57 percent.",
+ "guidance": "FY2026 diluted EPS guided to $15.00 to $15.60 and adjusted diluted EPS to $16.40 to $17.00; operating expenses expected to rise in the mid-single-digit range, below expected revenue growth; global MIS rated issuance expected to rise in the low-single-digit range.",
+ "narrative": [
+  "Management says 2025 results reflect strong demand and execution across MA and MIS.",
+  "Management expects 2026 operating expenses to grow in the mid-single-digit range, below revenue growth, which supports operating leverage.",
+  "Management attributes MIS strength to investment-grade and AI-related issuance, and notes that the Q4 2024 leveraged loan comparison was a record.",
+  "Management expects global MIS rated issuance to grow only in the low-single-digit range in 2026.",
+  "Management reports $2,575 million of FY2025 free cash flow and an undrawn $1.25 billion revolver alongside $7 billion of debt."
+ ],
+ "risks": [],
+ "theses": [
+  {
+   "id": "T1",
+   "status": "intact",
+   "evidence": "FY2025 operating margin was 43.4 percent, the bar for FY2026. Management guides 2026 operating expense growth to mid-single digits, below revenue growth, consistent with continued operating leverage. Q4 reported operating margin was 40.8 percent."
+  },
+  {
+   "id": "T2",
+   "status": "intact",
+   "evidence": "Q4 revenue growth of 13 percent, including 2 percent FX benefit, ran above the 9 percent signpost, and the release gives no quantified FY2026 revenue guidance. Low-single-digit MIS issuance guidance suggests growth may slow, which is not yet tested."
+  },
+  {
+   "id": "T3",
+   "status": "strengthened",
+   "evidence": "Total debt of $7 billion is below the $7.35 billion signpost. Derived FY2025 free cash flow margin is about 33.4 percent (2575 / 7700), above the 30 percent milestone. Q4 buybacks of about $437 million (0.9 million shares at $485.55) plus the $1.03"
+  }
+ ],
+ "kpis": [
+  {
+   "name": "Operating margin",
+   "unit": "%",
+   "value": 40.8,
+   "prior": null,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "release"
+  },
+  {
+   "name": "Revenue growth y/y",
+   "unit": "%",
+   "value": 13.0,
+   "prior": null,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "release"
+  }
+ ],
+ "metrics": {
+  "Revenue": {
+   "value": 1889.0,
+   "year_ago": null,
+   "unit": "mn"
+  },
+  "Revenue growth y/y": {
+   "value": null,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Gross margin": {
+   "value": 0.7347803070407624,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Operating margin": {
+   "value": 0.42138697723663315,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Opex in % of revenue": {
+   "value": 0.31339332980412915,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Net margin": {
+   "value": 0.32292218104817366,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Free cash flow margin": {
+   "value": 0.4113287453679195,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Days sales outstanding": {
+   "value": 97.50344097406035,
+   "year_ago": null,
+   "unit": "days"
+  },
+  "Diluted EPS": {
+   "value": null,
+   "year_ago": null,
+   "unit": "usd"
+  },
+  "Cash and short-term investments": {
+   "value": 2448.0,
+   "year_ago": null,
+   "unit": "mn"
+  },
+  "Net cash (debt)": {
+   "value": -4903.0,
+   "year_ago": null,
+   "unit": "mn"
+  },
+  "Current ratio": {
+   "value": 1.7396846695739685,
+   "year_ago": null,
+   "unit": "x"
+  },
+  "Share count": {
+   "value": 177.542987,
+   "year_ago": null,
+   "unit": "mn"
+  }
+ },
+ "fc": {
+  "matched": 30,
+  "total": 39,
+  "unmatched": [
+   {
+    "section": "Summary",
+    "text": "40.8"
+   },
+   {
+    "section": "Summary",
+    "text": "43.4"
+   },
+   {
+    "section": "Summary",
+    "text": "42.1"
+   },
+   {
+    "section": "Summary",
+    "text": "41.1"
+   },
+   {
+    "section": "Summary",
+    "text": "33.4"
+   },
+   {
+    "section": "Theses",
+    "text": "$437 million"
+   },
+   {
+    "section": "Theses",
+    "text": "43.4"
+   },
+   {
+    "section": "Theses",
+    "text": "40.8"
+   },
+   {
+    "section": "Theses",
+    "text": "33.4"
+   }
+  ]
+ },
+ "sources": {
+  "release": "https://www.sec.gov/Archives/edgar/data/1059556/000162828026008788/a4q25earningsrelease.htm",
+  "release_filed": "2026-02-18",
+  "tenq": null
+ }
+}

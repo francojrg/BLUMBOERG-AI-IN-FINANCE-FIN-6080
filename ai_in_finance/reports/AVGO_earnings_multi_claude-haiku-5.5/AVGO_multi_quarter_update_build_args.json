@@ -2,9 +2,9 @@
   "ticker_symbol": "AVGO",
   "fyear": "2025",
   "save_dir": "../reports/AVGO_earnings_multi_claude-haiku-5.5",
-  "headline": "Semiconductor revenue grew 52%, 79% and 127% in Q1-Q3 FY2026, gross margin held at about 68-70%, and FY2026 consensus revenue stayed near $106 billion.",
-  "summary": "Broadcom's first three fiscal 2026 quarters (ended February 1, May 3 and August 2, 2026) delivered revenue of $19,311 million, $22,187 million and $29,591 million, up 29%, 48% and 86% year on year [1][2]. Semiconductor revenue grew 52%, 79% and 127%, and AI semiconductor revenue reached $16.7 billion in Q3, up 221% [1]. GAAP gross margin stayed between 68% and 70% in every quarter [2], above the 66% signpost. Infrastructure software grew 1%, 9% and 29%, but the releases reviewed do not give software operating income, so the software signpost cannot be measured directly [1]. Consensus FY2026 revenue of $105,978 million [3] matches the annual baseline of $105,981 million [4]. Net debt fell from $48,958 million at FY2025 year end to $35,444 million at the Q3 balance sheet date [2][3]. All four theses are intact or strengthened, and none has reached an invalidation level. The new concern is customer financing: the AI XPV platform carries a backstop with maximum exposure of about $29 billion [2]. Thesis statuses carry forward from the earlier update [4] unless new evidence changes them.",
-  "results_commentary": "Q1 FY2026 (ended February 1, 2026) was the first quarter after the annual report. Revenue rose 29% to $19,311 million [1]. Semiconductor revenue grew 52% to $12,515 million, driven by custom AI accelerators and AI networking, while infrastructure software was almost flat, up 1% to $6,796 million [1][2]. GAAP operating margin was 44% against 42% a year earlier [2]. Two items held the quarter back. R&D rose 32% to $2,965 million, mainly on higher stock-based compensation, and software revenue barely grew [2]. The 10-Q also shows $1,755 million of upfront license revenue inside products revenue, which is recognised at a point in time and does not repeat evenly [2].\n\nQ2 FY2026 (ended May 3, 2026) accelerated. Revenue rose 48% to $22,187 million, and semiconductor revenue rose 79% to $15,009 million [1]. AI semiconductor revenue was $10.8 billion, up 143% [1]. Software growth improved to 9% to $7,178 million [1]. GAAP operating margin reached 49% against 39% [2]. Free cash flow was $10,262 million, up 60% [1]. Two items weakened. The top five end customers accounted for about 45% of revenue, against 40% a year earlier, and the single distributor customer accounted for 42% against 29% [2]. Diluted share count was 4,758 million at the quarter end, up from 4,722 million a year earlier [3], despite $600 million of Q2 repurchases [2].\n\nQ3 FY2026 (ended August 2, 2026) was the strongest quarter. Revenue rose 86% to $29,591 million, and semiconductor revenue rose 127% to $20,839 million [1]. Software revenue grew 29% to $8,752 million, but the release does not give the driver of that step-up [1]. GAAP gross margin was 69% against 67% a year earlier, even though products made up 82% of revenue against 70% [2]. GAAP operating income rose 171% to $15,955 million [2]. Days sales outstanding rose to 42 from 37 [3], and the 10-Q shows $5,641 million of senior notes repurchased [2]. The Q4 guide is $34.8 billion of revenue (+93%) and a 66% non-GAAP operating margin [1], down from Q3 non-GAAP operating margin of 68% on an illustrative basis (non-GAAP operating income of $20.1 billion over $29.6 billion) [1]. The release does not give the reason. The annual filing says AI rack sales compress gross margin [4].",
+  "headline": "Through Q3 FY2026, AI semiconductor growth accelerated to 127% and gross margin held near 69%, while software growth stayed too weak to test thesis T2.",
+  "summary": "Broadcom's first three quarters of fiscal 2026 show revenue of $71,089 million for nine months, up 55.0% y/y (derived from [2]; prior-year nine months $45,872 million). Semiconductor revenue rose 127% to $20,839 million in Q3 [1]. Gross margin stayed between 68.1% and 69.5% in each quarter [2][3], above the 66% signpost. Software is the open point: revenue grew 1%, 9% and 29% in Q1 to Q3 [2][1], and software operating income was not disclosed, so the T2 signpost cannot be tested. The tracker records T2 as weakened in all three quarters. Consensus FY2027 EPS of $19.27 still clears the $19 signpost, but 30-day revisions turned negative [3]. The reverse DCF now implies 28.9% annual revenue growth for ten years, up from 26.6% at the annual report, because enterprise value rose to about $1.68 trillion [3]. The main new risk is the AI XPV platform: a backstop with a maximum potential liability of about $29 billion, undiscounted, against net debt of $35,444 million [2][3].",
+  "results_commentary": "Revenue accelerated each quarter. Revenue rose 29% to $19,311 million in Q1 FY2026, 48% to $22,187 million in Q2 and 86% to $29,591 million in Q3 (growth rates as stated in [1][2]). Q2 and Q3 revenue came in above the guidance given one quarter earlier: about $22.0 billion for Q2 and about $29.4 billion for Q3 [1]. Semiconductor growth drove the acceleration: semiconductor revenue rose 52% to $12,515 million, then 79% to $15,009 million, then 127% to $20,839 million [2][1]. AI semiconductor revenue reached $8.4 billion, $10.8 billion and $16.7 billion. Upfront license revenue inside product revenue was $1,755 million in Q1 and $1,964 million in Q2, which flatters the reported growth [2]; the Q3 extract does not split it out.\n\nMargins rose with the mix. GAAP operating margin was 44%, 49% and 54% in the three quarters, against 42%, 39% and 37% a year earlier [2][1]. Non-GAAP operating margin was 67.9% in Q3 (derived: 20,095 / 29,591) [1]. Gross margin held at 68.1%, 69.5% and 69.1% [2][3]. Non-GAAP EPS was $2.05, $2.44 and $3.32, up 28%, 54% and 96% y/y, and each quarter beat the consensus estimate by 1.3% to 2.5% [1][3]. Free cash flow was $8,010 million, $10,262 million and $13,665 million [1][2]. Q4 guidance is a non-GAAP operating margin of about 66%, flat year on year and below the 67.9% achieved in Q3. The 10-K had flagged AI rack mix as a margin pressure [4]; the Q4 guide is the first sign of that in the numbers.\n\nWhat deteriorated was customer concentration and receivables. One distributor customer accounted for 42% of net revenue in Q1 and Q2, against 29% a year earlier. The top five end customers were about 50% in Q1 and 45% in Q2, against 40% [2]. Days sales outstanding rose to 42 in Q3 from 37 a year earlier [3]. Share count rose 1.1% y/y to 4,774 million in Q3 [3], although buybacks of $7.85 billion in Q1 and $0.6 billion in Q2 were large [2]. The releases give quarter ends of 3 May 2026 for Q2 and 2 August 2026 for Q3, not the 30 April and 31 July used in the brief; this update uses the release dates.",
   "thesis_check": [
     {
       "thesis": "T1: AI demand keeps semiconductor revenue growing fast enough to support consensus FY2026 revenue of about $106 billion.",
@@ -15,29 +15,43 @@
         "Q3 FY2026": "strengthened"
       },
       "current_status": "strengthened",
-      "evidence": "Semiconductor revenue grew 52% in Q1, 79% in Q2 and 127% in Q3 [1], each well above the 20% interim invalidation level. Consensus FY2026 revenue is $105,978 million [3], against $105,981 million in the annual baseline [4]. The Q4 guide of $34.8 billion [1] comes on top of nine-month total revenue of $71,089 million [2], so the full year is tracking close to the $106 billion consensus."
+      "evidence": "Semiconductor revenue grew 52% to $12,515 million in Q1, 79% to $15,009 million in Q2 and 127% to $20,839 million in Q3 [2][1]; each quarter is above the 40% signpost and above the 20% interim floor. Consensus FY2026 revenue is $105,966.2 million, growth +65.9% [3], so the FY2026 consensus cut test is not triggered.",
+      "from_records": [
+        "Q1 FY2026",
+        "Q2 FY2026",
+        "Q3 FY2026"
+      ]
     },
     {
       "thesis": "T2: Infrastructure software keeps its high margin as the subscription transition continues.",
       "signpost": "Software operating income growth of at least 25% in the fiscal 2026 10-K, due by early December 2026; invalidation below 10% growth.",
       "statuses": {
-        "Q1 FY2026": "intact",
-        "Q2 FY2026": "intact",
-        "Q3 FY2026": "strengthened"
+        "Q1 FY2026": "weakened",
+        "Q2 FY2026": "weakened",
+        "Q3 FY2026": "weakened"
       },
-      "current_status": "strengthened",
-      "evidence": "Software revenue grew 1% in Q1, 9% in Q2 and 29% in Q3 [1]. The releases reviewed do not disclose software segment operating income, so the 25% signpost cannot yet be tested [1]. The Q3 strengthened status rests on the revenue acceleration and should be re-checked against segment operating income when it is available in the fiscal 2026 10-K [4]."
+      "current_status": "weakened",
+      "evidence": "Infrastructure software revenue grew 1% to $6,796 million in Q1, 9% to $7,178 million in Q2 and 29% to $8,752 million in Q3 [2][1]; software operating income was not disclosed in any quarter, so the 25% signpost cannot be tested. Tracker statuses are weakened in all three quarters; earlier thesis log entries (intact, intact, strengthened) differ and are superseded by the binding tracker records [4].",
+      "from_records": [
+        "Q1 FY2026",
+        "Q2 FY2026",
+        "Q3 FY2026"
+      ]
     },
     {
       "thesis": "T3: Gross margin holds near 68% even as AI rack sales grow, so the margin expansion lasts.",
-      "signpost": "Reported gross margin of at least 66% in each fiscal 2026 quarter; invalidation below 63%.",
+      "signpost": "Reported gross margin of at least 66% in each fiscal 2026 quarter, reviewed quarterly from the first quarter of fiscal 2026; invalidation below 63%.",
       "statuses": {
         "Q1 FY2026": "intact",
-        "Q2 FY2026": "strengthened",
-        "Q3 FY2026": "strengthened"
+        "Q2 FY2026": "intact",
+        "Q3 FY2026": "intact"
       },
-      "current_status": "strengthened",
-      "evidence": "GAAP gross margin was 68% in Q1, 69% in Q2 and 69% in Q3 as stated in the 10-Qs [2], each above the 66% signpost and far above the 63% invalidation level. In Q3, products reached 82% of revenue against 70% a year earlier and gross margin still rose to 69% from 67% [2], which tests the compression the annual filing expected [4]. No gross margin guidance was given for Q4 [1]."
+      "current_status": "intact",
+      "evidence": "GAAP gross margin was 68.1% in Q1, 69.5% (69.0% as stated in the 10-Q) in Q2 and 69.1% in Q3, against 68.0%, 68.0% and 67.1% a year earlier [2][3]. Q3 status is set by this update because the tracker record for Q3 was truncated; the margin is 3.1 points above the 66% signpost (derived), but Q4 guidance of about 66% non-GAAP operating margin, flat y/y, leaves no room for expansion [1].",
+      "from_records": [
+        "Q1 FY2026",
+        "Q2 FY2026"
+      ]
     },
     {
       "thesis": "T4: Earnings estimates keep rising, so the current valuation stays supported by consensus rather than requiring a higher growth rate.",
@@ -48,12 +62,32 @@
         "Q3 FY2026": "intact"
       },
       "current_status": "intact",
-      "evidence": "FY2027 EPS consensus is $19.33 [3], down 1.0% over 90 days, with 2 analysts raising and none cutting in the last 30 days [3]. It sits 1.7% above the $19 floor, and the analyst range runs from $17.47 to $22.44 [3]. FY2026 EPS consensus is $11.65 against $11.62 90 days earlier [3]. At $300.86 the forward P/E is 25.8x on FY2026 [3], well below the 40x invalidation level. All four last quarters beat EPS estimates by 1.3% to 4.4% [3]."
+      "evidence": "FY2027 EPS consensus is $19.27, against $19.32 90 days ago (-0.3%), with 0 raised and 2 cut in the last 30 days [3]; headroom over the $19 signpost is 1.4% (derived). Forward P/E is 16.3x on FY2027 and 26.9x on FY2026 [3], well below the 40x invalidation level. Q3 non-GAAP EPS of $3.32 beat the $3.24 estimate [3][1].",
+      "from_records": [
+        "Q1 FY2026",
+        "Q2 FY2026"
+      ]
     }
   ],
-  "risk_update": "Concentration risk has materialised. The top five end customers were about 50% of revenue in Q1 and 45% in Q2, against 40% a year earlier, and one distributor customer was 42% against 29% [2]. A new risk is the AI XPV platform. In June 2026 Broadcom launched it with an initial $35 billion tranche led by a financial partner, and it carries a backstop of up to about $29 billion undiscounted, with no amounts paid [2]. In a customer default, the backstop liability is the gap between 85% of the outstanding lease amount and the value of the racks [2]. The filing says customers' access to financing is a risk to demand [2]. Eased risks: total debt fell to $59,419 million at Q3 from $65,136 million at FY2025 year end, and net cash debt improved to $35,444 million [2][3]. Margin risk has not materialised so far, since GAAP gross margin held at 68-70% [2]. Not updated from the releases: the global minimum tax and the VMware tax exposure.",
-  "outlook": "Management guides Q4 FY2026 revenue to about $34.8 billion (+93%) and non-GAAP operating margin to about 66% [1]. Consensus FY2026 revenue of $105,978 million [3] is consistent with the year to date plus that guide. FY2027 consensus is $174,745 million of revenue (+64.9%) and $19.33 of EPS, at 15.6x forward earnings [3]. The reverse DCF implies 26.6% annual revenue growth for ten years at the current enterprise value [2], so the consensus path is well above the market-implied path after FY2027. Watch for: the fiscal 2026 10-K in December 2026, where the software operating income signpost (25%) and the semiconductor signpost (40%) are tested; Q4 gross margin against the 66% floor; top-five customer share, which was not reported for Q3 in the 10-Q extract reviewed; the AI XPV backstop if the customer's lease payments slip; and FY2027 EPS consensus against the $19 floor. This view is wrong if FY2027 EPS consensus falls below $19 or if semiconductor growth drops below 20% in any quarter.",
+  "risk_update": "Customer concentration materialised as the 10-K expected. One distributor customer took 42% of net revenue in Q1 and Q2 FY2026, against 29% a year earlier, and the top five end customers rose to about 50% in Q1 and 45% in Q2, against 40% [2]. A new risk is financing: in June 2026 Broadcom launched the AI XPV platform with a $35 billion initial tranche and a backstop with a maximum potential liability of about $29 billion, undiscounted, if all racks are deployed; no amounts have been paid under it [2]. This ties Broadcom's balance sheet to its customers' ability to fund AI capacity, which the 10-K flagged as a credit risk [4]. Software risk materialised: growth of 1%, 9% and 29% in Q1 to Q3 leaves the T2 margin case unproven [2][1]. The gross margin compression from AI racks has not appeared yet; the Q4 guide of about 66% non-GAAP operating margin is the first sign of it [1]. Supply concentration on TSMC and the global minimum tax [4] were not updated in the 10-Q extracts and are unchanged.",
+  "outlook": "Q4 FY2026 guidance is revenue of about $34.8 billion (+93% y/y) and AI semiconductor revenue of $21.7 billion (+236%) [1]. The FY2026 consensus of $105,966.2 million [3] is now below the run-rate implied by Q3 plus Q4 guidance, so near-term estimate risk is to the upside on revenue, but 30-day EPS revisions show 2 cuts and 0 raises for FY2027 [3]. Consensus FY2027 EPS of $19.27 leaves 1.4% headroom over the $19 signpost [3]. The next test is the FY2026 10-K due by early December 2026: semiconductor growth of at least 40% (on track) and software operating income growth of at least 25% (not yet disclosed). Watch for whether software operating income is disclosed, whether the distributor share falls from 42%, and whether the AI XPV backstop grows beyond the initial $35 billion tranche.",
   "company_kpis": [
+    {
+      "name": "Total net revenue",
+      "unit": "USD mn",
+      "good_direction": "up",
+      "values": {
+        "Q1 FY2026": 19311,
+        "Q2 FY2026": 22187,
+        "Q3 FY2026": 29591
+      },
+      "prior_values": {
+        "Q1 FY2026": 14916,
+        "Q2 FY2026": 15004,
+        "Q3 FY2026": 15952
+      },
+      "source": "10-Q MD&A [2]; Q3 release [1]"
+    },
     {
       "name": "Semiconductor solutions revenue",
       "unit": "USD mn",
@@ -68,7 +102,7 @@
         "Q2 FY2026": 8408,
         "Q3 FY2026": 9166
       },
-      "source": "[1] earnings releases; prior-year quarters from the same releases"
+      "source": "10-Q MD&A [2]; Q3 release [1]"
     },
     {
       "name": "Infrastructure software revenue",
@@ -84,55 +118,39 @@
         "Q2 FY2026": 6596,
         "Q3 FY2026": 6786
       },
-      "source": "[1] earnings releases"
+      "source": "10-Q MD&A [2]; Q3 release [1]"
     },
     {
-      "name": "GAAP gross margin (as stated in 10-Q)",
+      "name": "GAAP gross margin (as stated)",
       "unit": "%",
       "good_direction": "up",
       "values": {
-        "Q1 FY2026": 68,
+        "Q1 FY2026": 68.1,
         "Q2 FY2026": 69,
-        "Q3 FY2026": 69
+        "Q3 FY2026": 69.1
       },
       "prior_values": {
         "Q1 FY2026": 68,
         "Q2 FY2026": 68,
-        "Q3 FY2026": 67
+        "Q3 FY2026": 67.1
       },
-      "source": "[2] 10-Q MD&A percentage of net revenue table"
+      "source": "Quarter records from 10-Q [2] and Yahoo Finance [3]"
     },
     {
-      "name": "Free cash flow",
+      "name": "GAAP operating income",
       "unit": "USD mn",
       "good_direction": "up",
       "values": {
-        "Q1 FY2026": 8010,
-        "Q2 FY2026": 10262,
-        "Q3 FY2026": 13665
+        "Q1 FY2026": 8563,
+        "Q2 FY2026": 10788,
+        "Q3 FY2026": 15955
       },
       "prior_values": {
-        "Q1 FY2026": 6013,
-        "Q2 FY2026": 6411,
-        "Q3 FY2026": 7024
+        "Q1 FY2026": 6260,
+        "Q2 FY2026": 5829,
+        "Q3 FY2026": 5887
       },
-      "source": "[1] earnings releases"
-    },
-    {
-      "name": "GAAP diluted EPS",
-      "unit": "USD",
-      "good_direction": "up",
-      "values": {
-        "Q1 FY2026": 1.5,
-        "Q2 FY2026": 1.91,
-        "Q3 FY2026": 2.68
-      },
-      "prior_values": {
-        "Q1 FY2026": 1.14,
-        "Q2 FY2026": 1.03,
-        "Q3 FY2026": 0.85
-      },
-      "source": "[1] earnings releases"
+      "source": "10-Q MD&A [2]; Q3 release [1]"
     }
   ]
 }

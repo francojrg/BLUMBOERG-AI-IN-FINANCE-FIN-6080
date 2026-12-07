@@ -588,12 +588,21 @@ def backtest(prices, tickers, current_w, lookback_years=3, rebalance="QE", rf=0.
               "HRP": cap_weights(hrp(cov.values, hist.corr().values), cap)}
         period = r.loc[(r.index > d) & (r.index <= dates[i + 1])]
         for k, ww in ws.items():
-            tc = 0.0 if prev[k] is None else np.abs(ww - prev[k]).sum() * cost_bps / 1e4
-            turnover[k] += 0.0 if prev[k] is None else np.abs(ww - prev[k]).sum() / 2
-            prev[k] = ww
-            pr = (period * ww).sum(axis=1)
-            if len(pr):
-                pr.iloc[0] -= tc
+            # Zwischen den Stichtagen wird gehalten: die Gewichte laufen mit den Kursen mit. Umgeschichtet (und mit
+            # Kosten belastet) wird am Stichtag von den mitgelaufenen Gewichten auf die neuen Zielgewichte; deshalb
+            # haben auch feste Zielgewichte (Current, Equal weight) Umschlag.
+            ww = np.asarray(ww, float)
+            trade = 0.0 if prev[k] is None else float(np.abs(ww - prev[k]).sum())
+            turnover[k] += trade / 2
+            if not len(period):
+                prev[k] = ww
+                continue
+            vals = (1 + period).cumprod() * ww                 # Wert je Titel, Start = Zielgewicht
+            pv = vals.sum(axis=1)
+            pr = pv.pct_change()
+            pr.iloc[0] = pv.iloc[0] - 1.0
+            pr.iloc[0] -= trade * cost_bps / 1e4
+            prev[k] = (vals.iloc[-1] / pv.iloc[-1]).values     # mitgelaufene Gewichte am Periodenende
             daily[k].append(pr)
     curves, stats = {}, {}
     bench_r = bench.loc[(bench.index > dates[0]) & (bench.index <= dates[-1])]

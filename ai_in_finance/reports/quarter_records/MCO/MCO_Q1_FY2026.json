@@ -1,0 +1,135 @@
+{
+ "ticker": "MCO",
+ "label": "Q1 FY2026",
+ "end": "2026-03-31",
+ "release_date": "2026-04-22",
+ "fyear": "2025",
+ "book_fy": "2025",
+ "created": "2026-12-06T13:56",
+ "model": "anthropic/claude-haiku-5.5",
+ "cost": 0.0031979,
+ "headline": "Q1 2026: 8% revenue growth and 44.3% operating margin, but payouts now exceed free cash flow, weakening the deleveraging thesis.",
+ "summary": "Q1 2026 revenue rose 8% to $2,079 million (6% organic constant currency), with operating margin at 44.3% (prior 44.0%) and adjusted operating margin at 53.2%. MIS revenue grew 8% to $1,153 million, with Corporate Finance up 12%. MA revenue rose 8% to $926 million and ARR grew 8% to $3,607 million. Free cash flow was $844 million, a 40.6% margin (derived: 844/2,079), while $1.7 billion was returned to shareholders. Operating and SG&A expenses rose 8%, including a one-off international non-income tax reserve.",
+ "guidance": "Full-year revenue growth guidance (high-single-digit) and Adjusted Diluted EPS ($16.40-$17.00) were unchanged. Operating margin guidance was narrowed to approximately 45% (from 45%-46%), diluted EPS was raised to $16.00-$16.60 (from $15.00-$15.60), and share repurchases were raised to approximately $2.5 billion (from approximately $2.0 billion).",
+ "narrative": [
+  "Management frames Q1 as a record quarter for both MIS and MA, with strong operating leverage.",
+  "Investment-grade issuance was strong, driven by jumbo deals and AI-related financing from hyperscalers, while leveraged loan revenue fell 13%.",
+  "Capital returns were accelerated, with $1.5 billion in buybacks and $185 million in dividends in the quarter.",
+  "The $3 million-equivalent (3%) reserve for an international non-income tax obligation weighed on reported expenses and margins.",
+  "Christina Kosmowski was named CEO of Moody's Analytics, effective June 2026."
+ ],
+ "risks": [],
+ "theses": [
+  {
+   "id": "T1",
+   "status": "intact",
+   "evidence": ""
+  }
+ ],
+ "kpis": [
+  {
+   "name": "Operating margin",
+   "unit": "%",
+   "value": 44.3,
+   "prior": 44.0,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "release"
+  },
+  {
+   "name": "Revenue growth y/y",
+   "unit": "%",
+   "value": 8.0,
+   "prior": null,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "release"
+  },
+  {
+   "name": "Free cash flow margin",
+   "unit": "%",
+   "value": 40.6,
+   "prior": 34.9,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "release"
+  }
+ ],
+ "metrics": {
+  "Revenue": {
+   "value": 2079.0,
+   "year_ago": null,
+   "unit": "mn"
+  },
+  "Revenue growth y/y": {
+   "value": null,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Gross margin": {
+   "value": 0.7445887445887446,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Operating margin": {
+   "value": 0.45646945646945647,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Opex in % of revenue": {
+   "value": 0.2881192881192881,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Net margin": {
+   "value": 0.3179413179413179,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Free cash flow margin": {
+   "value": 0.40596440596440597,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Days sales outstanding": {
+   "value": 89.46801346801347,
+   "year_ago": null,
+   "unit": "days"
+  },
+  "Diluted EPS": {
+   "value": null,
+   "year_ago": null,
+   "unit": "usd"
+  },
+  "Cash and short-term investments": {
+   "value": 1510.0,
+   "year_ago": null,
+   "unit": "mn"
+  },
+  "Net cash (debt)": {
+   "value": -5803.0,
+   "year_ago": null,
+   "unit": "mn"
+  },
+  "Current ratio": {
+   "value": 1.1567389514136701,
+   "year_ago": null,
+   "unit": "x"
+  },
+  "Share count": {
+   "value": 174.676438,
+   "year_ago": null,
+   "unit": "mn"
+  }
+ },
+ "fc": {
+  "matched": 35,
+  "total": 35,
+  "unmatched": []
+ },
+ "sources": {
+  "release": "https://www.sec.gov/Archives/edgar/data/1059556/000162828026026383/a1q26earningsrelease.htm",
+  "release_filed": "2026-04-22",
+  "tenq": "https://www.sec.gov/Archives/edgar/data/1059556/000162828026026848/mco-20260331.htm"
+ }
+}

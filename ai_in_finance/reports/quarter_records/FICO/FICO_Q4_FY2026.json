@@ -1,0 +1,195 @@
+{
+ "ticker": "FICO",
+ "label": "Q4 FY2026",
+ "end": "2026-09-30",
+ "release_date": "2026-11-04",
+ "fyear": "2026",
+ "book_fy": "2026",
+ "created": "2026-12-04T15:48",
+ "model": "anthropic/claude-haiku-5.5",
+ "cost": 0.006863899999999999,
+ "headline": "Scores pricing drove 27% revenue growth, but debt rose to 4.2x operating income as FY26 buybacks ran about 2.9x free cash flow.",
+ "summary": "Revenue rose 27.4% to 657.0 (year-ago 515.8; derived). Scores revenue grew 32.8% to 413.8 (derived) on B2B unit pricing while mortgage volume fell. Software revenue grew 19% to 243.2 and ARR grew 14%, with platform ARR up 72% and non-platform ARR down 18%. Free cash flow was 284.3, a 43.3% margin. The 44.7% operating margin excludes the 27.3 restructuring charge; the GAAP margin is 40.6% (derived). Total debt was 5,259.1 (derived), 4.2x FY26 GAAP operating income (derived). FY26 buybacks were 3,046.0 against FY26 free cash flow of 1,034.4.",
+ "guidance": "No FY2027 guidance was given. Management withheld it because the bespoke mortgage pricing transition and originations outlook are unresolved.",
+ "narrative": [
+  "The company is moving to bespoke mortgage originations pricing, with the FICO Preferred Program already having several announced deals.",
+  "Programs covering calendar 2027 are still being negotiated, so outcomes remain uncertain.",
+  "Elevated interest rates and affordability challenges keep mortgage originations below historical norms.",
+  "A committed workforce reduction drove a 27 million restructuring charge, and a 65 million accrual was taken for a proposed Scores antitrust class-action settlement."
+ ],
+ "risks": [
+  "Debt-funded buybacks: total debt rose to about 5.26bn and FY26 buybacks were about 2.9x free cash flow, which could keep leverage above the 4.0x signpost.",
+  "Mortgage pricing transition and below-normal originations: no FY2027 guidance, and Scores growth relies on unit pricing while B2C grew only 3%.",
+  "Non-platform software ARR fell 18%, and the 65 million Scores antitrust settlement accrual adds legal and reputational exposure."
+ ],
+ "theses": [
+  {
+   "id": "T1",
+   "status": "strengthened",
+   "evidence": "Scores revenue grew 32.8% y/y (derived; 413.8 vs 311.6), well above the 5% signpost, driven by B2B unit price up 39% even as mortgage volume declined. B2C grew only 3%, so the growth is concentrated in mortgage pricing."
+  },
+  {
+   "id": "T2",
+   "status": "weakened",
+   "evidence": "Free cash flow margin (43.3%) and operating margin (44.7%) cleared their milestones, but total debt rose to 5,259.1 (derived), about 4.2x FY26 GAAP operating income of 1,265.7, above the 4.0x signpost. FY26 buybacks of 3,046.0 were about 2.9x free cash flow of 1,034.4 (derived), so buybacks did not slow."
+  },
+  {
+   "id": "T3",
+   "status": "intact",
+   "evidence": "Revenue growth of 27.4% is well above the 10% milestone. The FY2027 consensus test cannot be checked because no consensus figure or FY2027 guidance is in the data, and growth depends on a pricing transition that is still unresolved."
+  },
+  {
+   "id": "T4",
+   "status": "intact",
+   "evidence": "Software ARR grew 14%, matching the FY2026 rate the signpost cites, and platform ARR grew 72% against non-platform ARR down 18%, with dollar-based net retention at 112%. The gross margin of 86.9% clears the 60% proxy, but the Software segment margin is not disclosed, so the 30% test remains open."
+  }
+ ],
+ "kpis": [
+  {
+   "name": "Revenue growth y/y",
+   "unit": "%",
+   "value": 27.4,
+   "prior": null,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "release"
+  },
+  {
+   "name": "Free cash flow margin",
+   "unit": "%",
+   "value": 43.3,
+   "prior": 40.9,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "release"
+  },
+  {
+   "name": "Operating margin",
+   "unit": "%",
+   "value": 44.7,
+   "prior": 48.1,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "release"
+  },
+  {
+   "name": "Gross margin",
+   "unit": "%",
+   "value": 86.9,
+   "prior": 82.3,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "release"
+  }
+ ],
+ "metrics": {
+  "Revenue": {
+   "value": 657.049,
+   "year_ago": 515.751,
+   "unit": "mn"
+  },
+  "Revenue growth y/y": {
+   "value": 0.2739655376334704,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Gross margin": {
+   "value": 0.8691071746551627,
+   "year_ago": 0.8232170175142656,
+   "unit": "pct"
+  },
+  "Operating margin": {
+   "value": 0.44721930936657694,
+   "year_ago": 0.4810034299497238,
+   "unit": "pct"
+  },
+  "Opex in % of revenue": {
+   "value": 0.4218878652885858,
+   "year_ago": 0.3422135875645418,
+   "unit": "pct"
+  },
+  "Net margin": {
+   "value": 0.26628759803302343,
+   "year_ago": 0.30055976624378816,
+   "unit": "pct"
+  },
+  "Free cash flow margin": {
+   "value": 0.4327546347380485,
+   "year_ago": 0.40880967753819186,
+   "unit": "pct"
+  },
+  "Days sales outstanding": {
+   "value": 83.50684043351409,
+   "year_ago": 93.36378989085817,
+   "unit": "days"
+  },
+  "Diluted EPS": {
+   "value": null,
+   "year_ago": null,
+   "unit": "usd"
+  },
+  "Cash and short-term investments": {
+   "value": 217.599,
+   "year_ago": 134.136,
+   "unit": "mn"
+  },
+  "Net cash (debt)": {
+   "value": -5060.321,
+   "year_ago": -2940.742,
+   "unit": "mn"
+  },
+  "Current ratio": {
+   "value": 0.9912764462962681,
+   "year_ago": 0.8303727560158499,
+   "unit": "x"
+  },
+  "Share count": {
+   "value": 21.381,
+   "year_ago": 23.763783,
+   "unit": "mn"
+  }
+ },
+ "fc": {
+  "matched": 36,
+  "total": 44,
+  "unmatched": [
+   {
+    "section": "Summary",
+    "text": "32.8%"
+   },
+   {
+    "section": "Summary",
+    "text": "40.6%"
+   },
+   {
+    "section": "Summary",
+    "text": "5,259.1"
+   },
+   {
+    "section": "Theses",
+    "text": "32.8%"
+   },
+   {
+    "section": "Theses",
+    "text": "5%"
+   },
+   {
+    "section": "Theses",
+    "text": "10%"
+   },
+   {
+    "section": "Theses",
+    "text": "60%"
+   },
+   {
+    "section": "Theses",
+    "text": "5,259.1"
+   }
+  ]
+ },
+ "sources": {
+  "release": "https://www.sec.gov/Archives/edgar/data/814547/000081454726000037/exhibit991erq42026.htm",
+  "release_filed": "2026-11-04",
+  "tenq": null
+ }
+}

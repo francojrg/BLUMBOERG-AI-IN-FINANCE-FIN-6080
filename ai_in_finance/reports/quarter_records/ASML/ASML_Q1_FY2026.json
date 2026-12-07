@@ -1,0 +1,156 @@
+{
+ "ticker": "ASML",
+ "label": "Q1 FY2026",
+ "end": "2026-03-31",
+ "release_date": "2026-04-15",
+ "fyear": "2025",
+ "book_fy": "2025",
+ "created": "2026-12-04T15:45",
+ "model": "anthropic/claude-haiku-5.5",
+ "cost": 0.0025963,
+ "headline": "Q1 2026: gross margin held at 53.0%, sales fell sequentially, and cash and free cash flow weakened.",
+ "summary": "Q1 2026 net sales were €8,766.9m (€8.8bn) and gross margin was 53.0%, at the high end of guidance. Net income was €2,757m and basic EPS €7.15. Sales fell 9.8% q/q from €9,718m (derived: (8,766.9 − 9,718) / 9,718). New lithography system units dropped to 67 from 94, while Installed Base Management sales rose to €2,488m from €2,134m. Cash and short-term investments fell to €8,376m from €13,322m, and Yahoo Finance computes a free cash flow margin of -29.7%. Year-ago figures were unavailable, so y/y revenue growth could not be verified and is not reported.",
+ "guidance": "Q2 2026 net sales are guided to €8.4–9.0bn with gross margin of 51–52%; FY2026 net sales are now expected at €36–40bn with gross margin of 51–53% (the release says 'now expect', but the prior range is not in the data). The thesis book's signpost cites a €34–39bn guidance range, which does not match the release.",
+ "narrative": [
+  "Management says AI-driven infrastructure spending is accelerating customers' capacity plans for 2026 and beyond.",
+  "Order intake is described as very strong, and customers have raised their short- and medium-term demand expectations.",
+  "Management expects 2026 to be another growth year for all businesses, with guidance now at €36–40bn.",
+  "The FY2026 guidance range is meant to accommodate potential outcomes of ongoing export-control discussions.",
+  "Share buybacks continued, with about €1.1bn repurchased in Q1 under the 2026–2028 program."
+ ],
+ "risks": [],
+ "theses": [
+  {
+   "id": "T1",
+   "status": "intact",
+   "evidence": "Q1 net sales were €8,766.9m, down 9.8% q/q (derived), and y/y growth could not be verified from the data. Management raised FY2026 guidance to €36–40bn and cited strong order intake, but the Q4 2026 signpost is not yet testable."
+  },
+  {
+   "id": "T2",
+   "status": "intact",
+   "evidence": "Gross margin was 53.0%, above the 50% signpost and at the high end of guidance; FY2026 gross margin guidance is 51–53%. EPS-versus-consensus could not be checked because no consensus data was provided."
+  },
+  {
+   "id": "T3",
+   "status": "intact",
+   "evidence": "The largest-customer share is disclosed only in the ann"
+  }
+ ],
+ "kpis": [
+  {
+   "name": "Gross margin",
+   "unit": "%",
+   "value": 53.0,
+   "prior": null,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "release"
+  }
+ ],
+ "metrics": {
+  "Revenue": {
+   "value": 8766.9,
+   "year_ago": null,
+   "unit": "mn"
+  },
+  "Revenue growth y/y": {
+   "value": null,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Gross margin": {
+   "value": 0.5298338067047645,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Operating margin": {
+   "value": 0.3601957362351572,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Opex in % of revenue": {
+   "value": 0.16963807046960727,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Net margin": {
+   "value": 0.3144441022482291,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Free cash flow margin": {
+   "value": -0.29747116996886014,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Days sales outstanding": {
+   "value": 45.70189006376256,
+   "year_ago": null,
+   "unit": "days"
+  },
+  "Diluted EPS": {
+   "value": null,
+   "year_ago": null,
+   "unit": "usd"
+  },
+  "Cash and short-term investments": {
+   "value": 8376.3,
+   "year_ago": null,
+   "unit": "mn"
+  },
+  "Net cash (debt)": {
+   "value": 5670.7,
+   "year_ago": null,
+   "unit": "mn"
+  },
+  "Current ratio": {
+   "value": 1.3596115930599368,
+   "year_ago": null,
+   "unit": "x"
+  },
+  "Share count": {
+   "value": 385.417665,
+   "year_ago": null,
+   "unit": "mn"
+  }
+ },
+ "fc": {
+  "matched": 26,
+  "total": 33,
+  "unmatched": [
+   {
+    "section": "Summary",
+    "text": "9.8%"
+   },
+   {
+    "section": "Guidance",
+    "text": "€34"
+   },
+   {
+    "section": "Guidance",
+    "text": "51"
+   },
+   {
+    "section": "Guidance",
+    "text": "51"
+   },
+   {
+    "section": "Theses",
+    "text": "9.8%"
+   },
+   {
+    "section": "Theses",
+    "text": "50%"
+   },
+   {
+    "section": "Theses",
+    "text": "51"
+   }
+  ]
+ },
+ "sources": {
+  "release": "https://www.sec.gov/Archives/edgar/data/937966/000162828026025147/pressreleasefinancialresul.htm",
+  "release_filed": "2026-04-15",
+  "tenq": null
+ }
+}

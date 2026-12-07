@@ -8,12 +8,27 @@ It runs locally on your own computer. Project for FIN 6080 AI in Finance (Univer
 
 All screenshots show the demo portfolio that ships with the repository: the holdings of Valley Forge Capital Management, rebuilt from its 13F filings with synthetic transactions. They were taken in dark mode on 4 December 2026; the app follows the light or dark setting of your system.
 
+## Why BLUMBÖRG
+
+**The customer.** A private investor who holds 10 to 30 individual stocks and reads an annual report at least occasionally.
+
+**The problem.** Personal investing is split across tools that do not know each other. A portfolio tracker (getquin, Parqet, Portseido, Finanzfluss Copilot) costs EUR 9 to 12 a month for analysing data that already sits in the broker's export, and it knows what you hold but not why. A research terminal such as Fiscal.ai (about EUR 20 a month) knows the company but not your position or your reasons. News is the same for every reader. Letters and filings of professional investors are scattered over fund websites and say nothing about your own holdings. A general chatbot has no portfolio, no memory of a thesis from one quarter to the next, and no check of the numbers it writes.
+
+**The value proposition.** One app on your own computer that replaces the tracker subscription and adds research, news and fund ideas on top, all tied to the same portfolio:
+
+- **Connected.** Every holding carries three to four investment theses. Quarterly results and headlines are checked against them, and a broken thesis lands in an action list.
+- **Checkable.** Every number in an AI-written text is traced to its source and marked green, yellow or red.
+- **Cheap and private.** About USD 0.50 a month in API fees for ten holdings, and portfolio data never leaves your computer.
+
+BLUMBÖRG does not replace the database of a research terminal; it replaces the reading.
+
 ## What it does
 
 | Layer | Functions | AI involved |
 | --- | --- | --- |
 | Portfolio | Imports weights, share counts or broker exports (Trade Republic, Scalable Capital, Smartbroker). Performance against a benchmark per year, dividends, ETF look-through, risk, stress tests and optimisation | None, pure Python |
-| Research | Annual report analysis, a thesis tracker with one record per quarter, earnings reviews and previews, news tracker, forecast model with an own price target, questions on any report | 13 agents, five of them in beta |
+| Research | Annual report analysis, a thesis tracker with one record per quarter, earnings reviews and previews, forecast model with an own price target, questions on any report | 13 agents in total, five of them in beta |
+| News | Collects the news on every holding from Finnhub, Yahoo Finance, Google News and SEC 8-K filings, removes duplicates and rates each item for relevance, direction and materiality. Related items are linked into stories, and a weekly digest names the themes that run across the portfolio. A second agent curates five to seven reads, podcasts and videos for your interests, portfolio and watchlist | News tracker and reading picks agents |
 | Funds | Holdings and quarterly trades of the funds you follow from their 13F filings, matched to your portfolio. Investor letters are stored locally and summarised | One model call per letter |
 | Decision | Weekly brief, an action list in three levels (decide, read up, calm), a workbench to resolve a broken thesis, "since your last visit" | Brief and workbench agents |
 
@@ -57,7 +72,7 @@ The **Agent brief** page shows what is still missing and leads to the next step.
 
 ### Step 3: start the first analysis
 
-Go to **Setup and automation**. Choose the portfolio **DEMO · Valley Forge (13F)** or upload your own file, press **Create plan**, check the cost estimate, then **Start analysis**. The run continues in the background. A full first run of the demo portfolio takes 1 to 1.5 hours and costs about USD 1 to 3; reports that already exist are not created again.
+Go to **Setup and automation** and choose the portfolio **DEMO · Valley Forge (13F)**. For your own portfolio, download the transaction history from your broker as a CSV file and upload it there; exports from Trade Republic, Scalable Capital and Smartbroker are recognised. Press **Create plan**, check the cost estimate, then **Start analysis**. The run continues in the background. A full first run of the demo portfolio takes 1 to 1.5 hours and costs about USD 1 to 3; reports that already exist are not created again.
 
 ![Start analysis](ai_in_finance/docs/img/03_start_analysis.png)
 
@@ -87,7 +102,7 @@ A detailed guide in German is in [`ai_in_finance/INSTALLATION.md`](ai_in_finance
 
 ![Company research](ai_in_finance/docs/img/08_company_research.png)
 
-**Company page.** Six tabs per company: Overview, Theses, Earnings, KPIs, Ratings & Forecast, Downloads. The overview shows the latest results, the key takeaways and the reasons behind the current status.
+**Company page.** Eight tabs per company: Overview, Theses, Earnings, KPIs, News, Ratings & Forecast, Valuation & Peers, Downloads. The overview shows the latest results, the key takeaways and the reasons behind the current status.
 
 ![Company page: overview](ai_in_finance/docs/img/09_company_page.png)
 
@@ -95,15 +110,19 @@ A detailed guide in German is in [`ai_in_finance/INSTALLATION.md`](ai_in_finance
 
 ![Company page: theses](ai_in_finance/docs/img/10_company_theses.png)
 
+**News.** The rated news for this company from the news desk, grouped by the thesis it supports or challenges, then analyst actions, then the rest. Each line is the app's own one-sentence finding with a link to the source and the share price move against the market on that day.
+
 **Ratings & Forecast.** Analyst consensus from Yahoo Finance, the funds that hold the stock, the vote of the investment committee, and a forecast model with three scenarios and an own price target.
 
 ![Company page: ratings and forecast](ai_in_finance/docs/img/11_company_ratings.png)
+
+**Valuation & Peers.** A reverse DCF with sliders shows which growth the current price assumes. Below it are the financial quality scores and the peer comparison: margins, growth, returns and multiples over four years against the peers that the Annual Report agent chose and justified.
 
 **Funds.** The funds on your list with their holdings from the latest 13F filing and their trades of the last quarter, sorted by fund. Two tables connect them to your portfolio: which funds own your stocks, and which stocks several funds own that you do not. Investor letters are downloaded from the funds' own websites, stored on your computer and summarised by the model; the app shows its own summary and a link to the source.
 
 ![Funds](ai_in_finance/docs/img/12_funds.png)
 
-**News.** Themes across the holdings, reads picked by an agent, bank research, podcasts and videos, and the rated news per holding.
+**News.** The news desk of the app, curated by AI. At the top are the themes that connect several holdings. Below, an agent picks the reads, podcasts and videos worth your time and says in one sentence why; it can only choose from real candidates and never invents a link. Next to it are the newest posts of the bank research and podcast sources you follow. The lower part shows the rated headlines per holding with the price reaction against the index and the running stories.
 
 ![News](ai_in_finance/docs/img/13_news.png)
 
@@ -121,7 +140,17 @@ Three variants wrote the same annual report for Amazon, Alphabet and Mastercard 
 | Agent with tools | 93.5% |
 | Agent with one round of self-correction | 99.8% |
 
-The check itself was tested with deliberately falsified numbers: it accepts 23% of them with the context match switched on (39% without). "Found in the sources" therefore means traceable, not proven correct. Details are in [`ai_in_finance/eval/`](ai_in_finance/eval/).
+The check itself was tested with deliberately falsified numbers: it accepts 23% of them with the context match switched on (39% without). "Found in the sources" therefore means traceable, not proven correct.
+
+Further tests, each with method and full tables in [`ai_in_finance/docs/EVIDENCE.md`](ai_in_finance/docs/EVIDENCE.md):
+
+- **Auditor for whole sentences.** A separate script judges each sentence of a report against the sources and must prove its verdict with a verbatim quote, which code then verifies. On 240 sentences from the six evaluation reports it supports 106 of 206 factual sentences, rejects 46 of 49 deliberately falsified ones and found one wrong ratio that the number check had missed. The 51% is a lower bound, not an error rate (section 9).
+- **Real broker data.** The importer was run on exports from Trade Republic, Scalable Capital and Smartbroker.
+- **Outside benchmark.** Anthropic's equity research plugin analysed Alphabet from the same filings; 43 key numbers were compared. Both reach the same conclusions; the comparison exposed two errors and one gap in BLUMBÖRG.
+- **Fund data.** Akre Capital's 13F for the third quarter of 2026 matches a second source in all 20 positions. A ticker check on 257 positions found 4 wrong and 20 missing tickers, which are corrected.
+- **Operation.** Two unattended runs for the ten demo holdings on 4 December produced 32 of 33 planned quarter records for USD 0.21.
+
+How AI output was checked and corrected while the app was built is logged in [`ai_in_finance/docs/AI_WORKFLOW_LOG.md`](ai_in_finance/docs/AI_WORKFLOW_LOG.md).
 
 Known limits:
 
@@ -130,32 +159,74 @@ Known limits:
 - A summary of an investor letter is the model's reading of the manager's opinion. Companies it names are kept only if the name appears in the letter text.
 - Features marked Beta in the app were not part of the evaluation.
 
+## Business model and running costs
+
+The portfolio layer costs nothing to run. The research layer uses Claude Haiku 5.5 through OpenRouter; all data comes from free sources.
+
+| Item | Cost per run | Runs per year, 10 holdings | Cost per month |
+| --- | --- | --- | --- |
+| Annual report | USD 0.10 | 10 | USD 0.08 |
+| Earnings review | USD 0.04 | 40 | USD 0.13 |
+| Quarter record (thesis status) | under USD 0.01 | 40 | USD 0.01 |
+| News, portfolio review and brief | USD 0.06 | 52 | USD 0.26 |
+| **Total** | | | **about USD 0.50** |
+
+The figures come from the pipeline logs and hold for this one model; a run on a second, larger model cost USD 3.10. Costs grow in proportion to the number of holdings, since every step runs per company or per portfolio.
+
+Two models follow from this. As an open-source tool with the user's own API key, BLUMBÖRG is free apart from usage. As a hosted service at EUR 5 to 10 a month, the model cost would stay under 10% of revenue. The hosted option rests on two untested assumptions: that users would pay, and that market data can be licensed, because Yahoo Finance data is meant for personal use.
+
 ## Repository layout
 
 ```
-README.md             this file
-LICENSE, NOTICE       Apache 2.0 licence of FinRobot
-setup.py              installs the finrobot package
-ai_in_finance/        the project
-  app/                Streamlit app (pages and components)
-  lib/                agents, data access, calculations, pipeline
-  scripts/            command-line runs: pipeline, evaluation, tests
-  portfolios/         sample portfolios (own broker exports stay local)
-  reports/            agent output per company (PDF, text, fact check), archive
-  eval/               evaluation results for the report
-  forecasts/          output of the retired weekly forecaster (kept as evidence)
-  notebooks/          one notebook per agent
-  notes/              logs of the first runs of the original FinRobot
-  docs/img/           screenshots used in this file
-  demo_data/          state of the demo portfolio, copied into place on a fresh installation
-  *.bat               setup, start and test by double-click
-  INSTALLATION.md     installation and first run (German)
-  ANLEITUNG_APP.md    user guide (German)
-  PROJEKTKARTE.md     where everything is in the code (German)
-finrobot_autogen/     FinRobot library, with own extensions
-  finrobot/functional/fact_check.py     fact check
-  finrobot/functional/outlook.py        consensus, reverse DCF, quality scores
-  finrobot/data_source/edgar_sections.py  10-K and 10-Q sections from SEC EDGAR
+BLUMBOERG-AI-IN-FINANCE-FIN-6080
+├── README.md                          this file
+├── LICENSE, NOTICE                    Apache 2.0 licence of FinRobot
+├── setup.py                           installs the finrobot package
+├── ai_in_finance                      the project
+│   ├── app                            Streamlit app
+│   │   ├── app.py                     pages, navigation, settings
+│   │   ├── home_view.py               agent brief
+│   │   ├── portfolio_view.py          portfolio and portfolio analysis
+│   │   ├── company_view.py            company page
+│   │   ├── news_view.py               news page
+│   │   └── brief_view.py              weekly brief
+│   ├── lib                            agents, data access, calculations
+│   │   ├── pipeline.py                decides what is due and runs the agents in order
+│   │   ├── report_agent.py            annual report agent
+│   │   ├── thesis_tracker.py          thesis book and quarter records
+│   │   ├── earnings_reviewer_multi.py earnings review over several quarters
+│   │   ├── news_tracker.py            news rating, stories, weekly digest
+│   │   ├── reads.py                   curated reads, podcasts and videos
+│   │   ├── brief_agent.py             weekly brief and action list
+│   │   ├── thesis_workbench.py        resolve a weakened or broken thesis
+│   │   ├── forward_model.py           forecast model and own price target
+│   │   ├── funds.py                   13F filings and investor letters
+│   │   ├── transactions.py            broker exports to one format
+│   │   ├── performance.py             returns, contributions, decisions
+│   │   ├── portfolio_engine.py        risk, optimisation, backtest
+│   │   └── ...                        further agents and data modules
+│   ├── scripts                        command-line runs: pipeline, evaluation, tests
+│   ├── portfolios                     sample portfolios (own broker exports stay local)
+│   ├── demo_data                      state of the demo portfolio, copied into place on a fresh installation
+│   ├── reports                        agent output per company (PDF, text, fact check), archive
+│   ├── eval                           evaluation results for the report
+│   ├── forecasts                      output of the retired weekly forecaster (kept as evidence)
+│   ├── notebooks                      one notebook per agent
+│   ├── notes                          logs of the first runs of the original FinRobot
+│   ├── docs
+│   │   └── img                        screenshots used in this file
+│   ├── setup.bat                      creates the environment and installs the packages
+│   ├── Start BLUMBÖRG.bat             starts the app
+│   ├── INSTALLATION.md                installation and first run (German)
+│   ├── ANLEITUNG_APP.md               user guide (German)
+│   └── PROJEKTKARTE.md                where everything is in the code (German)
+└── finrobot_autogen                   FinRobot library, with own extensions
+    └── finrobot
+        ├── functional
+        │   ├── fact_check.py          fact check
+        │   └── outlook.py             consensus, reverse DCF, quality scores
+        └── data_source
+            └── edgar_sections.py      10-K and 10-Q sections from SEC EDGAR
 ```
 
 Not in the repository: API keys, own portfolios and everything under `ai_in_finance/research/` (app state, costs, portfolio data, investor letters). The demo data is the one exception: it holds the demo portfolio only and is rebuilt with `python ai_in_finance/scripts/build_demo_data.py`, which refuses to run while another portfolio is active.

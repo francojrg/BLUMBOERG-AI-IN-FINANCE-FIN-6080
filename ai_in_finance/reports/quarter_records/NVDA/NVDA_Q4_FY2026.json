@@ -1,0 +1,172 @@
+{
+ "ticker": "NVDA",
+ "label": "Q4 FY2026",
+ "end": "2026-01-31",
+ "release_date": "2026-02-25",
+ "fyear": "2026",
+ "book_fy": "2026",
+ "created": "2026-12-04T15:50",
+ "model": "anthropic/claude-haiku-5.5",
+ "cost": 0.0027402,
+ "headline": "Revenue up 73% to $68.1B, Data Center up 75%, gross margin 75.0%; China excluded from guidance.",
+ "summary": "Q4 FY26 revenue rose 73% y/y to $68.1B (+20% q/q), with Data Center at $62.3B (+75% y/y) and Networking at $11.0B (+263%). GAAP gross margin was 75.0% versus 73.0% a year earlier. Operating margin was 65.0% (derived: 44,299 / 68,127; year-ago 61.1%, derived: 24,034 / 39,331). Free cash flow margin was 51.2%, and net cash was 51,516. Q1 FY27 revenue guidance is $78.0B ±2%, with no China Data Center compute assumed. Theses T1, T2 and T4 are stronger or intact; T3 cannot be fully checked because no EPS consensus data was provided.",
+ "guidance": "Q1 FY27 guidance was given: revenue $78.0B ±2% with no China Data Center compute assumed; GAAP/non-GAAP gross margin 74.9%/75.0% ±50 bp; GAAP/non-GAAP opex about $7.7B/$7.5B. From Q1 FY27, non-GAAP will include stock-based compensation, and FY27 tax rate is guided at 17.0%–19.0%.",
+ "narrative": [
+  "Demand is broad-based: Data Center grew 75% y/y and hyperscalers remain the largest customer group, though growth came mainly from other customers.",
+  "Gross margin rose sequentially as Blackwell ramped with better mix and cost structure, and lower inventory provisions helped year over year.",
+  "Management has secured supply and capacity beyond the next several quarters, with $95.2B of supply-related commitments.",
+  "Starting in Q1 FY27, non-GAAP results will include stock-based compensation, which changes comparability with prior periods.",
+  "Q1 FY27 guidance excludes China Data Center compute revenue, and Gaming is expected to face supply constraints."
+ ],
+ "risks": [],
+ "theses": [
+  {
+   "id": "T1",
+   "status": "strengthened",
+   "evidence": "Data Center revenue grew 75% y/y to $62.3B, above the 50% signpost, and Q1 FY27 revenue guidance of $78.0B implies about 14.5% q/q growth (derived: 78.0 / 68.127 - 1). Rubin shipments were not confirmed this quarter."
+  },
+  {
+   "id": "T2",
+   "status": "strengthened",
+   "evidence": "GAAP gross margin was 75.0% against the 72% threshold, and Q1 FY27 gross margin is guided to 74.9% ±50 bp. Management attributed the year-over-year improvement to lower inventory provisions."
+  },
+  {
+   "id": "T3",
+   "status": "intact",
+   "evidence": "The inputs contain no FY2027 EPS consensus or FY2028 EPS estimate, so the signpost cannot be tested. Q4 GAAP diluted EPS was $1.76 (+98% y/y), and no material change to the case was identified."
+  },
+  {
+   "id": "T4",
+   "status": "intact",
+   "evidence": "Net cash of 51,516"
+  }
+ ],
+ "kpis": [
+  {
+   "name": "Revenue growth y/y",
+   "unit": "%",
+   "value": 73.0,
+   "prior": null,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "release"
+  },
+  {
+   "name": "Gross margin",
+   "unit": "%",
+   "value": 75.0,
+   "prior": 73.0,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "release"
+  },
+  {
+   "name": "Operating margin",
+   "unit": "%",
+   "value": 65.0,
+   "prior": 61.1,
+   "good_direction": "up",
+   "verified": "partial",
+   "source": "release"
+  },
+  {
+   "name": "Free cash flow margin",
+   "unit": "%",
+   "value": 51.2,
+   "prior": null,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "release"
+  }
+ ],
+ "metrics": {
+  "Revenue": {
+   "value": 68127.0,
+   "year_ago": null,
+   "unit": "mn"
+  },
+  "Revenue growth y/y": {
+   "value": null,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Gross margin": {
+   "value": 0.7499669734466511,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Operating margin": {
+   "value": 0.6502414608011508,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Opex in % of revenue": {
+   "value": 0.09972551264550032,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Net margin": {
+   "value": 0.630586991941521,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Free cash flow margin": {
+   "value": 0.5123372524843307,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Days sales outstanding": {
+   "value": 51.38059800079263,
+   "year_ago": null,
+   "unit": "days"
+  },
+  "Diluted EPS": {
+   "value": null,
+   "year_ago": null,
+   "unit": "usd"
+  },
+  "Cash and short-term investments": {
+   "value": 62556.0,
+   "year_ago": null,
+   "unit": "mn"
+  },
+  "Net cash (debt)": {
+   "value": 51516.0,
+   "year_ago": null,
+   "unit": "mn"
+  },
+  "Current ratio": {
+   "value": 3.905263812455306,
+   "year_ago": null,
+   "unit": "x"
+  },
+  "Share count": {
+   "value": 24304.0,
+   "year_ago": null,
+   "unit": "mn"
+  }
+ },
+ "fc": {
+  "matched": 41,
+  "total": 44,
+  "unmatched": [
+   {
+    "section": "Summary",
+    "text": "61.1%"
+   },
+   {
+    "section": "Theses",
+    "text": "14.5%"
+   },
+   {
+    "section": "Theses",
+    "text": "72%"
+   }
+  ]
+ },
+ "sources": {
+  "release": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000019/q4fy26cfocommentary.htm",
+  "release_filed": "2026-02-25",
+  "tenq": null
+ }
+}

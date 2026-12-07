@@ -1,0 +1,74 @@
+{
+ "ticker": "TSM",
+ "fyear": "2025",
+ "created": "2026-12-04T12:34",
+ "model": "anthropic/claude-haiku-5.5",
+ "cost": 0.001144,
+ "annual_report": "../reports/TSM_2025_claude-haiku-5.5_pipeline/TSM_2025_annual_report.pdf",
+ "theses": [
+  {
+   "id": "T1",
+   "thesis": "Advanced-node and HPC mix keeps gross margin near 60% through 2026, so margin is not a cyclical casualty of the capex cycle.",
+   "signpost": "Reported quarterly gross margin at or above 58% in each 2026 quarter, confirmed in Q4 2026 results (early 2027).",
+   "short": "Advanced-node mix sustains near-60% gross margin",
+   "milestones": [
+    {
+     "kpi": "Gross margin",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 58.0,
+     "unit": "%",
+     "text": "Gross margin >= 58% in each 2026 quarter, confirmed in Q4 2026 results (early 2027)"
+    },
+    {
+     "kpi": "Advanced nodes (7nm and below) share of wafer revenue",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 70.0,
+     "unit": "%",
+     "text": "Advanced nodes (7nm and below) share of wafer revenue >= 70% each quarter"
+    }
+   ]
+  },
+  {
+   "id": "T2",
+   "thesis": "Operating cash flow can fund the 2026 capex plan without a rise in debt, so the balance sheet stays net-cash.",
+   "signpost": "Trailing free cash flow above about NT$1.3 trillion, matching 2025 capex, in the Q4 2026 filing (early 2027), with total debt flat near NT$1.06 trillion.",
+   "short": "Operating cash funds capex, balance sheet stays net-cash",
+   "milestones": [
+    {
+     "kpi": "Free cash flow margin",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 20.0,
+     "unit": "%",
+     "text": "Free cash flow margin >= 20% per quarter, supporting trailing FCF above about NT$1.3 trill"
+    }
+   ]
+  },
+  {
+   "id": "T3",
+   "thesis": "Consensus earnings revisions keep rising, so the stock can grow into its forward multiple rather than rely only on rerating.",
+   "signpost": "FY2027 EPS consensus holding at or above US$23 and at least one more quarterly EPS beat in the Q4 2026 results (early 2027).",
+   "short": "Rising EPS revisions let earnings growth carry the multiple",
+   "milestones": []
+  }
+ ],
+ "kpis": [
+  {
+   "name": "Gross margin",
+   "unit": "%",
+   "definition": "Gross profit as a percentage of net sales for the quarter."
+  },
+  {
+   "name": "Advanced nodes (7nm and below) share of wafer revenue",
+   "unit": "%",
+   "definition": "Share of quarterly wafer revenue from 7nm and below process nodes."
+  },
+  {
+   "name": "Free cash flow margin",
+   "unit": "%",
+   "definition": "Operating cash flow minus capital expenditures, divided by net sales."
+  }
+ ]
+}

@@ -31,17 +31,82 @@ def _save(items):
     json.dump(items, open(PATH, "w", encoding="utf-8"), indent=2, ensure_ascii=False)
 
 
+def check_symbol(t):
+    """Kennt Yahoo Finance das Symbol? Rueckgabe (gefunden, Vorschlaege). Ohne Netz: (None, []), dann wird nicht
+    blockiert. Vorschlaege: [(Symbol, Name, Boerse)] aus der Yahoo-Suche, z. B. TSMC -> TSM, 2GB -> 2GB.DE."""
+    try:
+        import yfinance as yf
+    except Exception:
+        return None, []
+    try:
+        h = yf.Ticker(t).history(period="5d")
+        if h is not None and len(h) > 0:
+            return True, []
+    except Exception:
+        pass
+    home = {"NYQ": 0, "NMS": 0, "NGM": 0, "NCM": 0, "ASE": 0, "PCX": 0, "GER": 1, "LSE": 1, "PAR": 1, "AMS": 1, "EBS": 1,
+            "MIL": 1, "CPH": 1, "TOR": 1}                      # Hauptboersen zuerst, Zweitnotierungen danach
+
+    def _search(q, base=0):
+        out = []
+        for i, x in enumerate(yf.Search(q, max_results=15, news_count=0, lists_count=0).quotes or []):
+            if x.get("symbol") and str(x.get("quoteType", "")).upper() in ("EQUITY", "ETF"):
+                out.append((home.get(str(x.get("exchange") or ""), 2), base + i, str(x["symbol"]).upper(),
+                            str(x.get("shortname") or x.get("longname") or ""),
+                            str(x.get("exchDisp") or x.get("exchange") or "")))
+        return out
+
+    try:
+        sug = _search(t)
+    except Exception:
+        return None, []
+    # Die Symbolsuche findet oft nur Zweitnotierungen (TSMC -> TSMC34.SA). Deshalb mit den Firmennamen der Treffer
+    # noch einmal suchen; so kommt die Hauptnotierung dazu (Taiwan Semiconductor -> TSM).
+    names = []
+    for x in sug[:4]:
+        w = _re_words(x[3])
+        if len(w) >= 2 and " ".join(w[:2]) not in names:
+            names.append(" ".join(w[:2]))
+    for n in names[:2]:
+        try:
+            sug += _search(n, base=100)
+        except Exception:
+            break
+    seen, out = set(), []
+    for x in sorted(sug):
+        if x[2] not in seen:
+            seen.add(x[2])
+            out.append(x[2:])
+    return (False, out[:4]) if out else (None, [])
+
+
+def _re_words(name):
+    """Die ersten ausgeschriebenen Woerter eines Firmennamens (mindestens vier Buchstaben), fuer die Namenssuche."""
+    w = []
+    for x in str(name or "").split():
+        if x.isalpha() and len(x) >= 4:
+            w.append(x.title())
+        else:
+            break
+    return w
+
+
 def add(ticker, note=""):
-    """Rueckgabe (ok, Meldung)."""
+    """Rueckgabe (ok, Meldung). Ein Symbol, das Yahoo nicht kennt, wird mit Vorschlaegen abgelehnt (sonst steht es
+    ohne Kurs, Termine und News in der Liste)."""
     t = str(ticker or "").strip().upper().replace(" ", "")
     if not TICKER_RE.match(t):
         return False, "Enter a ticker in Yahoo format, e.g. NVDA, ASML.AS or SAP.DE"
     items = load()
     if any(w["ticker"] == t for w in items):
         return False, f"{t} is already on the watchlist"
+    found, sug = check_symbol(t)
+    if found is False and not any(x[0] == t for x in sug):
+        opts = "; ".join(f"{x[0]} ({x[1]}{', ' + x[2] if x[2] else ''})" for x in sug)
+        return False, f"Yahoo Finance has no symbol {t}. Did you mean: {opts}?"
     items.append({"ticker": t, "note": str(note or "").strip()[:200], "added": date.today().isoformat()})
     _save(items)
-    return True, f"{t} added"
+    return True, f"{t} added" + ("" if found else " (could not check the symbol with Yahoo Finance)")
 
 
 def remove(ticker):

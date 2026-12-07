@@ -1,0 +1,69 @@
+{
+ "ticker": "NVDA",
+ "fyear": "2026",
+ "created": "2026-12-04T12:30",
+ "model": "anthropic/claude-haiku-5.5",
+ "cost": 0.0010233,
+ "annual_report": "../reports/NVDA_2026_claude-haiku-5.5_pipeline/NVDA_2026_annual_report.pdf",
+ "theses": [
+  {
+   "id": "T1",
+   "thesis": "Data center demand keeps NVIDIA's growth well above peers through fiscal 2027.",
+   "signpost": "Data Center revenue growth above 50% year over year in each FY2027 quarter reported, and Rubin production shipments starting in the second half of FY2027 [1][3].",
+   "short": "Data center demand keeps growth above peers",
+   "milestones": []
+  },
+  {
+   "id": "T2",
+   "thesis": "Gross margin recovers above 72% as Blackwell yields mature and the H20 charge does not recur.",
+   "signpost": "Quarterly gross margin back above 72% by the end of FY2027 (January 2027) [1].",
+   "short": "Gross margin recovers above 72% by FY2027 end",
+   "milestones": [
+    {
+     "kpi": "Gross margin",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 72.0,
+     "unit": "%",
+     "text": "Quarterly gross margin back above 72% by the January 2027 quarter"
+    }
+   ]
+  },
+  {
+   "id": "T3",
+   "thesis": "The stock is priced for a steep growth fade, so returns depend on consensus EPS being delivered.",
+   "signpost": "FY2027 EPS at or above the $9.67 consensus, and the FY2028 EPS estimate holding above $16 through the FY2027 year-end [3].",
+   "short": "Returns depend on delivering FY2027 consensus EPS",
+   "milestones": []
+  },
+  {
+   "id": "T4",
+   "thesis": "Free cash flow and net cash can absorb the China and customer shocks without strain.",
+   "signpost": "Net cash stays positive in each FY2027 quarter, and any H200 revenue is disclosed in the first half of FY2027 [1][2].",
+   "short": "Free cash flow and net cash absorb shocks",
+   "milestones": []
+  }
+ ],
+ "kpis": [
+  {
+   "name": "Revenue growth y/y",
+   "unit": "%",
+   "definition": "Reported revenue change versus the same quarter a year earlier."
+  },
+  {
+   "name": "Gross margin",
+   "unit": "%",
+   "definition": "Gross profit as a percentage of revenue, GAAP basis."
+  },
+  {
+   "name": "Operating margin",
+   "unit": "%",
+   "definition": "Operating income as a percentage of revenue."
+  },
+  {
+   "name": "Free cash flow margin",
+   "unit": "%",
+   "definition": "Operating cash flow less capex, as a percentage of revenue."
+  }
+ ]
+}

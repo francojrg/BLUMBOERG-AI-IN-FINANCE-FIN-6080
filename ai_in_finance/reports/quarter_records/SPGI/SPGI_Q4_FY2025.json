@@ -1,0 +1,175 @@
+{
+ "ticker": "SPGI",
+ "label": "Q4 FY2025",
+ "end": "2025-12-31",
+ "release_date": "2026-02-10",
+ "fyear": "2025",
+ "book_fy": "2025",
+ "created": "2026-12-04T15:51",
+ "model": "anthropic/claude-haiku-5.5",
+ "cost": 0.0050705,
+ "headline": "Q4 2025 revenue up 9% and reported operating margin reached 42.7%; theses intact or strengthened, with FY2026 signposts not yet testable.",
+ "summary": "Q4 2025 reported revenue of $3.916 billion rose 9% y/y, with Ratings up 12%, Indices up 14% and Market Intelligence up 7%. Adjusted operating margin was 47.3%, up 60 bps, and reported operating margin was 42.7%, up about 6 points with help from a divestiture gain. GAAP diluted EPS rose 32% to $3.75 and adjusted diluted EPS rose 14% to $4.30. The 43.5 free cash flow margin is derived from Yahoo statements. Prior-year margins are derived from the stated changes. FY2025 shareholder returns of $6.2 billion equalled 113% of adjusted free cash flow.",
+ "guidance": "Initial FY2026 guidance: adjusted organic constant-currency revenue growth of 6.0% to 8.0%, diluted EPS of $19.40 to $19.65, adjusted free cash flow growing mid-single digits, and at least 85% of adjusted free cash flow returned to shareholders. GAAP guidance will follow the Mobility spin, expected mid-2026.",
+ "narrative": [
+  "Management described a strong quarter with growth in all divisions, private markets momentum and expansion with CCO clients.",
+  "Management expects 2026 adjusted organic constant-currency revenue growth of 6% to 8%, supported by secular and cyclical tailwinds.",
+  "Management reaffirmed a target of returning at least 85% of adjusted free cash flow to shareholders in 2026 and a 53rd consecutive dividend increase.",
+  "Management said GAAP guidance is deferred until the Mobility spin is complete, given timing uncertainty and stranded-cost factors."
+ ],
+ "risks": [
+  "Shareholder returns of 113% of adjusted free cash flow in FY2025 keep leverage pressure in focus, with net debt of 11,781.0.",
+  "Mobility spin timing and stranded costs leave GAAP guidance undefined until mid-2026.",
+  "Government sanctions on select Energy customers continued to weigh on that division's revenue."
+ ],
+ "theses": [
+  {
+   "id": "T1",
+   "status": "intact",
+   "evidence": "Indices revenue rose 14% in Q4, driven mainly by asset-linked fees on higher AUM and inflows. The 10% fee-growth signpost is in the FY2026 10-K, so it cannot be tested this quarter."
+  },
+  {
+   "id": "T2",
+   "status": "intact",
+   "evidence": "The 43.5 free cash flow margin clears the 30 milestone (derived from Yahoo statements). FY2025 shareholder returns were 113% of adjusted free cash flow, above the threshold the thesis warns about. The FY2026 signpost is still pending."
+  },
+  {
+   "id": "T3",
+   "status": "strengthened",
+   "evidence": "Q4 revenue growth of 9% and FY2025 growth of 8% both clear the 7% milestone with room to spare. The consensus EPS signpost is not in the data provided, so it cannot be assessed."
+  },
+  {
+   "id": "T4",
+   "status": "intact",
+   "evidence": "Q4 reported operating margin of 42.7% and adjusted margin of 47.3% both exceed the 40% milestone. Reported margin includes a divestiture gain, so the margin excluding disposal gains is not disclosed and the FY2026 test remains open."
+  }
+ ],
+ "kpis": [
+  {
+   "name": "Revenue growth y/y",
+   "unit": "%",
+   "value": 9.0,
+   "prior": null,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "release"
+  },
+  {
+   "name": "Operating margin",
+   "unit": "%",
+   "value": 47.3,
+   "prior": 46.7,
+   "good_direction": "up",
+   "verified": "partial",
+   "source": "release"
+  },
+  {
+   "name": "Operating margin (reported)",
+   "unit": "%",
+   "value": 42.7,
+   "prior": 36.7,
+   "good_direction": "up",
+   "verified": "partial",
+   "source": "release"
+  },
+  {
+   "name": "Free cash flow margin",
+   "unit": "%",
+   "value": 43.5,
+   "prior": null,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "release"
+  }
+ ],
+ "metrics": {
+  "Revenue": {
+   "value": 3916.0,
+   "year_ago": null,
+   "unit": "mn"
+  },
+  "Revenue growth y/y": {
+   "value": null,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Gross margin": {
+   "value": 0.7012257405515833,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Operating margin": {
+   "value": 0.3585291113381001,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Opex in % of revenue": {
+   "value": 0.34269662921348315,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Net margin": {
+   "value": 0.2895812053115424,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Free cash flow margin": {
+   "value": 0.4346271705822268,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Days sales outstanding": {
+   "value": 79.96195097037794,
+   "year_ago": null,
+   "unit": "days"
+  },
+  "Diluted EPS": {
+   "value": null,
+   "year_ago": null,
+   "unit": "usd"
+  },
+  "Cash and short-term investments": {
+   "value": 1801.0,
+   "year_ago": null,
+   "unit": "mn"
+  },
+  "Net cash (debt)": {
+   "value": -11781.0,
+   "year_ago": null,
+   "unit": "mn"
+  },
+  "Current ratio": {
+   "value": 0.8244074898520362,
+   "year_ago": null,
+   "unit": "x"
+  },
+  "Share count": {
+   "value": 298.8,
+   "year_ago": null,
+   "unit": "mn"
+  }
+ },
+ "fc": {
+  "matched": 32,
+  "total": 35,
+  "unmatched": [
+   {
+    "section": "Summary",
+    "text": "43.5"
+   },
+   {
+    "section": "Theses",
+    "text": "40%"
+   },
+   {
+    "section": "Theses",
+    "text": "43.5"
+   }
+  ]
+ },
+ "sources": {
+  "release": "https://www.sec.gov/Archives/edgar/data/64040/000006404026000007/a4q2025earningsrelease.htm",
+  "release_filed": "2026-02-10",
+  "tenq": null
+ }
+}

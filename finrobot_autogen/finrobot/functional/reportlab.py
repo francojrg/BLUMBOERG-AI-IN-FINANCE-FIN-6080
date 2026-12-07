@@ -347,13 +347,90 @@ def _scaled_image(path, max_width, max_height=None):
 
 
 def _paragraphs(text, style):
-    import html as _html
     out = []
     # Modelle uebergeben Absatzwechsel manchmal als Text "\\n" statt als echten Zeilenumbruch
     text = str(text).replace("\r", "").replace("\\n", "\n")
     for para in [p.strip() for p in text.split("\n") if p.strip()]:
-        out.append(Paragraph(_html.escape(para, quote=False), style))
+        out.append(markable(para, style))
     return out
+
+
+# ------------------------------------------------------------------ nicht belegte Zahlen im Text kennzeichnen
+# Der Faktencheck laeuft erst, wenn der Text gesetzt ist. Deshalb merken sich die Absaetze ihren Rohtext; danach
+# bekommt jede Zahl, die in keiner Quelle gefunden wurde, einen roten Stern (apply_unverified). So sieht man beim
+# Lesen, welche Zahl das Modell selbst gerechnet hat oder die nicht geprueft werden konnte.
+UNVERIFIED_MARK = "<font color='#B03A2E'><b>*</b></font>"
+UNVERIFIED_NOTE = ("<font color='#B03A2E'><b>*</b></font> in the text: number not found in the sources, i.e. calculated by "
+                   "the language model or not verified.")
+_MARKABLE = []
+
+
+def markable(raw, style, prefix="", wrap=("", ""), **kw):
+    """Paragraph aus Rohtext, der nach dem Faktencheck noch gekennzeichnet werden kann."""
+    import html as _html
+    raw = str(raw)
+    p = Paragraph(prefix + wrap[0] + _html.escape(raw, quote=False) + wrap[1], style, **kw)
+    _MARKABLE.append((p, raw, style, prefix, wrap, kw))
+    del _MARKABLE[:-4000]
+    return p
+
+
+def _unverified_spots(raw, unmatched):
+    """Stellen (Anfang, Ende) der nicht belegten Zahlen in raw. Eine Zahl zaehlt nur, wenn auch der Text davor oder
+    danach zum Kontext des Faktenchecks passt; dieselbe Ziffernfolge an anderer Stelle bleibt unmarkiert."""
+    import re
+    norm = lambda s: re.sub(r"\s+", " ", s)  # noqa: E731
+    spots = set()
+    for num, ctx in unmatched:
+        ctx = norm(str(ctx).strip().strip(".\u2026").strip())
+        i = ctx.find(num)
+        if not num or i < 0:
+            continue
+        before, after = ctx[max(0, i - 24):i], ctx[i + len(num):i + len(num) + 16]
+        for m in re.finditer(re.escape(num), raw):
+            j, e = m.start(), m.end()
+            if (j and raw[j - 1].isdigit()) or raw[e:e + 1].isdigit():
+                continue
+            if j > 1 and raw[j - 1] in ".," and raw[j - 2].isdigit():
+                continue
+            ok_b = len(before) >= 6 and norm(raw[max(0, j - len(before) - 2):j]).endswith(before)
+            ok_a = len(after) >= 6 and norm(raw[e:e + len(after) + 2]).startswith(after)
+            if ok_b or ok_a:
+                spots.add((j, e + 1 if raw[e:e + 1] == "%" else e))   # Stern hinter das Prozentzeichen, nicht davor
+    out, last = [], -1
+    for j, e in sorted(spots):
+        if j >= last:
+            out.append((j, e))
+            last = e
+    return out
+
+
+def apply_unverified(fc):
+    """Nach dem Faktencheck und vor doc.build aufrufen. Rueckgabe: Zahl der gekennzeichneten Stellen."""
+    import html as _html
+    um = [(str(c.get("text") or ""), str(c.get("context") or "")) for c in ((fc or {}).get("unmatched") or [])]
+    n = 0
+    for p, raw, style, prefix, wrap, kw in list(_MARKABLE):
+        spots = _unverified_spots(raw, um) if um else []
+        if not spots:
+            continue
+        parts, last = [], 0
+        for j, e in spots:
+            parts += [_html.escape(raw[last:e], quote=False), UNVERIFIED_MARK]
+            last = e
+        parts.append(_html.escape(raw[last:], quote=False))
+        try:
+            p.__init__(prefix + wrap[0] + "".join(parts) + wrap[1], style, **kw)
+            n += len(spots)
+        except Exception:
+            pass
+    del _MARKABLE[:]
+    return n
+
+
+def unverified_note(fc, style):
+    """Erklaerzeile fuer den Faktencheck-Anhang (leer, wenn alle Zahlen belegt sind)."""
+    return [Paragraph(UNVERIFIED_NOTE, style)] if (fc or {}).get("unmatched") else []
 
 
 def _annual_form(ticker_symbol, filing_date):
@@ -507,6 +584,27 @@ def _collect_sources(ticker_symbol, filing_date, metrics, key_data, peer_metrics
     return [s1, s2, s4], len(files)
 
 
+def derivation_flowables(fc, cell, small, line, usable, title_style):
+    """Anhang: die vom Modell angegebenen Rechnungen "(derived: ...)" mit dem Ergebnis der Nachrechnung."""
+    from xml.sax.saxutils import escape
+    ds = (fc or {}).get("derivations") or []
+    if not ds:
+        return []
+    lab = {True: "<font color='#2D8A4E'><b>correct</b></font>", False: "<font color='#B03A2E'><b>wrong</b></font>",
+           None: "<font color='#5A6472'>not readable</font>"}
+    rows = [[Paragraph(f"<font color='white'><b>{h}</b></font>", cell) for h in ("Figure", "Formula in the text", "Inputs in sources", "Recalculated")]]
+    for d in ds[:40]:
+        inp = {True: "yes", False: "<font color='#B03A2E'>no</font>", None: "-"}[d.get("inputs_found")]
+        rows.append([Paragraph(escape(str(d.get("claim") or "-")), cell), Paragraph(escape(d.get("formula") or ""), cell),
+                     Paragraph(inp, cell), Paragraph(lab[d.get("ok")] + (f" ({escape(d['note'])})" if d.get("note") else ""), cell)])
+    t = Table(rows, colWidths=[usable * 0.13, usable * 0.47, usable * 0.13, usable * 0.27], repeatRows=1)
+    t.setStyle(TableStyle(line.getCommands() + [("VALIGN", (0, 0), (-1, -1), "TOP")]))
+    return [Spacer(1, 8), Paragraph("Figures calculated by the model (recalculated by Python)", title_style), t,
+            Paragraph("The language model marks its own calculations as (derived: input / input). Python reads the formula, "
+                      "recalculates it and checks the inputs against the sources. A correct formula with sourced inputs counts "
+                      "as supported; a wrong one counts as not found.", small)]
+
+
 def _factcheck_flowables(fc, n_tenk_files, styles, usable, heading=None):
     from xml.sax.saxutils import escape
     h2, body, small, cell, cell_r, line = styles
@@ -517,7 +615,7 @@ def _factcheck_flowables(fc, n_tenk_files, styles, usable, heading=None):
                "the company's Yahoo Finance data [2] and the peer data [4]. A match means the figure appears in a source "
                "(within rounding). 'Not found' does not automatically mean wrong: the figure may be derived (e.g. a ratio "
                "computed by the model) and requires manual review. Ticker names are checked against the official company names.",
-               small), Spacer(1, 6)]
+               small)] + unverified_note(fc, small) + [Spacer(1, 6)]
     rate = f"{fc['match_rate'] * 100:.0f}%" if fc["match_rate"] is not None else "n/a"
     rows = [[Paragraph("<font color='white'><b>Summary</b></font>", cell), ""],
             [Paragraph("Numeric claims checked", cell), Paragraph(str(fc["total_claims"]), cell_r)],
@@ -532,6 +630,7 @@ def _factcheck_flowables(fc, n_tenk_files, styles, usable, heading=None):
     t = Table(rows, colWidths=[usable * 0.6, usable * 0.2])
     t.setStyle(line)
     out += [t, Spacer(1, 8)]
+    out += derivation_flowables(fc, cell, small, line, usable, h2)
 
     if fc["name_issues"]:
         out += H("Name/ticker mismatches")
@@ -869,7 +968,7 @@ def _build_report_v4(ticker_symbol, pdf_path, summary, sections, share_img, val_
     if takeaways:
         bullet = ParagraphStyle("BulletV5", parent=body_s, leftIndent=9, bulletIndent=0, spaceAfter=4,
                                 bulletFontName="Helvetica-Bold", bulletColor=NAVY)
-        left += col_heading("Key Takeaways") + [Paragraph(_esc(t_), bullet, bulletText="\u2022") for t_ in takeaways]
+        left += col_heading("Key Takeaways") + [markable(t_, bullet, bulletText="\u2022") for t_ in takeaways]
         left += [Spacer(1, 6)]
     left += col_heading("Investment Summary") + _paragraphs(summary, body_s)
 
@@ -1025,8 +1124,8 @@ def _build_report_v4(ticker_symbol, pdf_path, summary, sections, share_img, val_
     if theses:
         rows = [[Paragraph(h_, cell_w) for h_ in ("Thesis", "Evidence", "Signpost (what we watch)", "What would prove it wrong")]]
         for th_ in theses:
-            rows.append([Paragraph(f"<b>{_esc(th_['thesis'])}</b>", cell), Paragraph(_esc(th_["evidence"]), cell),
-                         Paragraph(_esc(th_["signpost"]), cell), Paragraph(_esc(th_["invalidation"]), cell)])
+            rows.append([markable(th_["thesis"], cell, wrap=("<b>", "</b>")), markable(th_["evidence"], cell),
+                         markable(th_["signpost"], cell), markable(th_["invalidation"], cell)])
         tth = Table(rows, colWidths=[usable * 0.27, usable * 0.29, usable * 0.22, usable * 0.22], repeatRows=1)
         tth.setStyle(TableStyle(line.getCommands() + [("VALIGN", (0, 0), (-1, -1), "TOP")]))
         content += heading("Investment Thesis") + [exhibit(next_ex(), "Investment theses, signposts and invalidation"), tth,
@@ -1354,6 +1453,7 @@ def _build_report_v4(ticker_symbol, pdf_path, summary, sections, share_img, val_
         fc["round1"] = {k_: r1.get(k_) for k_ in ("total_claims", "matched", "match_rate")}
         fc["round1"]["name_issues"] = len(r1.get("name_issues", []))
     save_json(fc, base_ + "_factcheck.json")
+    apply_unverified(fc)                                # nicht belegte Zahlen im Text mit Stern kennzeichnen
     content += _factcheck_flowables(fc, n_tenk, (h2, body, small, cell, cell_r, line), usable, heading)
 
     gen_date = date.today().strftime("%d %B %Y")
@@ -1395,14 +1495,16 @@ def _build_report_v4(ticker_symbol, pdf_path, summary, sections, share_img, val_
         msg += f" Revision round completed (before revision: {r1['matched']} of {r1['total_claims']} figures found)."
     if build_round == 1 and SELF_CORRECT() and (fc["unmatched"] or fc["name_issues"]):
         items = [f"- [{u_['section']}] {u_['text']}: \"{' '.join(str(u_.get('context', '')).split()).strip('. ')[:170]}\""
+                 + (f" -> CALCULATION ERROR: {u_['derivation_error']}" if u_.get("derivation_error") else "")
                  for u_ in fc["unmatched"][:25]]
         items += [f"- [{n_['section']}] name '{n_['written']}' for ticker {n_['ticker']}; official name: {n_['official']}"
                   for n_ in fc["name_issues"][:10]]
         msg += ("\n\nSELF-CHECK (one revision round): the automated fact check could not find these figures or names "
                 "in the source data:\n" + "\n".join(items) +
                 "\n\nFor each item: correct it to the value in your sources (10-K analysis results and tool outputs), "
-                "remove it, or keep it only if it is a correct calculation from source figures (e.g. a growth rate or "
-                "difference). Never invent replacements. Then call build_annual_report exactly once more with the "
+                "remove it, or, if it is your own calculation from source figures (e.g. a growth rate or difference), "
+                "keep it and write the calculation directly after it in the form (derived: name value / name value) so "
+                "that it can be recalculated. Never invent replacements. Then call build_annual_report exactly once more with the "
                 "revised texts and otherwise the same arguments. After that, reply TERMINATE.")
     return msg
 

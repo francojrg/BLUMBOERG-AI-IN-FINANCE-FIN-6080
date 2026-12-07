@@ -132,7 +132,7 @@ def main():
     briefs = sorted((AIF / "research" / "briefs").glob("brief_*.json"))
     if briefs:                                                    # nur der juengste Brief
         add(f"research/briefs/{briefs[-1].name}")
-    for d in ("valuation", "model", "consensus"):
+    for d in ("valuation", "model", "consensus", "scorecard"):
         walk(f"research/{d}", lambda r: tick(r) in T)
     walk("research/funds/13f")
     add("research/funds/sec_tickers.json")

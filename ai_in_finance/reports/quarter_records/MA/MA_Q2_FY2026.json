@@ -1,0 +1,153 @@
+{
+ "ticker": "MA",
+ "label": "Q2 FY2026",
+ "end": "2026-06-30",
+ "release_date": "2026-07-30",
+ "fyear": "2025",
+ "book_fy": "2025",
+ "created": "2026-12-04T12:28",
+ "model": "anthropic/claude-haiku-5.5",
+ "cost": 0.0028515,
+ "headline": "MA Q2 2026: revenue up 14%, value-added services up 20%, adjusted operating margin 61.1%; all three theses intact or stronger.",
+ "summary": "Mastercard reported Q2 2026 net revenue of $9,277 million, up 14% (12% currency-neutral), from $8,133 million a year earlier. Value-added services and solutions net revenue rose 20% (18% currency-neutral), while payment network net revenue grew 10%. Adjusted operating margin rose to 61.1% from 59.9%, and adjusted diluted EPS was $5.04 versus $4.15. Gross dollar volume grew 8% and cross-border volume 12% on a local-currency basis. The company did not disclose gross margin in the documents provided.",
+ "guidance": "no guidance change",
+ "narrative": [
+  "Management said Q2 net revenue growth of 14% (12% currency-neutral) was above expectations.",
+  "Value-added services and solutions grew strongly, driven by security, consumer acquisition and engagement, and digital and authentication solutions.",
+  "Management highlighted new partnerships in Mexico and the UAE and its market-first Agentic Payment capability as growth opportunities.",
+  "A restructuring charge in Q1 2026 was framed as savings to fund reinvestment in long-term growth.",
+  "The company repurchased $4.9 billion of shares in Q2 and paid $771 million in dividends, with $7.8 billion of authorization remaining as of July 27."
+ ],
+ "risks": [
+  "Currency-neutral growth of 12% trails reported growth of 14%, so about 2 points of the headline came from currency.",
+  "Payment network rebates and incentives rose 22% (20% currency-neutral), well ahead of payment network net revenue growth of 10%, which could pressure network economics.",
+  "Operating expenses rose 10% (adjusted 11%), mainly from higher G&A, and litigation provisions of $82 million continue in the quarter."
+ ],
+ "theses": [
+  {
+   "id": "T1",
+   "status": "strengthened",
+   "evidence": "VAS net revenue grew 20% reported and 18% currency-neutral, above the 15% signpost, with only a minimal acquisition effect. Adjusted operating margin of 61.1% clears the 59% floor. Gross margin was not disclosed by the company; Yahoo Finance computes 79.0%, which is unverified against the 77.9% milestone."
+  },
+  {
+   "id": "T2",
+   "status": "intact",
+   "evidence": "Adjusted diluted EPS of $5.04 rose 21% from $4.15, and year-to-date adjusted EPS is $9.64 versus $7.87. No consensus EPS figure was provided, so the quarterly beat and the FY2026 $20.06 signpost cannot be checked yet."
+  },
+  {
+   "id": "T3",
+   "status": "intact",
+   "evidence": "Reported revenue growth was 14% in Q2 and 15% year-to-date, meeting the 14% milestone, though currency-neutral growth was 12%. The FY2026 revenue consensus and the stock price near $635 were not in the inputs, so those parts of the signpost are unverified."
+  }
+ ],
+ "kpis": [
+  {
+   "name": "Revenue growth y/y",
+   "unit": "%",
+   "value": 14.0,
+   "prior": null,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "release"
+  },
+  {
+   "name": "Adjusted operating margin",
+   "unit": "%",
+   "value": 61.1,
+   "prior": 59.9,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "10-Q"
+  }
+ ],
+ "metrics": {
+  "Revenue": {
+   "value": 9277.0,
+   "year_ago": null,
+   "unit": "mn"
+  },
+  "Revenue growth y/y": {
+   "value": null,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Gross margin": {
+   "value": 0.7901261183572276,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Operating margin": {
+   "value": 0.6174409830764256,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Opex in % of revenue": {
+   "value": 0.17268513528080198,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Net margin": {
+   "value": 0.47299773633717795,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Free cash flow margin": {
+   "value": 0.3551794761237469,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Days sales outstanding": {
+   "value": 49.507060472135386,
+   "year_ago": null,
+   "unit": "days"
+  },
+  "Diluted EPS": {
+   "value": null,
+   "year_ago": null,
+   "unit": "usd"
+  },
+  "Cash and short-term investments": {
+   "value": 11609.0,
+   "year_ago": null,
+   "unit": "mn"
+  },
+  "Net cash (debt)": {
+   "value": -13034.0,
+   "year_ago": null,
+   "unit": "mn"
+  },
+  "Current ratio": {
+   "value": 1.0607102863541833,
+   "year_ago": null,
+   "unit": "x"
+  },
+  "Share count": {
+   "value": 878.0,
+   "year_ago": null,
+   "unit": "mn"
+  }
+ },
+ "fc": {
+  "matched": 33,
+  "total": 36,
+  "unmatched": [
+   {
+    "section": "Theses",
+    "text": "$20.06"
+   },
+   {
+    "section": "Theses",
+    "text": "$635"
+   },
+   {
+    "section": "Theses",
+    "text": "77.9%"
+   }
+  ]
+ },
+ "sources": {
+  "release": "https://www.sec.gov/Archives/edgar/data/1141391/000114139126000081/ma06302026-exx991xearnings.htm",
+  "release_filed": "2026-07-30",
+  "tenq": "https://www.sec.gov/Archives/edgar/data/1141391/000114139126000083/ma-20260630.htm"
+ }
+}

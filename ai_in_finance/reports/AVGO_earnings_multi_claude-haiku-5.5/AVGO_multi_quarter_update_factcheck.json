@@ -4,61 +4,277 @@
     "plain",
     "multiple"
   ],
-  "context_matched": 174,
-  "context_match_rate": 0.972,
+  "context_matched": 154,
+  "context_match_rate": 0.901,
   "number_only": [
     {
       "kind": "pct",
-      "text": "32%",
-      "value": 32.0,
+      "text": "55.0%",
+      "value": 55.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...of fiscal 2026 show revenue of $71,089 million for nine months, up 55.0% y/y (derived from  ; prior-year nine months...",
+      "section": "Summary",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "55 %",
+        "snippet": "Semiconductor solutions $ 12,515 65 % $ 8,212 55 % +52 %"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "48%",
+      "value": 48.0,
       "unit": "",
       "money_mn": null,
       "decimals": 0,
-      "context": "...42% a year earlier  . Two items held the quarter back. R&D rose 32% to $2,965 million, mainly on higher stock-based...",
+      "context": "...each quarter. Revenue rose 29% to $19,311 million in Q1 FY2026, 48% to $22,187 million in Q2 and 86% to $29,591...",
       "section": "Results and drivers",
       "source": "[1] Earnings releases",
       "context_ok": false,
       "evidence": {
         "source": "[1] Earnings releases",
         "origin": null,
-        "hl": "32 %",
+        "hl": "48%",
+        "snippet": "“Q2 consolidated revenue grew 48% year-over-year to a record $22.2 billion. Adjusted EBITDA increased 52% year-over-year to a record $15.2..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "86%",
+      "value": 86.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...to $19,311 million in Q1 FY2026, 48% to $22,187 million in Q2 and 86% to $29,591 million in Q3 (growth rates as stated...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "86%",
+        "snippet": "...in Q3. We delivered non-GAAP operating income growth of 92% year-over-year, as consolidated revenue grew 86% year-over-year to $29.6 billion,” said Amie Thuener, CFO of Broadcom Inc. “Q4 consolidated revenue growth is..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "39%",
+      "value": 39.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...margin was 44%, 49% and 54% in the three quarters, against 42%, 39% and 37% a year earlier  . Non-GAAP operating...",
+      "section": "Results and drivers",
+      "source": "[2] Forms 10-Q",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2] Forms 10-Q",
+        "origin": null,
+        "hl": "39 %",
+        "snippet": "71 86 — 1 Total operating expenses 4,627 4,368 20 29 Operating income $ 10,788 $ 5,829 49 % 39 %"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "37%",
+      "value": 37.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...was 44%, 49% and 54% in the three quarters, against 42%, 39% and 37% a year earlier  . Non-GAAP operating margin was...",
+      "section": "Results and drivers",
+      "source": "[2] Forms 10-Q",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2] Forms 10-Q",
+        "origin": null,
+        "hl": "37 %",
+        "snippet": "103 187 — 1 Total operating expenses 4,501 4,816 15 30 Operating income $ 15,955 $ 5,887 54 % 37 %"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "28%",
+      "value": 28.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...69.5% and 69.1%  . Non-GAAP EPS was $2.05, $2.44 and $3.32, up 28%, 54% and 96% y/y, and each quarter beat the...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "28 %",
         "snippet": "Earnings per common share - diluted $ 1.50 $ 1.14 +32 % $ 2.05 $ 1.60 +28 %"
       }
     },
     {
       "kind": "pct",
-      "text": "93%",
-      "value": 93.0,
+      "text": "54%",
+      "value": 54.0,
       "unit": "",
       "money_mn": null,
       "decimals": 0,
-      "context": "...notes repurchased  . The Q4 guide is $34.8 billion of revenue (+93%) and a 66% non-GAAP operating margin  , down...",
+      "context": "...69.5% and 69.1%  . Non-GAAP EPS was $2.05, $2.44 and $3.32, up 28%, 54% and 96% y/y, and each quarter beat the consensus...",
       "section": "Results and drivers",
       "source": "[1] Earnings releases",
       "context_ok": false,
       "evidence": {
         "source": "[1] Earnings releases",
         "origin": null,
-        "hl": "93%",
-        "snippet": "...billion,” said Amie Thuener, CFO of Broadcom Inc. “Q4 consolidated revenue growth is forecasted to increase 93% year-over-year to $34.8 billion, and we expect to maintain our non-GAAP operating margin at 66%, flat from a..."
+        "hl": "54 %",
+        "snippet": "Earnings per common share - diluted $ 1.91 $ 1.03 +85 % $ 2.44 $ 1.58 +54 %"
       }
     },
     {
       "kind": "pct",
-      "text": "1.7%",
-      "value": 1.7,
+      "text": "96%",
+      "value": 96.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...69.1%  . Non-GAAP EPS was $2.05, $2.44 and $3.32, up 28%, 54% and 96% y/y, and each quarter beat the consensus...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "96 %",
+        "snippet": "Earnings per common share - diluted $ 2.68 $ 0.85 +215 % $ 3.32 $ 1.69 +96 %"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "69.1%",
+      "value": 69.1,
       "unit": "",
       "money_mn": null,
       "decimals": 1,
-      "context": "...2 analysts raising and none cutting in the last 30 days  . It sits 1.7% above the $19 floor, and the analyst range runs...",
+      "context": "...was 68.1% in Q1, 69.5% (69.0% as stated in the     ) in Q2 and 69.1% in Q3, against 68.0%, 68.0% and 67.1% a year...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "69%",
+        "snippet": "...a record $22.2 billion. Adjusted EBITDA increased 52% year-over-year to a record $15.2 billion, representing 69% of revenue,” said Kirsten Spears, CFO of Broadcom Inc. “In Q3 we expect consolidated revenue growth to..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "68.0%",
+      "value": 68.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...69.5% (69.0% as stated in the     ) in Q2 and 69.1% in Q3, against 68.0%, 68.0% and 67.1% a year earlier  . Q3 status is...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "68%",
+        "snippet": "...a record $19.3 billion. Adjusted EBITDA increased 30% year-over-year to a record $13.1 billion, representing 68% of revenue. In Q2 we expect revenue growth to increase 47% year-over-year to $22.0 billion, with adjusted..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "68.0%",
+      "value": 68.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...(69.0% as stated in the     ) in Q2 and 69.1% in Q3, against 68.0%, 68.0% and 67.1% a year earlier  . Q3 status is set by...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "68%",
+        "snippet": "...a record $19.3 billion. Adjusted EBITDA increased 30% year-over-year to a record $13.1 billion, representing 68% of revenue. In Q2 we expect revenue growth to increase 47% year-over-year to $22.0 billion, with adjusted..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "67.1%",
+      "value": 67.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...stated in the     ) in Q2 and 69.1% in Q3, against 68.0%, 68.0% and 67.1% a year earlier  . Q3 status is set by this...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "67%",
+        "snippet": "...revenue growth to increase 84% year-over-year to $29.4 billion, with non-GAAP operating margin stable at 67% reflecting our strong operating leverage.”"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "1.4%",
+      "value": 1.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...and 2 cut in the last 30 days  ; headroom over the $19 signpost is 1.4% (derived). Forward P/E is 16.3x on FY2027 and...",
       "section": "Thesis check",
       "source": "[3] Yahoo Finance",
       "context_ok": false,
       "evidence": {
         "source": "[3] Yahoo Finance",
         "origin": null,
-        "hl": "1.7%",
-        "snippet": "- Quarter ending 2026-04-30: EPS $2.44 vs estimate $2.40 (surprise +1.7%)"
+        "hl": "1.3%",
+        "snippet": "- Quarter ending 2026-01-31: EPS $2.05 vs estimate $2.02 (surprise +1.3%)"
+      }
+    },
+    {
+      "kind": "multiple",
+      "text": "40x",
+      "value": 40.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...P/E is 16.3x on FY2027 and 26.9x on FY2026  , well below the 40x invalidation level. Q3 non-GAAP EPS of $3.32...",
+      "section": "Thesis check",
+      "source": "[3] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "40",
+        "snippet": "- Days sales outstanding: FY2025 41; Q1 FY2026 40 (year-ago n/a, n/a); Q2 FY2026 44 (year-ago n/a, n/a); Q3 FY2026 42 (year-ago 37, worse); trend deteriorating"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "3.1",
+      "value": 3.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...because the tracker record for Q3 was truncated; the margin is 3.1 points above the 66% signpost (derived), but Q4...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "3.1 billion",
+        "snippet": "...commitment to return excess cash to shareholders, we returned $10.9 billion in the first quarter through $3.1 billion of cash dividends and $7.8 billion of stock repurchases.”"
       }
     },
     {
@@ -68,7 +284,7 @@
       "unit": "",
       "money_mn": null,
       "decimals": 0,
-      "context": "Management guides Q4 FY2026 revenue to about $34.8 billion (+93%) and non-GAAP operating margin to about 66%  ....",
+      "context": "Q4 FY2026 guidance is revenue of about $34.8 billion (+93% y/y) and AI semiconductor revenue of $21.7...",
       "section": "Outlook",
       "source": "[1] Earnings releases",
       "context_ok": false,
@@ -81,117 +297,57 @@
     },
     {
       "kind": "pct",
-      "text": "67.0%",
-      "value": 67.0,
+      "text": "236%",
+      "value": 236.0,
       "unit": "",
       "money_mn": null,
-      "decimals": 1,
-      "context": "...(as stated in     ): 68.0% vs 68.0%, 69.0% vs 68.0%, 69.0% vs 67.0%. Free cash flow: $8010.0 million vs $6013.0...",
-      "section": "Company KPIs",
+      "decimals": 0,
+      "context": "...billion (+93% y/y) and AI semiconductor revenue of $21.7 billion (+236%)  . The FY2026 consensus of $105,966.2 million...",
+      "section": "Outlook",
       "source": "[1] Earnings releases",
       "context_ok": false,
       "evidence": {
         "source": "[1] Earnings releases",
         "origin": null,
-        "hl": "67%",
-        "snippet": "...revenue growth to increase 84% year-over-year to $29.4 billion, with non-GAAP operating margin stable at 67% reflecting our strong operating leverage.”"
+        "hl": "236%",
+        "snippet": "...“In Q4 the momentum continues, and we expect AI semiconductor revenue to accelerate to $21.7 billion, up 236% year-over-year.”"
       }
     }
   ],
-  "total_claims": 179,
-  "matched": 179,
+  "total_claims": 171,
+  "matched": 171,
   "match_rate": 1.0,
   "by_kind": {
-    "money": {
-      "total": 77,
-      "matched": 77,
-      "context_matched": 77
-    },
     "pct": {
-      "total": 88,
-      "matched": 88,
-      "context_matched": 83
+      "total": 84,
+      "matched": 84,
+      "context_matched": 69
+    },
+    "money": {
+      "total": 74,
+      "matched": 74,
+      "context_matched": 74
     },
     "plain": {
-      "total": 11,
-      "matched": 11,
-      "context_matched": 11
+      "total": 10,
+      "matched": 10,
+      "context_matched": 9
     },
     "multiple": {
       "total": 3,
       "matched": 3,
-      "context_matched": 3
+      "context_matched": 2
     }
   },
   "by_source": {
-    "[1] Earnings releases": 123,
-    "[2] Forms 10-Q": 20,
-    "[3] Yahoo Finance": 33,
+    "[1] Earnings releases": 122,
+    "[2] Forms 10-Q": 26,
+    "[3] Yahoo Finance": 20,
     "[4] Annual report and thesis log": 3
   },
   "unmatched": [],
   "name_issues": [],
   "claims": [
-    {
-      "kind": "money",
-      "text": "$106 billion",
-      "value": 106.0,
-      "unit": "billion",
-      "money_mn": 106000.0,
-      "decimals": 0,
-      "context": "...held at about 68-70%, and FY2026 consensus revenue stayed near $106 billion.",
-      "section": "Headline",
-      "source": "[3] Yahoo Finance",
-      "context_ok": null,
-      "evidence": {
-        "source": "[3] Yahoo Finance",
-        "origin": null,
-        "hl": "105,978.1 million",
-        "snippet": "- FY2026E: revenue $105,978.1 million (range $105,797.2 million to $106,680.5 million, 44 analysts), growth +65.9%; EPS $11.65 (range $11.35 to..."
-      }
-    },
-    {
-      "kind": "pct",
-      "text": "52%",
-      "value": 52.0,
-      "unit": "",
-      "money_mn": null,
-      "decimals": 0,
-      "context": "Semiconductor revenue grew 52%, 79% and 127% in Q1-Q3 FY2026, gross margin held...",
-      "section": "Headline",
-      "source": "[1] Earnings releases",
-      "context_ok": true,
-      "evidence": {
-        "source": "[1] Earnings releases",
-        "origin": null,
-        "context_words": [
-          "semiconductor"
-        ],
-        "hl": "52 %",
-        "snippet": "Semiconductor solutions $ 12,515 65 % $ 8,212 55 % +52 %"
-      }
-    },
-    {
-      "kind": "pct",
-      "text": "79%",
-      "value": 79.0,
-      "unit": "",
-      "money_mn": null,
-      "decimals": 0,
-      "context": "Semiconductor revenue grew 52%, 79% and 127% in Q1-Q3 FY2026, gross margin held at...",
-      "section": "Headline",
-      "source": "[1] Earnings releases",
-      "context_ok": true,
-      "evidence": {
-        "source": "[1] Earnings releases",
-        "origin": null,
-        "context_words": [
-          "semiconductor"
-        ],
-        "hl": "79 %",
-        "snippet": "Semiconductor solutions $ 15,009 68 % $ 8,408 56 % +79 %"
-      }
-    },
     {
       "kind": "pct",
       "text": "127%",
@@ -199,7 +355,7 @@
       "unit": "",
       "money_mn": null,
       "decimals": 0,
-      "context": "Semiconductor revenue grew 52%, 79% and 127% in Q1-Q3 FY2026, gross margin held at about...",
+      "context": "Through Q3 FY2026, AI semiconductor growth accelerated to 127% and gross margin held near 69%, while software...",
       "section": "Headline",
       "source": "[1] Earnings releases",
       "context_ok": true,
@@ -207,6 +363,7 @@
         "source": "[1] Earnings releases",
         "origin": null,
         "context_words": [
+          "software",
           "semiconductor"
         ],
         "hl": "127 %",
@@ -215,12 +372,12 @@
     },
     {
       "kind": "pct",
-      "text": "-70%",
-      "value": 70.0,
+      "text": "69%",
+      "value": 69.0,
       "unit": "",
       "money_mn": null,
       "decimals": 0,
-      "context": "...52%, 79% and 127% in Q1-Q3 FY2026, gross margin held at about 68-70%, and FY2026 consensus revenue stayed near $106...",
+      "context": "...semiconductor growth accelerated to 127% and gross margin held near 69%, while software growth stayed too weak to test...",
       "section": "Headline",
       "source": "[1] Earnings releases",
       "context_ok": true,
@@ -236,169 +393,111 @@
       }
     },
     {
-      "kind": "plain",
-      "text": "68",
-      "value": 68.0,
-      "unit": "",
-      "money_mn": null,
+      "kind": "money",
+      "text": "$71,089 million",
+      "value": 71089.0,
+      "unit": "million",
+      "money_mn": 71089.0,
       "decimals": 0,
-      "context": "...grew 52%, 79% and 127% in Q1-Q3 FY2026, gross margin held at about 68-70%, and FY2026 consensus revenue stayed near...",
-      "section": "Headline",
-      "source": "[1] Earnings releases",
-      "context_ok": true,
+      "context": "Broadcom's first three quarters of fiscal 2026 show revenue of $71,089 million for nine months, up 55.0% y/y (derived from  ;...",
+      "section": "Summary",
+      "source": "[2] Forms 10-Q",
+      "context_ok": null,
       "evidence": {
         "source": "[2] Forms 10-Q",
         "origin": null,
-        "context_words": [
-          "gross",
-          "margin"
-        ],
-        "hl": "68",
-        "snippet": "6,154 4,771 32 32 Gross margin 13,157 10,145 68 68 Research and development 2,965 2,253 15 15 Selling, general and administrative 1,019 949 5 7 Amortization..."
+        "hl": "71,089",
+        "snippet": "71,089 45,872 100 100 Cost of revenue: Cost of products sold"
       }
     },
     {
       "kind": "money",
-      "text": "$19,311 million",
-      "value": 19311.0,
+      "text": "$45,872 million",
+      "value": 45872.0,
       "unit": "million",
-      "money_mn": 19311.0,
+      "money_mn": 45872.0,
       "decimals": 0,
-      "context": "...(ended February 1, May 3 and August 2, 2026) delivered revenue of $19,311 million, $22,187 million and $29,591 million, up 29%,...",
+      "context": "...nine months, up 55.0% y/y (derived from  ; prior-year nine months $45,872 million). Semiconductor revenue rose 127% to $20,839...",
+      "section": "Summary",
+      "source": "[2] Forms 10-Q",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Forms 10-Q",
+        "origin": null,
+        "hl": "45,872",
+        "snippet": "71,089 45,872 100 100 Cost of revenue: Cost of products sold"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$20,839 million",
+      "value": 20839.0,
+      "unit": "million",
+      "money_mn": 20839.0,
+      "decimals": 0,
+      "context": "...nine months $45,872 million). Semiconductor revenue rose 127% to $20,839 million in Q3  . Gross margin stayed between 68.1% and...",
       "section": "Summary",
       "source": "[1] Earnings releases",
       "context_ok": null,
       "evidence": {
         "source": "[1] Earnings releases",
         "origin": null,
-        "hl": "19,311 million",
-        "snippet": "• Revenue of $19,311 million for the first quarter, up 29 percent from the prior year period"
+        "hl": "20,839",
+        "snippet": "Semiconductor solutions $ 20,839 70 % $ 9,166 57 % +127 %"
       }
     },
     {
       "kind": "money",
-      "text": "$22,187 million",
-      "value": 22187.0,
-      "unit": "million",
-      "money_mn": 22187.0,
-      "decimals": 0,
-      "context": "...1, May 3 and August 2, 2026) delivered revenue of $19,311 million, $22,187 million and $29,591 million, up 29%, 48% and 86% year on...",
+      "text": "$19.27",
+      "value": 19.27,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...T2 as weakened in all three quarters. Consensus FY2027 EPS of $19.27 still clears the $19 signpost, but 30-day...",
       "section": "Summary",
       "source": "[1] Earnings releases",
       "context_ok": null,
       "evidence": {
         "source": "[1] Earnings releases",
         "origin": null,
-        "hl": "22,187 million",
-        "snippet": "• Revenue of $22,187 million for the second quarter, up 48 percent from the prior year period"
+        "hl": "19.3 billion",
+        "snippet": "“Consolidated revenue grew 29% year-over-year to a record $19.3 billion. Adjusted EBITDA increased 30% year-over-year to a record $13.1 billion, representing 68% of revenue. In Q2..."
       }
     },
     {
       "kind": "money",
-      "text": "$29,591 million",
-      "value": 29591.0,
-      "unit": "million",
-      "money_mn": 29591.0,
+      "text": "$19",
+      "value": 19.0,
+      "unit": "",
+      "money_mn": null,
       "decimals": 0,
-      "context": "...2, 2026) delivered revenue of $19,311 million, $22,187 million and $29,591 million, up 29%, 48% and 86% year on year  ....",
+      "context": "...all three quarters. Consensus FY2027 EPS of $19.27 still clears the $19 signpost, but 30-day revisions turned negative...",
       "section": "Summary",
       "source": "[1] Earnings releases",
       "context_ok": null,
       "evidence": {
         "source": "[1] Earnings releases",
         "origin": null,
-        "hl": "29,591",
-        "snippet": "Net revenue $ 29,591 $ 15,952 +86 % $ 29,591 $ 15,952 +86 %"
+        "hl": "19.3 billion",
+        "snippet": "“Consolidated revenue grew 29% year-over-year to a record $19.3 billion. Adjusted EBITDA increased 30% year-over-year to a record $13.1 billion, representing 68% of revenue. In Q2..."
       }
     },
     {
       "kind": "money",
-      "text": "$16.7 billion",
-      "value": 16.7,
-      "unit": "billion",
-      "money_mn": 16700.0,
-      "decimals": 1,
-      "context": "...grew 52%, 79% and 127%, and AI semiconductor revenue reached $16.7 billion in Q3, up 221%  . GAAP gross margin stayed...",
-      "section": "Summary",
-      "source": "[1] Earnings releases",
-      "context_ok": null,
-      "evidence": {
-        "source": "[1] Earnings releases",
-        "origin": null,
-        "hl": "16.7 billion",
-        "snippet": "...for our custom AI accelerators and networking continues to be very strong. Q3 AI semiconductor revenue of $16.7 billion grew 221% year-over-year, and 54% quarter-over-quarter,” said Hock Tan, President and CEO of Broadcom Inc...."
-      }
-    },
-    {
-      "kind": "money",
-      "text": "$105,978 million",
-      "value": 105978.0,
-      "unit": "million",
-      "money_mn": 105978.0,
-      "decimals": 0,
-      "context": "...signpost cannot be measured directly  . Consensus FY2026 revenue of $105,978 million   matches the annual baseline of $105,981...",
+      "text": "$1.68 trillion",
+      "value": 1.68,
+      "unit": "trillion",
+      "money_mn": 1680000.0,
+      "decimals": 2,
+      "context": "...26.6% at the annual report, because enterprise value rose to about $1.68 trillion  . The main new risk is the AI XPV platform: a...",
       "section": "Summary",
       "source": "[3] Yahoo Finance",
       "context_ok": null,
       "evidence": {
         "source": "[3] Yahoo Finance",
         "origin": null,
-        "hl": "105,978.1 million",
-        "snippet": "- FY2026E: revenue $105,978.1 million (range $105,797.2 million to $106,680.5 million, 44 analysts), growth +65.9%; EPS $11.65 (range $11.35 to..."
-      }
-    },
-    {
-      "kind": "money",
-      "text": "$105,981 million",
-      "value": 105981.0,
-      "unit": "million",
-      "money_mn": 105981.0,
-      "decimals": 0,
-      "context": "...FY2026 revenue of $105,978 million   matches the annual baseline of $105,981 million  . Net debt fell from $48,958 million at FY2025...",
-      "section": "Summary",
-      "source": "[3] Yahoo Finance",
-      "context_ok": null,
-      "evidence": {
-        "source": "[3] Yahoo Finance",
-        "origin": null,
-        "hl": "105,978.1 million",
-        "snippet": "- FY2026E: revenue $105,978.1 million (range $105,797.2 million to $106,680.5 million, 44 analysts), growth +65.9%; EPS $11.65 (range $11.35 to..."
-      }
-    },
-    {
-      "kind": "money",
-      "text": "$48,958 million",
-      "value": 48958.0,
-      "unit": "million",
-      "money_mn": 48958.0,
-      "decimals": 0,
-      "context": "...the annual baseline of $105,981 million  . Net debt fell from $48,958 million at FY2025 year end to $35,444 million at the Q3...",
-      "section": "Summary",
-      "source": "[3] Yahoo Finance",
-      "context_ok": null,
-      "evidence": {
-        "source": "[3] Yahoo Finance",
-        "origin": null,
-        "hl": "48,958.0)",
-        "snippet": "- Net cash (debt): FY2025 (48,958.0); Q1 FY2026 (51,883.0) (year-ago n/a, n/a); Q2 FY2026 (45,279.0) (year-ago n/a, n/a); Q3 FY2026 (35,444.0)..."
-      }
-    },
-    {
-      "kind": "money",
-      "text": "$35,444 million",
-      "value": 35444.0,
-      "unit": "million",
-      "money_mn": 35444.0,
-      "decimals": 0,
-      "context": "...million  . Net debt fell from $48,958 million at FY2025 year end to $35,444 million at the Q3 balance sheet date  . All four theses...",
-      "section": "Summary",
-      "source": "[3] Yahoo Finance",
-      "context_ok": null,
-      "evidence": {
-        "source": "[3] Yahoo Finance",
-        "origin": null,
-        "hl": "35,444.0)",
-        "snippet": "...(48,958.0); Q1 FY2026 (51,883.0) (year-ago n/a, n/a); Q2 FY2026 (45,279.0) (year-ago n/a, n/a); Q3 FY2026 (35,444.0) (year-ago (53,511.0), better); trend improving"
+        "hl": "1,677,954.5 million",
+        "snippet": "- The current enterprise value of $1,677,954.5 million implies revenue growth of 28.8% per year for 10 years (FY2025 revenue $63,887.0 million -> about $805,373.4..."
       }
     },
     {
@@ -408,7 +507,7 @@
       "unit": "billion",
       "money_mn": 29000.0,
       "decimals": 0,
-      "context": "...AI XPV platform carries a backstop with maximum exposure of about $29 billion  . Thesis statuses carry forward from the...",
+      "context": "...platform: a backstop with a maximum potential liability of about $29 billion, undiscounted, against net debt of $35,444...",
       "section": "Summary",
       "source": "[1] Earnings releases",
       "context_ok": null,
@@ -420,102 +519,39 @@
       }
     },
     {
-      "kind": "pct",
-      "text": "29%",
-      "value": 29.0,
-      "unit": "",
-      "money_mn": null,
+      "kind": "money",
+      "text": "$35,444 million",
+      "value": 35444.0,
+      "unit": "million",
+      "money_mn": 35444.0,
       "decimals": 0,
-      "context": "...revenue of $19,311 million, $22,187 million and $29,591 million, up 29%, 48% and 86% year on year  . Semiconductor...",
+      "context": "...liability of about $29 billion, undiscounted, against net debt of $35,444 million  .",
       "section": "Summary",
-      "source": "[1] Earnings releases",
-      "context_ok": true,
+      "source": "[3] Yahoo Finance",
+      "context_ok": null,
       "evidence": {
         "source": "[3] Yahoo Finance",
         "origin": null,
-        "context_words": [
-          "revenue"
-        ],
-        "hl": "29.0%",
-        "snippet": "...27.0%; Q1 FY2026 23.3% (year-ago n/a, n/a); Q2 FY2026 20.5% (year-ago n/a, n/a); Q3 FY2026 14.9% (year-ago 29.0%, better); trend improving"
+        "hl": "35,444.0)",
+        "snippet": "...(48,958.0); Q1 FY2026 (51,883.0) (year-ago n/a, n/a); Q2 FY2026 (45,279.0) (year-ago n/a, n/a); Q3 FY2026 (35,444.0) (year-ago (53,511.0), better); trend improving"
       }
     },
     {
       "kind": "pct",
-      "text": "48%",
-      "value": 48.0,
+      "text": "55.0%",
+      "value": 55.0,
       "unit": "",
       "money_mn": null,
-      "decimals": 0,
-      "context": "...of $19,311 million, $22,187 million and $29,591 million, up 29%, 48% and 86% year on year  . Semiconductor revenue...",
+      "decimals": 1,
+      "context": "...of fiscal 2026 show revenue of $71,089 million for nine months, up 55.0% y/y (derived from  ; prior-year nine months...",
       "section": "Summary",
       "source": "[1] Earnings releases",
-      "context_ok": null,
+      "context_ok": false,
       "evidence": {
         "source": "[1] Earnings releases",
         "origin": null,
-        "hl": "48%",
-        "snippet": "“Q2 consolidated revenue grew 48% year-over-year to a record $22.2 billion. Adjusted EBITDA increased 52% year-over-year to a record $15.2..."
-      }
-    },
-    {
-      "kind": "pct",
-      "text": "86%",
-      "value": 86.0,
-      "unit": "",
-      "money_mn": null,
-      "decimals": 0,
-      "context": "...million, $22,187 million and $29,591 million, up 29%, 48% and 86% year on year  . Semiconductor revenue grew 52%,...",
-      "section": "Summary",
-      "source": "[1] Earnings releases",
-      "context_ok": null,
-      "evidence": {
-        "source": "[1] Earnings releases",
-        "origin": null,
-        "hl": "86%",
-        "snippet": "...in Q3. We delivered non-GAAP operating income growth of 92% year-over-year, as consolidated revenue grew 86% year-over-year to $29.6 billion,” said Amie Thuener, CFO of Broadcom Inc. “Q4 consolidated revenue growth is..."
-      }
-    },
-    {
-      "kind": "pct",
-      "text": "52%",
-      "value": 52.0,
-      "unit": "",
-      "money_mn": null,
-      "decimals": 0,
-      "context": "...up 29%, 48% and 86% year on year  . Semiconductor revenue grew 52%, 79% and 127%, and AI semiconductor revenue...",
-      "section": "Summary",
-      "source": "[1] Earnings releases",
-      "context_ok": true,
-      "evidence": {
-        "source": "[1] Earnings releases",
-        "origin": null,
-        "context_words": [
-          "semiconductor"
-        ],
-        "hl": "52 %",
+        "hl": "55 %",
         "snippet": "Semiconductor solutions $ 12,515 65 % $ 8,212 55 % +52 %"
-      }
-    },
-    {
-      "kind": "pct",
-      "text": "79%",
-      "value": 79.0,
-      "unit": "",
-      "money_mn": null,
-      "decimals": 0,
-      "context": "...up 29%, 48% and 86% year on year  . Semiconductor revenue grew 52%, 79% and 127%, and AI semiconductor revenue reached...",
-      "section": "Summary",
-      "source": "[1] Earnings releases",
-      "context_ok": true,
-      "evidence": {
-        "source": "[1] Earnings releases",
-        "origin": null,
-        "context_words": [
-          "semiconductor"
-        ],
-        "hl": "79 %",
-        "snippet": "Semiconductor solutions $ 15,009 68 % $ 8,408 56 % +79 %"
       }
     },
     {
@@ -525,7 +561,7 @@
       "unit": "",
       "money_mn": null,
       "decimals": 0,
-      "context": "...48% and 86% year on year  . Semiconductor revenue grew 52%, 79% and 127%, and AI semiconductor revenue reached $16.7...",
+      "context": "...prior-year nine months $45,872 million). Semiconductor revenue rose 127% to $20,839 million in Q3  . Gross margin stayed...",
       "section": "Summary",
       "source": "[1] Earnings releases",
       "context_ok": true,
@@ -541,33 +577,12 @@
     },
     {
       "kind": "pct",
-      "text": "221%",
-      "value": 221.0,
+      "text": "68.1%",
+      "value": 68.1,
       "unit": "",
       "money_mn": null,
-      "decimals": 0,
-      "context": "...127%, and AI semiconductor revenue reached $16.7 billion in Q3, up 221%  . GAAP gross margin stayed between 68% and 70%...",
-      "section": "Summary",
-      "source": "[1] Earnings releases",
-      "context_ok": true,
-      "evidence": {
-        "source": "[1] Earnings releases",
-        "origin": null,
-        "context_words": [
-          "semiconductor"
-        ],
-        "hl": "221%",
-        "snippet": "...accelerators and networking continues to be very strong. Q3 AI semiconductor revenue of $16.7 billion grew 221% year-over-year, and 54% quarter-over-quarter,” said Hock Tan, President and CEO of Broadcom Inc. “In Q4 the..."
-      }
-    },
-    {
-      "kind": "pct",
-      "text": "68%",
-      "value": 68.0,
-      "unit": "",
-      "money_mn": null,
-      "decimals": 0,
-      "context": "...$16.7 billion in Q3, up 221%  . GAAP gross margin stayed between 68% and 70% in every quarter  , above the 66%...",
+      "decimals": 1,
+      "context": "...rose 127% to $20,839 million in Q3  . Gross margin stayed between 68.1% and 69.5% in each quarter  , above the 66%...",
       "section": "Summary",
       "source": "[1] Earnings releases",
       "context_ok": true,
@@ -578,20 +593,20 @@
           "gross",
           "margin"
         ],
-        "hl": "67.8%",
-        "snippet": "- Gross margin: FY2025 67.8%; Q1 FY2026 68.1% (year-ago n/a, n/a); Q2 FY2026 69.5% (year-ago n/a, n/a); Q3 FY2026 69.1% (year-ago 67.1%,..."
+        "hl": "68.1%",
+        "snippet": "- Gross margin: FY2025 67.8%; Q1 FY2026 68.1% (year-ago n/a, n/a); Q2 FY2026 69.5% (year-ago n/a, n/a); Q3 FY2026 69.1% (year-ago 67.1%, better); trend..."
       }
     },
     {
       "kind": "pct",
-      "text": "70%",
-      "value": 70.0,
+      "text": "69.5%",
+      "value": 69.5,
       "unit": "",
       "money_mn": null,
-      "decimals": 0,
-      "context": "...billion in Q3, up 221%  . GAAP gross margin stayed between 68% and 70% in every quarter  , above the 66% signpost....",
+      "decimals": 1,
+      "context": "...to $20,839 million in Q3  . Gross margin stayed between 68.1% and 69.5% in each quarter  , above the 66% signpost....",
       "section": "Summary",
-      "source": "[1] Earnings releases",
+      "source": "[3] Yahoo Finance",
       "context_ok": true,
       "evidence": {
         "source": "[3] Yahoo Finance",
@@ -611,7 +626,7 @@
       "unit": "",
       "money_mn": null,
       "decimals": 0,
-      "context": "...margin stayed between 68% and 70% in every quarter  , above the 66% signpost. Infrastructure software grew 1%, 9%...",
+      "context": "...margin stayed between 68.1% and 69.5% in each quarter  , above the 66% signpost. Software is the open point: revenue...",
       "section": "Summary",
       "source": "[1] Earnings releases",
       "context_ok": true,
@@ -632,7 +647,7 @@
       "unit": "",
       "money_mn": null,
       "decimals": 0,
-      "context": "...quarter  , above the 66% signpost. Infrastructure software grew 1%, 9% and 29%, but the releases reviewed do not...",
+      "context": "..., above the 66% signpost. Software is the open point: revenue grew 1%, 9% and 29% in Q1 to Q3  , and software...",
       "section": "Summary",
       "source": "[1] Earnings releases",
       "context_ok": true,
@@ -640,8 +655,7 @@
         "source": "[1] Earnings releases",
         "origin": null,
         "context_words": [
-          "software",
-          "infrastructure"
+          "software"
         ],
         "hl": "1 %",
         "snippet": "Infrastructure software 6,796 35 6,704 45 +1 %"
@@ -654,7 +668,7 @@
       "unit": "",
       "money_mn": null,
       "decimals": 0,
-      "context": "...quarter  , above the 66% signpost. Infrastructure software grew 1%, 9% and 29%, but the releases reviewed do not give...",
+      "context": "...the 66% signpost. Software is the open point: revenue grew 1%, 9% and 29% in Q1 to Q3  , and software operating...",
       "section": "Summary",
       "source": "[1] Earnings releases",
       "context_ok": true,
@@ -662,8 +676,7 @@
         "source": "[1] Earnings releases",
         "origin": null,
         "context_words": [
-          "software",
-          "infrastructure"
+          "software"
         ],
         "hl": "9 %",
         "snippet": "Infrastructure software 7,178 32 6,596 44 +9 %"
@@ -676,7 +689,7 @@
       "unit": "",
       "money_mn": null,
       "decimals": 0,
-      "context": "..., above the 66% signpost. Infrastructure software grew 1%, 9% and 29%, but the releases reviewed do not give software...",
+      "context": "...66% signpost. Software is the open point: revenue grew 1%, 9% and 29% in Q1 to Q3  , and software operating income was...",
       "section": "Summary",
       "source": "[1] Earnings releases",
       "context_ok": true,
@@ -684,11 +697,56 @@
         "source": "[1] Earnings releases",
         "origin": null,
         "context_words": [
-          "software",
-          "infrastructure"
+          "software"
         ],
         "hl": "29 %",
         "snippet": "Infrastructure software 8,752 30 6,786 43 +29 %"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "28.9%",
+      "value": 28.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...but 30-day revisions turned negative  . The reverse DCF now implies 28.9% annual revenue growth for ten years, up from...",
+      "section": "Summary",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "imply",
+          "revenue"
+        ],
+        "hl": "28.8%",
+        "snippet": "- The current enterprise value of $1,677,954.5 million implies revenue growth of 28.8% per year for 10 years (FY2025 revenue $63,887.0 million -> about $805,373.4 million in FY2035), assuming the..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "26.6%",
+      "value": 26.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...DCF now implies 28.9% annual revenue growth for ten years, up from 26.6% at the annual report, because enterprise value...",
+      "section": "Summary",
+      "source": "[4] Annual report and thesis log",
+      "context_ok": true,
+      "evidence": {
+        "source": "[4] Annual report and thesis log",
+        "origin": null,
+        "context_words": [
+          "value",
+          "dcf",
+          "annual",
+          "revenue"
+        ],
+        "hl": "26.6%",
+        "snippet": "Valuation is the key question. At an enterprise value of about $1.47 trillion, the reverse DCF requires 26.6% annual revenue growth for ten years. That is close to the 24.4% three-year historical CAGR but far below..."
       }
     },
     {
@@ -698,7 +756,7 @@
       "unit": "million",
       "money_mn": 19311.0,
       "decimals": 0,
-      "context": "...was the first quarter after the annual report. Revenue rose 29% to $19,311 million  . Semiconductor revenue grew 52% to $12,515...",
+      "context": "Revenue accelerated each quarter. Revenue rose 29% to $19,311 million in Q1 FY2026, 48% to $22,187 million in Q2 and...",
       "section": "Results and drivers",
       "source": "[1] Earnings releases",
       "context_ok": null,
@@ -711,84 +769,12 @@
     },
     {
       "kind": "money",
-      "text": "$12,515 million",
-      "value": 12515.0,
-      "unit": "million",
-      "money_mn": 12515.0,
-      "decimals": 0,
-      "context": "...rose 29% to $19,311 million  . Semiconductor revenue grew 52% to $12,515 million, driven by custom AI accelerators and AI...",
-      "section": "Results and drivers",
-      "source": "[1] Earnings releases",
-      "context_ok": null,
-      "evidence": {
-        "source": "[1] Earnings releases",
-        "origin": null,
-        "hl": "12,515",
-        "snippet": "Semiconductor solutions $ 12,515 65 % $ 8,212 55 % +52 %"
-      }
-    },
-    {
-      "kind": "money",
-      "text": "$6,796 million",
-      "value": 6796.0,
-      "unit": "million",
-      "money_mn": 6796.0,
-      "decimals": 0,
-      "context": "...networking, while infrastructure software was almost flat, up 1% to $6,796 million  . GAAP operating margin was 44% against 42% a...",
-      "section": "Results and drivers",
-      "source": "[1] Earnings releases",
-      "context_ok": null,
-      "evidence": {
-        "source": "[1] Earnings releases",
-        "origin": null,
-        "hl": "6,796",
-        "snippet": "Infrastructure software 6,796 35 6,704 45 +1 %"
-      }
-    },
-    {
-      "kind": "money",
-      "text": "$2,965 million",
-      "value": 2965.0,
-      "unit": "million",
-      "money_mn": 2965.0,
-      "decimals": 0,
-      "context": "...a year earlier  . Two items held the quarter back. R&D rose 32% to $2,965 million, mainly on higher stock-based compensation, and...",
-      "section": "Results and drivers",
-      "source": "[2] Forms 10-Q",
-      "context_ok": null,
-      "evidence": {
-        "source": "[2] Forms 10-Q",
-        "origin": null,
-        "hl": "2,965",
-        "snippet": "6,154 4,771 32 32 Gross margin 13,157 10,145 68 68 Research and development 2,965 2,253 15 15 Selling, general and administrative 1,019 949 5 7 Amortization of acquisition-related intangible..."
-      }
-    },
-    {
-      "kind": "money",
-      "text": "$1,755 million",
-      "value": 1755.0,
-      "unit": "million",
-      "money_mn": 1755.0,
-      "decimals": 0,
-      "context": "...and software revenue barely grew  . The      also shows $1,755 million of upfront license revenue inside products...",
-      "section": "Results and drivers",
-      "source": "[2] Forms 10-Q",
-      "context_ok": null,
-      "evidence": {
-        "source": "[2] Forms 10-Q",
-        "origin": null,
-        "hl": "1,755 million",
-        "snippet": "In the fiscal quarter ended February 1, 2026, we included upfront license revenue of $1,755 million within products revenue, and the related costs, which were immaterial, in cost of products sold. To conform..."
-      }
-    },
-    {
-      "kind": "money",
       "text": "$22,187 million",
       "value": 22187.0,
       "unit": "million",
       "money_mn": 22187.0,
       "decimals": 0,
-      "context": "....  Q2 FY2026 (ended May 3, 2026) accelerated. Revenue rose 48% to $22,187 million, and semiconductor revenue rose 79% to $15,009...",
+      "context": "...quarter. Revenue rose 29% to $19,311 million in Q1 FY2026, 48% to $22,187 million in Q2 and 86% to $29,591 million in Q3 (growth...",
       "section": "Results and drivers",
       "source": "[1] Earnings releases",
       "context_ok": null,
@@ -801,102 +787,12 @@
     },
     {
       "kind": "money",
-      "text": "$15,009 million",
-      "value": 15009.0,
-      "unit": "million",
-      "money_mn": 15009.0,
-      "decimals": 0,
-      "context": "...rose 48% to $22,187 million, and semiconductor revenue rose 79% to $15,009 million  . AI semiconductor revenue was $10.8 billion,...",
-      "section": "Results and drivers",
-      "source": "[1] Earnings releases",
-      "context_ok": null,
-      "evidence": {
-        "source": "[1] Earnings releases",
-        "origin": null,
-        "hl": "15,009",
-        "snippet": "Semiconductor solutions $ 15,009 68 % $ 8,408 56 % +79 %"
-      }
-    },
-    {
-      "kind": "money",
-      "text": "$10.8 billion",
-      "value": 10.8,
-      "unit": "billion",
-      "money_mn": 10800.0,
-      "decimals": 1,
-      "context": "...revenue rose 79% to $15,009 million  . AI semiconductor revenue was $10.8 billion, up 143%  . Software growth improved to 9% to...",
-      "section": "Results and drivers",
-      "source": "[1] Earnings releases",
-      "context_ok": null,
-      "evidence": {
-        "source": "[1] Earnings releases",
-        "origin": null,
-        "hl": "10.8 billion",
-        "snippet": "...growth in AI semiconductor revenue and strong operating leverage. Q2 semiconductor revenue from AI of $10.8 billion grew 143% year-over-year, above our forecast, driven by increasing demand for custom AI accelerators and AI..."
-      }
-    },
-    {
-      "kind": "money",
-      "text": "$7,178 million",
-      "value": 7178.0,
-      "unit": "million",
-      "money_mn": 7178.0,
-      "decimals": 0,
-      "context": "...was $10.8 billion, up 143%  . Software growth improved to 9% to $7,178 million  . GAAP operating margin reached 49% against 39%...",
-      "section": "Results and drivers",
-      "source": "[1] Earnings releases",
-      "context_ok": null,
-      "evidence": {
-        "source": "[1] Earnings releases",
-        "origin": null,
-        "hl": "7,178",
-        "snippet": "Infrastructure software 7,178 32 6,596 44 +9 %"
-      }
-    },
-    {
-      "kind": "money",
-      "text": "$10,262 million",
-      "value": 10262.0,
-      "unit": "million",
-      "money_mn": 10262.0,
-      "decimals": 0,
-      "context": "...GAAP operating margin reached 49% against 39%  . Free cash flow was $10,262 million, up 60%  . Two items weakened. The top five end...",
-      "section": "Results and drivers",
-      "source": "[1] Earnings releases",
-      "context_ok": null,
-      "evidence": {
-        "source": "[1] Earnings releases",
-        "origin": null,
-        "hl": "10,262 million",
-        "snippet": "...of $10,493 million for the second quarter, less capital expenditures of $231 million, resulted in $10,262 million of free cash flow, or 46 percent of revenue"
-      }
-    },
-    {
-      "kind": "money",
-      "text": "$600 million",
-      "value": 600.0,
-      "unit": "million",
-      "money_mn": 600.0,
-      "decimals": 0,
-      "context": "...at the quarter end, up from 4,722 million a year earlier  , despite $600 million of Q2 repurchases  .  Q3 FY2026 (ended August 2,...",
-      "section": "Results and drivers",
-      "source": "[2] Forms 10-Q",
-      "context_ok": null,
-      "evidence": {
-        "source": "[2] Forms 10-Q",
-        "origin": null,
-        "hl": "600 million",
-        "snippet": "• We repurchased $600 million of common stock."
-      }
-    },
-    {
-      "kind": "money",
       "text": "$29,591 million",
       "value": 29591.0,
       "unit": "million",
       "money_mn": 29591.0,
       "decimals": 0,
-      "context": "...August 2, 2026) was the strongest quarter. Revenue rose 86% to $29,591 million, and semiconductor revenue rose 127% to $20,839...",
+      "context": "...million in Q1 FY2026, 48% to $22,187 million in Q2 and 86% to $29,591 million in Q3 (growth rates as stated in  ). Q2 and Q3...",
       "section": "Results and drivers",
       "source": "[1] Earnings releases",
       "context_ok": null,
@@ -909,12 +805,84 @@
     },
     {
       "kind": "money",
+      "text": "$22.0 billion",
+      "value": 22.0,
+      "unit": "billion",
+      "money_mn": 22000.0,
+      "decimals": 1,
+      "context": "...revenue came in above the guidance given one quarter earlier: about $22.0 billion for Q2 and about $29.4 billion for Q3  ....",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "22.0 billion",
+        "snippet": "• Second quarter fiscal year 2026 revenue guidance of approximately $22.0 billion, an increase of 47 percent from the prior year period"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$29.4 billion",
+      "value": 29.4,
+      "unit": "billion",
+      "money_mn": 29400.0,
+      "decimals": 1,
+      "context": "...given one quarter earlier: about $22.0 billion for Q2 and about $29.4 billion for Q3  . Semiconductor growth drove the...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "29.4 billion",
+        "snippet": "• Third quarter fiscal year 2026 revenue guidance of approximately $29.4 billion, an increase of 84 percent from the prior year period"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$12,515 million",
+      "value": 12515.0,
+      "unit": "million",
+      "money_mn": 12515.0,
+      "decimals": 0,
+      "context": "...growth drove the acceleration: semiconductor revenue rose 52% to $12,515 million, then 79% to $15,009 million, then 127% to...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "12,515",
+        "snippet": "Semiconductor solutions $ 12,515 65 % $ 8,212 55 % +52 %"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$15,009 million",
+      "value": 15009.0,
+      "unit": "million",
+      "money_mn": 15009.0,
+      "decimals": 0,
+      "context": "...semiconductor revenue rose 52% to $12,515 million, then 79% to $15,009 million, then 127% to $20,839 million  . AI...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "15,009",
+        "snippet": "Semiconductor solutions $ 15,009 68 % $ 8,408 56 % +79 %"
+      }
+    },
+    {
+      "kind": "money",
       "text": "$20,839 million",
       "value": 20839.0,
       "unit": "million",
       "money_mn": 20839.0,
       "decimals": 0,
-      "context": "...rose 86% to $29,591 million, and semiconductor revenue rose 127% to $20,839 million  . Software revenue grew 29% to $8,752 million,...",
+      "context": "...52% to $12,515 million, then 79% to $15,009 million, then 127% to $20,839 million  . AI semiconductor revenue reached $8.4...",
       "section": "Results and drivers",
       "source": "[1] Earnings releases",
       "context_ok": null,
@@ -927,110 +895,236 @@
     },
     {
       "kind": "money",
-      "text": "$8,752 million",
-      "value": 8752.0,
-      "unit": "million",
-      "money_mn": 8752.0,
-      "decimals": 0,
-      "context": "...rose 127% to $20,839 million  . Software revenue grew 29% to $8,752 million, but the release does not give the driver of...",
+      "text": "$8.4 billion",
+      "value": 8.4,
+      "unit": "billion",
+      "money_mn": 8400.0,
+      "decimals": 1,
+      "context": "...then 127% to $20,839 million  . AI semiconductor revenue reached $8.4 billion, $10.8 billion and $16.7 billion. Upfront...",
       "section": "Results and drivers",
       "source": "[1] Earnings releases",
       "context_ok": null,
       "evidence": {
         "source": "[1] Earnings releases",
         "origin": null,
-        "hl": "8,752",
-        "snippet": "Infrastructure software 8,752 30 6,786 43 +29 %"
+        "hl": "8.4 billion",
+        "snippet": "...achieved record first quarter revenue on continued strength in AI semiconductor solutions. Q1 AI revenue of $8.4 billion grew 106% year-over-year, above our forecast, driven by robust demand for custom AI accelerators and AI..."
       }
     },
     {
       "kind": "money",
-      "text": "$15,955 million",
-      "value": 15955.0,
-      "unit": "million",
-      "money_mn": 15955.0,
-      "decimals": 0,
-      "context": "...up 82% of revenue against 70%  . GAAP operating income rose 171% to $15,955 million  . Days sales outstanding rose to 42 from 37  ,...",
+      "text": "$10.8 billion",
+      "value": 10.8,
+      "unit": "billion",
+      "money_mn": 10800.0,
+      "decimals": 1,
+      "context": "...$20,839 million  . AI semiconductor revenue reached $8.4 billion, $10.8 billion and $16.7 billion. Upfront license revenue...",
       "section": "Results and drivers",
       "source": "[1] Earnings releases",
       "context_ok": null,
       "evidence": {
         "source": "[1] Earnings releases",
         "origin": null,
-        "hl": "15,955",
-        "snippet": "Operating income $ 15,955 $ 5,887 +171 % $ 20,095 $ 10,455 +92 %"
+        "hl": "10.8 billion",
+        "snippet": "...growth in AI semiconductor revenue and strong operating leverage. Q2 semiconductor revenue from AI of $10.8 billion grew 143% year-over-year, above our forecast, driven by increasing demand for custom AI accelerators and AI..."
       }
     },
     {
       "kind": "money",
-      "text": "$5,641 million",
-      "value": 5641.0,
+      "text": "$16.7 billion",
+      "value": 16.7,
+      "unit": "billion",
+      "money_mn": 16700.0,
+      "decimals": 1,
+      "context": ".... AI semiconductor revenue reached $8.4 billion, $10.8 billion and $16.7 billion. Upfront license revenue inside product revenue...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "16.7 billion",
+        "snippet": "...for our custom AI accelerators and networking continues to be very strong. Q3 AI semiconductor revenue of $16.7 billion grew 221% year-over-year, and 54% quarter-over-quarter,” said Hock Tan, President and CEO of Broadcom Inc...."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$1,755 million",
+      "value": 1755.0,
       "unit": "million",
-      "money_mn": 5641.0,
+      "money_mn": 1755.0,
       "decimals": 0,
-      "context": ".... Days sales outstanding rose to 42 from 37  , and the      shows $5,641 million of senior notes repurchased  . The Q4 guide is...",
+      "context": "...$16.7 billion. Upfront license revenue inside product revenue was $1,755 million in Q1 and $1,964 million in Q2, which flatters...",
       "section": "Results and drivers",
       "source": "[2] Forms 10-Q",
       "context_ok": null,
       "evidence": {
         "source": "[2] Forms 10-Q",
         "origin": null,
-        "hl": "5,641 million",
-        "snippet": "• We repurchased $5,641 million of our senior notes."
+        "hl": "1,755 million",
+        "snippet": "In the fiscal quarter ended February 1, 2026, we included upfront license revenue of $1,755 million within products revenue, and the related costs, which were immaterial, in cost of products sold. To conform..."
       }
     },
     {
       "kind": "money",
-      "text": "$34.8 billion",
-      "value": 34.8,
-      "unit": "billion",
-      "money_mn": 34800.0,
-      "decimals": 1,
-      "context": "...shows $5,641 million of senior notes repurchased  . The Q4 guide is $34.8 billion of revenue (+93%) and a 66% non-GAAP operating...",
+      "text": "$1,964 million",
+      "value": 1964.0,
+      "unit": "million",
+      "money_mn": 1964.0,
+      "decimals": 0,
+      "context": "...license revenue inside product revenue was $1,755 million in Q1 and $1,964 million in Q2, which flatters the reported growth  ; the...",
+      "section": "Results and drivers",
+      "source": "[2] Forms 10-Q",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Forms 10-Q",
+        "origin": null,
+        "hl": "1,964 million",
+        "snippet": "We included upfront license revenue of $1,964 million and $3,719 million within products revenue for the fiscal quarter and two fiscal quarters ended May 3, 2026,..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$2.05",
+      "value": 2.05,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": ".... Gross margin held at 68.1%, 69.5% and 69.1%  . Non-GAAP EPS was $2.05, $2.44 and $3.32, up 28%, 54% and 96% y/y, and...",
       "section": "Results and drivers",
       "source": "[1] Earnings releases",
       "context_ok": null,
       "evidence": {
         "source": "[1] Earnings releases",
         "origin": null,
-        "hl": "34.8 billion",
-        "snippet": "• Fourth quarter fiscal year 2026 revenue guidance of approximately $34.8 billion, an increase of 93 percent from the prior year period"
+        "hl": "2.05",
+        "snippet": "• GAAP diluted EPS of $1.50 for the first quarter; Non-GAAP diluted EPS of $2.05 for the first quarter"
       }
     },
     {
       "kind": "money",
-      "text": "$20.1 billion",
-      "value": 20.1,
-      "unit": "billion",
-      "money_mn": 20100.0,
-      "decimals": 1,
-      "context": "...of 68% on an illustrative basis (non-GAAP operating income of $20.1 billion over $29.6 billion)  . The release does not give...",
+      "text": "$2.44",
+      "value": 2.44,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...margin held at 68.1%, 69.5% and 69.1%  . Non-GAAP EPS was $2.05, $2.44 and $3.32, up 28%, 54% and 96% y/y, and each...",
       "section": "Results and drivers",
       "source": "[1] Earnings releases",
       "context_ok": null,
       "evidence": {
         "source": "[1] Earnings releases",
         "origin": null,
-        "hl": "20.1 billion",
-        "snippet": "• GAAP operating income of $16.0 billion for the third quarter; Non-GAAP operating income of $20.1 billion for the third quarter"
+        "hl": "2.44",
+        "snippet": "• GAAP diluted EPS of $1.91 for the second quarter; Non-GAAP diluted EPS of $2.44 for the second quarter"
       }
     },
     {
       "kind": "money",
-      "text": "$29.6 billion",
-      "value": 29.6,
-      "unit": "billion",
-      "money_mn": 29600.0,
-      "decimals": 1,
-      "context": "...illustrative basis (non-GAAP operating income of $20.1 billion over $29.6 billion)  . The release does not give the reason. The...",
+      "text": "$3.32",
+      "value": 3.32,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...held at 68.1%, 69.5% and 69.1%  . Non-GAAP EPS was $2.05, $2.44 and $3.32, up 28%, 54% and 96% y/y, and each quarter beat...",
       "section": "Results and drivers",
       "source": "[1] Earnings releases",
       "context_ok": null,
       "evidence": {
         "source": "[1] Earnings releases",
         "origin": null,
-        "hl": "29.6 billion",
-        "snippet": "• Revenue of $29.6 billion for the third quarter, up 86 percent from the prior year period"
+        "hl": "3.32",
+        "snippet": "• GAAP diluted EPS of $2.68 for the third quarter; Non-GAAP diluted EPS of $3.32 for the third quarter"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$8,010 million",
+      "value": 8010.0,
+      "unit": "million",
+      "money_mn": 8010.0,
+      "decimals": 0,
+      "context": "...beat the consensus estimate by 1.3% to 2.5%  . Free cash flow was $8,010 million, $10,262 million and $13,665 million  . Q4...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "8,010 million",
+        "snippet": "...operations of $8,260 million for the first quarter, less capital expenditures of $250 million, resulted in $8,010 million of free cash flow, or 41 percent of revenue"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$10,262 million",
+      "value": 10262.0,
+      "unit": "million",
+      "money_mn": 10262.0,
+      "decimals": 0,
+      "context": "...estimate by 1.3% to 2.5%  . Free cash flow was $8,010 million, $10,262 million and $13,665 million  . Q4 guidance is a non-GAAP...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "10,262 million",
+        "snippet": "...of $10,493 million for the second quarter, less capital expenditures of $231 million, resulted in $10,262 million of free cash flow, or 46 percent of revenue"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$13,665 million",
+      "value": 13665.0,
+      "unit": "million",
+      "money_mn": 13665.0,
+      "decimals": 0,
+      "context": "...to 2.5%  . Free cash flow was $8,010 million, $10,262 million and $13,665 million  . Q4 guidance is a non-GAAP operating margin of...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "13,665",
+        "snippet": "Free cash flow $ 13,665 $ 7,024 +95 %"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$7.85 billion",
+      "value": 7.85,
+      "unit": "billion",
+      "money_mn": 7850.0,
+      "decimals": 2,
+      "context": "...count rose 1.1% y/y to 4,774 million in Q3  , although buybacks of $7.85 billion in Q1 and $0.6 billion in Q2 were large  . The...",
+      "section": "Results and drivers",
+      "source": "[2] Forms 10-Q",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Forms 10-Q",
+        "origin": null,
+        "hl": "7,850 million",
+        "snippet": "• We repurchased $7,850 million of common stock."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$0.6 billion",
+      "value": 0.6,
+      "unit": "billion",
+      "money_mn": 600.0,
+      "decimals": 1,
+      "context": "...4,774 million in Q3  , although buybacks of $7.85 billion in Q1 and $0.6 billion in Q2 were large  . The releases give quarter...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "650",
+        "snippet": "650-427-6000"
       }
     },
     {
@@ -1040,7 +1134,7 @@
       "unit": "",
       "money_mn": null,
       "decimals": 0,
-      "context": "...2026) was the first quarter after the annual report. Revenue rose 29% to $19,311 million  . Semiconductor revenue grew...",
+      "context": "Revenue accelerated each quarter. Revenue rose 29% to $19,311 million in Q1 FY2026, 48% to $22,187...",
       "section": "Results and drivers",
       "source": "[1] Earnings releases",
       "context_ok": true,
@@ -1056,12 +1150,48 @@
     },
     {
       "kind": "pct",
+      "text": "48%",
+      "value": 48.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...each quarter. Revenue rose 29% to $19,311 million in Q1 FY2026, 48% to $22,187 million in Q2 and 86% to $29,591...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "48%",
+        "snippet": "“Q2 consolidated revenue grew 48% year-over-year to a record $22.2 billion. Adjusted EBITDA increased 52% year-over-year to a record $15.2..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "86%",
+      "value": 86.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...to $19,311 million in Q1 FY2026, 48% to $22,187 million in Q2 and 86% to $29,591 million in Q3 (growth rates as stated...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "86%",
+        "snippet": "...in Q3. We delivered non-GAAP operating income growth of 92% year-over-year, as consolidated revenue grew 86% year-over-year to $29.6 billion,” said Amie Thuener, CFO of Broadcom Inc. “Q4 consolidated revenue growth is..."
+      }
+    },
+    {
+      "kind": "pct",
       "text": "52%",
       "value": 52.0,
       "unit": "",
       "money_mn": null,
       "decimals": 0,
-      "context": "...Revenue rose 29% to $19,311 million  . Semiconductor revenue grew 52% to $12,515 million, driven by custom AI...",
+      "context": "...growth drove the acceleration: semiconductor revenue rose 52% to $12,515 million, then 79% to $15,009 million,...",
       "section": "Results and drivers",
       "source": "[1] Earnings releases",
       "context_ok": true,
@@ -1077,115 +1207,12 @@
     },
     {
       "kind": "pct",
-      "text": "1%",
-      "value": 1.0,
-      "unit": "",
-      "money_mn": null,
-      "decimals": 0,
-      "context": "...AI networking, while infrastructure software was almost flat, up 1% to $6,796 million  . GAAP operating margin was...",
-      "section": "Results and drivers",
-      "source": "[1] Earnings releases",
-      "context_ok": true,
-      "evidence": {
-        "source": "[1] Earnings releases",
-        "origin": null,
-        "context_words": [
-          "software",
-          "infrastructure"
-        ],
-        "hl": "1 %",
-        "snippet": "Infrastructure software 6,796 35 6,704 45 +1 %"
-      }
-    },
-    {
-      "kind": "pct",
-      "text": "44%",
-      "value": 44.0,
-      "unit": "",
-      "money_mn": null,
-      "decimals": 0,
-      "context": "...almost flat, up 1% to $6,796 million  . GAAP operating margin was 44% against 42% a year earlier  . Two items held the...",
-      "section": "Results and drivers",
-      "source": "[2] Forms 10-Q",
-      "context_ok": true,
-      "evidence": {
-        "source": "[2] Forms 10-Q",
-        "origin": null,
-        "context_words": [
-          "operating"
-        ],
-        "hl": "44 %",
-        "snippet": "103 172 1 1 Total operating expenses 4,594 3,885 24 26 Operating income $ 8,563 $ 6,260 44 % 42 %"
-      }
-    },
-    {
-      "kind": "pct",
-      "text": "42%",
-      "value": 42.0,
-      "unit": "",
-      "money_mn": null,
-      "decimals": 0,
-      "context": "...up 1% to $6,796 million  . GAAP operating margin was 44% against 42% a year earlier  . Two items held the quarter...",
-      "section": "Results and drivers",
-      "source": "[2] Forms 10-Q",
-      "context_ok": true,
-      "evidence": {
-        "source": "[2] Forms 10-Q",
-        "origin": null,
-        "context_words": [
-          "operating"
-        ],
-        "hl": "42 %",
-        "snippet": "103 172 1 1 Total operating expenses 4,594 3,885 24 26 Operating income $ 8,563 $ 6,260 44 % 42 %"
-      }
-    },
-    {
-      "kind": "pct",
-      "text": "32%",
-      "value": 32.0,
-      "unit": "",
-      "money_mn": null,
-      "decimals": 0,
-      "context": "...42% a year earlier  . Two items held the quarter back. R&D rose 32% to $2,965 million, mainly on higher stock-based...",
-      "section": "Results and drivers",
-      "source": "[1] Earnings releases",
-      "context_ok": false,
-      "evidence": {
-        "source": "[1] Earnings releases",
-        "origin": null,
-        "hl": "32 %",
-        "snippet": "Earnings per common share - diluted $ 1.50 $ 1.14 +32 % $ 2.05 $ 1.60 +28 %"
-      }
-    },
-    {
-      "kind": "pct",
-      "text": "48%",
-      "value": 48.0,
-      "unit": "",
-      "money_mn": null,
-      "decimals": 0,
-      "context": "...evenly  .  Q2 FY2026 (ended May 3, 2026) accelerated. Revenue rose 48% to $22,187 million, and semiconductor revenue...",
-      "section": "Results and drivers",
-      "source": "[1] Earnings releases",
-      "context_ok": true,
-      "evidence": {
-        "source": "[2] Forms 10-Q",
-        "origin": null,
-        "context_words": [
-          "semiconductor"
-        ],
-        "hl": "48 %",
-        "snippet": "...software 7,178 6,596 582 9 % 13,974 13,300 674 5 % Total net revenue $ 22,187 $ 15,004 $ 7,183 48 % $ 41,498 $ 29,920 $ 11,578 39 %"
-      }
-    },
-    {
-      "kind": "pct",
       "text": "79%",
       "value": 79.0,
       "unit": "",
       "money_mn": null,
       "decimals": 0,
-      "context": "...Revenue rose 48% to $22,187 million, and semiconductor revenue rose 79% to $15,009 million  . AI semiconductor revenue...",
+      "context": "...semiconductor revenue rose 52% to $12,515 million, then 79% to $15,009 million, then 127% to $20,839 million...",
       "section": "Results and drivers",
       "source": "[1] Earnings releases",
       "context_ok": true,
@@ -1201,44 +1228,41 @@
     },
     {
       "kind": "pct",
-      "text": "143%",
-      "value": 143.0,
+      "text": "127%",
+      "value": 127.0,
       "unit": "",
       "money_mn": null,
       "decimals": 0,
-      "context": "...$15,009 million  . AI semiconductor revenue was $10.8 billion, up 143%  . Software growth improved to 9% to $7,178...",
+      "context": "...rose 52% to $12,515 million, then 79% to $15,009 million, then 127% to $20,839 million  . AI semiconductor revenue...",
       "section": "Results and drivers",
       "source": "[1] Earnings releases",
-      "context_ok": true,
+      "context_ok": null,
       "evidence": {
         "source": "[1] Earnings releases",
         "origin": null,
-        "context_words": [
-          "semiconductor"
-        ],
-        "hl": "143%",
-        "snippet": "...semiconductor revenue and strong operating leverage. Q2 semiconductor revenue from AI of $10.8 billion grew 143% year-over-year, above our forecast, driven by increasing demand for custom AI accelerators and AI..."
+        "hl": "127 %",
+        "snippet": "Semiconductor solutions $ 20,839 70 % $ 9,166 57 % +127 %"
       }
     },
     {
       "kind": "pct",
-      "text": "9%",
-      "value": 9.0,
+      "text": "44%",
+      "value": 44.0,
       "unit": "",
       "money_mn": null,
       "decimals": 0,
-      "context": "...revenue was $10.8 billion, up 143%  . Software growth improved to 9% to $7,178 million  . GAAP operating margin...",
+      "context": "...split it out.  Margins rose with the mix. GAAP operating margin was 44%, 49% and 54% in the three quarters, against 42%,...",
       "section": "Results and drivers",
-      "source": "[1] Earnings releases",
+      "source": "[2] Forms 10-Q",
       "context_ok": true,
       "evidence": {
-        "source": "[1] Earnings releases",
+        "source": "[2] Forms 10-Q",
         "origin": null,
         "context_words": [
-          "software"
+          "operating"
         ],
-        "hl": "9 %",
-        "snippet": "Infrastructure software 7,178 32 6,596 44 +9 %"
+        "hl": "44 %",
+        "snippet": "103 172 1 1 Total operating expenses 4,594 3,885 24 26 Operating income $ 8,563 $ 6,260 44 % 42 %"
       }
     },
     {
@@ -1248,7 +1272,7 @@
       "unit": "",
       "money_mn": null,
       "decimals": 0,
-      "context": "...improved to 9% to $7,178 million  . GAAP operating margin reached 49% against 39%  . Free cash flow was $10,262...",
+      "context": "...it out.  Margins rose with the mix. GAAP operating margin was 44%, 49% and 54% in the three quarters, against 42%, 39%...",
       "section": "Results and drivers",
       "source": "[2] Forms 10-Q",
       "context_ok": true,
@@ -1264,14 +1288,14 @@
     },
     {
       "kind": "pct",
-      "text": "39%",
-      "value": 39.0,
+      "text": "54%",
+      "value": 54.0,
       "unit": "",
       "money_mn": null,
       "decimals": 0,
-      "context": "...9% to $7,178 million  . GAAP operating margin reached 49% against 39%  . Free cash flow was $10,262 million, up 60%  ....",
+      "context": "...rose with the mix. GAAP operating margin was 44%, 49% and 54% in the three quarters, against 42%, 39% and 37%...",
       "section": "Results and drivers",
-      "source": "[2] Forms 10-Q",
+      "source": "[1] Earnings releases",
       "context_ok": true,
       "evidence": {
         "source": "[2] Forms 10-Q",
@@ -1279,74 +1303,8 @@
         "context_words": [
           "operating"
         ],
-        "hl": "39 %",
-        "snippet": "71 86 — 1 Total operating expenses 4,627 4,368 20 29 Operating income $ 10,788 $ 5,829 49 % 39 %"
-      }
-    },
-    {
-      "kind": "pct",
-      "text": "60%",
-      "value": 60.0,
-      "unit": "",
-      "money_mn": null,
-      "decimals": 0,
-      "context": "...reached 49% against 39%  . Free cash flow was $10,262 million, up 60%  . Two items weakened. The top five end...",
-      "section": "Results and drivers",
-      "source": "[1] Earnings releases",
-      "context_ok": true,
-      "evidence": {
-        "source": "[1] Earnings releases",
-        "origin": null,
-        "context_words": [
-          "free",
-          "cashflow"
-        ],
-        "hl": "60 %",
-        "snippet": "Cash flow from operations $ 10,493 $ 6,555 +60 %"
-      }
-    },
-    {
-      "kind": "pct",
-      "text": "45%",
-      "value": 45.0,
-      "unit": "",
-      "money_mn": null,
-      "decimals": 0,
-      "context": ".... Two items weakened. The top five end customers accounted for about 45% of revenue, against 40% a year earlier, and the...",
-      "section": "Results and drivers",
-      "source": "[2] Forms 10-Q",
-      "context_ok": true,
-      "evidence": {
-        "source": "[2] Forms 10-Q",
-        "origin": null,
-        "context_words": [
-          "accounted",
-          "customer"
-        ],
-        "hl": "45%",
-        "snippet": "We believe aggregate sales to our top five end customers, through all channels, accounted for approximately 45% of our net revenue for each of the fiscal quarter and two fiscal quarters ended May 3, 2026 and 40% of our..."
-      }
-    },
-    {
-      "kind": "pct",
-      "text": "40%",
-      "value": 40.0,
-      "unit": "",
-      "money_mn": null,
-      "decimals": 0,
-      "context": "...top five end customers accounted for about 45% of revenue, against 40% a year earlier, and the single distributor...",
-      "section": "Results and drivers",
-      "source": "[2] Forms 10-Q",
-      "context_ok": true,
-      "evidence": {
-        "source": "[2] Forms 10-Q",
-        "origin": null,
-        "context_words": [
-          "accounted",
-          "customer"
-        ],
-        "hl": "40%",
-        "snippet": "...aggregate sales to our top five end customers, through all channels, accounted for approximately 50% and 40% of our net revenue for the fiscal quarters ended February 1, 2026 and February 2, 2025, respectively. We..."
+        "hl": "54 %",
+        "snippet": "103 187 — 1 Total operating expenses 4,501 4,816 15 30 Operating income $ 15,955 $ 5,887 54 % 37 %"
       }
     },
     {
@@ -1356,7 +1314,292 @@
       "unit": "",
       "money_mn": null,
       "decimals": 0,
-      "context": "...a year earlier, and the single distributor customer accounted for 42% against 29%  . Diluted share count was 4,758...",
+      "context": "...margin was 44%, 49% and 54% in the three quarters, against 42%, 39% and 37% a year earlier  . Non-GAAP...",
+      "section": "Results and drivers",
+      "source": "[2] Forms 10-Q",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "margin"
+        ],
+        "hl": "42.0%",
+        "snippet": "- Net margin: FY2025 36.2%; Q1 FY2026 38.1% (year-ago n/a, n/a); Q2 FY2026 42.0% (year-ago n/a, n/a); Q3 FY2026 44.2% (year-ago 26.0%, better); trend improving"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "39%",
+      "value": 39.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...margin was 44%, 49% and 54% in the three quarters, against 42%, 39% and 37% a year earlier  . Non-GAAP operating...",
+      "section": "Results and drivers",
+      "source": "[2] Forms 10-Q",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2] Forms 10-Q",
+        "origin": null,
+        "hl": "39 %",
+        "snippet": "71 86 — 1 Total operating expenses 4,627 4,368 20 29 Operating income $ 10,788 $ 5,829 49 % 39 %"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "37%",
+      "value": 37.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...was 44%, 49% and 54% in the three quarters, against 42%, 39% and 37% a year earlier  . Non-GAAP operating margin was...",
+      "section": "Results and drivers",
+      "source": "[2] Forms 10-Q",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2] Forms 10-Q",
+        "origin": null,
+        "hl": "37 %",
+        "snippet": "103 187 — 1 Total operating expenses 4,501 4,816 15 30 Operating income $ 15,955 $ 5,887 54 % 37 %"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "67.9%",
+      "value": 67.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...42%, 39% and 37% a year earlier  . Non-GAAP operating margin was 67.9% in Q3 (derived: 20,095 / 29,591)  . Gross margin...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "margin"
+        ],
+        "hl": "67.8%",
+        "snippet": "- Gross margin: FY2025 67.8%; Q1 FY2026 68.1% (year-ago n/a, n/a); Q2 FY2026 69.5% (year-ago n/a, n/a); Q3 FY2026 69.1% (year-ago 67.1%,..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "68.1%",
+      "value": 68.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...was 67.9% in Q3 (derived: 20,095 / 29,591)  . Gross margin held at 68.1%, 69.5% and 69.1%  . Non-GAAP EPS was $2.05,...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "gross",
+          "margin"
+        ],
+        "hl": "68.1%",
+        "snippet": "- Gross margin: FY2025 67.8%; Q1 FY2026 68.1% (year-ago n/a, n/a); Q2 FY2026 69.5% (year-ago n/a, n/a); Q3 FY2026 69.1% (year-ago 67.1%, better); trend..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "69.5%",
+      "value": 69.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...in Q3 (derived: 20,095 / 29,591)  . Gross margin held at 68.1%, 69.5% and 69.1%  . Non-GAAP EPS was $2.05, $2.44 and...",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "gross",
+          "margin"
+        ],
+        "hl": "69.5%",
+        "snippet": "- Gross margin: FY2025 67.8%; Q1 FY2026 68.1% (year-ago n/a, n/a); Q2 FY2026 69.5% (year-ago n/a, n/a); Q3 FY2026 69.1% (year-ago 67.1%, better); trend improving"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "69.1%",
+      "value": 69.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...(derived: 20,095 / 29,591)  . Gross margin held at 68.1%, 69.5% and 69.1%  . Non-GAAP EPS was $2.05, $2.44 and $3.32, up...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "gross",
+          "margin"
+        ],
+        "hl": "69.1%",
+        "snippet": "...margin: FY2025 67.8%; Q1 FY2026 68.1% (year-ago n/a, n/a); Q2 FY2026 69.5% (year-ago n/a, n/a); Q3 FY2026 69.1% (year-ago 67.1%, better); trend improving"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "28%",
+      "value": 28.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...69.5% and 69.1%  . Non-GAAP EPS was $2.05, $2.44 and $3.32, up 28%, 54% and 96% y/y, and each quarter beat the...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "28 %",
+        "snippet": "Earnings per common share - diluted $ 1.50 $ 1.14 +32 % $ 2.05 $ 1.60 +28 %"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "54%",
+      "value": 54.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...69.5% and 69.1%  . Non-GAAP EPS was $2.05, $2.44 and $3.32, up 28%, 54% and 96% y/y, and each quarter beat the consensus...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "54 %",
+        "snippet": "Earnings per common share - diluted $ 1.91 $ 1.03 +85 % $ 2.44 $ 1.58 +54 %"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "96%",
+      "value": 96.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...69.1%  . Non-GAAP EPS was $2.05, $2.44 and $3.32, up 28%, 54% and 96% y/y, and each quarter beat the consensus...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "96 %",
+        "snippet": "Earnings per common share - diluted $ 2.68 $ 0.85 +215 % $ 3.32 $ 1.69 +96 %"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "1.3%",
+      "value": 1.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...54% and 96% y/y, and each quarter beat the consensus estimate by 1.3% to 2.5%  . Free cash flow was $8,010 million,...",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "estimate"
+        ],
+        "hl": "1.3%",
+        "snippet": "- Quarter ending 2026-01-31: EPS $2.05 vs estimate $2.02 (surprise +1.3%)"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "2.5%",
+      "value": 2.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...96% y/y, and each quarter beat the consensus estimate by 1.3% to 2.5%  . Free cash flow was $8,010 million, $10,262...",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "consensu"
+        ],
+        "hl": "2.5%",
+        "snippet": "...(IRR): buying at the current enterprise value and assuming consensus revenue for two years, growth fading to 2.5% by year 10 and the same margin path yields 17.8% per year (+5.2 percentage points vs the WACC)."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "66%",
+      "value": 66.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...million  . Q4 guidance is a non-GAAP operating margin of about 66%, flat year on year and below the 67.9% achieved...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "flat",
+          "margin",
+          "non-gaap",
+          "operating"
+        ],
+        "hl": "66%",
+        "snippet": "...to increase 93% year-over-year to $34.8 billion, and we expect to maintain our non-GAAP operating margin at 66%, flat from a year ago.”"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "67.9%",
+      "value": 67.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...operating margin of about 66%, flat year on year and below the 67.9% achieved in Q3. The      had flagged AI rack mix...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "margin"
+        ],
+        "hl": "67.8%",
+        "snippet": "- Gross margin: FY2025 67.8%; Q1 FY2026 68.1% (year-ago n/a, n/a); Q2 FY2026 69.5% (year-ago n/a, n/a); Q3 FY2026 69.1% (year-ago 67.1%,..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "42%",
+      "value": 42.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...and receivables. One distributor customer accounted for 42% of net revenue in Q1 and Q2, against 29% a year...",
       "section": "Results and drivers",
       "source": "[2] Forms 10-Q",
       "context_ok": true,
@@ -1379,7 +1622,7 @@
       "unit": "",
       "money_mn": null,
       "decimals": 0,
-      "context": "...and the single distributor customer accounted for 42% against 29%  . Diluted share count was 4,758 million at the...",
+      "context": "...customer accounted for 42% of net revenue in Q1 and Q2, against 29% a year earlier. The top five end customers were...",
       "section": "Results and drivers",
       "source": "[1] Earnings releases",
       "context_ok": true,
@@ -1387,7 +1630,6 @@
         "source": "[2] Forms 10-Q",
         "origin": null,
         "context_words": [
-          "distributor",
           "accounted",
           "customer"
         ],
@@ -1397,117 +1639,12 @@
     },
     {
       "kind": "pct",
-      "text": "86%",
-      "value": 86.0,
+      "text": "50%",
+      "value": 50.0,
       "unit": "",
       "money_mn": null,
       "decimals": 0,
-      "context": "...(ended August 2, 2026) was the strongest quarter. Revenue rose 86% to $29,591 million, and semiconductor revenue...",
-      "section": "Results and drivers",
-      "source": "[1] Earnings releases",
-      "context_ok": true,
-      "evidence": {
-        "source": "[3] Yahoo Finance",
-        "origin": null,
-        "context_words": [
-          "revenue"
-        ],
-        "hl": "85.5%",
-        "snippet": "...growth y/y: FY2025 23.9%; Q1 FY2026 n/a (year-ago n/a, n/a); Q2 FY2026 n/a (year-ago n/a, n/a); Q3 FY2026 85.5% (year-ago n/a, n/a); trend n/a"
-      }
-    },
-    {
-      "kind": "pct",
-      "text": "127%",
-      "value": 127.0,
-      "unit": "",
-      "money_mn": null,
-      "decimals": 0,
-      "context": "...Revenue rose 86% to $29,591 million, and semiconductor revenue rose 127% to $20,839 million  . Software revenue grew 29%...",
-      "section": "Results and drivers",
-      "source": "[1] Earnings releases",
-      "context_ok": true,
-      "evidence": {
-        "source": "[1] Earnings releases",
-        "origin": null,
-        "context_words": [
-          "semiconductor"
-        ],
-        "hl": "127 %",
-        "snippet": "Semiconductor solutions $ 20,839 70 % $ 9,166 57 % +127 %"
-      }
-    },
-    {
-      "kind": "pct",
-      "text": "29%",
-      "value": 29.0,
-      "unit": "",
-      "money_mn": null,
-      "decimals": 0,
-      "context": "...revenue rose 127% to $20,839 million  . Software revenue grew 29% to $8,752 million, but the release does not give...",
-      "section": "Results and drivers",
-      "source": "[1] Earnings releases",
-      "context_ok": true,
-      "evidence": {
-        "source": "[1] Earnings releases",
-        "origin": null,
-        "context_words": [
-          "software"
-        ],
-        "hl": "29 %",
-        "snippet": "Infrastructure software 8,752 30 6,786 43 +29 %"
-      }
-    },
-    {
-      "kind": "pct",
-      "text": "69%",
-      "value": 69.0,
-      "unit": "",
-      "money_mn": null,
-      "decimals": 0,
-      "context": "...does not give the driver of that step-up  . GAAP gross margin was 69% against 67% a year earlier, even though products...",
-      "section": "Results and drivers",
-      "source": "[1] Earnings releases",
-      "context_ok": true,
-      "evidence": {
-        "source": "[2] Forms 10-Q",
-        "origin": null,
-        "context_words": [
-          "product"
-        ],
-        "hl": "69 %",
-        "snippet": "$ 16,892 $ 10,309 76 % 69 % Subscriptions and services"
-      }
-    },
-    {
-      "kind": "pct",
-      "text": "67%",
-      "value": 67.0,
-      "unit": "",
-      "money_mn": null,
-      "decimals": 0,
-      "context": "...the driver of that step-up  . GAAP gross margin was 69% against 67% a year earlier, even though products made up 82%...",
-      "section": "Results and drivers",
-      "source": "[1] Earnings releases",
-      "context_ok": true,
-      "evidence": {
-        "source": "[1] Earnings releases",
-        "origin": null,
-        "context_words": [
-          "margin"
-        ],
-        "hl": "67%",
-        "snippet": "...revenue growth to increase 84% year-over-year to $29.4 billion, with non-GAAP operating margin stable at 67% reflecting our strong operating leverage.”"
-      }
-    },
-    {
-      "kind": "pct",
-      "text": "82%",
-      "value": 82.0,
-      "unit": "",
-      "money_mn": null,
-      "decimals": 0,
-      "context": "...was 69% against 67% a year earlier, even though products made up 82% of revenue against 70%  . GAAP operating income...",
+      "context": "...against 29% a year earlier. The top five end customers were about 50% in Q1 and 45% in Q2, against 40%  . Days sales...",
       "section": "Results and drivers",
       "source": "[2] Forms 10-Q",
       "context_ok": true,
@@ -1515,127 +1652,64 @@
         "source": "[2] Forms 10-Q",
         "origin": null,
         "context_words": [
-          "product"
+          "customer"
         ],
-        "hl": "82 %",
-        "snippet": "$ 24,279 $ 11,173 82 % 70 % Subscriptions and services"
+        "hl": "50%",
+        "snippet": "We believe aggregate sales to our top five end customers, through all channels, accounted for approximately 50% and 40% of our net revenue for the fiscal quarters ended February 1, 2026 and February 2, 2025,..."
       }
     },
     {
       "kind": "pct",
-      "text": "70%",
-      "value": 70.0,
+      "text": "45%",
+      "value": 45.0,
       "unit": "",
       "money_mn": null,
       "decimals": 0,
-      "context": "...a year earlier, even though products made up 82% of revenue against 70%  . GAAP operating income rose 171% to $15,955...",
+      "context": "...a year earlier. The top five end customers were about 50% in Q1 and 45% in Q2, against 40%  . Days sales outstanding...",
       "section": "Results and drivers",
-      "source": "[1] Earnings releases",
+      "source": "[2] Forms 10-Q",
       "context_ok": true,
       "evidence": {
         "source": "[2] Forms 10-Q",
         "origin": null,
         "context_words": [
-          "product"
+          "customer"
         ],
-        "hl": "70 %",
-        "snippet": "$ 24,279 $ 11,173 82 % 70 % Subscriptions and services"
+        "hl": "45%",
+        "snippet": "We believe aggregate sales to our top five end customers, through all channels, accounted for approximately 45% of our net revenue for each of the fiscal quarter and two fiscal quarters ended May 3, 2026 and 40% of our..."
       }
     },
     {
       "kind": "pct",
-      "text": "171%",
-      "value": 171.0,
+      "text": "40%",
+      "value": 40.0,
       "unit": "",
       "money_mn": null,
       "decimals": 0,
-      "context": "...made up 82% of revenue against 70%  . GAAP operating income rose 171% to $15,955 million  . Days sales outstanding...",
+      "context": "...top five end customers were about 50% in Q1 and 45% in Q2, against 40%  . Days sales outstanding rose to 42 in Q3 from...",
       "section": "Results and drivers",
-      "source": "[1] Earnings releases",
+      "source": "[2] Forms 10-Q",
       "context_ok": true,
       "evidence": {
-        "source": "[1] Earnings releases",
+        "source": "[2] Forms 10-Q",
         "origin": null,
         "context_words": [
-          "operating",
-          "income"
+          "customer"
         ],
-        "hl": "171 %",
-        "snippet": "Operating income $ 15,955 $ 5,887 +171 % $ 20,095 $ 10,455 +92 %"
+        "hl": "40%",
+        "snippet": "...aggregate sales to our top five end customers, through all channels, accounted for approximately 50% and 40% of our net revenue for the fiscal quarters ended February 1, 2026 and February 2, 2025, respectively. We..."
       }
     },
     {
       "kind": "pct",
-      "text": "93%",
-      "value": 93.0,
+      "text": "1.1%",
+      "value": 1.1,
       "unit": "",
       "money_mn": null,
-      "decimals": 0,
-      "context": "...notes repurchased  . The Q4 guide is $34.8 billion of revenue (+93%) and a 66% non-GAAP operating margin  , down...",
+      "decimals": 1,
+      "context": "...rose to 42 in Q3 from 37 a year earlier  . Share count rose 1.1% y/y to 4,774 million in Q3  , although buybacks...",
       "section": "Results and drivers",
       "source": "[1] Earnings releases",
-      "context_ok": false,
-      "evidence": {
-        "source": "[1] Earnings releases",
-        "origin": null,
-        "hl": "93%",
-        "snippet": "...billion,” said Amie Thuener, CFO of Broadcom Inc. “Q4 consolidated revenue growth is forecasted to increase 93% year-over-year to $34.8 billion, and we expect to maintain our non-GAAP operating margin at 66%, flat from a..."
-      }
-    },
-    {
-      "kind": "pct",
-      "text": "66%",
-      "value": 66.0,
-      "unit": "",
-      "money_mn": null,
-      "decimals": 0,
-      "context": ".... The Q4 guide is $34.8 billion of revenue (+93%) and a 66% non-GAAP operating margin  , down from Q3...",
-      "section": "Results and drivers",
-      "source": "[1] Earnings releases",
-      "context_ok": true,
-      "evidence": {
-        "source": "[1] Earnings releases",
-        "origin": null,
-        "context_words": [
-          "margin",
-          "non-gaap",
-          "operating"
-        ],
-        "hl": "66%",
-        "snippet": "...to increase 93% year-over-year to $34.8 billion, and we expect to maintain our non-GAAP operating margin at 66%, flat from a year ago.”"
-      }
-    },
-    {
-      "kind": "pct",
-      "text": "68%",
-      "value": 68.0,
-      "unit": "",
-      "money_mn": null,
-      "decimals": 0,
-      "context": "...operating margin  , down from Q3 non-GAAP operating margin of 68% on an illustrative basis (non-GAAP operating...",
-      "section": "Results and drivers",
-      "source": "[1] Earnings releases",
-      "context_ok": true,
-      "evidence": {
-        "source": "[3] Yahoo Finance",
-        "origin": null,
-        "context_words": [
-          "margin"
-        ],
-        "hl": "67.8%",
-        "snippet": "- Gross margin: FY2025 67.8%; Q1 FY2026 68.1% (year-ago n/a, n/a); Q2 FY2026 69.5% (year-ago n/a, n/a); Q3 FY2026 69.1% (year-ago 67.1%,..."
-      }
-    },
-    {
-      "kind": "plain",
-      "text": "4,758",
-      "value": 4758.0,
-      "unit": "",
-      "money_mn": null,
-      "decimals": 0,
-      "context": "...customer accounted for 42% against 29%  . Diluted share count was 4,758 million at the quarter end, up from 4,722...",
-      "section": "Results and drivers",
-      "source": "[3] Yahoo Finance",
       "context_ok": true,
       "evidence": {
         "source": "[3] Yahoo Finance",
@@ -1644,29 +1718,51 @@
           "count",
           "pershare"
         ],
-        "hl": "4,758.0",
-        "snippet": "- Share count: FY2025 4,741.0; Q1 FY2026 4,736.0 (year-ago n/a, n/a); Q2 FY2026 4,758.0 (year-ago n/a, n/a); Q3 FY2026 4,774.0 (year-ago 4,722.0, worse); trend deteriorating"
+        "hl": "1.2%",
+        "snippet": "...at that burn self-funded, current ratio 1.7x, shares outstanding 4,741.0 million, change in share count y/y +1.2%"
       }
     },
     {
       "kind": "plain",
-      "text": "4,722",
-      "value": 4722.0,
+      "text": "20,095",
+      "value": 20095.0,
       "unit": "",
       "money_mn": null,
       "decimals": 0,
-      "context": ".... Diluted share count was 4,758 million at the quarter end, up from 4,722 million a year earlier  , despite $600 million...",
+      "context": "...year earlier  . Non-GAAP operating margin was 67.9% in Q3 (derived: 20,095 / 29,591)  . Gross margin held at 68.1%, 69.5%...",
       "section": "Results and drivers",
-      "source": "[3] Yahoo Finance",
+      "source": "[1] Earnings releases",
       "context_ok": true,
       "evidence": {
-        "source": "[3] Yahoo Finance",
+        "source": "[1] Earnings releases",
         "origin": null,
         "context_words": [
-          "count"
+          "non-gaap",
+          "operating"
         ],
-        "hl": "4,722.0",
-        "snippet": "...Q1 FY2026 4,736.0 (year-ago n/a, n/a); Q2 FY2026 4,758.0 (year-ago n/a, n/a); Q3 FY2026 4,774.0 (year-ago 4,722.0, worse); trend deteriorating"
+        "hl": "20.1 billion",
+        "snippet": "• GAAP operating income of $16.0 billion for the third quarter; Non-GAAP operating income of $20.1 billion for the third quarter"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "29,591",
+      "value": 29591.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": ".... Non-GAAP operating margin was 67.9% in Q3 (derived: 20,095 / 29,591)  . Gross margin held at 68.1%, 69.5% and 69.1%...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "operating"
+        ],
+        "hl": "29,591",
+        "snippet": "Net revenue $ 29,591 $ 15,952 +86 % $ 29,591 $ 15,952 +86 %"
       }
     },
     {
@@ -1676,7 +1772,7 @@
       "unit": "",
       "money_mn": null,
       "decimals": 0,
-      "context": "...rose 171% to $15,955 million  . Days sales outstanding rose to 42 from 37  , and the      shows $5,641 million of...",
+      "context": "...in Q1 and 45% in Q2, against 40%  . Days sales outstanding rose to 42 in Q3 from 37 a year earlier  . Share count rose...",
       "section": "Results and drivers",
       "source": "[2] Forms 10-Q",
       "context_ok": true,
@@ -1698,7 +1794,7 @@
       "unit": "",
       "money_mn": null,
       "decimals": 0,
-      "context": "...171% to $15,955 million  . Days sales outstanding rose to 42 from 37  , and the      shows $5,641 million of senior...",
+      "context": "...in Q2, against 40%  . Days sales outstanding rose to 42 in Q3 from 37 a year earlier  . Share count rose 1.1% y/y to...",
       "section": "Results and drivers",
       "source": "[3] Yahoo Finance",
       "context_ok": true,
@@ -1713,121 +1809,197 @@
       }
     },
     {
+      "kind": "plain",
+      "text": "4,774",
+      "value": 4774.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...to 42 in Q3 from 37 a year earlier  . Share count rose 1.1% y/y to 4,774 million in Q3  , although buybacks of $7.85...",
+      "section": "Results and drivers",
+      "source": "[2] Forms 10-Q",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "count",
+          "pershare"
+        ],
+        "hl": "4,774.0",
+        "snippet": "...FY2025 4,741.0; Q1 FY2026 4,736.0 (year-ago n/a, n/a); Q2 FY2026 4,758.0 (year-ago n/a, n/a); Q3 FY2026 4,774.0 (year-ago 4,722.0, worse); trend deteriorating"
+      }
+    },
+    {
       "kind": "money",
       "text": "$106 billion",
       "value": 106.0,
       "unit": "billion",
       "money_mn": 106000.0,
       "decimals": 0,
-      "context": "...growing fast enough to support consensus FY2026 revenue of about $106 billion. Semiconductor revenue grew 52% in Q1, 79% in Q2...",
+      "context": "...growing fast enough to support consensus FY2026 revenue of about $106 billion. Semiconductor revenue grew 52% to $12,515...",
       "section": "Thesis check",
       "source": "[3] Yahoo Finance",
       "context_ok": null,
       "evidence": {
         "source": "[3] Yahoo Finance",
         "origin": null,
-        "hl": "105,978.1 million",
-        "snippet": "- FY2026E: revenue $105,978.1 million (range $105,797.2 million to $106,680.5 million, 44 analysts), growth +65.9%; EPS $11.65 (range $11.35 to..."
+        "hl": "105,966.2 million",
+        "snippet": "- FY2026E: revenue $105,966.2 million (range $105,543.0 million to $106,680.5 million, 44 analysts), growth +65.9%; EPS $11.65 (range $11.35 to..."
       }
     },
     {
       "kind": "money",
-      "text": "$105,978 million",
-      "value": 105978.0,
+      "text": "$12,515 million",
+      "value": 12515.0,
       "unit": "million",
-      "money_mn": 105978.0,
+      "money_mn": 12515.0,
       "decimals": 0,
-      "context": "...the 20% interim invalidation level. Consensus FY2026 revenue is $105,978 million  , against $105,981 million in the annual...",
-      "section": "Thesis check",
-      "source": "[3] Yahoo Finance",
-      "context_ok": null,
-      "evidence": {
-        "source": "[3] Yahoo Finance",
-        "origin": null,
-        "hl": "105,978.1 million",
-        "snippet": "- FY2026E: revenue $105,978.1 million (range $105,797.2 million to $106,680.5 million, 44 analysts), growth +65.9%; EPS $11.65 (range $11.35 to..."
-      }
-    },
-    {
-      "kind": "money",
-      "text": "$105,981 million",
-      "value": 105981.0,
-      "unit": "million",
-      "money_mn": 105981.0,
-      "decimals": 0,
-      "context": "...level. Consensus FY2026 revenue is $105,978 million  , against $105,981 million in the annual baseline  . The Q4 guide of $34.8...",
-      "section": "Thesis check",
-      "source": "[3] Yahoo Finance",
-      "context_ok": null,
-      "evidence": {
-        "source": "[3] Yahoo Finance",
-        "origin": null,
-        "hl": "105,978.1 million",
-        "snippet": "- FY2026E: revenue $105,978.1 million (range $105,797.2 million to $106,680.5 million, 44 analysts), growth +65.9%; EPS $11.65 (range $11.35 to..."
-      }
-    },
-    {
-      "kind": "money",
-      "text": "$34.8 billion",
-      "value": 34.8,
-      "unit": "billion",
-      "money_mn": 34800.0,
-      "decimals": 1,
-      "context": "..., against $105,981 million in the annual baseline  . The Q4 guide of $34.8 billion   comes on top of nine-month total revenue of...",
+      "context": "...revenue of about $106 billion. Semiconductor revenue grew 52% to $12,515 million in Q1, 79% to $15,009 million in Q2 and 127% to...",
       "section": "Thesis check",
       "source": "[1] Earnings releases",
       "context_ok": null,
       "evidence": {
         "source": "[1] Earnings releases",
         "origin": null,
-        "hl": "34.8 billion",
-        "snippet": "• Fourth quarter fiscal year 2026 revenue guidance of approximately $34.8 billion, an increase of 93 percent from the prior year period"
+        "hl": "12,515",
+        "snippet": "Semiconductor solutions $ 12,515 65 % $ 8,212 55 % +52 %"
       }
     },
     {
       "kind": "money",
-      "text": "$71,089 million",
-      "value": 71089.0,
+      "text": "$15,009 million",
+      "value": 15009.0,
       "unit": "million",
-      "money_mn": 71089.0,
+      "money_mn": 15009.0,
       "decimals": 0,
-      "context": "...of $34.8 billion   comes on top of nine-month total revenue of $71,089 million  , so the full year is tracking close to the...",
+      "context": "...Semiconductor revenue grew 52% to $12,515 million in Q1, 79% to $15,009 million in Q2 and 127% to $20,839 million in Q3  ; each...",
       "section": "Thesis check",
-      "source": "[2] Forms 10-Q",
+      "source": "[1] Earnings releases",
       "context_ok": null,
       "evidence": {
-        "source": "[2] Forms 10-Q",
+        "source": "[1] Earnings releases",
         "origin": null,
-        "hl": "71,089",
-        "snippet": "71,089 45,872 100 100 Cost of revenue: Cost of products sold"
+        "hl": "15,009",
+        "snippet": "Semiconductor solutions $ 15,009 68 % $ 8,408 56 % +79 %"
       }
     },
     {
       "kind": "money",
-      "text": "$106 billion",
-      "value": 106.0,
-      "unit": "billion",
-      "money_mn": 106000.0,
+      "text": "$20,839 million",
+      "value": 20839.0,
+      "unit": "million",
+      "money_mn": 20839.0,
       "decimals": 0,
-      "context": "...of $71,089 million  , so the full year is tracking close to the $106 billion consensus. T2: Infrastructure software keeps its...",
+      "context": "...to $12,515 million in Q1, 79% to $15,009 million in Q2 and 127% to $20,839 million in Q3  ; each quarter is above the 40% signpost...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "20,839",
+        "snippet": "Semiconductor solutions $ 20,839 70 % $ 9,166 57 % +127 %"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$105,966.2 million",
+      "value": 105966.2,
+      "unit": "million",
+      "money_mn": 105966.2,
+      "decimals": 1,
+      "context": "...and above the 20% interim floor. Consensus FY2026 revenue is $105,966.2 million, growth +65.9%  , so the FY2026 consensus cut...",
       "section": "Thesis check",
       "source": "[3] Yahoo Finance",
       "context_ok": null,
       "evidence": {
         "source": "[3] Yahoo Finance",
         "origin": null,
-        "hl": "105,978.1 million",
-        "snippet": "- FY2026E: revenue $105,978.1 million (range $105,797.2 million to $106,680.5 million, 44 analysts), growth +65.9%; EPS $11.65 (range $11.35 to..."
+        "hl": "105,966.2 million",
+        "snippet": "- FY2026E: revenue $105,966.2 million (range $105,543.0 million to $106,680.5 million, 44 analysts), growth +65.9%; EPS $11.65 (range $11.35 to..."
       }
     },
     {
       "kind": "money",
-      "text": "$19.33",
-      "value": 19.33,
+      "text": "$6,796 million",
+      "value": 6796.0,
+      "unit": "million",
+      "money_mn": 6796.0,
+      "decimals": 0,
+      "context": "...transition continues. Infrastructure software revenue grew 1% to $6,796 million in Q1, 9% to $7,178 million in Q2 and 29% to...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "6,796",
+        "snippet": "Infrastructure software 6,796 35 6,704 45 +1 %"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$7,178 million",
+      "value": 7178.0,
+      "unit": "million",
+      "money_mn": 7178.0,
+      "decimals": 0,
+      "context": "...software revenue grew 1% to $6,796 million in Q1, 9% to $7,178 million in Q2 and 29% to $8,752 million in Q3  ;...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "7,178",
+        "snippet": "Infrastructure software 7,178 32 6,596 44 +9 %"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$8,752 million",
+      "value": 8752.0,
+      "unit": "million",
+      "money_mn": 8752.0,
+      "decimals": 0,
+      "context": "...1% to $6,796 million in Q1, 9% to $7,178 million in Q2 and 29% to $8,752 million in Q3  ; software operating income was not...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "8,752",
+        "snippet": "Infrastructure software 8,752 30 6,786 43 +29 %"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$19.27",
+      "value": 19.27,
       "unit": "",
       "money_mn": null,
       "decimals": 2,
-      "context": "...rather than requiring a higher growth rate. FY2027 EPS consensus is $19.33  , down 1.0% over 90 days, with 2 analysts...",
+      "context": "...rather than requiring a higher growth rate. FY2027 EPS consensus is $19.27, against $19.32 90 days ago (-0.3%), with 0...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "19.3 billion",
+        "snippet": "“Consolidated revenue grew 29% year-over-year to a record $19.3 billion. Adjusted EBITDA increased 30% year-over-year to a record $13.1 billion, representing 68% of revenue. In Q2..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$19.32",
+      "value": 19.32,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...a higher growth rate. FY2027 EPS consensus is $19.27, against $19.32 90 days ago (-0.3%), with 0 raised and 2 cut in...",
       "section": "Thesis check",
       "source": "[1] Earnings releases",
       "context_ok": null,
@@ -1845,7 +2017,7 @@
       "unit": "",
       "money_mn": null,
       "decimals": 0,
-      "context": "...and none cutting in the last 30 days  . It sits 1.7% above the $19 floor, and the analyst range runs from $17.47 to...",
+      "context": "...with 0 raised and 2 cut in the last 30 days  ; headroom over the $19 signpost is 1.4% (derived). Forward P/E is 16.3x...",
       "section": "Thesis check",
       "source": "[1] Earnings releases",
       "context_ok": null,
@@ -1858,92 +2030,38 @@
     },
     {
       "kind": "money",
-      "text": "$17.47",
-      "value": 17.47,
+      "text": "$3.32",
+      "value": 3.32,
       "unit": "",
       "money_mn": null,
       "decimals": 2,
-      "context": ".... It sits 1.7% above the $19 floor, and the analyst range runs from $17.47 to $22.44  . FY2026 EPS consensus is $11.65...",
+      "context": "...FY2026  , well below the 40x invalidation level. Q3 non-GAAP EPS of $3.32 beat the $3.24 estimate  .",
       "section": "Thesis check",
-      "source": "[3] Yahoo Finance",
+      "source": "[1] Earnings releases",
       "context_ok": null,
       "evidence": {
-        "source": "[3] Yahoo Finance",
+        "source": "[1] Earnings releases",
         "origin": null,
-        "hl": "17.47",
-        "snippet": "...million (range $163,082.9 million to $199,924.0 million, 49 analysts), growth +64.9%; EPS $19.33 (range $17.47 to $22.44); forward P/E 15.6x; EV/Sales 8.4x"
+        "hl": "3.32",
+        "snippet": "• GAAP diluted EPS of $2.68 for the third quarter; Non-GAAP diluted EPS of $3.32 for the third quarter"
       }
     },
     {
       "kind": "money",
-      "text": "$22.44",
-      "value": 22.44,
+      "text": "$3.24",
+      "value": 3.24,
       "unit": "",
       "money_mn": null,
       "decimals": 2,
-      "context": "...1.7% above the $19 floor, and the analyst range runs from $17.47 to $22.44  . FY2026 EPS consensus is $11.65 against $11.62...",
+      "context": "...below the 40x invalidation level. Q3 non-GAAP EPS of $3.32 beat the $3.24 estimate  .",
       "section": "Thesis check",
       "source": "[3] Yahoo Finance",
       "context_ok": null,
       "evidence": {
         "source": "[3] Yahoo Finance",
         "origin": null,
-        "hl": "22.44)",
-        "snippet": "...(range $163,082.9 million to $199,924.0 million, 49 analysts), growth +64.9%; EPS $19.33 (range $17.47 to $22.44); forward P/E 15.6x; EV/Sales 8.4x"
-      }
-    },
-    {
-      "kind": "money",
-      "text": "$11.65",
-      "value": 11.65,
-      "unit": "",
-      "money_mn": null,
-      "decimals": 2,
-      "context": "...analyst range runs from $17.47 to $22.44  . FY2026 EPS consensus is $11.65 against $11.62 90 days earlier  . At $300.86 the...",
-      "section": "Thesis check",
-      "source": "[3] Yahoo Finance",
-      "context_ok": null,
-      "evidence": {
-        "source": "[3] Yahoo Finance",
-        "origin": null,
-        "hl": "11.65",
-        "snippet": "...$105,978.1 million (range $105,797.2 million to $106,680.5 million, 44 analysts), growth +65.9%; EPS $11.65 (range $11.35 to $12.38); forward P/E 25.8x; EV/Sales 13.9x"
-      }
-    },
-    {
-      "kind": "money",
-      "text": "$11.62",
-      "value": 11.62,
-      "unit": "",
-      "money_mn": null,
-      "decimals": 2,
-      "context": "...from $17.47 to $22.44  . FY2026 EPS consensus is $11.65 against $11.62 90 days earlier  . At $300.86 the forward P/E is...",
-      "section": "Thesis check",
-      "source": "[3] Yahoo Finance",
-      "context_ok": null,
-      "evidence": {
-        "source": "[3] Yahoo Finance",
-        "origin": null,
-        "hl": "11.62",
-        "snippet": "- EPS consensus current fiscal year: $11.65 today, $11.66 30 days ago, $11.62 90 days ago, change vs 90 days ago +0.3%; analysts raising/cutting in last 30 days: 1/0"
-      }
-    },
-    {
-      "kind": "money",
-      "text": "$300.86",
-      "value": 300.86,
-      "unit": "",
-      "money_mn": null,
-      "decimals": 2,
-      "context": "...FY2026 EPS consensus is $11.65 against $11.62 90 days earlier  . At $300.86 the forward P/E is 25.8x on FY2026  , well below...",
-      "section": "Thesis check",
-      "source": "[3] Yahoo Finance",
-      "context_ok": null,
-      "evidence": {
-        "source": "[3] Yahoo Finance",
-        "origin": null,
-        "hl": "300.86",
-        "snippet": "- Forward multiples use the current share price of $300.86 and the current enterprise value. EPS methodology: normalized."
+        "hl": "3.24",
+        "snippet": "- Quarter ending 2026-07-31: EPS $3.32 vs estimate $3.24 (surprise +2.5%)"
       }
     },
     {
@@ -1953,7 +2071,7 @@
       "unit": "",
       "money_mn": null,
       "decimals": 0,
-      "context": "...FY2026 revenue of about $106 billion. Semiconductor revenue grew 52% in Q1, 79% in Q2 and 127% in Q3  , each well...",
+      "context": "...FY2026 revenue of about $106 billion. Semiconductor revenue grew 52% to $12,515 million in Q1, 79% to $15,009 million...",
       "section": "Thesis check",
       "source": "[1] Earnings releases",
       "context_ok": true,
@@ -1974,7 +2092,7 @@
       "unit": "",
       "money_mn": null,
       "decimals": 0,
-      "context": "...of about $106 billion. Semiconductor revenue grew 52% in Q1, 79% in Q2 and 127% in Q3  , each well above the 20%...",
+      "context": "...billion. Semiconductor revenue grew 52% to $12,515 million in Q1, 79% to $15,009 million in Q2 and 127% to $20,839...",
       "section": "Thesis check",
       "source": "[1] Earnings releases",
       "context_ok": true,
@@ -1995,18 +2113,36 @@
       "unit": "",
       "money_mn": null,
       "decimals": 0,
-      "context": "...$106 billion. Semiconductor revenue grew 52% in Q1, 79% in Q2 and 127% in Q3  , each well above the 20% interim...",
+      "context": "...grew 52% to $12,515 million in Q1, 79% to $15,009 million in Q2 and 127% to $20,839 million in Q3  ; each quarter is...",
       "section": "Thesis check",
       "source": "[1] Earnings releases",
-      "context_ok": true,
+      "context_ok": null,
       "evidence": {
         "source": "[1] Earnings releases",
         "origin": null,
-        "context_words": [
-          "semiconductor"
-        ],
         "hl": "127 %",
         "snippet": "Semiconductor solutions $ 20,839 70 % $ 9,166 57 % +127 %"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "40%",
+      "value": 40.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...Q2 and 127% to $20,839 million in Q3  ; each quarter is above the 40% signpost and above the 20% interim floor....",
+      "section": "Thesis check",
+      "source": "[2] Forms 10-Q",
+      "context_ok": true,
+      "evidence": {
+        "source": "[4] Annual report and thesis log",
+        "origin": null,
+        "context_words": [
+          "signpost"
+        ],
+        "hl": "40%",
+        "snippet": "...consensus FY2026 revenue of about $106 billion.\", \"signpost\": \"Semiconductor revenue growth of at least 40% year on year in the fiscal 2026 10-K, due by early December 2026. Interim invalidation: growth below 20% in..."
       }
     },
     {
@@ -2016,7 +2152,7 @@
       "unit": "",
       "money_mn": null,
       "decimals": 0,
-      "context": "...grew 52% in Q1, 79% in Q2 and 127% in Q3  , each well above the 20% interim invalidation level. Consensus FY2026...",
+      "context": "...in Q3  ; each quarter is above the 40% signpost and above the 20% interim floor. Consensus FY2026 revenue is...",
       "section": "Thesis check",
       "source": "[3] Yahoo Finance",
       "context_ok": true,
@@ -2024,11 +2160,31 @@
         "source": "[4] Annual report and thesis log",
         "origin": null,
         "context_words": [
-          "interim",
-          "invalidation"
+          "interim"
         ],
         "hl": "20%",
         "snippet": "...40% year on year in the fiscal 2026 10-K, due by early December 2026. Interim invalidation: growth below 20% in any fiscal 2026 quarter, or a cut in FY2026 consensus revenue beyond the level set in the annual..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "65.9%",
+      "value": 65.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...floor. Consensus FY2026 revenue is $105,966.2 million, growth +65.9%  , so the FY2026 consensus cut test is not...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": "65.9%",
+        "snippet": "- FY2026E: revenue $105,966.2 million (range $105,543.0 million to $106,680.5 million, 44 analysts), growth +65.9%; EPS $11.65 (range $11.35 to $12.38); forward P/E 26.9x; EV/Sales 15.8x"
       }
     },
     {
@@ -2038,7 +2194,7 @@
       "unit": "",
       "money_mn": null,
       "decimals": 0,
-      "context": "...as the subscription transition continues. Software revenue grew 1% in Q1, 9% in Q2 and 29% in Q3  . The releases...",
+      "context": "...transition continues. Infrastructure software revenue grew 1% to $6,796 million in Q1, 9% to $7,178 million in...",
       "section": "Thesis check",
       "source": "[1] Earnings releases",
       "context_ok": true,
@@ -2046,7 +2202,8 @@
         "source": "[1] Earnings releases",
         "origin": null,
         "context_words": [
-          "software"
+          "software",
+          "infrastructure"
         ],
         "hl": "1 %",
         "snippet": "Infrastructure software 6,796 35 6,704 45 +1 %"
@@ -2059,7 +2216,7 @@
       "unit": "",
       "money_mn": null,
       "decimals": 0,
-      "context": "...subscription transition continues. Software revenue grew 1% in Q1, 9% in Q2 and 29% in Q3  . The releases reviewed do...",
+      "context": "...Infrastructure software revenue grew 1% to $6,796 million in Q1, 9% to $7,178 million in Q2 and 29% to $8,752...",
       "section": "Thesis check",
       "source": "[1] Earnings releases",
       "context_ok": true,
@@ -2067,7 +2224,8 @@
         "source": "[1] Earnings releases",
         "origin": null,
         "context_words": [
-          "software"
+          "software",
+          "infrastructure"
         ],
         "hl": "9 %",
         "snippet": "Infrastructure software 7,178 32 6,596 44 +9 %"
@@ -2080,18 +2238,15 @@
       "unit": "",
       "money_mn": null,
       "decimals": 0,
-      "context": "...transition continues. Software revenue grew 1% in Q1, 9% in Q2 and 29% in Q3  . The releases reviewed do not disclose...",
+      "context": "...grew 1% to $6,796 million in Q1, 9% to $7,178 million in Q2 and 29% to $8,752 million in Q3  ; software operating...",
       "section": "Thesis check",
       "source": "[1] Earnings releases",
-      "context_ok": true,
+      "context_ok": null,
       "evidence": {
         "source": "[1] Earnings releases",
         "origin": null,
-        "context_words": [
-          "software"
-        ],
-        "hl": "29 %",
-        "snippet": "Infrastructure software 8,752 30 6,786 43 +29 %"
+        "hl": "29%",
+        "snippet": "“Consolidated revenue grew 29% year-over-year to a record $19.3 billion. Adjusted EBITDA increased 30% year-over-year to a record $13.1..."
       }
     },
     {
@@ -2101,7 +2256,7 @@
       "unit": "",
       "money_mn": null,
       "decimals": 0,
-      "context": "...reviewed do not disclose software segment operating income, so the 25% signpost cannot yet be tested  . The Q3...",
+      "context": "...; software operating income was not disclosed in any quarter, so the 25% signpost cannot be tested. Tracker statuses are...",
       "section": "Thesis check",
       "source": "[4] Annual report and thesis log",
       "context_ok": true,
@@ -2109,8 +2264,8 @@
         "source": "[4] Annual report and thesis log",
         "origin": null,
         "context_words": [
-          "signpost",
           "software",
+          "signpost",
           "operating",
           "income"
         ],
@@ -2125,7 +2280,7 @@
       "unit": "",
       "money_mn": null,
       "decimals": 0,
-      "context": "...is available in the fiscal 2026       . T3: Gross margin holds near 68% even as AI rack sales grow, so the margin...",
+      "context": "...by the binding tracker records  . T3: Gross margin holds near 68% even as AI rack sales grow, so the margin...",
       "section": "Thesis check",
       "source": "[1] Earnings releases",
       "context_ok": true,
@@ -2142,68 +2297,140 @@
     },
     {
       "kind": "pct",
-      "text": "68%",
+      "text": "68.1%",
+      "value": 68.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...sales grow, so the margin expansion lasts. GAAP gross margin was 68.1% in Q1, 69.5% (69.0% as stated in the     ) in Q2...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "gross",
+          "margin"
+        ],
+        "hl": "68.1%",
+        "snippet": "- Gross margin: FY2025 67.8%; Q1 FY2026 68.1% (year-ago n/a, n/a); Q2 FY2026 69.5% (year-ago n/a, n/a); Q3 FY2026 69.1% (year-ago 67.1%, better); trend..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "69.5%",
+      "value": 69.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...so the margin expansion lasts. GAAP gross margin was 68.1% in Q1, 69.5% (69.0% as stated in the     ) in Q2 and 69.1% in...",
+      "section": "Thesis check",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "gross",
+          "margin"
+        ],
+        "hl": "69.5%",
+        "snippet": "- Gross margin: FY2025 67.8%; Q1 FY2026 68.1% (year-ago n/a, n/a); Q2 FY2026 69.5% (year-ago n/a, n/a); Q3 FY2026 69.1% (year-ago 67.1%, better); trend improving"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "69.0%",
+      "value": 69.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...margin expansion lasts. GAAP gross margin was 68.1% in Q1, 69.5% (69.0% as stated in the     ) in Q2 and 69.1% in Q3,...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "gross",
+          "margin"
+        ],
+        "hl": "69.1%",
+        "snippet": "...margin: FY2025 67.8%; Q1 FY2026 68.1% (year-ago n/a, n/a); Q2 FY2026 69.5% (year-ago n/a, n/a); Q3 FY2026 69.1% (year-ago 67.1%, better); trend improving"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "69.1%",
+      "value": 69.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...was 68.1% in Q1, 69.5% (69.0% as stated in the     ) in Q2 and 69.1% in Q3, against 68.0%, 68.0% and 67.1% a year...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "69%",
+        "snippet": "...a record $22.2 billion. Adjusted EBITDA increased 52% year-over-year to a record $15.2 billion, representing 69% of revenue,” said Kirsten Spears, CFO of Broadcom Inc. “In Q3 we expect consolidated revenue growth to..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "68.0%",
       "value": 68.0,
       "unit": "",
       "money_mn": null,
-      "decimals": 0,
-      "context": "...sales grow, so the margin expansion lasts. GAAP gross margin was 68% in Q1, 69% in Q2 and 69% in Q3 as stated in the...",
+      "decimals": 1,
+      "context": "...69.5% (69.0% as stated in the     ) in Q2 and 69.1% in Q3, against 68.0%, 68.0% and 67.1% a year earlier  . Q3 status is...",
       "section": "Thesis check",
       "source": "[1] Earnings releases",
-      "context_ok": true,
+      "context_ok": false,
       "evidence": {
-        "source": "[3] Yahoo Finance",
+        "source": "[1] Earnings releases",
         "origin": null,
-        "context_words": [
-          "gross",
-          "margin"
-        ],
-        "hl": "67.8%",
-        "snippet": "- Gross margin: FY2025 67.8%; Q1 FY2026 68.1% (year-ago n/a, n/a); Q2 FY2026 69.5% (year-ago n/a, n/a); Q3 FY2026 69.1% (year-ago 67.1%,..."
+        "hl": "68%",
+        "snippet": "...a record $19.3 billion. Adjusted EBITDA increased 30% year-over-year to a record $13.1 billion, representing 68% of revenue. In Q2 we expect revenue growth to increase 47% year-over-year to $22.0 billion, with adjusted..."
       }
     },
     {
       "kind": "pct",
-      "text": "69%",
-      "value": 69.0,
+      "text": "68.0%",
+      "value": 68.0,
       "unit": "",
       "money_mn": null,
-      "decimals": 0,
-      "context": "...so the margin expansion lasts. GAAP gross margin was 68% in Q1, 69% in Q2 and 69% in Q3 as stated in the 10-Qs  ,...",
+      "decimals": 1,
+      "context": "...(69.0% as stated in the     ) in Q2 and 69.1% in Q3, against 68.0%, 68.0% and 67.1% a year earlier  . Q3 status is set by...",
       "section": "Thesis check",
       "source": "[1] Earnings releases",
-      "context_ok": true,
+      "context_ok": false,
       "evidence": {
-        "source": "[3] Yahoo Finance",
+        "source": "[1] Earnings releases",
         "origin": null,
-        "context_words": [
-          "gross",
-          "margin"
-        ],
-        "hl": "69.5%",
-        "snippet": "- Gross margin: FY2025 67.8%; Q1 FY2026 68.1% (year-ago n/a, n/a); Q2 FY2026 69.5% (year-ago n/a, n/a); Q3 FY2026 69.1% (year-ago 67.1%, better); trend improving"
+        "hl": "68%",
+        "snippet": "...a record $19.3 billion. Adjusted EBITDA increased 30% year-over-year to a record $13.1 billion, representing 68% of revenue. In Q2 we expect revenue growth to increase 47% year-over-year to $22.0 billion, with adjusted..."
       }
     },
     {
       "kind": "pct",
-      "text": "69%",
-      "value": 69.0,
+      "text": "67.1%",
+      "value": 67.1,
       "unit": "",
       "money_mn": null,
-      "decimals": 0,
-      "context": "...expansion lasts. GAAP gross margin was 68% in Q1, 69% in Q2 and 69% in Q3 as stated in the 10-Qs  , each above the...",
+      "decimals": 1,
+      "context": "...stated in the     ) in Q2 and 69.1% in Q3, against 68.0%, 68.0% and 67.1% a year earlier  . Q3 status is set by this...",
       "section": "Thesis check",
       "source": "[1] Earnings releases",
-      "context_ok": true,
+      "context_ok": false,
       "evidence": {
-        "source": "[3] Yahoo Finance",
+        "source": "[1] Earnings releases",
         "origin": null,
-        "context_words": [
-          "gross",
-          "margin"
-        ],
-        "hl": "69.5%",
-        "snippet": "- Gross margin: FY2025 67.8%; Q1 FY2026 68.1% (year-ago n/a, n/a); Q2 FY2026 69.5% (year-ago n/a, n/a); Q3 FY2026 69.1% (year-ago 67.1%, better); trend improving"
+        "hl": "67%",
+        "snippet": "...revenue growth to increase 84% year-over-year to $29.4 billion, with non-GAAP operating margin stable at 67% reflecting our strong operating leverage.”"
       }
     },
     {
@@ -2213,114 +2440,7 @@
       "unit": "",
       "money_mn": null,
       "decimals": 0,
-      "context": "...69% in Q2 and 69% in Q3 as stated in the 10-Qs  , each above the 66% signpost and far above the 63% invalidation...",
-      "section": "Thesis check",
-      "source": "[1] Earnings releases",
-      "context_ok": true,
-      "evidence": {
-        "source": "[4] Annual report and thesis log",
-        "origin": null,
-        "context_words": [
-          "signpost"
-        ],
-        "hl": "66%",
-        "snippet": "...even as AI rack sales grow, so the margin expansion lasts.\", \"signpost\": \"Reported gross margin of at least 66% in each fiscal 2026 quarter. Invalidation: quarterly gross margin below 63%, the fiscal 2024 level.\",..."
-      }
-    },
-    {
-      "kind": "pct",
-      "text": "63%",
-      "value": 63.0,
-      "unit": "",
-      "money_mn": null,
-      "decimals": 0,
-      "context": "...in the 10-Qs  , each above the 66% signpost and far above the 63% invalidation level. In Q3, products reached 82%...",
-      "section": "Thesis check",
-      "source": "[4] Annual report and thesis log",
-      "context_ok": true,
-      "evidence": {
-        "source": "[4] Annual report and thesis log",
-        "origin": null,
-        "context_words": [
-          "invalidation",
-          "level"
-        ],
-        "hl": "63%",
-        "snippet": "...gross margin of at least 66% in each fiscal 2026 quarter. Invalidation: quarterly gross margin below 63%, the fiscal 2024 level.\", \"statuses\": {\"Q1 FY2026\": \"intact\", \"Q2 FY2026\": \"strengthened\", \"Q3 FY2026\":..."
-      }
-    },
-    {
-      "kind": "pct",
-      "text": "82%",
-      "value": 82.0,
-      "unit": "",
-      "money_mn": null,
-      "decimals": 0,
-      "context": "...and far above the 63% invalidation level. In Q3, products reached 82% of revenue against 70% a year earlier and gross...",
-      "section": "Thesis check",
-      "source": "[2] Forms 10-Q",
-      "context_ok": true,
-      "evidence": {
-        "source": "[2] Forms 10-Q",
-        "origin": null,
-        "context_words": [
-          "product"
-        ],
-        "hl": "82 %",
-        "snippet": "$ 24,279 $ 11,173 82 % 70 % Subscriptions and services"
-      }
-    },
-    {
-      "kind": "pct",
-      "text": "70%",
-      "value": 70.0,
-      "unit": "",
-      "money_mn": null,
-      "decimals": 0,
-      "context": "...invalidation level. In Q3, products reached 82% of revenue against 70% a year earlier and gross margin still rose to...",
-      "section": "Thesis check",
-      "source": "[1] Earnings releases",
-      "context_ok": true,
-      "evidence": {
-        "source": "[2] Forms 10-Q",
-        "origin": null,
-        "context_words": [
-          "product"
-        ],
-        "hl": "70 %",
-        "snippet": "$ 24,279 $ 11,173 82 % 70 % Subscriptions and services"
-      }
-    },
-    {
-      "kind": "pct",
-      "text": "69%",
-      "value": 69.0,
-      "unit": "",
-      "money_mn": null,
-      "decimals": 0,
-      "context": "...revenue against 70% a year earlier and gross margin still rose to 69% from 67%  , which tests the compression the...",
-      "section": "Thesis check",
-      "source": "[1] Earnings releases",
-      "context_ok": true,
-      "evidence": {
-        "source": "[3] Yahoo Finance",
-        "origin": null,
-        "context_words": [
-          "gross",
-          "margin"
-        ],
-        "hl": "69.5%",
-        "snippet": "- Gross margin: FY2025 67.8%; Q1 FY2026 68.1% (year-ago n/a, n/a); Q2 FY2026 69.5% (year-ago n/a, n/a); Q3 FY2026 69.1% (year-ago 67.1%, better); trend improving"
-      }
-    },
-    {
-      "kind": "pct",
-      "text": "67%",
-      "value": 67.0,
-      "unit": "",
-      "money_mn": null,
-      "decimals": 0,
-      "context": "...against 70% a year earlier and gross margin still rose to 69% from 67%  , which tests the compression the annual filing...",
+      "context": "...record for Q3 was truncated; the margin is 3.1 points above the 66% signpost (derived), but Q4 guidance of about 66%...",
       "section": "Thesis check",
       "source": "[1] Earnings releases",
       "context_ok": true,
@@ -2330,101 +2450,82 @@
         "context_words": [
           "margin"
         ],
-        "hl": "67%",
-        "snippet": "...revenue growth to increase 84% year-over-year to $29.4 billion, with non-GAAP operating margin stable at 67% reflecting our strong operating leverage.”"
+        "hl": "66%",
+        "snippet": "...to increase 93% year-over-year to $34.8 billion, and we expect to maintain our non-GAAP operating margin at 66%, flat from a year ago.”"
       }
     },
     {
       "kind": "pct",
-      "text": "1.0%",
-      "value": 1.0,
+      "text": "66%",
+      "value": 66.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...points above the 66% signpost (derived), but Q4 guidance of about 66% non-GAAP operating margin, flat y/y, leaves no...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "flat",
+          "margin",
+          "non-gaap",
+          "operating"
+        ],
+        "hl": "66%",
+        "snippet": "...to increase 93% year-over-year to $34.8 billion, and we expect to maintain our non-GAAP operating margin at 66%, flat from a year ago.”"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "-0.3%",
+      "value": 0.3,
       "unit": "",
       "money_mn": null,
       "decimals": 1,
-      "context": "...a higher growth rate. FY2027 EPS consensus is $19.33  , down 1.0% over 90 days, with 2 analysts raising and none...",
+      "context": "...rate. FY2027 EPS consensus is $19.27, against $19.32 90 days ago (-0.3%), with 0 raised and 2 cut in the last 30 days  ;...",
       "section": "Thesis check",
-      "source": "[1] Earnings releases",
+      "source": "[3] Yahoo Finance",
       "context_ok": true,
       "evidence": {
         "source": "[3] Yahoo Finance",
         "origin": null,
         "context_words": [
-          "raising",
-          "analyst",
+          "ago",
           "days"
         ],
-        "hl": "1.0%",
-        "snippet": "...EPS consensus next fiscal year: $19.33 today, $19.40 30 days ago, $19.52 90 days ago, change vs 90 days ago -1.0%; analysts raising/cutting in last 30 days: 2/0"
+        "hl": "0.2%",
+        "snippet": "...consensus current fiscal year: $11.65 today, $11.66 30 days ago, $11.63 90 days ago, change vs 90 days ago +0.2%; analysts raising/cutting in last 30 days: 1/0"
       }
     },
     {
       "kind": "pct",
-      "text": "1.7%",
-      "value": 1.7,
+      "text": "1.4%",
+      "value": 1.4,
       "unit": "",
       "money_mn": null,
       "decimals": 1,
-      "context": "...2 analysts raising and none cutting in the last 30 days  . It sits 1.7% above the $19 floor, and the analyst range runs...",
+      "context": "...and 2 cut in the last 30 days  ; headroom over the $19 signpost is 1.4% (derived). Forward P/E is 16.3x on FY2027 and...",
       "section": "Thesis check",
       "source": "[3] Yahoo Finance",
       "context_ok": false,
       "evidence": {
         "source": "[3] Yahoo Finance",
         "origin": null,
-        "hl": "1.7%",
-        "snippet": "- Quarter ending 2026-04-30: EPS $2.44 vs estimate $2.40 (surprise +1.7%)"
-      }
-    },
-    {
-      "kind": "pct",
-      "text": "1.3%",
-      "value": 1.3,
-      "unit": "",
-      "money_mn": null,
-      "decimals": 1,
-      "context": "...invalidation level. All four last quarters beat EPS estimates by 1.3% to 4.4%  .",
-      "section": "Thesis check",
-      "source": "[3] Yahoo Finance",
-      "context_ok": true,
-      "evidence": {
-        "source": "[3] Yahoo Finance",
-        "origin": null,
-        "context_words": [
-          "pershare"
-        ],
-        "hl": "1.2%",
-        "snippet": "...at that burn self-funded, current ratio 1.7x, shares outstanding 4,741.0 million, change in share count y/y +1.2%"
-      }
-    },
-    {
-      "kind": "pct",
-      "text": "4.4%",
-      "value": 4.4,
-      "unit": "",
-      "money_mn": null,
-      "decimals": 1,
-      "context": "...level. All four last quarters beat EPS estimates by 1.3% to 4.4%  .",
-      "section": "Thesis check",
-      "source": "[3] Yahoo Finance",
-      "context_ok": true,
-      "evidence": {
-        "source": "[3] Yahoo Finance",
-        "origin": null,
-        "context_words": [
-          "pershare"
-        ],
-        "hl": "4.4%",
-        "snippet": "- Quarter ending 2025-10-31: EPS $1.95 vs estimate $1.87 (surprise +4.4%)"
+        "hl": "1.3%",
+        "snippet": "- Quarter ending 2026-01-31: EPS $2.05 vs estimate $2.02 (surprise +1.3%)"
       }
     },
     {
       "kind": "multiple",
-      "text": "25.8x",
-      "value": 25.8,
+      "text": "16.3x",
+      "value": 16.3,
       "unit": "",
       "money_mn": null,
       "decimals": 1,
-      "context": "...against $11.62 90 days earlier  . At $300.86 the forward P/E is 25.8x on FY2026  , well below the 40x invalidation...",
+      "context": "...; headroom over the $19 signpost is 1.4% (derived). Forward P/E is 16.3x on FY2027 and 26.9x on FY2026  , well below the...",
       "section": "Thesis check",
       "source": "[3] Yahoo Finance",
       "context_ok": true,
@@ -2434,8 +2535,29 @@
         "context_words": [
           "forward"
         ],
-        "hl": "25.8",
-        "snippet": "...million to $106,680.5 million, 44 analysts), growth +65.9%; EPS $11.65 (range $11.35 to $12.38); forward P/E 25.8x; EV/Sales 13.9x"
+        "hl": "16.3",
+        "snippet": "...million to $194,141.0 million, 49 analysts), growth +64.5%; EPS $19.27 (range $17.47 to $22.44); forward P/E 16.3x; EV/Sales 9.6x"
+      }
+    },
+    {
+      "kind": "multiple",
+      "text": "26.9x",
+      "value": 26.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...$19 signpost is 1.4% (derived). Forward P/E is 16.3x on FY2027 and 26.9x on FY2026  , well below the 40x invalidation...",
+      "section": "Thesis check",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "forward"
+        ],
+        "hl": "26.9",
+        "snippet": "...million to $106,680.5 million, 44 analysts), growth +65.9%; EPS $11.65 (range $11.35 to $12.38); forward P/E 26.9x; EV/Sales 15.8x"
       }
     },
     {
@@ -2445,39 +2567,33 @@
       "unit": "",
       "money_mn": null,
       "decimals": 0,
-      "context": ".... At $300.86 the forward P/E is 25.8x on FY2026  , well below the 40x invalidation level. All four last quarters beat...",
+      "context": "...P/E is 16.3x on FY2027 and 26.9x on FY2026  , well below the 40x invalidation level. Q3 non-GAAP EPS of $3.32...",
       "section": "Thesis check",
       "source": "[3] Yahoo Finance",
-      "context_ok": true,
+      "context_ok": false,
       "evidence": {
-        "source": "[4] Annual report and thesis log",
+        "source": "[3] Yahoo Finance",
         "origin": null,
-        "context_words": [
-          "forward"
-        ],
         "hl": "40",
-        "snippet": "...FY2027 EPS consensus cut by more than the level set in the annual report, or the stock trades above 40x forward earnings without an earnings upgrade.\", \"statuses\": {\"Q1 FY2026\": \"intact\", \"Q2 FY2026\": \"intact\",..."
+        "snippet": "- Days sales outstanding: FY2025 41; Q1 FY2026 40 (year-ago n/a, n/a); Q2 FY2026 44 (year-ago n/a, n/a); Q3 FY2026 42 (year-ago 37, worse); trend deteriorating"
       }
     },
     {
       "kind": "plain",
-      "text": "10",
-      "value": 10.0,
+      "text": "3.1",
+      "value": 3.1,
       "unit": "",
       "money_mn": null,
-      "decimals": 0,
-      "context": "...margin was 68% in Q1, 69% in Q2 and 69% in Q3 as stated in the 10-Qs  , each above the 66% signpost and far above...",
+      "decimals": 1,
+      "context": "...because the tracker record for Q3 was truncated; the margin is 3.1 points above the 66% signpost (derived), but Q4...",
       "section": "Thesis check",
       "source": "[1] Earnings releases",
-      "context_ok": true,
+      "context_ok": false,
       "evidence": {
-        "source": "[3] Yahoo Finance",
+        "source": "[1] Earnings releases",
         "origin": null,
-        "context_words": [
-          "margin"
-        ],
-        "hl": "10",
-        "snippet": "...-> about $678,324.6 million in FY2035), assuming the free cash flow margin moves from 42.1% to 42.1% by year 10, a WACC of 12.4% (10y US Treasury (^TNX) 4.8% + beta 1.51 x 5.0% equity risk premium) and 2.5% terminal..."
+        "hl": "3.1 billion",
+        "snippet": "...commitment to return excess cash to shareholders, we returned $10.9 billion in the first quarter through $3.1 billion of cash dividends and $7.8 billion of stock repurchases.”"
       }
     },
     {
@@ -2487,7 +2603,7 @@
       "unit": "",
       "money_mn": null,
       "decimals": 0,
-      "context": "...growth rate. FY2027 EPS consensus is $19.33  , down 1.0% over 90 days, with 2 analysts raising and none cutting...",
+      "context": "...higher growth rate. FY2027 EPS consensus is $19.27, against $19.32 90 days ago (-0.3%), with 0 raised and 2 cut in the...",
       "section": "Thesis check",
       "source": "[3] Yahoo Finance",
       "context_ok": true,
@@ -2495,12 +2611,13 @@
         "source": "[3] Yahoo Finance",
         "origin": null,
         "context_words": [
-          "raising",
-          "analyst",
-          "days"
+          "ago",
+          "consensu",
+          "days",
+          "pershare"
         ],
         "hl": "90",
-        "snippet": "- EPS consensus current fiscal year: $11.65 today, $11.66 30 days ago, $11.62 90 days ago, change vs 90 days ago +0.3%; analysts raising/cutting in last 30 days: 1/0"
+        "snippet": "- EPS consensus current fiscal year: $11.65 today, $11.66 30 days ago, $11.63 90 days ago, change vs 90 days ago +0.2%; analysts raising/cutting in last 30 days: 1/0"
       }
     },
     {
@@ -2510,7 +2627,7 @@
       "unit": "",
       "money_mn": null,
       "decimals": 0,
-      "context": "...FY2027 EPS consensus is $19.33  , down 1.0% over 90 days, with 2 analysts raising and none cutting in the last 30...",
+      "context": "...is $19.27, against $19.32 90 days ago (-0.3%), with 0 raised and 2 cut in the last 30 days  ; headroom over the $19...",
       "section": "Thesis check",
       "source": "[1] Earnings releases",
       "context_ok": true,
@@ -2518,14 +2635,11 @@
         "source": "[3] Yahoo Finance",
         "origin": null,
         "context_words": [
-          "cutting",
-          "raising",
-          "analyst",
-          "days",
-          "pershare"
+          "ago",
+          "days"
         ],
         "hl": "2",
-        "snippet": "...30 days ago, $19.52 90 days ago, change vs 90 days ago -1.0%; analysts raising/cutting in last 30 days: 2/0"
+        "snippet": "...30 days ago, $19.32 90 days ago, change vs 90 days ago -0.3%; analysts raising/cutting in last 30 days: 0/2 - Quarter ending 2026-07-31: EPS $3.32 vs estimate $3.24 (surprise +2.5%)"
       }
     },
     {
@@ -2535,7 +2649,7 @@
       "unit": "",
       "money_mn": null,
       "decimals": 0,
-      "context": "...over 90 days, with 2 analysts raising and none cutting in the last 30 days  . It sits 1.7% above the $19 floor, and...",
+      "context": "...$19.32 90 days ago (-0.3%), with 0 raised and 2 cut in the last 30 days  ; headroom over the $19 signpost is 1.4%...",
       "section": "Thesis check",
       "source": "[1] Earnings releases",
       "context_ok": true,
@@ -2543,36 +2657,11 @@
         "source": "[3] Yahoo Finance",
         "origin": null,
         "context_words": [
-          "cutting",
-          "raising",
-          "analyst",
+          "ago",
           "days"
         ],
         "hl": "30",
-        "snippet": "...today, $11.66 30 days ago, $11.62 90 days ago, change vs 90 days ago +0.3%; analysts raising/cutting in last 30 days: 1/0"
-      }
-    },
-    {
-      "kind": "plain",
-      "text": "90",
-      "value": 90.0,
-      "unit": "",
-      "money_mn": null,
-      "decimals": 0,
-      "context": "...$17.47 to $22.44  . FY2026 EPS consensus is $11.65 against $11.62 90 days earlier  . At $300.86 the forward P/E is...",
-      "section": "Thesis check",
-      "source": "[3] Yahoo Finance",
-      "context_ok": true,
-      "evidence": {
-        "source": "[3] Yahoo Finance",
-        "origin": null,
-        "context_words": [
-          "consensu",
-          "days",
-          "pershare"
-        ],
-        "hl": "90",
-        "snippet": "- EPS consensus current fiscal year: $11.65 today, $11.66 30 days ago, $11.62 90 days ago, change vs 90 days ago +0.3%; analysts raising/cutting in last 30 days: 1/0"
+        "snippet": "- EPS consensus current fiscal year: $11.65 today, $11.66 30 days ago, $11.63 90 days ago, change vs 90 days ago +0.2%; analysts raising/cutting in last 30 days: 1/0"
       }
     },
     {
@@ -2582,7 +2671,7 @@
       "unit": "billion",
       "money_mn": 35000.0,
       "decimals": 0,
-      "context": "...AI XPV platform. In June 2026 Broadcom launched it with an initial $35 billion tranche led by a financial partner, and it...",
+      "context": "...in June 2026 Broadcom launched the AI XPV platform with a $35 billion initial tranche and a backstop with a maximum...",
       "section": "Risk update",
       "source": "[1] Earnings releases",
       "context_ok": null,
@@ -2600,7 +2689,7 @@
       "unit": "billion",
       "money_mn": 29000.0,
       "decimals": 0,
-      "context": "...by a financial partner, and it carries a backstop of up to about $29 billion undiscounted, with no amounts paid  . In a...",
+      "context": "...tranche and a backstop with a maximum potential liability of about $29 billion, undiscounted, if all racks are deployed; no...",
       "section": "Risk update",
       "source": "[1] Earnings releases",
       "context_ok": null,
@@ -2612,130 +2701,13 @@
       }
     },
     {
-      "kind": "money",
-      "text": "$59,419 million",
-      "value": 59419.0,
-      "unit": "million",
-      "money_mn": 59419.0,
-      "decimals": 0,
-      "context": "...to financing is a risk to demand  . Eased risks: total debt fell to $59,419 million at Q3 from $65,136 million at FY2025 year end,...",
-      "section": "Risk update",
-      "source": "[3] Yahoo Finance",
-      "context_ok": null,
-      "evidence": {
-        "source": "[3] Yahoo Finance",
-        "origin": null,
-        "hl": "59,419.0 million",
-        "snippet": "- Latest quarter (2026-07-31): cash and short-term investments $23,975.0 million, total debt $59,419.0 million, net cash -$35,444.0 million, TTM free cash flow $39,403.0 million, cash runway at that burn self-funded,..."
-      }
-    },
-    {
-      "kind": "money",
-      "text": "$65,136 million",
-      "value": 65136.0,
-      "unit": "million",
-      "money_mn": 65136.0,
-      "decimals": 0,
-      "context": ".... Eased risks: total debt fell to $59,419 million at Q3 from $65,136 million at FY2025 year end, and net cash debt improved...",
-      "section": "Risk update",
-      "source": "[3] Yahoo Finance",
-      "context_ok": null,
-      "evidence": {
-        "source": "[3] Yahoo Finance",
-        "origin": null,
-        "hl": "65,136.0 million",
-        "snippet": "- FY2025 (10-K): cash and short-term investments $16,178.0 million, total debt $65,136.0 million, net cash -$48,958.0 million, free cash flow $26,914.0 million, cash runway at that burn self-funded,..."
-      }
-    },
-    {
-      "kind": "money",
-      "text": "$35,444 million",
-      "value": 35444.0,
-      "unit": "million",
-      "money_mn": 35444.0,
-      "decimals": 0,
-      "context": "...$65,136 million at FY2025 year end, and net cash debt improved to $35,444 million  . Margin risk has not materialised so far,...",
-      "section": "Risk update",
-      "source": "[3] Yahoo Finance",
-      "context_ok": null,
-      "evidence": {
-        "source": "[3] Yahoo Finance",
-        "origin": null,
-        "hl": "35,444.0)",
-        "snippet": "...(48,958.0); Q1 FY2026 (51,883.0) (year-ago n/a, n/a); Q2 FY2026 (45,279.0) (year-ago n/a, n/a); Q3 FY2026 (35,444.0) (year-ago (53,511.0), better); trend improving"
-      }
-    },
-    {
-      "kind": "pct",
-      "text": "50%",
-      "value": 50.0,
-      "unit": "",
-      "money_mn": null,
-      "decimals": 0,
-      "context": "...risk has materialised. The top five end customers were about 50% of revenue in Q1 and 45% in Q2, against 40% a...",
-      "section": "Risk update",
-      "source": "[2] Forms 10-Q",
-      "context_ok": true,
-      "evidence": {
-        "source": "[2] Forms 10-Q",
-        "origin": null,
-        "context_words": [
-          "customer"
-        ],
-        "hl": "50%",
-        "snippet": "We believe aggregate sales to our top five end customers, through all channels, accounted for approximately 50% and 40% of our net revenue for the fiscal quarters ended February 1, 2026 and February 2, 2025,..."
-      }
-    },
-    {
-      "kind": "pct",
-      "text": "45%",
-      "value": 45.0,
-      "unit": "",
-      "money_mn": null,
-      "decimals": 0,
-      "context": "...The top five end customers were about 50% of revenue in Q1 and 45% in Q2, against 40% a year earlier, and one...",
-      "section": "Risk update",
-      "source": "[2] Forms 10-Q",
-      "context_ok": true,
-      "evidence": {
-        "source": "[2] Forms 10-Q",
-        "origin": null,
-        "context_words": [
-          "customer"
-        ],
-        "hl": "45%",
-        "snippet": "We believe aggregate sales to our top five end customers, through all channels, accounted for approximately 45% of our net revenue for each of the fiscal quarter and two fiscal quarters ended May 3, 2026 and 40% of our..."
-      }
-    },
-    {
-      "kind": "pct",
-      "text": "40%",
-      "value": 40.0,
-      "unit": "",
-      "money_mn": null,
-      "decimals": 0,
-      "context": "...customers were about 50% of revenue in Q1 and 45% in Q2, against 40% a year earlier, and one distributor customer was...",
-      "section": "Risk update",
-      "source": "[2] Forms 10-Q",
-      "context_ok": true,
-      "evidence": {
-        "source": "[2] Forms 10-Q",
-        "origin": null,
-        "context_words": [
-          "customer"
-        ],
-        "hl": "40%",
-        "snippet": "...aggregate sales to our top five end customers, through all channels, accounted for approximately 50% and 40% of our net revenue for the fiscal quarters ended February 1, 2026 and February 2, 2025, respectively. We..."
-      }
-    },
-    {
       "kind": "pct",
       "text": "42%",
       "value": 42.0,
       "unit": "",
       "money_mn": null,
       "decimals": 0,
-      "context": "...in Q2, against 40% a year earlier, and one distributor customer was 42% against 29%  . A new risk is the AI XPV...",
+      "context": "...materialised as the      expected. One distributor customer took 42% of net revenue in Q1 and Q2 FY2026, against 29%...",
       "section": "Risk update",
       "source": "[2] Forms 10-Q",
       "context_ok": true,
@@ -2757,7 +2729,7 @@
       "unit": "",
       "money_mn": null,
       "decimals": 0,
-      "context": "...40% a year earlier, and one distributor customer was 42% against 29%  . A new risk is the AI XPV platform. In June...",
+      "context": "...customer took 42% of net revenue in Q1 and Q2 FY2026, against 29% a year earlier, and the top five end customers...",
       "section": "Risk update",
       "source": "[1] Earnings releases",
       "context_ok": true,
@@ -2765,7 +2737,6 @@
         "source": "[2] Forms 10-Q",
         "origin": null,
         "context_words": [
-          "distributor",
           "customer"
         ],
         "hl": "29%",
@@ -2774,195 +2745,128 @@
     },
     {
       "kind": "pct",
-      "text": "85%",
-      "value": 85.0,
+      "text": "50%",
+      "value": 50.0,
       "unit": "",
       "money_mn": null,
       "decimals": 0,
-      "context": ".... In a customer default, the backstop liability is the gap between 85% of the outstanding lease amount and the value of...",
+      "context": "...29% a year earlier, and the top five end customers rose to about 50% in Q1 and 45% in Q2, against 40%  . A new risk...",
       "section": "Risk update",
-      "source": "[1] Earnings releases",
+      "source": "[2] Forms 10-Q",
       "context_ok": true,
       "evidence": {
         "source": "[2] Forms 10-Q",
         "origin": null,
         "context_words": [
-          "liability",
-          "outstanding",
-          "between",
-          "amount"
+          "customer"
         ],
-        "hl": "85%",
-        "snippet": "...the event of a lease default by the customer, our Backstop liability will be equal to any difference between 85% of the outstanding amounts owed on the lease Backstop and the value of the AI racks received upon sale of..."
+        "hl": "50%",
+        "snippet": "We believe aggregate sales to our top five end customers, through all channels, accounted for approximately 50% and 40% of our net revenue for the fiscal quarters ended February 1, 2026 and February 2, 2025,..."
       }
     },
     {
       "kind": "pct",
-      "text": "-70%",
-      "value": 70.0,
+      "text": "45%",
+      "value": 45.0,
       "unit": "",
       "money_mn": null,
       "decimals": 0,
-      "context": "...risk has not materialised so far, since GAAP gross margin held at 68-70%  . Not updated from the releases: the global...",
+      "context": "...earlier, and the top five end customers rose to about 50% in Q1 and 45% in Q2, against 40%  . A new risk is financing:...",
       "section": "Risk update",
-      "source": "[1] Earnings releases",
+      "source": "[2] Forms 10-Q",
       "context_ok": true,
       "evidence": {
-        "source": "[3] Yahoo Finance",
+        "source": "[2] Forms 10-Q",
         "origin": null,
         "context_words": [
-          "gross",
-          "margin"
+          "customer"
         ],
-        "hl": "69.5%",
-        "snippet": "- Gross margin: FY2025 67.8%; Q1 FY2026 68.1% (year-ago n/a, n/a); Q2 FY2026 69.5% (year-ago n/a, n/a); Q3 FY2026 69.1% (year-ago 67.1%, better); trend improving"
-      }
-    },
-    {
-      "kind": "plain",
-      "text": "68",
-      "value": 68.0,
-      "unit": "",
-      "money_mn": null,
-      "decimals": 0,
-      "context": "...risk has not materialised so far, since GAAP gross margin held at 68-70%  . Not updated from the releases: the global...",
-      "section": "Risk update",
-      "source": "[1] Earnings releases",
-      "context_ok": true,
-      "evidence": {
-        "source": "[1] Earnings releases",
-        "origin": null,
-        "context_words": [
-          "gaap"
-        ],
-        "hl": "68",
-        "snippet": "• Adjusted EBITDA of $13,128 million for the first quarter, or 68 percent of revenue"
-      }
-    },
-    {
-      "kind": "money",
-      "text": "$34.8 billion",
-      "value": 34.8,
-      "unit": "billion",
-      "money_mn": 34800.0,
-      "decimals": 1,
-      "context": "Management guides Q4 FY2026 revenue to about $34.8 billion (+93%) and non-GAAP operating margin to about...",
-      "section": "Outlook",
-      "source": "[1] Earnings releases",
-      "context_ok": null,
-      "evidence": {
-        "source": "[1] Earnings releases",
-        "origin": null,
-        "hl": "34.8 billion",
-        "snippet": "• Fourth quarter fiscal year 2026 revenue guidance of approximately $34.8 billion, an increase of 93 percent from the prior year period"
-      }
-    },
-    {
-      "kind": "money",
-      "text": "$105,978 million",
-      "value": 105978.0,
-      "unit": "million",
-      "money_mn": 105978.0,
-      "decimals": 0,
-      "context": "...operating margin to about 66%  . Consensus FY2026 revenue of $105,978 million   is consistent with the year to date plus that...",
-      "section": "Outlook",
-      "source": "[3] Yahoo Finance",
-      "context_ok": null,
-      "evidence": {
-        "source": "[3] Yahoo Finance",
-        "origin": null,
-        "hl": "105,978.1 million",
-        "snippet": "- FY2026E: revenue $105,978.1 million (range $105,797.2 million to $106,680.5 million, 44 analysts), growth +65.9%; EPS $11.65 (range $11.35 to..."
-      }
-    },
-    {
-      "kind": "money",
-      "text": "$174,745 million",
-      "value": 174745.0,
-      "unit": "million",
-      "money_mn": 174745.0,
-      "decimals": 0,
-      "context": "...with the year to date plus that guide. FY2027 consensus is $174,745 million of revenue (+64.9%) and $19.33 of EPS, at 15.6x...",
-      "section": "Outlook",
-      "source": "[3] Yahoo Finance",
-      "context_ok": null,
-      "evidence": {
-        "source": "[3] Yahoo Finance",
-        "origin": null,
-        "hl": "174,745.2 million",
-        "snippet": "- FY2027E: revenue $174,745.2 million (range $163,082.9 million to $199,924.0 million, 49 analysts), growth +64.9%; EPS $19.33 (range $17.47 to..."
-      }
-    },
-    {
-      "kind": "money",
-      "text": "$19.33",
-      "value": 19.33,
-      "unit": "",
-      "money_mn": null,
-      "decimals": 2,
-      "context": "...guide. FY2027 consensus is $174,745 million of revenue (+64.9%) and $19.33 of EPS, at 15.6x forward earnings  . The reverse...",
-      "section": "Outlook",
-      "source": "[1] Earnings releases",
-      "context_ok": null,
-      "evidence": {
-        "source": "[1] Earnings releases",
-        "origin": null,
-        "hl": "19.3 billion",
-        "snippet": "“Consolidated revenue grew 29% year-over-year to a record $19.3 billion. Adjusted EBITDA increased 30% year-over-year to a record $13.1 billion, representing 68% of revenue. In Q2..."
-      }
-    },
-    {
-      "kind": "money",
-      "text": "$19",
-      "value": 19.0,
-      "unit": "",
-      "money_mn": null,
-      "decimals": 0,
-      "context": "...lease payments slip; and FY2027 EPS consensus against the $19 floor. This view is wrong if FY2027 EPS...",
-      "section": "Outlook",
-      "source": "[1] Earnings releases",
-      "context_ok": null,
-      "evidence": {
-        "source": "[1] Earnings releases",
-        "origin": null,
-        "hl": "19.3 billion",
-        "snippet": "“Consolidated revenue grew 29% year-over-year to a record $19.3 billion. Adjusted EBITDA increased 30% year-over-year to a record $13.1 billion, representing 68% of revenue. In Q2..."
-      }
-    },
-    {
-      "kind": "money",
-      "text": "$19",
-      "value": 19.0,
-      "unit": "",
-      "money_mn": null,
-      "decimals": 0,
-      "context": "...$19 floor. This view is wrong if FY2027 EPS consensus falls below $19 or if semiconductor growth drops below 20% in...",
-      "section": "Outlook",
-      "source": "[1] Earnings releases",
-      "context_ok": null,
-      "evidence": {
-        "source": "[1] Earnings releases",
-        "origin": null,
-        "hl": "19.3 billion",
-        "snippet": "“Consolidated revenue grew 29% year-over-year to a record $19.3 billion. Adjusted EBITDA increased 30% year-over-year to a record $13.1 billion, representing 68% of revenue. In Q2..."
+        "hl": "45%",
+        "snippet": "We believe aggregate sales to our top five end customers, through all channels, accounted for approximately 45% of our net revenue for each of the fiscal quarter and two fiscal quarters ended May 3, 2026 and 40% of our..."
       }
     },
     {
       "kind": "pct",
-      "text": "93%",
-      "value": 93.0,
+      "text": "40%",
+      "value": 40.0,
       "unit": "",
       "money_mn": null,
       "decimals": 0,
-      "context": "Management guides Q4 FY2026 revenue to about $34.8 billion (+93%) and non-GAAP operating margin to about 66%  ....",
-      "section": "Outlook",
+      "context": "...five end customers rose to about 50% in Q1 and 45% in Q2, against 40%  . A new risk is financing: in June 2026...",
+      "section": "Risk update",
+      "source": "[2] Forms 10-Q",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Forms 10-Q",
+        "origin": null,
+        "context_words": [
+          "customer"
+        ],
+        "hl": "40%",
+        "snippet": "...aggregate sales to our top five end customers, through all channels, accounted for approximately 50% and 40% of our net revenue for the fiscal quarters ended February 1, 2026 and February 2, 2025, respectively. We..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "1%",
+      "value": 1.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...flagged as a credit risk  . Software risk materialised: growth of 1%, 9% and 29% in Q1 to Q3 leaves the T2 margin...",
+      "section": "Risk update",
       "source": "[1] Earnings releases",
-      "context_ok": false,
+      "context_ok": true,
       "evidence": {
         "source": "[1] Earnings releases",
         "origin": null,
-        "hl": "93%",
-        "snippet": "...billion,” said Amie Thuener, CFO of Broadcom Inc. “Q4 consolidated revenue growth is forecasted to increase 93% year-over-year to $34.8 billion, and we expect to maintain our non-GAAP operating margin at 66%, flat from a..."
+        "context_words": [
+          "software"
+        ],
+        "hl": "1 %",
+        "snippet": "Infrastructure software 6,796 35 6,704 45 +1 %"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "9%",
+      "value": 9.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...as a credit risk  . Software risk materialised: growth of 1%, 9% and 29% in Q1 to Q3 leaves the T2 margin case...",
+      "section": "Risk update",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "software"
+        ],
+        "hl": "9 %",
+        "snippet": "Infrastructure software 7,178 32 6,596 44 +9 %"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "29%",
+      "value": 29.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...a credit risk  . Software risk materialised: growth of 1%, 9% and 29% in Q1 to Q3 leaves the T2 margin case unproven...",
+      "section": "Risk update",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "software"
+        ],
+        "hl": "29 %",
+        "snippet": "Infrastructure software 8,752 30 6,786 43 +29 %"
       }
     },
     {
@@ -2972,8 +2876,8 @@
       "unit": "",
       "money_mn": null,
       "decimals": 0,
-      "context": "...about $34.8 billion (+93%) and non-GAAP operating margin to about 66%  . Consensus FY2026 revenue of $105,978 million...",
-      "section": "Outlook",
+      "context": "...from AI racks has not appeared yet; the Q4 guide of about 66% non-GAAP operating margin is the first sign of...",
+      "section": "Risk update",
       "source": "[1] Earnings releases",
       "context_ok": true,
       "evidence": {
@@ -2989,36 +2893,157 @@
       }
     },
     {
-      "kind": "pct",
-      "text": "64.9%",
-      "value": 64.9,
-      "unit": "",
-      "money_mn": null,
+      "kind": "money",
+      "text": "$34.8 billion",
+      "value": 34.8,
+      "unit": "billion",
+      "money_mn": 34800.0,
       "decimals": 1,
-      "context": "...plus that guide. FY2027 consensus is $174,745 million of revenue (+64.9%) and $19.33 of EPS, at 15.6x forward earnings  ....",
+      "context": "Q4 FY2026 guidance is revenue of about $34.8 billion (+93% y/y) and AI semiconductor revenue of $21.7...",
       "section": "Outlook",
       "source": "[1] Earnings releases",
-      "context_ok": true,
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "34.8 billion",
+        "snippet": "• Fourth quarter fiscal year 2026 revenue guidance of approximately $34.8 billion, an increase of 93 percent from the prior year period"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$21.7 billion",
+      "value": 21.7,
+      "unit": "billion",
+      "money_mn": 21700.0,
+      "decimals": 1,
+      "context": "...of about $34.8 billion (+93% y/y) and AI semiconductor revenue of $21.7 billion (+236%)  . The FY2026 consensus of $105,966.2...",
+      "section": "Outlook",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "21.7 billion",
+        "snippet": "...CEO of Broadcom Inc. “In Q4 the momentum continues, and we expect AI semiconductor revenue to accelerate to $21.7 billion, up 236% year-over-year.”"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$105,966.2 million",
+      "value": 105966.2,
+      "unit": "million",
+      "money_mn": 105966.2,
+      "decimals": 1,
+      "context": "...revenue of $21.7 billion (+236%)  . The FY2026 consensus of $105,966.2 million   is now below the run-rate implied by Q3 plus...",
+      "section": "Outlook",
+      "source": "[3] Yahoo Finance",
+      "context_ok": null,
       "evidence": {
         "source": "[3] Yahoo Finance",
         "origin": null,
-        "context_words": [
-          "forward",
-          "revenue",
-          "pershare"
-        ],
-        "hl": "64.9%",
-        "snippet": "- FY2027E: revenue $174,745.2 million (range $163,082.9 million to $199,924.0 million, 49 analysts), growth +64.9%; EPS $19.33 (range $17.47 to $22.44); forward P/E 15.6x; EV/Sales 8.4x"
+        "hl": "105,966.2 million",
+        "snippet": "- FY2026E: revenue $105,966.2 million (range $105,543.0 million to $106,680.5 million, 44 analysts), growth +65.9%; EPS $11.65 (range $11.35 to..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$19.27",
+      "value": 19.27,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...show 2 cuts and 0 raises for FY2027  . Consensus FY2027 EPS of $19.27 leaves 1.4% headroom over the $19 signpost  ....",
+      "section": "Outlook",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "19.3 billion",
+        "snippet": "“Consolidated revenue grew 29% year-over-year to a record $19.3 billion. Adjusted EBITDA increased 30% year-over-year to a record $13.1 billion, representing 68% of revenue. In Q2..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$19",
+      "value": 19.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": ".... Consensus FY2027 EPS of $19.27 leaves 1.4% headroom over the $19 signpost  . The next test is the FY2026      due...",
+      "section": "Outlook",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "19.3 billion",
+        "snippet": "“Consolidated revenue grew 29% year-over-year to a record $19.3 billion. Adjusted EBITDA increased 30% year-over-year to a record $13.1 billion, representing 68% of revenue. In Q2..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$35 billion",
+      "value": 35.0,
+      "unit": "billion",
+      "money_mn": 35000.0,
+      "decimals": 0,
+      "context": "...from 42%, and whether the AI XPV backstop grows beyond the initial $35 billion tranche.",
+      "section": "Outlook",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "34.8 billion",
+        "snippet": "• Fourth quarter fiscal year 2026 revenue guidance of approximately $34.8 billion, an increase of 93 percent from the prior year period"
       }
     },
     {
       "kind": "pct",
-      "text": "26.6%",
-      "value": 26.6,
+      "text": "93%",
+      "value": 93.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "Q4 FY2026 guidance is revenue of about $34.8 billion (+93% y/y) and AI semiconductor revenue of $21.7...",
+      "section": "Outlook",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "93%",
+        "snippet": "...billion,” said Amie Thuener, CFO of Broadcom Inc. “Q4 consolidated revenue growth is forecasted to increase 93% year-over-year to $34.8 billion, and we expect to maintain our non-GAAP operating margin at 66%, flat from a..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "236%",
+      "value": 236.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...billion (+93% y/y) and AI semiconductor revenue of $21.7 billion (+236%)  . The FY2026 consensus of $105,966.2 million...",
+      "section": "Outlook",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "236%",
+        "snippet": "...“In Q4 the momentum continues, and we expect AI semiconductor revenue to accelerate to $21.7 billion, up 236% year-over-year.”"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "1.4%",
+      "value": 1.4,
       "unit": "",
       "money_mn": null,
       "decimals": 1,
-      "context": "...$19.33 of EPS, at 15.6x forward earnings  . The reverse DCF implies 26.6% annual revenue growth for ten years at the...",
+      "context": "...and 0 raises for FY2027  . Consensus FY2027 EPS of $19.27 leaves 1.4% headroom over the $19 signpost  . The next test...",
       "section": "Outlook",
       "source": "[3] Yahoo Finance",
       "context_ok": true,
@@ -3026,35 +3051,10 @@
         "source": "[3] Yahoo Finance",
         "origin": null,
         "context_words": [
-          "imply",
-          "revenue"
+          "pershare"
         ],
-        "hl": "26.6%",
-        "snippet": "- The current enterprise value of $1,471,638.3 million implies revenue growth of 26.6% per year for 10 years (FY2025 revenue $63,887.0 million -> about $678,324.6 million in FY2035), assuming the..."
-      }
-    },
-    {
-      "kind": "pct",
-      "text": "25%",
-      "value": 25.0,
-      "unit": "",
-      "money_mn": null,
-      "decimals": 0,
-      "context": "...in December 2026, where the software operating income signpost (25%) and the semiconductor signpost (40%) are...",
-      "section": "Outlook",
-      "source": "[4] Annual report and thesis log",
-      "context_ok": true,
-      "evidence": {
-        "source": "[4] Annual report and thesis log",
-        "origin": null,
-        "context_words": [
-          "signpost",
-          "software",
-          "operating",
-          "income"
-        ],
-        "hl": "25%",
-        "snippet": "...margin as the subscription transition continues.\", \"signpost\": \"Software operating income growth of at least 25% in the fiscal 2026 10-K, due by early December 2026. Invalidation: software operating income growth below..."
+        "hl": "1.3%",
+        "snippet": "- Quarter ending 2026-01-31: EPS $2.05 vs estimate $2.02 (surprise +1.3%)"
       }
     },
     {
@@ -3064,7 +3064,7 @@
       "unit": "",
       "money_mn": null,
       "decimals": 0,
-      "context": "...operating income signpost (25%) and the semiconductor signpost (40%) are tested; Q4 gross margin against the 66%...",
+      "context": "...due by early December 2026: semiconductor growth of at least 40% (on track) and software operating income growth...",
       "section": "Outlook",
       "source": "[2] Forms 10-Q",
       "context_ok": true,
@@ -3081,67 +3081,176 @@
     },
     {
       "kind": "pct",
-      "text": "66%",
-      "value": 66.0,
+      "text": "25%",
+      "value": 25.0,
       "unit": "",
       "money_mn": null,
       "decimals": 0,
-      "context": "...signpost (40%) are tested; Q4 gross margin against the 66% floor; top-five customer share, which was not...",
+      "context": "...40% (on track) and software operating income growth of at least 25% (not yet disclosed). Watch for whether software...",
       "section": "Outlook",
-      "source": "[1] Earnings releases",
-      "context_ok": true,
-      "evidence": {
-        "source": "[1] Earnings releases",
-        "origin": null,
-        "context_words": [
-          "margin"
-        ],
-        "hl": "66%",
-        "snippet": "...to increase 93% year-over-year to $34.8 billion, and we expect to maintain our non-GAAP operating margin at 66%, flat from a year ago.”"
-      }
-    },
-    {
-      "kind": "pct",
-      "text": "20%",
-      "value": 20.0,
-      "unit": "",
-      "money_mn": null,
-      "decimals": 0,
-      "context": "...consensus falls below $19 or if semiconductor growth drops below 20% in any quarter.",
-      "section": "Outlook",
-      "source": "[3] Yahoo Finance",
+      "source": "[4] Annual report and thesis log",
       "context_ok": true,
       "evidence": {
         "source": "[4] Annual report and thesis log",
         "origin": null,
         "context_words": [
-          "below"
+          "software",
+          "operating",
+          "income"
         ],
-        "hl": "20%",
-        "snippet": "...40% year on year in the fiscal 2026 10-K, due by early December 2026. Interim invalidation: growth below 20% in any fiscal 2026 quarter, or a cut in FY2026 consensus revenue beyond the level set in the annual..."
+        "hl": "25%",
+        "snippet": "...margin as the subscription transition continues.\", \"signpost\": \"Software operating income growth of at least 25% in the fiscal 2026 10-K, due by early December 2026. Invalidation: software operating income growth below..."
       }
     },
     {
-      "kind": "multiple",
-      "text": "15.6x",
-      "value": 15.6,
+      "kind": "pct",
+      "text": "42%",
+      "value": 42.0,
       "unit": "",
       "money_mn": null,
-      "decimals": 1,
-      "context": "...is $174,745 million of revenue (+64.9%) and $19.33 of EPS, at 15.6x forward earnings  . The reverse DCF implies...",
+      "decimals": 0,
+      "context": "...income is disclosed, whether the distributor share falls from 42%, and whether the AI XPV backstop grows beyond...",
       "section": "Outlook",
-      "source": "[3] Yahoo Finance",
+      "source": "[2] Forms 10-Q",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Forms 10-Q",
+        "origin": null,
+        "context_words": [
+          "distributor"
+        ],
+        "hl": "42%",
+        "snippet": "...our net revenue. Direct sales to one semiconductor solutions customer, which is a distributor, accounted for 42% and 29% of our net revenue for the fiscal quarters ended February 1, 2026 and February 2, 2025,..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "2",
+      "value": 2.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...risk is to the upside on revenue, but 30-day EPS revisions show 2 cuts and 0 raises for FY2027  . Consensus FY2027...",
+      "section": "Outlook",
+      "source": "[1] Earnings releases",
       "context_ok": true,
       "evidence": {
         "source": "[3] Yahoo Finance",
         "origin": null,
         "context_words": [
-          "forward",
           "revenue",
           "pershare"
         ],
-        "hl": "15.6",
-        "snippet": "...million to $199,924.0 million, 49 analysts), growth +64.9%; EPS $19.33 (range $17.47 to $22.44); forward P/E 15.6x; EV/Sales 8.4x"
+        "hl": "2027",
+        "snippet": "- FY2027E: revenue $174,358.4 million (range $161,893.0 million to $194,141.0 million, 49 analysts), growth +64.5%;..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$19311.0 million",
+      "value": 19311.0,
+      "unit": "million",
+      "money_mn": 19311.0,
+      "decimals": 1,
+      "context": "Total net revenue: $19311.0 million vs $14916.0 million, $22187.0 million vs...",
+      "section": "Company KPIs",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "19,311 million",
+        "snippet": "• Revenue of $19,311 million for the first quarter, up 29 percent from the prior year period"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$14916.0 million",
+      "value": 14916.0,
+      "unit": "million",
+      "money_mn": 14916.0,
+      "decimals": 1,
+      "context": "Total net revenue: $19311.0 million vs $14916.0 million, $22187.0 million vs $15004.0 million, $29591.0...",
+      "section": "Company KPIs",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "14,916",
+        "snippet": "Net revenue $ 19,311 $ 14,916 +29 % $ 19,311 $ 14,916 +29 %"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$22187.0 million",
+      "value": 22187.0,
+      "unit": "million",
+      "money_mn": 22187.0,
+      "decimals": 1,
+      "context": "Total net revenue: $19311.0 million vs $14916.0 million, $22187.0 million vs $15004.0 million, $29591.0 million vs...",
+      "section": "Company KPIs",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "22,187 million",
+        "snippet": "• Revenue of $22,187 million for the second quarter, up 48 percent from the prior year period"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$15004.0 million",
+      "value": 15004.0,
+      "unit": "million",
+      "money_mn": 15004.0,
+      "decimals": 1,
+      "context": "...revenue: $19311.0 million vs $14916.0 million, $22187.0 million vs $15004.0 million, $29591.0 million vs $15952.0 million....",
+      "section": "Company KPIs",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "15,004",
+        "snippet": "Net revenue $ 22,187 $ 15,004 +48 % $ 22,187 $ 15,004 +48 %"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$29591.0 million",
+      "value": 29591.0,
+      "unit": "million",
+      "money_mn": 29591.0,
+      "decimals": 1,
+      "context": "...million vs $14916.0 million, $22187.0 million vs $15004.0 million, $29591.0 million vs $15952.0 million. Semiconductor solutions...",
+      "section": "Company KPIs",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "29,591",
+        "snippet": "Net revenue $ 29,591 $ 15,952 +86 % $ 29,591 $ 15,952 +86 %"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$15952.0 million",
+      "value": 15952.0,
+      "unit": "million",
+      "money_mn": 15952.0,
+      "decimals": 1,
+      "context": "...million, $22187.0 million vs $15004.0 million, $29591.0 million vs $15952.0 million. Semiconductor solutions revenue: $12515.0...",
+      "section": "Company KPIs",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "15,952",
+        "snippet": "Net revenue $ 29,591 $ 15,952 +86 % $ 29,591 $ 15,952 +86 %"
       }
     },
     {
@@ -3151,7 +3260,7 @@
       "unit": "million",
       "money_mn": 12515.0,
       "decimals": 1,
-      "context": "Semiconductor solutions revenue: $12515.0 million vs $8212.0 million, $15009.0 million vs $8408.0...",
+      "context": "...million vs $15952.0 million. Semiconductor solutions revenue: $12515.0 million vs $8212.0 million, $15009.0 million vs $8408.0...",
       "section": "Company KPIs",
       "source": "[1] Earnings releases",
       "context_ok": null,
@@ -3169,7 +3278,7 @@
       "unit": "million",
       "money_mn": 8212.0,
       "decimals": 1,
-      "context": "Semiconductor solutions revenue: $12515.0 million vs $8212.0 million, $15009.0 million vs $8408.0 million, $20839.0...",
+      "context": "...million. Semiconductor solutions revenue: $12515.0 million vs $8212.0 million, $15009.0 million vs $8408.0 million, $20839.0...",
       "section": "Company KPIs",
       "source": "[1] Earnings releases",
       "context_ok": null,
@@ -3187,7 +3296,7 @@
       "unit": "million",
       "money_mn": 15009.0,
       "decimals": 1,
-      "context": "Semiconductor solutions revenue: $12515.0 million vs $8212.0 million, $15009.0 million vs $8408.0 million, $20839.0 million vs $9166.0...",
+      "context": "...solutions revenue: $12515.0 million vs $8212.0 million, $15009.0 million vs $8408.0 million, $20839.0 million vs $9166.0...",
       "section": "Company KPIs",
       "source": "[1] Earnings releases",
       "context_ok": null,
@@ -3331,7 +3440,7 @@
       "unit": "million",
       "money_mn": 8752.0,
       "decimals": 1,
-      "context": "...million vs $6704.0 million, $7178.0 million vs $6596.0 million, $8752.0 million vs $6786.0 million. GAAP gross margin (as stated...",
+      "context": "...million vs $6704.0 million, $7178.0 million vs $6596.0 million, $8752.0 million vs $6786.0 million. GAAP gross margin (as...",
       "section": "Company KPIs",
       "source": "[1] Earnings releases",
       "context_ok": null,
@@ -3349,7 +3458,7 @@
       "unit": "million",
       "money_mn": 6786.0,
       "decimals": 1,
-      "context": "...million, $7178.0 million vs $6596.0 million, $8752.0 million vs $6786.0 million. GAAP gross margin (as stated in     ): 68.0% vs...",
+      "context": "...million, $7178.0 million vs $6596.0 million, $8752.0 million vs $6786.0 million. GAAP gross margin (as stated): 68.1% vs 68.0%,...",
       "section": "Company KPIs",
       "source": "[1] Earnings releases",
       "context_ok": null,
@@ -3362,228 +3471,120 @@
     },
     {
       "kind": "money",
-      "text": "$8010.0 million",
-      "value": 8010.0,
+      "text": "$8563.0 million",
+      "value": 8563.0,
       "unit": "million",
-      "money_mn": 8010.0,
+      "money_mn": 8563.0,
       "decimals": 1,
-      "context": "...): 68.0% vs 68.0%, 69.0% vs 68.0%, 69.0% vs 67.0%. Free cash flow: $8010.0 million vs $6013.0 million, $10262.0 million vs $6411.0...",
+      "context": "...vs 68.0%, 69.0% vs 68.0%, 69.1% vs 67.1%. GAAP operating income: $8563.0 million vs $6260.0 million, $10788.0 million vs $5829.0...",
       "section": "Company KPIs",
-      "source": "[1] Earnings releases",
+      "source": "[2] Forms 10-Q",
       "context_ok": null,
       "evidence": {
-        "source": "[1] Earnings releases",
+        "source": "[2] Forms 10-Q",
         "origin": null,
-        "hl": "8,010 million",
-        "snippet": "...operations of $8,260 million for the first quarter, less capital expenditures of $250 million, resulted in $8,010 million of free cash flow, or 41 percent of revenue"
+        "hl": "8,563",
+        "snippet": "103 172 1 1 Total operating expenses 4,594 3,885 24 26 Operating income $ 8,563 $ 6,260 44 % 42 %"
       }
     },
     {
       "kind": "money",
-      "text": "$6013.0 million",
-      "value": 6013.0,
+      "text": "$6260.0 million",
+      "value": 6260.0,
       "unit": "million",
-      "money_mn": 6013.0,
+      "money_mn": 6260.0,
       "decimals": 1,
-      "context": "...69.0% vs 68.0%, 69.0% vs 67.0%. Free cash flow: $8010.0 million vs $6013.0 million, $10262.0 million vs $6411.0 million, $13665.0...",
+      "context": "...vs 68.0%, 69.1% vs 67.1%. GAAP operating income: $8563.0 million vs $6260.0 million, $10788.0 million vs $5829.0 million, $15955.0...",
       "section": "Company KPIs",
-      "source": "[1] Earnings releases",
+      "source": "[2] Forms 10-Q",
       "context_ok": null,
       "evidence": {
-        "source": "[1] Earnings releases",
+        "source": "[2] Forms 10-Q",
         "origin": null,
-        "hl": "6,013",
-        "snippet": "Free cash flow $ 8,010 $ 6,013 +33 %"
+        "hl": "6,260",
+        "snippet": "103 172 1 1 Total operating expenses 4,594 3,885 24 26 Operating income $ 8,563 $ 6,260 44 % 42 %"
       }
     },
     {
       "kind": "money",
-      "text": "$10262.0 million",
-      "value": 10262.0,
+      "text": "$10788.0 million",
+      "value": 10788.0,
       "unit": "million",
-      "money_mn": 10262.0,
+      "money_mn": 10788.0,
       "decimals": 1,
-      "context": "...69.0% vs 67.0%. Free cash flow: $8010.0 million vs $6013.0 million, $10262.0 million vs $6411.0 million, $13665.0 million vs $7024.0...",
+      "context": "...67.1%. GAAP operating income: $8563.0 million vs $6260.0 million, $10788.0 million vs $5829.0 million, $15955.0 million vs $5887.0...",
       "section": "Company KPIs",
       "source": "[1] Earnings releases",
       "context_ok": null,
       "evidence": {
         "source": "[1] Earnings releases",
         "origin": null,
-        "hl": "10,262 million",
-        "snippet": "...of $10,493 million for the second quarter, less capital expenditures of $231 million, resulted in $10,262 million of free cash flow, or 46 percent of revenue"
+        "hl": "10.8 billion",
+        "snippet": "...growth in AI semiconductor revenue and strong operating leverage. Q2 semiconductor revenue from AI of $10.8 billion grew 143% year-over-year, above our forecast, driven by increasing demand for custom AI accelerators and AI..."
       }
     },
     {
       "kind": "money",
-      "text": "$6411.0 million",
-      "value": 6411.0,
+      "text": "$5829.0 million",
+      "value": 5829.0,
       "unit": "million",
-      "money_mn": 6411.0,
+      "money_mn": 5829.0,
       "decimals": 1,
-      "context": "...cash flow: $8010.0 million vs $6013.0 million, $10262.0 million vs $6411.0 million, $13665.0 million vs $7024.0 million. GAAP...",
+      "context": "...income: $8563.0 million vs $6260.0 million, $10788.0 million vs $5829.0 million, $15955.0 million vs $5887.0 million.",
       "section": "Company KPIs",
-      "source": "[1] Earnings releases",
+      "source": "[2] Forms 10-Q",
       "context_ok": null,
       "evidence": {
-        "source": "[1] Earnings releases",
+        "source": "[2] Forms 10-Q",
         "origin": null,
-        "hl": "6,411",
-        "snippet": "Free cash flow $ 10,262 $ 6,411 +60 %"
+        "hl": "5,829",
+        "snippet": "71 86 — 1 Total operating expenses 4,627 4,368 20 29 Operating income $ 10,788 $ 5,829 49 % 39 %"
       }
     },
     {
       "kind": "money",
-      "text": "$13665.0 million",
-      "value": 13665.0,
+      "text": "$15955.0 million",
+      "value": 15955.0,
       "unit": "million",
-      "money_mn": 13665.0,
+      "money_mn": 15955.0,
       "decimals": 1,
-      "context": "...million vs $6013.0 million, $10262.0 million vs $6411.0 million, $13665.0 million vs $7024.0 million. GAAP diluted EPS: $1.5 vs...",
+      "context": "...million vs $6260.0 million, $10788.0 million vs $5829.0 million, $15955.0 million vs $5887.0 million.",
       "section": "Company KPIs",
       "source": "[1] Earnings releases",
       "context_ok": null,
       "evidence": {
         "source": "[1] Earnings releases",
         "origin": null,
-        "hl": "13,665",
-        "snippet": "Free cash flow $ 13,665 $ 7,024 +95 %"
+        "hl": "15,955",
+        "snippet": "Operating income $ 15,955 $ 5,887 +171 % $ 20,095 $ 10,455 +92 %"
       }
     },
     {
       "kind": "money",
-      "text": "$7024.0 million",
-      "value": 7024.0,
+      "text": "$5887.0 million",
+      "value": 5887.0,
       "unit": "million",
-      "money_mn": 7024.0,
+      "money_mn": 5887.0,
       "decimals": 1,
-      "context": "...million, $10262.0 million vs $6411.0 million, $13665.0 million vs $7024.0 million. GAAP diluted EPS: $1.5 vs $1.14, $1.91 vs...",
+      "context": "...million, $10788.0 million vs $5829.0 million, $15955.0 million vs $5887.0 million.",
       "section": "Company KPIs",
       "source": "[1] Earnings releases",
       "context_ok": null,
       "evidence": {
         "source": "[1] Earnings releases",
         "origin": null,
-        "hl": "7,024",
-        "snippet": "Free cash flow $ 13,665 $ 7,024 +95 %"
-      }
-    },
-    {
-      "kind": "money",
-      "text": "$1.5",
-      "value": 1.5,
-      "unit": "",
-      "money_mn": null,
-      "decimals": 1,
-      "context": "...million, $13665.0 million vs $7024.0 million. GAAP diluted EPS: $1.5 vs $1.14, $1.91 vs $1.03, $2.68 vs $0.85.",
-      "section": "Company KPIs",
-      "source": "[1] Earnings releases",
-      "context_ok": null,
-      "evidence": {
-        "source": "[1] Earnings releases",
-        "origin": null,
-        "hl": "1.50",
-        "snippet": "• GAAP diluted EPS of $1.50 for the first quarter; Non-GAAP diluted EPS of $2.05 for the first quarter"
-      }
-    },
-    {
-      "kind": "money",
-      "text": "$1.14",
-      "value": 1.14,
-      "unit": "",
-      "money_mn": null,
-      "decimals": 2,
-      "context": "...$13665.0 million vs $7024.0 million. GAAP diluted EPS: $1.5 vs $1.14, $1.91 vs $1.03, $2.68 vs $0.85.",
-      "section": "Company KPIs",
-      "source": "[1] Earnings releases",
-      "context_ok": null,
-      "evidence": {
-        "source": "[1] Earnings releases",
-        "origin": null,
-        "hl": "1.14",
-        "snippet": "Earnings per common share - diluted $ 1.50 $ 1.14 +32 % $ 2.05 $ 1.60 +28 %"
-      }
-    },
-    {
-      "kind": "money",
-      "text": "$1.91",
-      "value": 1.91,
-      "unit": "",
-      "money_mn": null,
-      "decimals": 2,
-      "context": "...million vs $7024.0 million. GAAP diluted EPS: $1.5 vs $1.14, $1.91 vs $1.03, $2.68 vs $0.85.",
-      "section": "Company KPIs",
-      "source": "[1] Earnings releases",
-      "context_ok": null,
-      "evidence": {
-        "source": "[1] Earnings releases",
-        "origin": null,
-        "hl": "1.91",
-        "snippet": "• GAAP diluted EPS of $1.91 for the second quarter; Non-GAAP diluted EPS of $2.44 for the second quarter"
-      }
-    },
-    {
-      "kind": "money",
-      "text": "$1.03",
-      "value": 1.03,
-      "unit": "",
-      "money_mn": null,
-      "decimals": 2,
-      "context": "...vs $7024.0 million. GAAP diluted EPS: $1.5 vs $1.14, $1.91 vs $1.03, $2.68 vs $0.85.",
-      "section": "Company KPIs",
-      "source": "[1] Earnings releases",
-      "context_ok": null,
-      "evidence": {
-        "source": "[1] Earnings releases",
-        "origin": null,
-        "hl": "1.03",
-        "snippet": "Earnings per common share - diluted $ 1.91 $ 1.03 +85 % $ 2.44 $ 1.58 +54 %"
-      }
-    },
-    {
-      "kind": "money",
-      "text": "$2.68",
-      "value": 2.68,
-      "unit": "",
-      "money_mn": null,
-      "decimals": 2,
-      "context": "...$7024.0 million. GAAP diluted EPS: $1.5 vs $1.14, $1.91 vs $1.03, $2.68 vs $0.85.",
-      "section": "Company KPIs",
-      "source": "[1] Earnings releases",
-      "context_ok": null,
-      "evidence": {
-        "source": "[1] Earnings releases",
-        "origin": null,
-        "hl": "2.68",
-        "snippet": "• GAAP diluted EPS of $2.68 for the third quarter; Non-GAAP diluted EPS of $3.32 for the third quarter"
-      }
-    },
-    {
-      "kind": "money",
-      "text": "$0.85",
-      "value": 0.85,
-      "unit": "",
-      "money_mn": null,
-      "decimals": 2,
-      "context": "...million. GAAP diluted EPS: $1.5 vs $1.14, $1.91 vs $1.03, $2.68 vs $0.85.",
-      "section": "Company KPIs",
-      "source": "[1] Earnings releases",
-      "context_ok": null,
-      "evidence": {
-        "source": "[1] Earnings releases",
-        "origin": null,
-        "hl": "0.85",
-        "snippet": "Earnings per common share - diluted $ 2.68 $ 0.85 +215 % $ 3.32 $ 1.69 +96 %"
+        "hl": "5,887",
+        "snippet": "Operating income $ 15,955 $ 5,887 +171 % $ 20,095 $ 10,455 +92 %"
       }
     },
     {
       "kind": "pct",
-      "text": "68.0%",
-      "value": 68.0,
+      "text": "68.1%",
+      "value": 68.1,
       "unit": "",
       "money_mn": null,
       "decimals": 1,
-      "context": "...million vs $6786.0 million. GAAP gross margin (as stated in     ): 68.0% vs 68.0%, 69.0% vs 68.0%, 69.0% vs 67.0%. Free...",
+      "context": "...$8752.0 million vs $6786.0 million. GAAP gross margin (as stated): 68.1% vs 68.0%, 69.0% vs 68.0%, 69.1% vs 67.1%. GAAP...",
       "section": "Company KPIs",
       "source": "[1] Earnings releases",
       "context_ok": true,
@@ -3605,7 +3606,7 @@
       "unit": "",
       "money_mn": null,
       "decimals": 1,
-      "context": "...vs $6786.0 million. GAAP gross margin (as stated in     ): 68.0% vs 68.0%, 69.0% vs 68.0%, 69.0% vs 67.0%. Free cash flow:...",
+      "context": "...million vs $6786.0 million. GAAP gross margin (as stated): 68.1% vs 68.0%, 69.0% vs 68.0%, 69.1% vs 67.1%. GAAP operating...",
       "section": "Company KPIs",
       "source": "[1] Earnings releases",
       "context_ok": true,
@@ -3627,7 +3628,7 @@
       "unit": "",
       "money_mn": null,
       "decimals": 1,
-      "context": "...million. GAAP gross margin (as stated in     ): 68.0% vs 68.0%, 69.0% vs 68.0%, 69.0% vs 67.0%. Free cash flow:...",
+      "context": "...vs $6786.0 million. GAAP gross margin (as stated): 68.1% vs 68.0%, 69.0% vs 68.0%, 69.1% vs 67.1%. GAAP operating income:...",
       "section": "Company KPIs",
       "source": "[1] Earnings releases",
       "context_ok": true,
@@ -3649,7 +3650,7 @@
       "unit": "",
       "money_mn": null,
       "decimals": 1,
-      "context": "...GAAP gross margin (as stated in     ): 68.0% vs 68.0%, 69.0% vs 68.0%, 69.0% vs 67.0%. Free cash flow: $8010.0 million...",
+      "context": "...million. GAAP gross margin (as stated): 68.1% vs 68.0%, 69.0% vs 68.0%, 69.1% vs 67.1%. GAAP operating income: $8563.0...",
       "section": "Company KPIs",
       "source": "[1] Earnings releases",
       "context_ok": true,
@@ -3666,12 +3667,12 @@
     },
     {
       "kind": "pct",
-      "text": "69.0%",
-      "value": 69.0,
+      "text": "69.1%",
+      "value": 69.1,
       "unit": "",
       "money_mn": null,
       "decimals": 1,
-      "context": "...gross margin (as stated in     ): 68.0% vs 68.0%, 69.0% vs 68.0%, 69.0% vs 67.0%. Free cash flow: $8010.0 million vs...",
+      "context": "...GAAP gross margin (as stated): 68.1% vs 68.0%, 69.0% vs 68.0%, 69.1% vs 67.1%. GAAP operating income: $8563.0 million...",
       "section": "Company KPIs",
       "source": "[1] Earnings releases",
       "context_ok": true,
@@ -3688,18 +3689,21 @@
     },
     {
       "kind": "pct",
-      "text": "67.0%",
-      "value": 67.0,
+      "text": "67.1%",
+      "value": 67.1,
       "unit": "",
       "money_mn": null,
       "decimals": 1,
-      "context": "...(as stated in     ): 68.0% vs 68.0%, 69.0% vs 68.0%, 69.0% vs 67.0%. Free cash flow: $8010.0 million vs $6013.0...",
+      "context": "...gross margin (as stated): 68.1% vs 68.0%, 69.0% vs 68.0%, 69.1% vs 67.1%. GAAP operating income: $8563.0 million vs...",
       "section": "Company KPIs",
       "source": "[1] Earnings releases",
-      "context_ok": false,
+      "context_ok": true,
       "evidence": {
         "source": "[1] Earnings releases",
         "origin": null,
+        "context_words": [
+          "margin"
+        ],
         "hl": "67%",
         "snippet": "...revenue growth to increase 84% year-over-year to $29.4 billion, with non-GAAP operating margin stable at 67% reflecting our strong operating leverage.”"
       }
@@ -3707,8 +3711,8 @@
   ],
   "build_round": 2,
   "round1": {
-    "total_claims": 180,
-    "matched": 178,
-    "match_rate": 0.989
+    "total_claims": 175,
+    "matched": 169,
+    "match_rate": 0.966
   }
 }

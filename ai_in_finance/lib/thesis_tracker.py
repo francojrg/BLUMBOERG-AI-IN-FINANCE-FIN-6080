@@ -184,7 +184,7 @@ def load_records(t):
 
 def missing_releases(t, releases, tenk_period):
     """Pressemitteilungen seit dem Geschaeftsjahresende (inkl. Q4), fuer die noch kein Quarter Record existiert."""
-    have = {r.get("release_date") for r in load_records(t)}
+    have = {r.get("release_date") for r in load_records(t) if r.get("theses")}     # ohne Thesen-Status = unvollstaendig, neu machen
     return sorted(d for d in releases if tenk_period and d > str(tenk_period) and d not in have)
 
 
@@ -251,6 +251,40 @@ def _sources(release_text, tenq_text, yahoo_text, raw_vals):
     return [s1, s2, s3]
 
 
+def quarter_basis(t, qi, qb, qc, rd, history=None):
+    """Quartal zur Pressemitteilung vom Datum rd: (Stichtag, Kennzahlen, Vorjahreskennzahlen, Quelle).
+    Normalfall Yahoo Finance. Fuehrt Yahoo das Quartal nicht (Luecke in den fuenf gelieferten Quartalen oder noch nicht
+    eingepflegt), kommen Stichtag und Kernzahlen aus den SEC-Daten (XBRL, ueber lib/scorecard.py); dann fehlen
+    Cashflow- und Bilanzkennzahlen, der Record entsteht aber trotzdem. history: nur fuer Tests."""
+    import pandas as pd
+    from . import quarterly_data as qd
+    rd = pd.Timestamp(rd)
+    qcols = sorted(c for c in qi.columns if qd._row(qi, qd.REV, c)) if qi is not None else []
+    cand = [c for c in qcols if pd.Timestamp(c) < rd and (rd - pd.Timestamp(c)).days <= 100]
+    if cand:
+        end = pd.Timestamp(cand[-1])
+        ya = qd._year_ago(qcols, end)
+        ya2 = qd._year_ago(qcols, ya) if ya is not None else None
+        m1 = qd._period_metrics(qi, qb, qc, end, prev_rev=qd._row(qi, qd.REV, ya) if ya is not None else None)
+        m0 = qd._period_metrics(qi, qb, qc, ya, prev_rev=qd._row(qi, qd.REV, ya2) if ya2 is not None else None) \
+            if ya is not None else {}
+        return end, m1, m0, "Yahoo Finance"
+    if history is None:
+        try:
+            from . import scorecard as scd
+            d_ = scd.refresh(t, force_sec=True)
+            history = {q["end"]: q.get("m") or {} for q in (d_ or {}).get("quarters") or [] if q.get("end")}
+        except Exception:
+            history = {}
+    hc = sorted(e for e, m_ in history.items() if m_.get("Revenue") and pd.Timestamp(e) < rd
+                and (rd - pd.Timestamp(e)).days <= 100)
+    if not hc:
+        return None, {}, {}, None
+    end = pd.Timestamp(hc[-1])
+    hy = qd._near(history, end - pd.Timedelta(days=365), 45)
+    return end, dict(history[hc[-1]]), dict(hy[1]) if hy else {}, "SEC XBRL data"
+
+
 def review_quarter(t, release_date, fyear, model=None, llm=None):
     """Einen Quarter Record fuer die Pressemitteilung vom release_date erstellen (ein Modellaufruf)."""
     import pandas as pd
@@ -264,21 +298,17 @@ def review_quarter(t, release_date, fyear, model=None, llm=None):
     if qi is None:
         raise RuntimeError("no quarterly statements on Yahoo Finance")
     rd = pd.Timestamp(release_date)
-    qcols = sorted(c for c in qi.columns if qd._row(qi, qd.REV, c))
-    cand = [c for c in qcols if pd.Timestamp(c) < rd and (rd - pd.Timestamp(c)).days <= 100]
-    if not cand:
-        raise RuntimeError(f"no quarter on Yahoo Finance matches the release of {release_date}")
-    end = pd.Timestamp(cand[-1])
+    end, m1, m0, msrc = quarter_basis(t, qi, qb, qc, rd)
+    if end is None:
+        raise RuntimeError(f"no quarter on Yahoo Finance or in the SEC data matches the release of {release_date}")
     fy_end = qd._fy_end(ai, fyear) or qd._fy_end(ai, None)
     label = _label(end, fy_end) if fy_end is not None else f"Q? {end.date()}"
-    ya = qd._year_ago(qcols, end)
-    ya2 = qd._year_ago(qcols, ya) if ya is not None else None
-    m1 = qd._period_metrics(qi, qb, qc, end, prev_rev=qd._row(qi, qd.REV, ya) if ya is not None else None)
-    m0 = qd._period_metrics(qi, qb, qc, ya, prev_rev=qd._row(qi, qd.REV, ya2) if ya2 is not None else None) if ya is not None else {}
     units = {m: u for m, u, _, _ in qd.METRICS}
     metrics = {k: {"value": m1.get(k), "year_ago": m0.get(k), "unit": units.get(k, "mn")} for k in m1}
     mtxt = "\n".join(f"- {k}: {qd.fmt_val(v['value'], v['unit'])} (year-ago {qd.fmt_val(v['year_ago'], v['unit'])})"
                      for k, v in metrics.items() if v["value"] is not None)
+    if msrc != "Yahoo Finance":
+        mtxt += f"\n(These metrics come from {msrc}: Yahoo Finance has no data for this quarter.)"
     rel = {}
     try:
         rels = qd.earnings_releases_since(t, (end - pd.Timedelta(days=75)).date().isoformat())
@@ -308,7 +338,7 @@ def review_quarter(t, release_date, fyear, model=None, llm=None):
                             tenq=qtext[:11000] or "(no 10-Q for this quarter, e.g. the fourth quarter is covered by the 10-K)")
     from .chat import ask_json
     j, cost = ask_json([{"role": "user", "content": prompt + "\n\n" + QSCHEMA}], model=model, max_tokens=4000,
-                       llm=llm, tag=f"quarter_{t}_{release_date}")
+                       llm=llm, tag=f"quarter_{t}_{release_date}", require=("summary", "theses"))
     # KPIs: nur Namen aus dem Thesis Book, Werte gegen die Quellen pruefen
     names = {_norm(k["name"]): k["name"] for k in book["kpis"]}
     raw_vals = []
@@ -352,6 +382,7 @@ def review_quarter(t, release_date, fyear, model=None, llm=None):
            "guidance": str(j.get("guidance") or "")[:500], "narrative": narrative,
            "risks": [str(s)[:240] for s in (j.get("risks") or [])][:3], "theses": theses, "kpis": kpis,
            "metrics": {k: {"value": v["value"], "year_ago": v["year_ago"], "unit": v["unit"]} for k, v in metrics.items()},
+           "metrics_source": msrc,
            "fc": fc, "sources": {"release": rel.get("url"), "release_filed": rel.get("filing_date"),
                                  "tenq": tenq.get("url") if tenq else None}}
     (QREC / t).mkdir(parents=True, exist_ok=True)

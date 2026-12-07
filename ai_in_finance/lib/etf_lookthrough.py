@@ -123,7 +123,10 @@ def payload(positions, refresh=False, max_age_h=24):
 # All Cap ab (FTSE All-World plus Nebenwerte, praktisch gleiche Top-10 und Sektoren), ACWI den MSCI ACWI, URTH den
 # MSCI World.
 WORLD = {"FTSE All-World": "VT", "MSCI ACWI": "ACWI", "MSCI World": "URTH"}
-_ALIAS = {"GOOG": "GOOGL", "BRK-A": "BRK-B", "FOXA": "FOX"}
+# Zweite Aktiengattung oder Heimatnotierung -> ein Schluessel je Firma. Der Index haelt z. B. TSMC als 2330.TW, das
+# Depot den ADR TSM; ohne die Zuordnung staende die Firma als nicht gehalten in der Tabelle.
+_ALIAS = {"GOOG": "GOOGL", "BRK-A": "BRK-B", "FOXA": "FOX", "2330.TW": "TSM", "9988.HK": "BABA", "0700.HK": "TCEHY",
+          "NOVO-B.CO": "NVO", "7203.T": "TM", "6758.T": "SONY"}
 
 
 def world_compare(positions, index="FTSE All-World", refresh=False, max_age_h=24 * 7):

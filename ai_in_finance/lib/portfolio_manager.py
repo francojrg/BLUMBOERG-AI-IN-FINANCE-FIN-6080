@@ -449,6 +449,9 @@ def _build_pdf(a, bt, pdf_path, title, texts, fc, portfolio_file, perf=None, tx_
         canv.restoreState()
 
     doc = SimpleDocTemplate(pdf_path, pagesize=A4, leftMargin=m, rightMargin=m, topMargin=1.6 * cm, bottomMargin=1.6 * cm)
+    from finrobot.functional import reportlab as _rl
+    content += _rl.unverified_note(fc, small)
+    _rl.apply_unverified(fc)                             # nicht belegte Zahlen im Text mit Stern kennzeichnen
     doc.build(content, onFirstPage=_first, onLaterPages=_later)
 
 

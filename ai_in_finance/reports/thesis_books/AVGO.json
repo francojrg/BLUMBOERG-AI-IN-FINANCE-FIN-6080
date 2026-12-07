@@ -1,0 +1,64 @@
+{
+ "ticker": "AVGO",
+ "fyear": "2025",
+ "created": "2026-12-03T22:12",
+ "model": "google/gemini-4-neon",
+ "cost": 0.062340000000000007,
+ "annual_report": "../reports/AVGO_2025_claude-haiku-5.5_pipeline/AVGO_2025_annual_report.pdf",
+ "theses": [
+  {
+   "id": "T1",
+   "thesis": "AI demand keeps semiconductor revenue growing fast enough to support consensus FY2026 revenue of about $106 billion.",
+   "signpost": "Semiconductor revenue growth of at least 40% year on year in the fiscal 2026 10-K, due by early December 2026 (fiscal year ends November 1, 2026).",
+   "short": "AI demand drives rapid semiconductor revenue growth",
+   "milestones": []
+  },
+  {
+   "id": "T2",
+   "thesis": "Infrastructure software keeps its high margin as the subscription transition continues.",
+   "signpost": "Software operating income growth of at least 25% in the fiscal 2026 10-K, due by early December 2026.",
+   "short": "Infrastructure software maintains high margins during transition",
+   "milestones": []
+  },
+  {
+   "id": "T3",
+   "thesis": "Gross margin holds near 68% even as AI rack sales grow, so the margin expansion lasts.",
+   "signpost": "Reported gross margin of at least 66% in each fiscal 2026 quarter, reviewed quarterly from the first quarter of fiscal 2026.",
+   "short": "Gross margin holds near 68% despite AI racks",
+   "milestones": [
+    {
+     "kpi": "GAAP gross margin (as stated in 10-Q)",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 66.0,
+     "unit": "%",
+     "text": "Reported GAAP gross margin >= 66%"
+    }
+   ]
+  },
+  {
+   "id": "T4",
+   "thesis": "Earnings estimates keep rising, so the current valuation stays supported by consensus rather than requiring a higher growth rate.",
+   "signpost": "FY2027 EPS consensus holds at or above $19 through the fiscal 2026 10-K, due by early December 2026.",
+   "short": "Rising earnings estimates support current valuation",
+   "milestones": []
+  }
+ ],
+ "kpis": [
+  {
+   "name": "GAAP gross margin (as stated in 10-Q)",
+   "unit": "%",
+   "definition": "Reported GAAP gross profit as a percentage of total revenue."
+  },
+  {
+   "name": "Revenue growth y/y",
+   "unit": "%",
+   "definition": "Year-over-year percentage growth in total consolidated revenue."
+  },
+  {
+   "name": "Free cash flow margin",
+   "unit": "%",
+   "definition": "Free cash flow expressed as a percentage of total revenue."
+  }
+ ]
+}

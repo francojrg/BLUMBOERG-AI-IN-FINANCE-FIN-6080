@@ -1,0 +1,168 @@
+{
+ "ticker": "NVDA",
+ "label": "Q1 FY2027",
+ "end": "2026-04-30",
+ "release_date": "2026-05-20",
+ "fyear": "2026",
+ "book_fy": "2026",
+ "created": "2026-12-04T15:50",
+ "model": "anthropic/claude-haiku-5.5",
+ "cost": 0.0028473,
+ "headline": "NVIDIA Q1 FY27: revenue up 85% to $81.6bn, gross margin 74.9%; T1 and T2 strengthened, China revenue still zero.",
+ "summary": "Revenue was $81,615m, up 85% y/y and 20% q/q. Data Center revenue was $75,246m, up 92% y/y. Gross margin was 74.9% (GAAP), versus 60.5% a year earlier, as the prior-year $4.5bn H20 charge did not recur. Operating margin is 65.6%, derived as 53,536 / 81,615. Net cash is 68,224 (Yahoo computed). GAAP diluted EPS of $2.39 includes $15.9bn of equity securities gains; non-GAAP EPS was $1.87. Data Center Hopper shipments to China were zero, versus $4.6bn a year earlier.",
+ "guidance": "Q2 FY27 revenue is expected at $91.0bn ±2%, with GAAP/non-GAAP gross margin of 74.9%/75.0% ±50bp and GAAP opex of about $8.5bn, assuming no China Data Center compute revenue. FY27 tax rate guidance is 16.0%–18.0%; the dividend was raised to $0.25 per share and the buyback authorization increased by $80.0bn (capital return, not operating guidance).",
+ "narrative": [
+  "Data Center demand is driven by Blackwell 300 ramp and InfiniBand, Spectrum-X and NVLink networking.",
+  "Supply commitments of $119.0bn and inventory of $25.8bn are positioned to meet demand beyond the next several quarters.",
+  "The Rubin platform is still expected to begin shipping in the second half of FY2027, with management flagging ramp and delay risks.",
+  "No H200 revenue has been generated yet, and any H200 shipped to China would face a 25% US import tariff.",
+  "Cash taxes are expected to rise substantially in Q2 FY27, while the company returned about $20.0bn to shareholders in Q1."
+ ],
+ "risks": [
+  "Rubin platform ramp could slip, causing revenue volatility, yield pressure or inventory provisions (10-Q).",
+  "China remains at zero Data Center compute revenue, with H200 licences unused and subject to a 25% tariff and uncertain import approval.",
+  "Ecosystem investments of $18.6bn in private companies and infrastructure funds, plus volatile public equity holdings, add earnings noise and capital-allocation risk."
+ ],
+ "theses": [
+  {
+   "id": "T1",
+   "status": "strengthened",
+   "evidence": "Data Center revenue grew 92% y/y to $75,246m, well above the 50% signpost. Rubin shipments are still guided for the second half of FY2027, so that part of the signpost remains open."
+  },
+  {
+   "id": "T2",
+   "status": "strengthened",
+   "evidence": "Gross margin was 74.9% GAAP, above the 72% threshold, and Q2 is guided to 74.9% ±50bp. The prior-year $4.5bn H20 charge did not recur."
+  },
+  {
+   "id": "T3",
+   "status": "intact",
+   "evidence": "Q1 non-GAAP diluted EPS was $1.87 and GAAP was $2.39, the latter inflated by $15.9bn of equity gains. No full-year FY2027 consensus or FY2028 estimate is in the data provided, so the $9.67 and $16 signposts cannot be tested yet."
+  },
+  {
+   "id": "T4",
+   "status": "intact",
+   "evidence": "Net cash is 68,224 (Yahoo computed) and cash and short-term investments are 80,572, so net cash is positive. No H200 revenue was disclosed, which is consistent with the signpost's open question, and Q2 cash taxes will rise substantially."
+  }
+ ],
+ "kpis": [
+  {
+   "name": "Revenue growth y/y",
+   "unit": "%",
+   "value": 85.0,
+   "prior": null,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "release"
+  },
+  {
+   "name": "Gross margin",
+   "unit": "%",
+   "value": 74.9,
+   "prior": 60.5,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "release"
+  },
+  {
+   "name": "Operating margin",
+   "unit": "%",
+   "value": 65.6,
+   "prior": null,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "release"
+  },
+  {
+   "name": "Free cash flow margin",
+   "unit": "%",
+   "value": 59.5,
+   "prior": null,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "release"
+  }
+ ],
+ "metrics": {
+  "Revenue": {
+   "value": 81615.0,
+   "year_ago": null,
+   "unit": "mn"
+  },
+  "Revenue growth y/y": {
+   "value": null,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Gross margin": {
+   "value": 0.749335293757275,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Operating margin": {
+   "value": 0.6559578508852539,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Opex in % of revenue": {
+   "value": 0.09337744287202107,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Net margin": {
+   "value": 0.7145867793910433,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Free cash flow margin": {
+   "value": 0.5953194878392453,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Days sales outstanding": {
+   "value": 45.391288366109166,
+   "year_ago": null,
+   "unit": "days"
+  },
+  "Diluted EPS": {
+   "value": null,
+   "year_ago": null,
+   "unit": "usd"
+  },
+  "Cash and short-term investments": {
+   "value": 80572.0,
+   "year_ago": null,
+   "unit": "mn"
+  },
+  "Net cash (debt)": {
+   "value": 68224.0,
+   "year_ago": null,
+   "unit": "mn"
+  },
+  "Current ratio": {
+   "value": 3.440775681341719,
+   "year_ago": null,
+   "unit": "x"
+  },
+  "Share count": {
+   "value": 24220.525225,
+   "year_ago": null,
+   "unit": "mn"
+  }
+ },
+ "fc": {
+  "matched": 43,
+  "total": 44,
+  "unmatched": [
+   {
+    "section": "Theses",
+    "text": "$9.67"
+   }
+  ]
+ },
+ "sources": {
+  "release": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000051/q1fy27cfocommentary.htm",
+  "release_filed": "2026-05-20",
+  "tenq": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000052/nvda-20260426.htm"
+ }
+}

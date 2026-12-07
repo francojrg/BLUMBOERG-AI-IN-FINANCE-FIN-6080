@@ -1,0 +1,158 @@
+{
+ "ticker": "SPGI",
+ "label": "Q1 FY2026",
+ "end": "2026-03-31",
+ "release_date": "2026-04-28",
+ "fyear": "2025",
+ "book_fy": "2025",
+ "created": "2026-12-06T13:58",
+ "model": "anthropic/claude-haiku-5.5",
+ "cost": 0.0061986,
+ "headline": "Q1 2026 revenue rose 10% and margins expanded, but payouts exceeded free cash flow, weakening the capital-return thesis.",
+ "summary": "Q1 2026 revenue rose 10% to $4,171m. GAAP operating margin was 48.0%, up from 42% a year earlier, but included a $175m gain on dispositions. Excluding that gain, operating margin was 43.8% (derived: 1,827/4,171), still above 40%. Asset-linked fees grew 18% to $339m. GAAP diluted EPS rose 32% to $4.69 and adjusted EPS rose 14% to $4.97. The company repurchased $1bn of shares. Free cash flow margin was 24.2% (Yahoo-computed), below the 30% milestone.",
+ "guidance": "Reported revenue growth guidance was lowered to 6.3% to 8.3% (about 30 bps lower, mainly FX), and interest expense was raised by about $10m. Organic constant-currency growth of 6.0% to 8.0% and adjusted diluted EPS of $19.40 to $19.65 were unchanged. Full GAAP guidance will follow the Mobility spin.",
+ "narrative": [
+  "Management said revenue and margins grew in every division, led by Ratings, Indices and Market Intelligence.",
+  "The planned separation of Mobility remains on track, with a Mobility Global Investor Day set for May 12, 2026.",
+  "The company expects to return 100% or more of adjusted free cash flow through dividends and buybacks in 2026.",
+  "The CEO said customers are adopting the company's AI functionality quickly, and that the company is advancing its AI leadership.",
+  "A divestiture of the geoscience and petroleum engineering software portfolio in Upstream is expected to close in the second half of 2026 or early 2027."
+ ],
+ "risks": [],
+ "theses": [
+  {
+   "id": "T1",
+   "status": "strengthened",
+   "evidence": "Asset-linked fees grew 18% to $339m from $288m, above the 10% signpost, with Indices growth driven by higher ETF and mutual fund assets. The FY2026 10-K still needs to confirm the full-year figure."
+  },
+  {
+   "id": "T2",
+   "status": "weakened",
+   "evidence": "The company repurchased $1bn of shares in Q1 while Yahoo-computed free cash flow margin was 24.2%, below the 30% milestone. Management now targets returning 100% or more of adjusted free cash flow, which leaves little room for debt reduction."
+  },
+  {
+   "id": "T3",
+   "status": "strengthened",
+   "evidence": "Q1 rev"
+  }
+ ],
+ "kpis": [
+  {
+   "name": "Revenue growth y/y",
+   "unit": "%",
+   "value": 10.0,
+   "prior": null,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "release"
+  },
+  {
+   "name": "Operating margin",
+   "unit": "%",
+   "value": 43.8,
+   "prior": null,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "10-Q"
+  },
+  {
+   "name": "Operating margin (reported)",
+   "unit": "%",
+   "value": 48.0,
+   "prior": 42.0,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "10-Q"
+  }
+ ],
+ "metrics": {
+  "Revenue": {
+   "value": 4171.0,
+   "year_ago": null,
+   "unit": "mn"
+  },
+  "Revenue growth y/y": {
+   "value": null,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Gross margin": {
+   "value": 0.7039079357468233,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Operating margin": {
+   "value": 0.43802445456725003,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Opex in % of revenue": {
+   "value": 0.2658834811795732,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Net margin": {
+   "value": 0.3344521697434668,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Free cash flow margin": {
+   "value": 0.24214816590745625,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Days sales outstanding": {
+   "value": 76.20786382162551,
+   "year_ago": null,
+   "unit": "days"
+  },
+  "Diluted EPS": {
+   "value": null,
+   "year_ago": null,
+   "unit": "usd"
+  },
+  "Cash and short-term investments": {
+   "value": 1810.0,
+   "year_ago": null,
+   "unit": "mn"
+  },
+  "Net cash (debt)": {
+   "value": -11966.0,
+   "year_ago": null,
+   "unit": "mn"
+  },
+  "Current ratio": {
+   "value": 0.6770219603642207,
+   "year_ago": null,
+   "unit": "x"
+  },
+  "Share count": {
+   "value": 296.0,
+   "year_ago": null,
+   "unit": "mn"
+  }
+ },
+ "fc": {
+  "matched": 32,
+  "total": 35,
+  "unmatched": [
+   {
+    "section": "Summary",
+    "text": "40%"
+   },
+   {
+    "section": "Summary",
+    "text": "30%"
+   },
+   {
+    "section": "Theses",
+    "text": "30%"
+   }
+  ]
+ },
+ "sources": {
+  "release": "https://www.sec.gov/Archives/edgar/data/64040/000006404026000019/spgi1q2026-earningsrelease.htm",
+  "release_filed": "2026-04-28",
+  "tenq": "https://www.sec.gov/Archives/edgar/data/64040/000006404026000024/spgi-20260331.htm"
+ }
+}

@@ -275,6 +275,8 @@ def _refresh_market_data():
              ("Watchlist prices and FCF yields", lambda: (wl.payload(tick, refresh=True), wl.fcf_yields(wt, max_age_days=0))),
              ("Analyst ratings, price targets, earnings history", _consensus),
              ("Earnings and dividend calendar", lambda: _events(tick + [t for t in wt if t not in tick], refresh=True)),
+             ("Quarterly scorecards (statements from Yahoo, older quarters from SEC)",
+              lambda: __import__("lib.scorecard", fromlist=["x"]).refresh_all(tick)),
              ("Bank research, podcasts and videos", lambda: ins.refresh(force=True)),
              ("13F filings and letters of your funds", lambda: __import__("lib.funds", fromlist=["x"]).refresh_all()),
              ("Portfolio performance, risk and optimisation", lambda: pfs.prepare())]
@@ -1068,6 +1070,15 @@ def _received_dividends(days=365):
     return sum(x.get("amount") or 0 for x in tx if x.get("type") == "dividend" and x.get("date", "") >= since)
 
 
+def _xlsx_ready():
+    """Excel-Dateien brauchen openpyxl. Fehlt das Paket, scheitert der Download erst beim Klick ohne Erklaerung."""
+    import importlib.util
+    return importlib.util.find_spec("openpyxl") is not None
+
+
+XLSX_HINT = "Excel export needs the package openpyxl. Install it with: pip install openpyxl, then restart the app."
+
+
 def _xl_dl(sheets_fn, name, key, label="Excel"):
     """Kleiner Download-Knopf (rechtsbuendig); die Tabelle wird erst beim Klick gebaut."""
     from lib import downloads as dl
@@ -1076,7 +1087,8 @@ def _xl_dl(sheets_fn, name, key, label="Excel"):
         return dl._xlsx({k: (v if isinstance(v, pd.DataFrame) else pd.DataFrame(v)) for k, v in sheets_fn().items()})
     _, c = st.columns([6, 1.2])
     c.download_button(label, _build, file_name=name, key=key, icon=":material/download:", width="stretch",
-                      mime="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet")
+                      mime="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                      disabled=not _xlsx_ready(), help=None if _xlsx_ready() else XLSX_HINT)
 
 
 def _flat(rows):
@@ -1336,7 +1348,9 @@ def watchlist_widget():
                 if st.button("Save", key=f"wl_ns_{r['t']}"):
                     wl.set_note(r["t"], nn)
                     st.rerun()
-            c[2].markdown(_de(r["price"]) if r["price"] is not None else "–")
+            c[2].markdown(_de(r["price"]) if r["price"] is not None else
+                          "<span class='small' title='Yahoo Finance returned no price. Check the symbol: Yahoo format, "
+                          "e.g. TSM for TSMC or 2GB.DE for 2G Energy.'>no price</span>", unsafe_allow_html=True)
             chg = r["chg"]
             c[3].markdown("–" if chg is None else (f":green[+{_de(chg * 100, 1)} %]" if chg >= 0 else f":red[{_de(chg * 100, 1)} %]"))
             c[4].markdown(".".join(reversed(r["earn"].split("-"))) if r["earn"] else "–")
@@ -1491,12 +1505,16 @@ def page_research():
     elif tab == "earnings":
         earnings_history_section(t)
     elif tab == "kpis":
+        scorecard_section(t)
         _co_triggers(t, render_company({**payload, "part": "numbers"}, key=f"company_num_{t}"))
+    elif tab == "news":
+        news_section(t)
     elif tab == "ratings":
         consensus_section(t)
         funds_section(t)
         committee_section(t)
         forecast_model_section(t)
+    elif tab == "valuation":
         valuation_section(t)
     else:
         downloads_section(t)
@@ -1512,10 +1530,11 @@ def page_research():
                                    extra={"plan_args": {"force": steps}})
 
 
-CO_TABS = ["overview", "theses", "earnings", "kpis", "ratings", "downloads"]
+CO_TABS = ["overview", "theses", "earnings", "kpis", "news", "ratings", "valuation", "downloads"]
 CO_TAB_LABEL = {"overview": ":material/dashboard: Overview", "theses": ":material/fact_check: Theses",
                 "earnings": ":material/scatter_plot: Earnings",
-                "kpis": ":material/monitoring: KPIs", "ratings": ":material/query_stats: Ratings & Forecast",
+                "kpis": ":material/monitoring: KPIs", "news": ":material/newspaper: News", "ratings": ":material/query_stats: Ratings & Forecast",
+                "valuation": ":material/balance: Valuation & Peers",
                 "downloads": ":material/download: Downloads"}
 CO_TAB_CSS = """<style>
 .st-key-co_tabs{margin:8px 0 14px}
@@ -1579,6 +1598,97 @@ def _co_money(v, cur=None, d=2):
         return "–"
     sym = {"USD": "$", "EUR": "€", "GBP": "£"}.get(cur or "USD", "")
     return f"{sym}{v:,.{d}f}" if sym else f"{v:,.{d}f} {cur}"
+
+
+SC_CSS = """<style>
+.sc-wrap{overflow-x:auto}
+table.sc{border-collapse:collapse;width:100%;font-size:calc(15px*var(--bfs,1));font-variant-numeric:tabular-nums}
+table.sc th{font-weight:500;color:rgba(128,128,128,1);text-align:right;padding:6px 10px;border-bottom:1px solid rgba(128,128,128,.3);white-space:nowrap}
+table.sc th:first-child,table.sc td:first-child{text-align:left}
+table.sc th small{display:block;font-size:calc(11.5px*var(--bfs,1));opacity:.75;font-weight:400}
+table.sc td{padding:6px 10px;border-bottom:1px solid rgba(128,128,128,.13);text-align:right;white-space:nowrap}
+table.sc td:first-child{white-space:normal;min-width:170px}
+table.sc tr.g td{padding-top:14px;font-weight:600;font-size:calc(13px*var(--bfs,1));letter-spacing:.06em;text-transform:uppercase;
+ color:light-dark(#8A6D32,#D9BF84);border-bottom:1px solid rgba(128,128,128,.3)}
+table.sc td.last,table.sc th.last{background:rgba(184,154,90,.09)}
+table.sc td.last{font-weight:600}
+table.sc .up{color:light-dark(#0F6E56,#7FD9B8)}table.sc .dn{color:light-dark(#A32D2D,#F7A1A1)}
+table.sc td.tr{text-align:left}
+.sc-t{display:inline-block;font-size:calc(12.5px*var(--bfs,1));border-radius:6px;padding:1px 7px;margin-left:6px;vertical-align:3px}
+.sc-t.improving{background:rgba(29,158,117,.14);color:light-dark(#0F6E56,#7FD9B8)}
+.sc-t.deteriorating{background:rgba(226,75,74,.15);color:light-dark(#A32D2D,#F7A1A1)}
+.sc-t.stable{background:rgba(128,128,128,.14);color:rgba(128,128,128,1)}
+</style>"""
+
+
+def _sc_spark(series, w=92, h=24):
+    pts = [(i, v) for i, v in enumerate(series) if v is not None]
+    if len(pts) < 2:
+        return ""
+    lo, hi = min(v for _, v in pts), max(v for _, v in pts)
+    n = max(1, len(series) - 1)
+    xy = [(3 + i / n * (w - 6), h - 4 - ((v - lo) / (hi - lo) if hi > lo else .5) * (h - 8)) for i, v in pts]
+    line = " ".join(f"{x:.1f},{y:.1f}" for x, y in xy)
+    return (f"<svg width='{w}' height='{h}' viewBox='0 0 {w} {h}' style='vertical-align:middle'><polyline points='{line}' fill='none' "
+            f"stroke='#B89A5A' stroke-width='1.6' stroke-linejoin='round' stroke-linecap='round'/>"
+            f"<circle cx='{xy[-1][0]:.1f}' cy='{xy[-1][1]:.1f}' r='2.6' fill='#B89A5A'/></svg>")
+
+
+def scorecard_section(t):
+    """Financial Scorecard: Standardkennzahlen je Quartal mit Trend (Yahoo Finance, aeltere Quartale aus SEC-Meldungen)."""
+    from lib import scorecard as sc
+    p = sc.payload(t)
+    with st.container(border=True):
+        a, b = st.columns([6, 1.2])
+        cur = f" · {escape(p['currency'])} mn" if p.get("currency") else ""
+        src = " and ".join({"Yahoo": "Yahoo Finance", "SEC": "SEC filings"}.get(s, s) for s in p.get("sources") or [])
+        a.markdown("**Financial scorecard** <span class='small'>· growth, margins and balance sheet by quarter"
+                   + (f" · {escape(src)}{cur} · updated {escape(str(p.get('updated') or '')[:16].replace('T', ' '))}" if p["rows"] else "")
+                   + "</span>", unsafe_allow_html=True)
+        if b.button("Refresh" if p["rows"] else "Load", key=f"sc_ref_{t}", icon=":material/sync:",
+                    help="Loads the quarterly statements from Yahoo Finance and, once a month, older quarters from SEC "
+                         "filings. No AI costs."):
+            try:
+                with st.spinner("Loading quarterly statements …"):
+                    d = sc.refresh(t)
+                if d.get("error"):
+                    st.session_state[f"sc_msg_{t}"] = d["error"]
+            except Exception as ex:
+                st.session_state[f"sc_msg_{t}"] = str(ex)[:160]
+            st.rerun()
+        msg = st.session_state.pop(f"sc_msg_{t}", None)
+        if msg:
+            st.warning(f"Scorecard not updated: {msg}")
+        if not p["rows"]:
+            st.caption(p.get("error") or "Not loaded yet. Press “Load”, or “Update market data” at the top to load it for all holdings.")
+            return
+        qs, last = p["quarters"], len(p["quarters"]) - 1
+        h = "<div class='sc-wrap'><table class='sc'><tr><th>Metric</th><th style='text-align:left'>Trend</th>" + "".join(
+            f"<th class='{'last' if i == last else ''}'>{escape(q['label'].split(' ')[0])}<small>{escape(q['label'].split(' ')[-1])}</small></th>"
+            for i, q in enumerate(qs)) + "</tr>"
+        group = None
+        for r in p["rows"]:
+            if r["group"] != group:
+                group = r["group"]
+                h += f"<tr class='g'><td colspan='{len(qs) + 2}'>{escape(group)}</td></tr>"
+            unit = {"mn": " (mn)", "usd": "", "days": " (days)"}.get(r["unit"], "")
+            pill = f"<span class='sc-t {r['trend']}'>{r['trend']}</span>" if r["trend"] != "n/a" else ""
+            h += f"<tr><td>{escape(r['name'])}<span class='small'>{unit}</span></td><td class='tr'>{_sc_spark(r['series'])}{pill}</td>"
+            for i, c in enumerate(r["cells"]):
+                cls = ("last " if i == last else "") + {"better": "up", "worse": "dn"}.get(c["verdict"], "")
+                tip = f" title='same quarter a year earlier: {escape(c['ya'])}'" if c.get("ya") else ""
+                h += f"<td class='{cls.strip()}'{tip}>{escape(c['txt'])}</td>"
+            h += "</tr>"
+        h += "</table></div>"
+        st.markdown(SC_CSS + h, unsafe_allow_html=True)
+        note = ("Green or red: better or worse than the same quarter a year earlier (hover for that value). Trend: first against "
+                "last quarter shown; the line covers up to twelve quarters.")
+        if "SEC" in (p.get("sources") or []):
+            note += (" Older quarters come from SEC filings and carry revenue, margins and EPS only; a fourth quarter is the "
+                     "fiscal year minus three quarters.")
+        elif p.get("n_all", 0) <= 6:
+            note += " Yahoo Finance provides about five quarters; the series grows with every update."
+        st.caption(note)
 
 
 def consensus_section(t):
@@ -1806,6 +1916,176 @@ svg.eh text{font-size:12px;fill:currentColor;opacity:.7}
 </style>"""
 
 
+CO_NEWS_CSS = """<style>
+.cn-h{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:4px}
+.cn-h b{font-size:calc(17px*var(--bfs,1))}
+.cn-row{display:grid;grid-template-columns:62px minmax(0,1fr) auto;gap:14px;padding:10px 0;align-items:start;
+ border-top:1px solid rgba(128,128,128,.18)}
+.cn-h + .cn-row{border-top:0}
+.cn-d,.cn-m,.cn-r{color:rgba(128,128,128,1);font-size:calc(14px*var(--bfs,1))}
+.cn-d,.cn-r{white-space:nowrap;padding-top:3px}.cn-r{text-align:right}
+.cn-t{font-size:calc(16px*var(--bfs,1));line-height:1.45}.cn-m{margin-top:2px}
+.cn-m a{color:inherit;text-decoration:underline;text-decoration-color:rgba(128,128,128,.5)}
+.cn-t .ui-pill{margin:0 8px 0 0}
+</style>"""
+CO_NEWS_VIEWS = ["All", "Touches a thesis", "Analysts", "Legal and regulatory", "Business"]
+
+
+def news_section(t):
+    """Meldungen zu dieser Firma aus dem News-Speicher: zuerst je These, dann Analysten, dann der Rest. Gezeigt wird
+    der Ein-Satz-Befund der App mit Link zur Quelle, nicht die Ueberschrift. Kein Modellaufruf."""
+    import re as _re
+    from lib import news_tracker as nt
+    sym = t.upper()
+    try:
+        items = [x for x in nt.load_store() if str(x.get("ticker", "")).upper() in (sym, )
+                 or str(x.get("ticker", "")).upper().split(".")[0] == sym]
+    except Exception:
+        items = []
+    if not items:
+        with st.container(border=True):
+            st.markdown(f"**News** <span class='small'>· nothing collected for {escape(t)} yet</span>",
+                        unsafe_allow_html=True)
+            st.caption("The news desk collects and rates news for the holdings and the watchlist. Add the stock to "
+                       "the watchlist; the next news run fills this tab.")
+        return
+
+    def _i(v, d=0):
+        try:
+            return int(float(v))
+        except (TypeError, ValueError):
+            return d
+
+    def _f(v):
+        try:
+            x = float(v)
+            return x if x == x else None
+        except (TypeError, ValueError):
+            return None
+
+    def _an(x):
+        return x.get("analyst") if isinstance(x.get("analyst"), dict) and x["analyst"].get("firm") else None
+
+    def _th(x):                                   # Index der beruehrten These, nur mit Wirkung
+        v = x.get("thesis")
+        if v in (None, "", "None", "null") or x.get("thesis_effect") not in ("supports", "challenges"):
+            return None
+        i = _i(v, -1)
+        return i if i >= 0 else None
+
+    rated = [x for x in items if x.get("category")]
+    rel = [x for x in rated if x.get("relevant", True) not in (False, "False")]
+    rel.sort(key=lambda x: (x["date"][:10], _i(x.get("materiality"), 1), x["date"]), reverse=True)
+    rows, seen = [], {}
+    for x in rel:                                 # dieselbe Meldung aus mehreren Quellen nur einmal
+        a = _an(x)
+        key = ("a", str(a["firm"]).lower(), a.get("action"), a.get("price_target")) if a else \
+            ("n", x["date"][:10], _re.sub(r"\W+", "", str(x.get("reason") or x.get("title") or "").lower())[:48])
+        if key in seen:
+            seen[key]["_more"] += 1
+            continue
+        y = dict(x, _more=0)
+        seen[key] = y
+        rows.append(y)
+    theses = []
+    try:
+        theses = nt._theses(t) or []
+    except Exception:
+        pass
+    n_sup = sum(1 for x in rel if _th(x) is not None and x.get("thesis_effect") == "supports")
+    n_ch = sum(1 for x in rel if _th(x) is not None and x.get("thesis_effect") == "challenges")
+    analysts = [x for x in rows if x.get("category") == "analyst rating"]
+    d0, d1 = min(x["date"][:10] for x in items), max(x["date"][:10] for x in items)
+    fmt = lambda d: date.fromisoformat(d).strftime("%d %b").lstrip("0")  # noqa: E731
+    st.markdown(CO_NEWS_CSS, unsafe_allow_html=True)
+    ui_kpis([("Relevant news", str(len(rel)), f"of {len(items)} collected, {len(rated)} rated"),
+             ("Touch a thesis", str(n_sup + n_ch), f"{n_sup} support, {n_ch} challenge"),
+             ("Analyst actions", str(len(analysts)), "rating and target changes"),
+             ("Period", f"{fmt(d0)} – {fmt(d1)}", "news desk, per holding")])
+    c1, c2 = st.columns([5, 1.3])
+    view = c1.segmented_control("Show", CO_NEWS_VIEWS, default="All", key=f"cn_view_{t}",
+                                label_visibility="collapsed") or "All"
+    mat = c2.toggle("Material only", value=False, key=f"cn_mat_{t}",
+                    help="Only news rated as new company-specific information (materiality 2) or as able to "
+                         "change the investment case (3).")
+    cat = {"Legal and regulatory": "legal/regulatory", "Business": "product/business"}.get(view)
+    shown = [x for x in rows if (not mat or _i(x.get("materiality"), 1) >= 2) and (not cat or x.get("category") == cat)]
+
+    def _row(x, analyst=False):
+        m = _i(x.get("materiality"), 1)
+        ti, eff = _th(x), x.get("thesis_effect")
+        pill = ""
+        if ti is not None:
+            pill = (f"<span class='ui-pill {'ok' if eff == 'supports' else 'no'}'>{escape(eff)}"
+                    f"{' T' + str(ti + 1) if analyst else ''}</span>")
+        a = _an(x)
+        if analyst and a:
+            cur = "$" if str(a.get("currency") or "USD").upper() in ("USD", "$") else escape(str(a.get("currency"))) + " "
+            pt, pr = _f(a.get("price_target")), _f(a.get("prior_target"))
+            bits = [str(a.get("firm")), str(a.get("rating") or ""), str(a.get("action") or "")]
+            txt = " · ".join(escape(b) for b in bits if b and b != "None")
+            if pt:
+                txt += f" · target {cur}{pt:,.0f}" + (f" from {cur}{pr:,.0f}" if pr else "")
+        else:
+            txt = escape(str(x.get("reason") or x.get("title") or ""))
+        url, pub = str(x.get("url") or ""), escape(str(x.get("publisher") or "source"))
+        meta = [f"<a href='{escape(url, quote=True)}' target='_blank' rel='noopener'>{pub} ↗</a>"
+                if url.startswith(("http://", "https://")) else pub]
+        if not analyst:
+            meta.append(escape(str(x.get("category") or "")))
+        if m >= 3:
+            meta.append("could change the investment case")
+        if x.get("_more"):
+            meta.append(f"{x['_more']} more report{'s' if x['_more'] > 1 else ''} on this")
+        ar = _f(x.get("ar0"))
+        react = (f"<span title='Share price move on that day minus the market. It does not prove that this news "
+                 f"caused the move.'>{ar * 100:+.1f}% vs market</span>") if ar is not None and m >= 2 else ""
+        return (f"<div class='cn-row'><div class='cn-d'>{fmt(x['date'][:10])}</div><div><div class='cn-t'>{pill}{txt}</div>"
+                f"<div class='cn-m'>{' · '.join(b for b in meta if b)}</div></div><div class='cn-r'>{react}</div></div>")
+
+    def _card(title, note, body, extra=None):
+        with st.container(border=True):
+            st.markdown(f"<div class='cn-h'><b>{title}</b><span class='small'>{note}</span></div>" + "".join(body),
+                        unsafe_allow_html=True)
+            if extra:
+                with st.expander(f"Show {len(extra)} more"):
+                    st.markdown("".join(extra), unsafe_allow_html=True)
+
+    any_card = False
+    if view != "Analysts":                        # je These
+        groups = {}
+        for x in shown:
+            if x.get("category") != "analyst rating" and _th(x) is not None:
+                groups.setdefault(_th(x), []).append(x)
+        for ti in sorted(groups):
+            th = theses[ti] if ti < len(theses) else {}
+            stt = str(th.get("status") or "").lower()
+            pill = f"<span class='ui-pill {({'intact': 'ok', 'broken': 'no'}).get(stt, 'wait')}'>{escape(stt)}</span>" if stt else \
+                f"{len(groups[ti])} item{'s' if len(groups[ti]) > 1 else ''}"
+            full = str(th.get("thesis") or "thesis no longer in the list")
+            name = escape(full if len(full) <= 110 else full[:110].rsplit(" ", 1)[0] + " …")
+            body = [_row(x) for x in groups[ti]]
+            _card(f"T{ti + 1} · {name}", pill, body[:6], body[6:])
+            any_card = True
+    if view in ("All", "Analysts", "Touches a thesis"):
+        an = [x for x in shown if x.get("category") == "analyst rating" and (view != "Touches a thesis" or _th(x) is not None)]
+        if an:
+            body = [_row(x, analyst=True) for x in an]
+            _card("Analysts", "rating and price target changes by named firms", body[:8], body[8:])
+            any_card = True
+    if view != "Analysts" and view != "Touches a thesis":
+        rest = [x for x in shown if x.get("category") != "analyst rating" and _th(x) is None]
+        if rest:
+            body = [_row(x) for x in rest]
+            _card("Other news", "no thesis affected", body[:10], body[10:])
+            any_card = True
+    if not any_card:
+        st.caption("No news for this filter.")
+    st.caption("Each line is the app's own one-sentence finding from the rating step, not the headline; the link opens "
+               "the source. News is tied to a thesis when it is rated, so after a new annual report the thesis numbers "
+               "of older items can be off.")
+
+
 def valuation_section(t):
     """Reverse DCF mit Reglern, Financial Quality und Peer-Vergleich (Yahoo, 24 h zwischengespeichert)."""
     from lib import valuation_data as vd
@@ -1880,7 +2160,8 @@ def forecast_model_section(t):
             return
         c3.download_button("Excel", lambda: fm.export_xlsx(t), file_name=f"{t}_forecast_model.xlsx",
                            mime="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
-                           key=f"fm_xl_{t}", icon=":material/download:")
+                           key=f"fm_xl_{t}", icon=":material/download:",
+                           disabled=not _xlsx_ready(), help=None if _xlsx_ready() else XLSX_HINT)
         a = o["actuals"]
         cur = a.get("cur") or "USD"
         if o.get("warn"):
@@ -2024,7 +2305,9 @@ def downloads_section(t):
                 c1, c2 = st.columns([5, 1.6])
                 c1.markdown(f"<span class='small'>{escape(it['label'].replace(' bis ', ' to '))}</span>", unsafe_allow_html=True)
                 c2.download_button(it["fmt"], it["get"], file_name=it["name"], mime=it["mime"],
-                                   key=f"dl_{t}_{g}_{i}_{it['fmt']}", icon=":material/download:", width="stretch")
+                                   key=f"dl_{t}_{g}_{i}_{it['fmt']}", icon=":material/download:", width="stretch",
+                                   disabled=it["fmt"] == "XLSX" and not _xlsx_ready(),
+                                   help=XLSX_HINT if it["fmt"] == "XLSX" and not _xlsx_ready() else None)
 
 
 def _wb_enrich(t, payload):
@@ -2888,28 +3171,15 @@ def _fd_letters(fd, ov, my, watch):
     L = ov["letters"]
     mine = {x.upper().split(".")[0] for x in my}
     wl_ = {x.upper().split(".")[0] for x in watch}
-    try:
-        news = fd.newer_reports()
-    except Exception:
-        news = []
-    if news:
-        with st.container(border=True):
-            st.markdown("**Newer letters reported in the news** <span class='small'>· Google News, last 5 months; newer than "
-                        "the latest letter the app has for the fund</span>", unsafe_allow_html=True)
-            st.markdown("".join(
-                f"<div style='display:flex;justify-content:space-between;gap:12px;padding:5px 0;border-top:1px solid rgba(128,128,128,.16)'>"
-                f"<span><b>{escape(h['fund'])}</b> · <a href='{escape(h['url'])}' target='_blank' rel='noopener'>{escape(h['title'])}</a>"
-                f"</span><span class='small' style='white-space:nowrap'>{escape(h['source'])} · {escape(h['date'])}</span></div>"
-                for h in news[:12]), unsafe_allow_html=True)
-            st.caption("The app could not fetch these letters itself. Open the report, copy the link to the letter (PDF) and "
-                       "add it under Manage → Add a letter; or enter the fund’s letters page there once.")
     if not L:
-        st.info("No letters yet. Press “Update funds”, or add a letter by link or file under Manage.")
+        st.info("No letters yet. Press “Update funds”: the app looks on each fund’s own letters page. "
+                "You can also add a letter by link or file under Manage.")
         return
     names = ["All funds"] + sorted({x["fund_name"] for x in L})
     pick = st.selectbox("Fund", names, key="fd_lf", label_visibility="collapsed")
-    st.caption("Newest first. Summaries are written by the model in its own words; companies it names are kept only if "
-               "they appear in the letter text. A letter is the manager’s opinion, not a verified fact.")
+    st.caption("Newest first. Only letters from the funds’ own websites or added by you, no news reports. Summaries are "
+               "written by the model in its own words; companies it names are kept only if they appear in the letter "
+               "text. A letter is the manager’s opinion, not a verified fact.")
     sel = [x for x in L if pick == "All funds" or x["fund_name"] == pick]
     cut = date.fromordinal(date.today().toordinal() - 365).isoformat()
     new, old = [x for x in sel if x["date"] >= cut], [x for x in sel if x["date"] < cut]
@@ -2932,7 +3202,7 @@ def _fd_manage(fd, ov):
                   f"13F failed: {s['error']}" if s and s.get("error") and not s.get("period") else
                   f"13F {s['period']}, {s['n']} positions" + (" – OLD, check the filer" if s.get("stale") else "")
                   if s and s.get("period") else "13F not loaded yet")
-        lst = f"<br><span class='small'>Letters: {escape(str(f['letter_status'])[:200])}</span>" if f.get("letter_status") else ""
+        lst = f"<br><span class='small'>Letters: {escape(str(f['letter_status'])[:340])}</span>" if f.get("letter_status") else ""
         a.markdown(f"**{escape(f['name'])}** <span class='small'>· {escape(f['manager'])}</span><br><span class='small'>"
                    f"{'CIK ' + str(f['cik']) + ' · ' if f['cik'] else ''}{escape(status)} · {f['n_letters']} letter"
                    f"{'' if f['n_letters'] == 1 else 's'}</span>{lst}", unsafe_allow_html=True)

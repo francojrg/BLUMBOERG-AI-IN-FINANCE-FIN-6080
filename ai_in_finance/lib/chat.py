@@ -509,13 +509,32 @@ def parse_json_loose(raw):
     return j
 
 
-def ask_json(messages, model=None, max_tokens=2000, llm=None, tag="llm"):
+def ask_json(messages, model=None, max_tokens=2000, llm=None, tag="llm", require=None):
     """Modell aufrufen und JSON lesen; ist die Antwort unlesbar, einmal um gueltiges JSON bitten.
-    Scheitert auch das, wird die Rohantwort unter research/_tmp/llm_failed abgelegt. Rueckgabe: (dict, Kosten)."""
+    Scheitert auch das, wird die Rohantwort unter research/_tmp/llm_failed abgelegt. Rueckgabe: (dict, Kosten).
+    require: Felder, die gefuellt sein muessen. Der nachsichtige Leser kann bei kaputtem JSON nach den ersten Feldern
+    abbrechen; ohne diese Pruefung wuerde ein halbes Ergebnis als Erfolg gelten."""
     call = llm or call_llm
+
+    def _read(text):
+        d = parse_json_loose(text)
+        miss = [k for k in (require or ()) if not (isinstance(d, dict) and d.get(k))]
+        if miss:
+            raise ValueError("incomplete answer, missing: " + ", ".join(miss))
+        return d
+
+    def _keep(first, second, why):
+        try:
+            d = Path(__file__).resolve().parents[1] / "research" / "_tmp" / "llm_failed"
+            d.mkdir(parents=True, exist_ok=True)
+            (d / f"{re.sub(r'[^A-Za-z0-9_.-]', '_', tag)}_{time.strftime('%Y%m%d_%H%M%S')}.txt").write_text(
+                f"--- {why} ---\n--- first answer ---\n{first}\n\n--- second answer ---\n{second}\n", encoding="utf-8")
+        except Exception:
+            pass
+
     raw, cost = call(messages, model=model, max_tokens=max_tokens)
     try:
-        return parse_json_loose(raw), cost
+        return _read(raw), cost
     except Exception:
         pass
     fix = messages + [{"role": "assistant", "content": raw},
@@ -526,16 +545,12 @@ def ask_json(messages, model=None, max_tokens=2000, llm=None, tag="llm"):
     raw2, cost2 = call(fix, model=model, max_tokens=max_tokens)
     cost = (cost or 0) + (cost2 or 0)
     try:
-        return parse_json_loose(raw2), cost
+        d = _read(raw2)
+        _keep(raw, raw2, "first answer unreadable or incomplete, second answer accepted")
+        return d, cost
     except Exception as ex:
-        try:
-            d = Path(__file__).resolve().parents[1] / "research" / "_tmp" / "llm_failed"
-            d.mkdir(parents=True, exist_ok=True)
-            (d / f"{re.sub(r'[^A-Za-z0-9_.-]', '_', tag)}_{time.strftime('%Y%m%d_%H%M%S')}.txt").write_text(
-                f"--- first answer ---\n{raw}\n\n--- second answer ---\n{raw2}\n", encoding="utf-8")
-        except Exception:
-            pass
-        raise RuntimeError(f"the model returned no readable JSON twice ({ex}); raw answers saved in research/_tmp/llm_failed")
+        _keep(raw, raw2, f"both answers rejected: {ex}")
+        raise RuntimeError(f"the model returned no complete JSON twice ({ex}); raw answers saved in research/_tmp/llm_failed")
 
 
 def _parse_actions(text):

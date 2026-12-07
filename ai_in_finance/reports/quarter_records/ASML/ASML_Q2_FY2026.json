@@ -1,0 +1,183 @@
+{
+ "ticker": "ASML",
+ "label": "Q2 FY2026",
+ "end": "2026-06-30",
+ "release_date": "2026-07-15",
+ "fyear": "2025",
+ "book_fy": "2025",
+ "created": "2026-12-04T15:46",
+ "model": "anthropic/claude-haiku-5.5",
+ "cost": 0.0060656,
+ "headline": "ASML H1 2026: revenue up 17.2%, service up 28.1%, gross margin 50.9%; theses hold, cash flow and margin pressure rising.",
+ "summary": "Q2 2026 data is thin: the 8-K reports six-month figures. H1 2026 total net sales were 18,093.4 (EUR m), up 17.2% y/y, with net service and field option sales up 28.1% to 5,249.2. H1 gross margin fell to 50.9% from 53.3%, mainly from higher amortization of capitalized development expenditures. Operating income rose only 4.2% to 6,124.5 as R&D rose 40.0% to 2,475.9. Computed Q2 metrics (Yahoo Finance): revenue 9,326.5, gross margin 54.0%, FCF margin 14.1%. H1 operating cash flow was -481.5 versus 1,287.4.",
+ "guidance": "No guidance change identified. The 2026 Second-half Outlook section is listed in the contents, but its text was not supplied, so any change to outlook cannot be verified.",
+ "narrative": [
+  "Sales growth came from higher EXE and NXE system volumes, a favorable EXE and NXT immersion mix, and higher service sales.",
+  "Service growth reflects the growing installed base and customer demand for productivity upgrades.",
+  "Gross margin declined because amortization of capitalized development expenditures increased.",
+  "R&D increased on EXE, NXE, DUV, e-beam and the estimated costs of the Technology transformation.",
+  "No new risk factors were added to the report, and the existing risk list was carried forward from the 2025 Annual Report."
+ ],
+ "risks": [
+  "Gross margin pressure from rising amortization of capitalized development costs (H1 down 2.4 points y/y).",
+  "R&D up 40.0% to 2,475.9 pushed operating margin down to 33.8% from 38.1%.",
+  "Negative H1 operating cash flow of -481.5 versus 1,287.4 a year earlier."
+ ],
+ "theses": [
+  {
+   "id": "T1",
+   "status": "strengthened",
+   "evidence": "H1 2026 revenue growth of 17.2% clears the 15% milestone, and service growth of 28.1% is well above the 20% signpost. The full-year 2026 test in Q4 remains pending."
+  },
+  {
+   "id": "T2",
+   "status": "intact",
+   "evidence": "H1 gross margin was 50.9% (quarter 54.0% per computed Yahoo metrics), above 50% but down from 53.3% a year earlier. The EPS-beat part of the signpost cannot be verified from the supplied data."
+  },
+  {
+   "id": "T3",
+   "status": "intact",
+   "evidence": "No 20-F or largest-customer share was disclosed this quarter. The risk factor on a high share of sales from a few customers is unchanged, so there is no new evidence."
+  },
+  {
+   "id": "T4",
+   "status": "intact",
+   "evidence": "Quarterly FCF margin of 14.1% meets the 20% or lower milestone, but revenue growth of 17.2% does not meet the 15% or lower milestone. The FY2027 consensus test is not updated in this quarter's data."
+  }
+ ],
+ "kpis": [
+  {
+   "name": "Revenue growth y/y",
+   "unit": "%",
+   "value": 17.2,
+   "prior": null,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "release"
+  },
+  {
+   "name": "Gross margin",
+   "unit": "%",
+   "value": 50.9,
+   "prior": 53.3,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "release"
+  },
+  {
+   "name": "Free cash flow margin",
+   "unit": "%",
+   "value": 14.1,
+   "prior": null,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "release"
+  }
+ ],
+ "metrics": {
+  "Revenue": {
+   "value": 9326.5,
+   "year_ago": null,
+   "unit": "mn"
+  },
+  "Revenue growth y/y": {
+   "value": null,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Gross margin": {
+   "value": 0.5399024285637699,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Operating margin": {
+   "value": 0.370567737093229,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Opex in % of revenue": {
+   "value": 0.16933469147054092,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Net margin": {
+   "value": 0.31282903554388036,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Free cash flow margin": {
+   "value": 0.14121052913740417,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Days sales outstanding": {
+   "value": 70.76465984024017,
+   "year_ago": null,
+   "unit": "days"
+  },
+  "Diluted EPS": {
+   "value": null,
+   "year_ago": null,
+   "unit": "usd"
+  },
+  "Cash and short-term investments": {
+   "value": 7581.5,
+   "year_ago": null,
+   "unit": "mn"
+  },
+  "Net cash (debt)": {
+   "value": 5597.1,
+   "year_ago": null,
+   "unit": "mn"
+  },
+  "Current ratio": {
+   "value": 1.3337726702355268,
+   "year_ago": null,
+   "unit": "x"
+  },
+  "Share count": {
+   "value": 384.1,
+   "year_ago": null,
+   "unit": "mn"
+  }
+ },
+ "fc": {
+  "matched": 19,
+  "total": 26,
+  "unmatched": [
+   {
+    "section": "Summary",
+    "text": "4.2%"
+   },
+   {
+    "section": "Summary",
+    "text": "40.0%"
+   },
+   {
+    "section": "Theses",
+    "text": "15%"
+   },
+   {
+    "section": "Theses",
+    "text": "20%"
+   },
+   {
+    "section": "Theses",
+    "text": "50%"
+   },
+   {
+    "section": "Theses",
+    "text": "20%"
+   },
+   {
+    "section": "Theses",
+    "text": "15%"
+   }
+  ]
+ },
+ "sources": {
+  "release": "https://www.sec.gov/Archives/edgar/data/937966/000162828026048235/statutoryinterimreport20.htm",
+  "release_filed": "2026-07-15",
+  "tenq": null
+ }
+}
