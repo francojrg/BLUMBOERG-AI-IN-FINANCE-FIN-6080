@@ -1,0 +1,105 @@
+{
+  "ticker_symbol": "MCO",
+  "fyear": "2025",
+  "save_dir": "../reports/MCO_earnings_multi_claude-haiku-5.5",
+  "headline": "Q3 FY2026: revenue +1% and Corporate Finance -8% as payouts outran free cash flow; margins and FY2026 guidance still hold.",
+  "summary": "Moody's (MCO) reported three quarters of FY2026 that split into a strong first half and a weak third quarter. Q2 revenue rose 15.0% and operating margin reached 47.9% against 43.1% a year earlier [1]. Q3 reversed the revenue trend: revenue rose 1% to $2,023 million, Corporate Finance fell 8% and operating margin fell to 44.8% from 45.7% [1]. Management reaffirmed FY2026 guidance of a 44% to 45% operating margin and $2.7 to $2.9 billion of free cash flow [1]. Tracker statuses at Q3 are: T1 intact, T2 strengthened, T3 weakened, T4 weakened [4]. Capital returns of about $3.1 billion year-to-date exceeded free cash flow of $2.2 billion, and total debt stood at $7,492 million, above the $7.35 billion signpost [1][3]. Consensus expects FY2026 revenue growth of 6.5% and EPS of $16.76, with the EPS estimate 1.2% lower than 90 days ago [3].",
+  "results_commentary": "Q1 FY2026 revenue rose 8.0% to $2,079 million, and operating margin was 44.3% against 44.0% a year earlier [1]. Operating and SG&A expenses rose 8%, which included a one-off international non-income tax reserve of about 3%, so cost growth was close to revenue growth in that quarter [1]. Q2 FY2026 was the strongest quarter: revenue rose 15.0% to $2,185 million, MIS grew 25% and Corporate Finance 27%, operating margin reached 47.9% against 43.1%, and operating and SG&A expenses grew 5% [1]. Q2 also included a $181 million pre-tax divestiture gain that lifts GAAP results, and reported EPS of $4.68 beat the $4.25 estimate by 10.0% [1][3].\n\nQ3 FY2026 is where the picture turned. Revenue rose 1% to $2,023 million, or 0.8% (derived: revenue 2,023 / prior-year revenue 2,007 - 1), and 3% organic constant currency [1]. MIS fell 1% to $1,087 million: Corporate Finance declined 8% to $530 million from $576 million, as high-yield transaction revenue fell 40% and leveraged-loan revenue 27%, while investment-grade revenue rose 18% on AI and hyperscaler financing [1]. MA grew 3% to $936 million, or 8% organic constant currency, with ARR up 8% to $3,688 million [1]. Operating and SG&A expenses rose 2% on technology infrastructure, AI usage costs and higher incentive compensation, partly offset by divestitures [2]. Against 1% revenue growth, this pushed operating margin down to 44.8% from 45.7% [1].\n\nCapital returns outpaced cash generation. Year-to-date to Q3, Moody's returned about $3.1 billion, made up of $2.6 billion of buybacks and $543 million of dividends, against free cash flow of $2,200 million, up 22% [1]. Capital returns equal 142.9% of free cash flow (derived: (buybacks 2,600 + dividends 543) / free cash flow 2,200). Total debt rose to $7,492 million from $7,351 million at year-end, an increase of $141 million (derived: 7,492 - 7,351) [3]. Q3 GAAP EPS of $4.24 rose 18%, helped by a divestiture gain, while adjusted EPS of $4.14 rose 6% and missed the $4.25 estimate by 2.5% [1][3].",
+  "thesis_check": [
+    {
+      "thesis": "T1: Operating leverage keeps margins expanding, because operating and SG&A cost growth stays well below revenue growth.",
+      "signpost": "FY2026 operating margin above 43.4% in the FY2026 10-K (filed about February 2027). Invalidation: below 40.6%, or restructuring rising again without a matching margin gain.",
+      "statuses": {
+        "Q1 FY2026": "intact",
+        "Q2 FY2026": "strengthened",
+        "Q3 FY2026": "intact"
+      },
+      "current_status": "intact",
+      "evidence": "Q1 FY2026 (intact): operating margin 44.3% vs 44.0% a year earlier, with operating and SG&A up 8% including a one-off international non-income tax reserve [1]. Q2 FY2026 (strengthened): operating margin 47.9% vs 43.1%, with operating and SG&A up 5% against revenue up 15%; full-year guidance of 44% to 45% stays above the 43.4% signpost [1]. Q3 FY2026 (intact per tracker record): operating margin 44.8% vs 45.7%, already above the signpost, but operating and SG&A rose 2% against revenue up 1%, so the cost mechanism weakened [1][2].",
+      "from_records": [
+        "Q1 FY2026",
+        "Q2 FY2026",
+        "Q3 FY2026"
+      ]
+    },
+    {
+      "thesis": "T2: The share price assumes growth well above consensus, so at consensus growth the implied return falls short of the cost of capital.",
+      "signpost": "FY2026 revenue growth of at least 9%, matching the FY2025 pace, reported in the FY2026 10-K (about February 2027). Invalidation: FY2026 revenue growth of 12% or more.",
+      "statuses": {
+        "Q1 FY2026": "intact",
+        "Q2 FY2026": "weakened",
+        "Q3 FY2026": "strengthened"
+      },
+      "current_status": "strengthened",
+      "evidence": "Q1 FY2026 (intact): revenue up 8.0% to $2,079 million [1]. Q2 FY2026 (weakened): revenue up 15.0% to $2,185 million, above the 9% pace, and reaffirmed high-single-digit guidance put the 9% signpost at risk [1]. Q3 FY2026 (strengthened per tracker record): revenue up 1% to $2,023 million, 3% organic constant currency, and year-to-date revenue growth of 7.9% [1][3]. Reverse DCF implied growth of 18.5% a year against consensus FY2026 growth of 6.5% [3] makes the gap to the current price still wide.",
+      "from_records": [
+        "Q2 FY2026",
+        "Q3 FY2026"
+      ]
+    },
+    {
+      "thesis": "T3: Deleveraging continues, but payouts near 94% of free cash flow will limit further debt reduction.",
+      "signpost": "FY2026 total debt below $7.35 billion, with buybacks plus dividends at or below free cash flow, in the FY2026 10-K. Invalidation: total debt rising above $7.35 billion, or payouts exceeding free cash flow for a second consecutive year.",
+      "statuses": {
+        "Q1 FY2026": "weakened",
+        "Q2 FY2026": "weakened",
+        "Q3 FY2026": "weakened"
+      },
+      "current_status": "weakened",
+      "evidence": "Q1 FY2026 (weakened): about $1.7 billion returned against quarterly free cash flow of $844 million [1]. Q2 FY2026 (weakened): H1 returns of about $2,500 million were 163% of year-to-date free cash flow (derived: H1 returns 2,500 / year-to-date free cash flow 1,532) [1]. Q3 FY2026 (weakened): year-to-date returns of $3.1 billion exceed free cash flow of $2.2 billion, and total debt of $7,492 million [3] is above the $7.35 billion level in the invalidation condition; if year-end total debt stays above it, the thesis would be broken [1][2][3].",
+      "from_records": [
+        "Q2 FY2026",
+        "Q3 FY2026"
+      ]
+    },
+    {
+      "thesis": "T4: Debt-issuance cyclicality will show up in MIS earnings within a year, so the stock is exposed to a weaker issuance cycle.",
+      "signpost": "Corporate Finance (CFG) revenue growth of at least 5% in FY2026, against 9% in FY2025, reported in the FY2026 10-K. Invalidation: CFG revenue growth at or above 9% in FY2026 even if debt issuance volumes are flat.",
+      "statuses": {
+        "Q1 FY2026": "intact",
+        "Q2 FY2026": "intact",
+        "Q3 FY2026": "weakened"
+      },
+      "current_status": "weakened",
+      "evidence": "Q1 FY2026 (intact): Corporate Finance up 12% [1]. Q2 FY2026 (intact per tracker record): Corporate Finance up 27%, with no sign yet of the cyclical downturn [1]. Q3 FY2026 (weakened): Corporate Finance fell 8% to $530 million from $576 million, with high-yield transaction revenue down 40% and leveraged loans down 27%, against a signpost of at least 5% growth [1][2].",
+      "from_records": [
+        "Q2 FY2026",
+        "Q3 FY2026"
+      ]
+    }
+  ],
+  "risk_update": "Materialised since the annual report: issuance cyclicality reached MIS in Q3 FY2026, when Corporate Finance fell 8% and high-yield and leveraged-loan issuance dropped [1]. Capital returns exceeded free cash flow year-to-date ($3.1 billion against $2.2 billion), and total debt rose to $7,492 million from $7,351 million [1][3]. Operating expense growth (2% in Q3) exceeded revenue growth (1%) [1]. Eased: investment-grade issuance rose 18% on AI and hyperscaler financing, and MA ARR grew 8% to $3,688 million [1]. New items: AI usage and technology infrastructure costs now drive opex [2], and divestiture gains ($181 million in Q2; $115 million non-operating in Q3) lift GAAP EPS [1][2]. The Q3 10-Q reports no material change to the FY2025 risk factors [2]. The earlier thesis log shows different Q2 and Q3 statuses for T1 and T4; this update follows the tracker records, which are binding.",
+  "outlook": "FY2026 guidance was reaffirmed on 2026-10-21: revenue up in the high-single-digit range, operating margin 44% to 45%, free cash flow $2.7 to $2.9 billion, diluted EPS $16.00 to $16.50 and adjusted diluted EPS $16.50 to $17.00 [1]. Consensus FY2026 EPS is $16.76 and revenue growth 6.5%, dated 2026-12-07, after the 10-K [3]. Consensus EPS was cut 1.2% over 90 days and only 1 of 6 analysts raised estimates in the last 30 days [3]. Year-to-date free cash flow of $2.2 billion implies $0.5 to $0.7 billion in Q4 to reach guidance (derived: 2.7 - 2.2 and 2.9 - 2.2), and buybacks of up to $3.0 billion imply up to $0.4 billion in Q4 (derived: 3.0 - 2.6). Watch: Corporate Finance growth in Q4, year-end total debt against $7.35 billion, and the FY2026 10-K payout ratio.",
+  "company_kpis": [
+    {
+      "name": "Operating margin",
+      "unit": "%",
+      "good_direction": "up",
+      "values": {
+        "Q1 FY2026": 44.3,
+        "Q2 FY2026": 47.9,
+        "Q3 FY2026": 44.8
+      },
+      "prior_values": {
+        "Q1 FY2026": 44.0,
+        "Q2 FY2026": 43.1,
+        "Q3 FY2026": 45.7
+      },
+      "source": "[1] earnings releases"
+    },
+    {
+      "name": "Free cash flow margin",
+      "unit": "%",
+      "good_direction": "up",
+      "values": {
+        "Q1 FY2026": 40.6,
+        "Q3 FY2026": 33.0
+      },
+      "prior_values": {
+        "Q1 FY2026": 34.9,
+        "Q3 FY2026": 32.8
+      },
+      "source": "[1] Q1 record and [3] Yahoo Finance; Q2 not disclosed"
+    }
+  ]
+}

@@ -1,0 +1,4932 @@
+{
+  "context_kinds": [
+    "pct",
+    "plain",
+    "multiple"
+  ],
+  "context_matched": 152,
+  "context_match_rate": 0.727,
+  "number_only": [
+    {
+      "kind": "pct",
+      "text": "8.3%",
+      "value": 8.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...for ten years, above 15.7% consensus and 11.7% history  . The 8.3% implied return sits below the 12.3% WACC, so the...",
+      "section": "Key Takeaways",
+      "source": "[2][3] Liquidity and consensus",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "hl": "8.3%",
+        "snippet": "...assuming consensus revenue for two years, growth fading to 2.5% by year 10 and the same margin path yields 8.3% per year (-4.0 percentage points vs the WACC)."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "15.7%",
+      "value": 15.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...growth for ten years in an illustrative reverse DCF, against 15.7% FY2026 consensus growth and an 11.7% three-year...",
+      "section": "Investment Summary",
+      "source": "[2] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "EBITDA Margin 2023: 15.6%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "8.3%",
+      "value": 8.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...and an 11.7% three-year historical CAGR  . The implied return of 8.3% sits 4.0 percentage points below the 12.3% WACC...",
+      "section": "Investment Summary",
+      "source": "[2][3] Liquidity and consensus",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "hl": "8.3%",
+        "snippet": "...assuming consensus revenue for two years, growth fading to 2.5% by year 10 and the same margin path yields 8.3% per year (-4.0 percentage points vs the WACC)."
+      }
+    },
+    {
+      "kind": "multiple",
+      "text": "19.9x",
+      "value": 19.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...12.3% WACC (derived: 8.3 - 12.3)  . At $254.88 the stock trades at 19.9x consensus FY2026 EPS of $12.80  .  Main risks...",
+      "section": "Investment Summary",
+      "source": "[2][3] Liquidity and consensus",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "hl": "19.9",
+        "snippet": "...million to $837,435.0 million, 57 analysts), growth +15.7%; EPS $12.80 (range $12.04 to $13.08); forward P/E 19.9x; EV/Sales 3.5x"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "4.0",
+      "value": 4.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...11.7% three-year historical CAGR  . The implied return of 8.3% sits 4.0 percentage points below the 12.3% WACC (derived:...",
+      "section": "Investment Summary",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "4)",
+        "snippet": "...either directly or in collaboration with other retailers, including through artificial intelligence; (4) companies that provide e-commerce services, including website development and hosting, omnichannel sales,..."
+      },
+      "has_formula": true
+    },
+    {
+      "kind": "plain",
+      "text": "8.3",
+      "value": 8.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...of 8.3% sits 4.0 percentage points below the 12.3% WACC (derived: 8.3 - 12.3)  . At $254.88 the stock trades at 19.9x...",
+      "section": "Investment Summary",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "8.3 billion",
+        "snippet": "...Cash paid for U.S. (federal and state) and foreign income taxes (net of refunds) totaled $12.3 billion and $8.3 billion for 2024 and 2025. We expect the 2025 Tax Act to have a similar effect on our cash taxes in 2026. See Item 8..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "12.3",
+      "value": 12.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...sits 4.0 percentage points below the 12.3% WACC (derived: 8.3 - 12.3)  . At $254.88 the stock trades at 19.9x...",
+      "section": "Investment Summary",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "12.3 billion",
+        "snippet": "...taxes in 2025. Cash paid for U.S. (federal and state) and foreign income taxes (net of refunds) totaled $12.3 billion and $8.3 billion for 2024 and 2025. We expect the 2025 Tax Act to have a similar effect on our cash taxes in..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "23%",
+      "value": 23.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...$426.3 billion, or 59% of net sales, International $161.9 billion (23%) and AWS $128.7 billion (18%), which grew...",
+      "section": "Business Overview",
+      "source": "[2] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "EBITDA Margin 2025: 23.1%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "6.9%",
+      "value": 6.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...place from revenue. North America earned an operating margin of 6.9% (derived: operating income 29,619 / net sales...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "7 %",
+        "snippet": "...4,639 Total operating expenses $ 569,366 $ 636,949 Year-over-year Percentage Growth (Decline): Cost of sales 7 % 9 % Fulfillment 9 11 Technology and infrastructure 3 23 Sales and marketing (1) 7 General and administrative..."
+      },
+      "has_formula": true
+    },
+    {
+      "kind": "pct",
+      "text": "23%",
+      "value": 23.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...cost pressure came first. Technology and infrastructure costs rose 23% to $108.5 billion, while cost of sales grew 9.2%...",
+      "section": "Operating Results",
+      "source": "[2] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "EBITDA Margin 2025: 23.1%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "6.9%",
+      "value": 6.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...operating income rose 18.6% to $29.6 billion, lifting its margin to 6.9% from 6.4%  . International's operating income...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "7 %",
+        "snippet": "...4,639 Total operating expenses $ 569,366 $ 636,949 Year-over-year Percentage Growth (Decline): Cost of sales 7 % 9 % Fulfillment 9 11 Technology and infrastructure 3 23 Sales and marketing (1) 7 General and administrative..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "43.7%",
+      "value": 43.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...assets rose to $818.0 billion from $624.9 billion, and equity rose 43.7% to $411.1 billion  . The equity ratio improved...",
+      "section": "Operating Results",
+      "source": "[2] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Gross Margin 2022: 43.8%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "50.3%",
+      "value": 50.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...equity rose 43.7% to $411.1 billion  . The equity ratio improved to 50.3% (derived: equity 411,065 / total assets 818,042)...",
+      "section": "Operating Results",
+      "source": "[2] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Gross Margin 2025: 50.3%"
+      },
+      "has_formula": true
+    },
+    {
+      "kind": "multiple",
+      "text": "1.06x",
+      "value": 1.06,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...billion a year earlier  . The current ratio was 1.05x, flat against 1.06x  . Net property and equipment rose 34.8% to...",
+      "section": "Operating Results",
+      "source": "[2] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "FCF Conversion 2023: 1.06"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "6.9%",
+      "value": 6.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...against segment margins: a sustained fall below North America's 6.9% or AWS's 35.4% would show pressure reaching the...",
+      "section": "Risk Assessment",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "7 %",
+        "snippet": "...4,639 Total operating expenses $ 569,366 $ 636,949 Year-over-year Percentage Growth (Decline): Cost of sales 7 % 9 % Fulfillment 9 11 Technology and infrastructure 3 23 Sales and marketing (1) 7 General and administrative..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "68.8%",
+      "value": 68.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...sits between Walmart's 24.9% and Alphabet's 59.7%, and Microsoft's 68.8% is the highest  . Its EBITDA margin of 23.1% is...",
+      "section": "Competitors Analysis",
+      "source": "[4] Peer data",
+      "context_ok": false,
+      "evidence": {
+        "source": "[4] Peer data",
+        "origin": null,
+        "hl": null,
+        "snippet": "MSFT Gross Margin 2025: 68.8%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "55.2%",
+      "value": 55.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...above Walmart's 6.2% but below Alphabet's 44.9% and Microsoft's 55.2%  . Return on invested capital of 16.8% is level...",
+      "section": "Competitors Analysis",
+      "source": "[4] Peer data",
+      "context_ok": false,
+      "evidence": {
+        "source": "[4] Peer data",
+        "origin": null,
+        "hl": null,
+        "snippet": "MSFT EBITDA Margin 2025: 55.2%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "16.8%",
+      "value": 16.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...44.9% and Microsoft's 55.2%  . Return on invested capital of 16.8% is level with Walmart's 17.1% and below...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "ROIC 2025: 16.8%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "17.1%",
+      "value": 17.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": ".... Return on invested capital of 16.8% is level with Walmart's 17.1% and below Alphabet's 28.7% and Microsoft's...",
+      "section": "Competitors Analysis",
+      "source": "[4] Peer data",
+      "context_ok": false,
+      "evidence": {
+        "source": "[4] Peer data",
+        "origin": null,
+        "hl": null,
+        "snippet": "WMT ROIC 2025: 17.1%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "28.7%",
+      "value": 28.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...capital of 16.8% is level with Walmart's 17.1% and below Alphabet's 28.7% and Microsoft's 26.8%, and it fell from 18.1% in...",
+      "section": "Competitors Analysis",
+      "source": "[4] Peer data",
+      "context_ok": false,
+      "evidence": {
+        "source": "[4] Peer data",
+        "origin": null,
+        "hl": null,
+        "snippet": "GOOGL ROIC 2025: 28.7%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "26.8%",
+      "value": 26.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...with Walmart's 17.1% and below Alphabet's 28.7% and Microsoft's 26.8%, and it fell from 18.1% in 2024  . The largest...",
+      "section": "Competitors Analysis",
+      "source": "[4] Peer data",
+      "context_ok": false,
+      "evidence": {
+        "source": "[4] Peer data",
+        "origin": null,
+        "hl": null,
+        "snippet": "MSFT ROIC 2025: 26.8%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "18.1%",
+      "value": 18.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...and below Alphabet's 28.7% and Microsoft's 26.8%, and it fell from 18.1% in 2024  . The largest gap is cash conversion:...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "ROIC 2024: 18.1%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "4.7%",
+      "value": 4.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...be reproduced from free cash flow divided by EBITDA, which gives 4.7% (derived: FCF 7,695 / EBITDA 165,341)  . The...",
+      "section": "Competitors Analysis",
+      "source": "[4] Peer data",
+      "context_ok": false,
+      "evidence": {
+        "source": "[4] Peer data",
+        "origin": null,
+        "hl": null,
+        "snippet": "WMT Revenue Growth 2026: 4.7%"
+      },
+      "has_formula": true
+    },
+    {
+      "kind": "plain",
+      "text": "0.70",
+      "value": 0.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...as 0.10 in 2025, against 0.65 for Walmart, 0.55 for Alphabet and 0.70 for Microsoft  . The data does not define this...",
+      "section": "Competitors Analysis",
+      "source": "[4] Peer data",
+      "context_ok": false,
+      "evidence": {
+        "source": "[4] Peer data",
+        "origin": null,
+        "hl": null,
+        "snippet": "MSFT FCF Conversion 2025: 0.7"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "19.96",
+      "value": 19.96,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...Amazon's 2025 multiple of 15.38 is the lowest of the four, against 19.96 for Walmart, 21.1 for Alphabet and 23.98 for...",
+      "section": "Competitors Analysis",
+      "source": "[4] Peer data",
+      "context_ok": false,
+      "evidence": {
+        "source": "[4] Peer data",
+        "origin": null,
+        "hl": null,
+        "snippet": "WMT EV/EBITDA 2025: 19.96"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "21.1",
+      "value": 21.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...of 15.38 is the lowest of the four, against 19.96 for Walmart, 21.1 for Alphabet and 23.98 for Microsoft  . The...",
+      "section": "Competitors Analysis",
+      "source": "[4] Peer data",
+      "context_ok": false,
+      "evidence": {
+        "source": "[4] Peer data",
+        "origin": null,
+        "hl": null,
+        "snippet": "GOOGL EV/EBITDA 2025: 21.1"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "23.98",
+      "value": 23.98,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...of the four, against 19.96 for Walmart, 21.1 for Alphabet and 23.98 for Microsoft  . The discount is consistent with...",
+      "section": "Competitors Analysis",
+      "source": "[4] Peer data",
+      "context_ok": false,
+      "evidence": {
+        "source": "[4] Peer data",
+        "origin": null,
+        "hl": null,
+        "snippet": "MSFT EV/EBITDA 2025: 23.98"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "6.9%",
+      "value": 6.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...keep improving as fulfilment scale grows. North America margin 6.9% vs 6.4%; International 2.9% vs 2.7%  . North...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "7 %",
+        "snippet": "...4,639 Total operating expenses $ 569,366 $ 636,949 Year-over-year Percentage Growth (Decline): Cost of sales 7 % 9 % Fulfillment 9 11 Technology and infrastructure 3 23 Sales and marketing (1) 7 General and administrative..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "7.0%",
+      "value": 7.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...International 2.9% vs 2.7%  . North America operating margin above 7.0% in the FY2026     . North America margin flat or...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "7 %",
+        "snippet": "...4,639 Total operating expenses $ 569,366 $ 636,949 Year-over-year Percentage Growth (Decline): Cost of sales 7 % 9 % Fulfillment 9 11 Technology and infrastructure 3 23 Sales and marketing (1) 7 General and administrative..."
+      }
+    }
+  ],
+  "total_claims": 209,
+  "matched": 181,
+  "match_rate": 0.866,
+  "by_kind": {
+    "money": {
+      "total": 70,
+      "matched": 70,
+      "context_matched": 70
+    },
+    "pct": {
+      "total": 87,
+      "matched": 60,
+      "context_matched": 40
+    },
+    "multiple": {
+      "total": 4,
+      "matched": 3,
+      "context_matched": 1
+    },
+    "plain": {
+      "total": 48,
+      "matched": 48,
+      "context_matched": 41
+    }
+  },
+  "by_source": {
+    "[1] 10-K": 87,
+    "[2] Yahoo Finance": 46,
+    "[2][3] Liquidity and consensus": 19,
+    "[4] Peer data": 20,
+    "Calculated from sourced figures (formula checked)": 9
+  },
+  "derivations": [
+    {
+      "claim": "4.0",
+      "formula": "8.3 - 12.3",
+      "computed": 4.0,
+      "ok": true,
+      "note": "",
+      "section": "Investment Summary",
+      "inputs_found": true
+    },
+    {
+      "claim": "12.4%",
+      "formula": "net sales 716,924 / prior-year net sales 637,959 - 1",
+      "computed": 12.38,
+      "ok": true,
+      "note": "",
+      "section": "Business Overview",
+      "inputs_found": true
+    },
+    {
+      "claim": "57.0%",
+      "formula": "AWS operating income 45,606 / consolidated operating income 79,975",
+      "computed": 57.03,
+      "ok": true,
+      "note": "",
+      "section": "Business Overview",
+      "inputs_found": true
+    },
+    {
+      "claim": "6.9%",
+      "formula": "operating income 29,619 / net sales 426,305",
+      "computed": 6.95,
+      "ok": true,
+      "note": "",
+      "section": "Business Overview",
+      "inputs_found": true
+    },
+    {
+      "claim": "2.9%",
+      "formula": "operating income 4,750 / net sales 161,894",
+      "computed": 2.93,
+      "ok": true,
+      "note": "",
+      "section": "Business Overview",
+      "inputs_found": true
+    },
+    {
+      "claim": "35.4%",
+      "formula": "operating income 45,606 / net sales 128,725",
+      "computed": 35.43,
+      "ok": true,
+      "note": "",
+      "section": "Business Overview",
+      "inputs_found": true
+    },
+    {
+      "claim": "37.0%",
+      "formula": "operating income 39,834 / net sales 107,556",
+      "computed": 37.04,
+      "ok": true,
+      "note": "",
+      "section": "Business Overview",
+      "inputs_found": true
+    },
+    {
+      "claim": "9.2%",
+      "formula": "cost of sales 356,414 / prior-year cost of sales 326,288 - 1",
+      "computed": 9.23,
+      "ok": true,
+      "note": "",
+      "section": "Operating Results",
+      "inputs_found": true
+    },
+    {
+      "claim": "48.9%",
+      "formula": "gross profit 360,510 / revenue 716,924; prior-year: gross profit 311,671 / revenue 637,959",
+      "computed": null,
+      "ok": null,
+      "note": "formula not readable (needs two named inputs and + - * /)",
+      "section": "Operating Results",
+      "inputs_found": true
+    },
+    {
+      "claim": "10.8%",
+      "formula": "operating income 79,975 / revenue 716,924; prior-year: operating income 68,593 / revenue 637,959",
+      "computed": null,
+      "ok": null,
+      "note": "formula not readable (needs two named inputs and + - * /)",
+      "section": "Operating Results",
+      "inputs_found": true
+    },
+    {
+      "claim": "50.3%",
+      "formula": "equity 411,065 / total assets 818,042",
+      "computed": 50.25,
+      "ok": true,
+      "note": "",
+      "section": "Operating Results",
+      "inputs_found": true
+    },
+    {
+      "claim": "45.8%",
+      "formula": "equity 285,970 / total assets 624,894",
+      "computed": 45.76,
+      "ok": true,
+      "note": "",
+      "section": "Operating Results",
+      "inputs_found": true
+    },
+    {
+      "claim": "65.1%",
+      "formula": "capex 128.3 / prior-year capex 77.7 - 1",
+      "computed": 65.12,
+      "ok": true,
+      "note": "",
+      "section": "Operating Results",
+      "inputs_found": true
+    },
+    {
+      "claim": "70.7%",
+      "formula": "free cash flow 11,194 / prior-year 38,219 - 1",
+      "computed": 70.71,
+      "ok": true,
+      "note": "",
+      "section": "Operating Results",
+      "inputs_found": true
+    },
+    {
+      "claim": "77.8%",
+      "formula": "total debt 271,949 / 152,987 - 1",
+      "computed": 77.76,
+      "ok": true,
+      "note": "",
+      "section": "Risk Assessment",
+      "inputs_found": true
+    },
+    {
+      "claim": "4.7%",
+      "formula": "FCF 7,695 / EBITDA 165,341",
+      "computed": 4.65,
+      "ok": true,
+      "note": "",
+      "section": "Competitors Analysis",
+      "inputs_found": true
+    },
+    {
+      "claim": "33.5%",
+      "formula": "EBITDA 165,341 / prior-year EBITDA 123,815 - 1",
+      "computed": 33.54,
+      "ok": true,
+      "note": "",
+      "section": "Competitors Analysis",
+      "inputs_found": true
+    }
+  ],
+  "derived_summary": {
+    "formulas": 17,
+    "correct": 15,
+    "wrong": 0,
+    "unreadable": 2,
+    "inputs_missing": 0,
+    "accepted_by_formula": 9,
+    "unsourced_without_formula": 27
+  },
+  "unmatched": [
+    {
+      "kind": "pct",
+      "text": "70.7%",
+      "value": 70.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...conversion must recover for the case to hold: free cash flow fell 70.7% to $11.2 billion as capex rose  . AWS remains...",
+      "section": "Key Takeaways",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "35.4%",
+      "value": 35.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...rose  . AWS remains the profit engine, but its margin slipped to 35.4%; the case needs it stable as capex rises  ....",
+      "section": "Key Takeaways",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "11.2%",
+      "value": 11.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...profit rose faster than its sales. Operating margin reached 11.2% from 10.8% as revenue grew 12.4% to $716.9...",
+      "section": "Investment Summary",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "10.8%",
+      "value": 10.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...rose faster than its sales. Operating margin reached 11.2% from 10.8% as revenue grew 12.4% to $716.9 billion  . Free...",
+      "section": "Investment Summary",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "70.7%",
+      "value": 70.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...grew 12.4% to $716.9 billion  . Free cash flow, however, fell 70.7% to $11.2 billion as cash capex rose to $128.3...",
+      "section": "Investment Summary",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "35.4%",
+      "value": 35.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...from $77.7 billion  . AWS grew 20% but its operating margin fell to 35.4% from 37.0%  .  Valuation asks more than the...",
+      "section": "Investment Summary",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "37.0%",
+      "value": 37.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...billion  . AWS grew 20% but its operating margin fell to 35.4% from 37.0%  .  Valuation asks more than the business has...",
+      "section": "Investment Summary",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "57.0%",
+      "value": 57.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...grew fastest at 20%  . AWS's $45.6 billion of operating income was 57.0% of consolidated operating income of $80.0...",
+      "section": "Business Overview",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "11.2%",
+      "value": 11.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...profit 311,671 / revenue 637,959), and operating margin rose to 11.2% from 10.8% (derived: operating income 79,975 /...",
+      "section": "Operating Results",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "10.8%",
+      "value": 10.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...311,671 / revenue 637,959), and operating margin rose to 11.2% from 10.8% (derived: operating income 79,975 / revenue...",
+      "section": "Operating Results",
+      "source": null,
+      "context_ok": null,
+      "has_formula": true
+    },
+    {
+      "kind": "pct",
+      "text": "18.6%",
+      "value": 18.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...$18.4 billion in Q1 2025  .  North America's operating income rose 18.6% to $29.6 billion, lifting its margin to 6.9%...",
+      "section": "Operating Results",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "25.3%",
+      "value": 25.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...margin to 6.9% from 6.4%  . International's operating income rose 25.3% to $4.75 billion, and currency added $903...",
+      "section": "Operating Results",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "14.5%",
+      "value": 14.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...currency added $903 million to it  . AWS's operating income rose 14.5% to $45.6 billion while its margin fell to 35.4%...",
+      "section": "Operating Results",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "35.4%",
+      "value": 35.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...income rose 14.5% to $45.6 billion while its margin fell to 35.4% from 37.0%  . That gap is the central operating...",
+      "section": "Operating Results",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "37.0%",
+      "value": 37.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...rose 14.5% to $45.6 billion while its margin fell to 35.4% from 37.0%  . That gap is the central operating question:...",
+      "section": "Operating Results",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "34.8%",
+      "value": 34.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...was 1.05x, flat against 1.06x  . Net property and equipment rose 34.8% to $443.1 billion  . Operating cash flow rose...",
+      "section": "Operating Results",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "20.4%",
+      "value": 20.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...equipment rose 34.8% to $443.1 billion  . Operating cash flow rose 20.4% to $139.5 billion, but cash capital expenditures...",
+      "section": "Operating Results",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "multiple",
+      "text": "1.05x",
+      "value": 1.05,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...against $130.9 billion a year earlier  . The current ratio was 1.05x, flat against 1.06x  . Net property and...",
+      "section": "Operating Results",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "70.7%",
+      "value": 70.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...cash flow of $139.5 billion, but free cash flow still fell 70.7% to $11.2 billion  . The      expects higher...",
+      "section": "Risk Assessment",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "35.4%",
+      "value": 35.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...margins: a sustained fall below North America's 6.9% or AWS's 35.4% would show pressure reaching the core business  .",
+      "section": "Risk Assessment",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "35.4%",
+      "value": 35.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...AWS stays the main source of operating profit. AWS operating margin 35.4% vs 37.0% in 2024; AWS produced 57.0% of 2025...",
+      "section": "Investment Thesis",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "37.0%",
+      "value": 37.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...the main source of operating profit. AWS operating margin 35.4% vs 37.0% in 2024; AWS produced 57.0% of 2025 operating...",
+      "section": "Investment Thesis",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "57.0%",
+      "value": 57.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...profit. AWS operating margin 35.4% vs 37.0% in 2024; AWS produced 57.0% of 2025 operating income  . AWS operating margin...",
+      "section": "Investment Thesis",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "35%",
+      "value": 35.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...57.0% of 2025 operating income  . AWS operating margin at or above 35% in each 2026 quarter reported. AWS margin below...",
+      "section": "Investment Thesis",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "33%",
+      "value": 33.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...at or above 35% in each 2026 quarter reported. AWS margin below 33% in any 2026 quarter, or AWS growth falling below...",
+      "section": "Investment Thesis",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "70.7%",
+      "value": 70.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...to operating cash flow. 2025 free cash flow $11.2 billion, down 70.7%; capex $128.3 billion vs operating cash flow...",
+      "section": "Investment Thesis",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "2.9%",
+      "value": 2.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...scale grows. North America margin 6.9% vs 6.4%; International 2.9% vs 2.7%  . North America operating margin above...",
+      "section": "Investment Thesis",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "2.7%",
+      "value": 2.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...grows. North America margin 6.9% vs 6.4%; International 2.9% vs 2.7%  . North America operating margin above 7.0% in...",
+      "section": "Investment Thesis",
+      "source": null,
+      "context_ok": null
+    }
+  ],
+  "name_issues": [],
+  "claims": [
+    {
+      "kind": "money",
+      "text": "$11.2 billion",
+      "value": 11.2,
+      "unit": "billion",
+      "money_mn": 11200.0,
+      "decimals": 1,
+      "context": "...must recover for the case to hold: free cash flow fell 70.7% to $11.2 billion as capex rose  . AWS remains the profit engine,...",
+      "section": "Key Takeaways",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "11,194",
+        "snippet": "...and equipment, net of proceeds from sales and incentives (77,658) (128,320) Free cash flow $ 38,219 $ 11,194 Net cash provided by (used in) investing activities $ (94,342) $ (142,545) Net cash provided by (used in)..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "70.7%",
+      "value": 70.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...conversion must recover for the case to hold: free cash flow fell 70.7% to $11.2 billion as capex rose  . AWS remains...",
+      "section": "Key Takeaways",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "35.4%",
+      "value": 35.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...rose  . AWS remains the profit engine, but its margin slipped to 35.4%; the case needs it stable as capex rises  ....",
+      "section": "Key Takeaways",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "19.0%",
+      "value": 19.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...the case needs it stable as capex rises  . Valuation requires 19.0% revenue growth for ten years, above 15.7%...",
+      "section": "Key Takeaways",
+      "source": "[2][3] Liquidity and consensus",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": "19.0%",
+        "snippet": "- The current enterprise value of $2,942,775.1 million implies revenue growth of 19.0% per year for 10 years (FY2025 revenue $716,924.0 million -> about $4,084,111.7 million in FY2035), assuming..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "15.7%",
+      "value": 15.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": ".... Valuation requires 19.0% revenue growth for ten years, above 15.7% consensus and 11.7% history  . The 8.3% implied...",
+      "section": "Key Takeaways",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": "15.7%",
+        "snippet": "- FY2026E: revenue $829,231.8 million (range $824,285.0 million to $837,435.0 million, 57 analysts), growth +15.7%; EPS $12.80 (range $12.04 to $13.08); forward P/E 19.9x; EV/Sales 3.5x"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "11.7%",
+      "value": 11.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...19.0% revenue growth for ten years, above 15.7% consensus and 11.7% history  . The 8.3% implied return sits below...",
+      "section": "Key Takeaways",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": null,
+        "snippet": "Revenue Growth 2023: 11.8%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "8.3%",
+      "value": 8.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...for ten years, above 15.7% consensus and 11.7% history  . The 8.3% implied return sits below the 12.3% WACC, so the...",
+      "section": "Key Takeaways",
+      "source": "[2][3] Liquidity and consensus",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "hl": "8.3%",
+        "snippet": "...assuming consensus revenue for two years, growth fading to 2.5% by year 10 and the same margin path yields 8.3% per year (-4.0 percentage points vs the WACC)."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "12.3%",
+      "value": 12.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...and 11.7% history  . The 8.3% implied return sits below the 12.3% WACC, so the price already assumes successful...",
+      "section": "Key Takeaways",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "context_words": [
+          "wacc"
+        ],
+        "hl": "12.3%",
+        "snippet": "...million in FY2035), assuming the free cash flow margin moves from 1.1% to 15.0% by year 10, a WACC of 12.3% (10y US Treasury (^TNX) 5.0% + beta 1.46 x 5.0% equity risk premium) and 2.5% terminal growth."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$716.9 billion",
+      "value": 716.9,
+      "unit": "billion",
+      "money_mn": 716900.0,
+      "decimals": 1,
+      "context": "...Operating margin reached 11.2% from 10.8% as revenue grew 12.4% to $716.9 billion  . Free cash flow, however, fell 70.7% to $11.2...",
+      "section": "Investment Summary",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "716,924",
+        "snippet": "...North America $ 387,497 $ 426,305 International 142,906 161,894 AWS 107,556 128,725 Consolidated $ 637,959 $ 716,924 Year-over-year Percentage Growth: North America 10 % 10 % International 9 13 AWS 19 20 Consolidated 11 12..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$11.2 billion",
+      "value": 11.2,
+      "unit": "billion",
+      "money_mn": 11200.0,
+      "decimals": 1,
+      "context": "...12.4% to $716.9 billion  . Free cash flow, however, fell 70.7% to $11.2 billion as cash capex rose to $128.3 billion from $77.7...",
+      "section": "Investment Summary",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "11,194",
+        "snippet": "...and equipment, net of proceeds from sales and incentives (77,658) (128,320) Free cash flow $ 38,219 $ 11,194 Net cash provided by (used in) investing activities $ (94,342) $ (142,545) Net cash provided by (used in)..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$128.3 billion",
+      "value": 128.3,
+      "unit": "billion",
+      "money_mn": 128300.00000000001,
+      "decimals": 1,
+      "context": "...flow, however, fell 70.7% to $11.2 billion as cash capex rose to $128.3 billion from $77.7 billion  . AWS grew 20% but its...",
+      "section": "Investment Summary",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "128.3 billion",
+        "snippet": "...of marketable securities and cash capital expenditures. Cash capital expenditures were $77.7 billion, and $128.3 billion in 2024 and 2025, which primarily reflect investments in technology infrastructure (the majority of which is..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$77.7 billion",
+      "value": 77.7,
+      "unit": "billion",
+      "money_mn": 77700.0,
+      "decimals": 1,
+      "context": "...70.7% to $11.2 billion as cash capex rose to $128.3 billion from $77.7 billion  . AWS grew 20% but its operating margin fell to...",
+      "section": "Investment Summary",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "77.7 billion",
+        "snippet": "...and maturities of marketable securities and cash capital expenditures. Cash capital expenditures were $77.7 billion, and $128.3 billion in 2024 and 2025, which primarily reflect investments in technology infrastructure (the..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$254.88",
+      "value": 254.88,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...percentage points below the 12.3% WACC (derived: 8.3 - 12.3)  . At $254.88 the stock trades at 19.9x consensus FY2026 EPS...",
+      "section": "Investment Summary",
+      "source": "[2][3] Liquidity and consensus",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "hl": "254.98",
+        "snippet": "- Forward multiples use the current share price of $254.98 and the current enterprise value. EPS methodology: gaap."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$12.80",
+      "value": 12.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": ".... At $254.88 the stock trades at 19.9x consensus FY2026 EPS of $12.80  .  Main risks are capex that outruns cash flow,...",
+      "section": "Investment Summary",
+      "source": "[2][3] Liquidity and consensus",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "hl": "12.80",
+        "snippet": "...$829,231.8 million (range $824,285.0 million to $837,435.0 million, 57 analysts), growth +15.7%; EPS $12.80 (range $12.04 to $13.08); forward P/E 19.9x; EV/Sales 3.5x"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "11.2%",
+      "value": 11.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...profit rose faster than its sales. Operating margin reached 11.2% from 10.8% as revenue grew 12.4% to $716.9...",
+      "section": "Investment Summary",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "10.8%",
+      "value": 10.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...rose faster than its sales. Operating margin reached 11.2% from 10.8% as revenue grew 12.4% to $716.9 billion  . Free...",
+      "section": "Investment Summary",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "12.4%",
+      "value": 12.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...sales. Operating margin reached 11.2% from 10.8% as revenue grew 12.4% to $716.9 billion  . Free cash flow, however,...",
+      "section": "Investment Summary",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": null,
+        "snippet": "Revenue Growth 2025: 12.4%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "70.7%",
+      "value": 70.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...grew 12.4% to $716.9 billion  . Free cash flow, however, fell 70.7% to $11.2 billion as cash capex rose to $128.3...",
+      "section": "Investment Summary",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "20%",
+      "value": 20.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...as cash capex rose to $128.3 billion from $77.7 billion  . AWS grew 20% but its operating margin fell to 35.4% from...",
+      "section": "Investment Summary",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "aws"
+        ],
+        "hl": "20%",
+        "snippet": "AWS sales increased 20% in 2025, compared to the prior year. The sales growth primarily reflects increased customer usage, partially..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "35.4%",
+      "value": 35.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...from $77.7 billion  . AWS grew 20% but its operating margin fell to 35.4% from 37.0%  .  Valuation asks more than the...",
+      "section": "Investment Summary",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "37.0%",
+      "value": 37.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...billion  . AWS grew 20% but its operating margin fell to 35.4% from 37.0%  .  Valuation asks more than the business has...",
+      "section": "Investment Summary",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "19.0%",
+      "value": 19.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...the business has delivered. The current enterprise value implies 19.0% annual revenue growth for ten years in an...",
+      "section": "Investment Summary",
+      "source": "[2][3] Liquidity and consensus",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "context_words": [
+          "imply",
+          "value",
+          "enterprise",
+          "revenue"
+        ],
+        "hl": "19.0%",
+        "snippet": "- The current enterprise value of $2,942,775.1 million implies revenue growth of 19.0% per year for 10 years (FY2025 revenue $716,924.0 million -> about $4,084,111.7 million in FY2035), assuming..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "15.7%",
+      "value": 15.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...growth for ten years in an illustrative reverse DCF, against 15.7% FY2026 consensus growth and an 11.7% three-year...",
+      "section": "Investment Summary",
+      "source": "[2] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "EBITDA Margin 2023: 15.6%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "11.7%",
+      "value": 11.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...reverse DCF, against 15.7% FY2026 consensus growth and an 11.7% three-year historical CAGR  . The implied return...",
+      "section": "Investment Summary",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "context_words": [
+          "cagr",
+          "historical"
+        ],
+        "hl": "11.7%",
+        "snippet": "- For comparison: historical 3-year revenue CAGR 11.7%. Compare the implied growth with the consensus growth above and with the historical growth. This is a..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "8.3%",
+      "value": 8.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...and an 11.7% three-year historical CAGR  . The implied return of 8.3% sits 4.0 percentage points below the 12.3% WACC...",
+      "section": "Investment Summary",
+      "source": "[2][3] Liquidity and consensus",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "hl": "8.3%",
+        "snippet": "...assuming consensus revenue for two years, growth fading to 2.5% by year 10 and the same margin path yields 8.3% per year (-4.0 percentage points vs the WACC)."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "12.3%",
+      "value": 12.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": ".... The implied return of 8.3% sits 4.0 percentage points below the 12.3% WACC (derived: 8.3 - 12.3)  . At $254.88 the...",
+      "section": "Investment Summary",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "context_words": [
+          "wacc"
+        ],
+        "hl": "12.3%",
+        "snippet": "...million in FY2035), assuming the free cash flow margin moves from 1.1% to 15.0% by year 10, a WACC of 12.3% (10y US Treasury (^TNX) 5.0% + beta 1.46 x 5.0% equity risk premium) and 2.5% terminal growth."
+      }
+    },
+    {
+      "kind": "multiple",
+      "text": "19.9x",
+      "value": 19.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...12.3% WACC (derived: 8.3 - 12.3)  . At $254.88 the stock trades at 19.9x consensus FY2026 EPS of $12.80  .  Main risks...",
+      "section": "Investment Summary",
+      "source": "[2][3] Liquidity and consensus",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "hl": "19.9",
+        "snippet": "...million to $837,435.0 million, 57 analysts), growth +15.7%; EPS $12.80 (range $12.04 to $13.08); forward P/E 19.9x; EV/Sales 3.5x"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "4.0",
+      "value": 4.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...11.7% three-year historical CAGR  . The implied return of 8.3% sits 4.0 percentage points below the 12.3% WACC (derived:...",
+      "section": "Investment Summary",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "4)",
+        "snippet": "...either directly or in collaboration with other retailers, including through artificial intelligence; (4) companies that provide e-commerce services, including website development and hosting, omnichannel sales,..."
+      },
+      "has_formula": true
+    },
+    {
+      "kind": "plain",
+      "text": "8.3",
+      "value": 8.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...of 8.3% sits 4.0 percentage points below the 12.3% WACC (derived: 8.3 - 12.3)  . At $254.88 the stock trades at 19.9x...",
+      "section": "Investment Summary",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "8.3 billion",
+        "snippet": "...Cash paid for U.S. (federal and state) and foreign income taxes (net of refunds) totaled $12.3 billion and $8.3 billion for 2024 and 2025. We expect the 2025 Tax Act to have a similar effect on our cash taxes in 2026. See Item 8..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "12.3",
+      "value": 12.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...sits 4.0 percentage points below the 12.3% WACC (derived: 8.3 - 12.3)  . At $254.88 the stock trades at 19.9x...",
+      "section": "Investment Summary",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "12.3 billion",
+        "snippet": "...taxes in 2025. Cash paid for U.S. (federal and state) and foreign income taxes (net of refunds) totaled $12.3 billion and $8.3 billion for 2024 and 2025. We expect the 2025 Tax Act to have a similar effect on our cash taxes in..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$716.9 billion",
+      "value": 716.9,
+      "unit": "billion",
+      "money_mn": 716900.0,
+      "decimals": 1,
+      "context": "Amazon.com, Inc. (AMZN) reported 2025 net sales of $716.9 billion, up 12.4% (derived: net sales 716,924 /...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "716,924",
+        "snippet": "...North America $ 387,497 $ 426,305 International 142,906 161,894 AWS 107,556 128,725 Consolidated $ 637,959 $ 716,924 Year-over-year Percentage Growth: North America 10 % 10 % International 9 13 AWS 19 20 Consolidated 11 12..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$638.0 billion",
+      "value": 638.0,
+      "unit": "billion",
+      "money_mn": 638000.0,
+      "decimals": 1,
+      "context": "...net sales 716,924 / prior-year net sales 637,959 - 1) from $638.0 billion in 2024  . It sells through online and physical...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "637,959",
+        "snippet": "...Sales: North America $ 387,497 $ 426,305 International 142,906 161,894 AWS 107,556 128,725 Consolidated $ 637,959 $ 716,924 Year-over-year Percentage Growth: North America 10 % 10 % International 9 13 AWS 19 20 Consolidated..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$426.3 billion",
+      "value": 426.3,
+      "unit": "billion",
+      "money_mn": 426300.0,
+      "decimals": 1,
+      "context": "...Web Services (AWS) for cloud computing  . North America generated $426.3 billion, or 59% of net sales, International $161.9...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "426,305",
+        "snippet": "Year Ended December 31, 2024 2025 Net Sales: North America $ 387,497 $ 426,305 International 142,906 161,894 AWS 107,556 128,725 Consolidated $ 637,959 $ 716,924 Year-over-year Percentage..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$161.9 billion",
+      "value": 161.9,
+      "unit": "billion",
+      "money_mn": 161900.0,
+      "decimals": 1,
+      "context": "...generated $426.3 billion, or 59% of net sales, International $161.9 billion (23%) and AWS $128.7 billion (18%), which grew...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "161,894",
+        "snippet": "Year Ended December 31, 2024 2025 Net Sales: North America $ 387,497 $ 426,305 International 142,906 161,894 AWS 107,556 128,725 Consolidated $ 637,959 $ 716,924 Year-over-year Percentage Growth: North America 10 % 10..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$128.7 billion",
+      "value": 128.7,
+      "unit": "billion",
+      "money_mn": 128699.99999999999,
+      "decimals": 1,
+      "context": "...or 59% of net sales, International $161.9 billion (23%) and AWS $128.7 billion (18%), which grew fastest at 20%  . AWS's $45.6...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "128,725",
+        "snippet": "...31, 2024 2025 Net Sales: North America $ 387,497 $ 426,305 International 142,906 161,894 AWS 107,556 128,725 Consolidated $ 637,959 $ 716,924 Year-over-year Percentage Growth: North America 10 % 10 % International 9 13..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$45.6 billion",
+      "value": 45.6,
+      "unit": "billion",
+      "money_mn": 45600.0,
+      "decimals": 1,
+      "context": "...and AWS $128.7 billion (18%), which grew fastest at 20%  . AWS's $45.6 billion of operating income was 57.0% of consolidated...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "45,606",
+        "snippet": "...December 31, 2024 2025 Operating Income North America $ 24,967 $ 29,619 International 3,792 4,750 AWS 39,834 45,606 Consolidated $ 68,593 $ 79,975"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$80.0 billion",
+      "value": 80.0,
+      "unit": "billion",
+      "money_mn": 80000.0,
+      "decimals": 1,
+      "context": "...of operating income was 57.0% of consolidated operating income of $80.0 billion (derived: AWS operating income 45,606 /...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "80.0 billion",
+        "snippet": "Operating income was $68.6 billion and $80.0 billion for 2024 and 2025. Operating income for 2025 includes charges of $2.5 billion we recorded in Q3 2025 related..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$829.2 billion",
+      "value": 829.2,
+      "unit": "billion",
+      "money_mn": 829200.0,
+      "decimals": 1,
+      "context": "...filing ties to AWS growth  .  Consensus expects FY2026 revenue of $829.2 billion, growth of 15.7%, and EPS of $12.80 from 57...",
+      "section": "Business Overview",
+      "source": "[2][3] Liquidity and consensus",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "hl": "829,231.8 million",
+        "snippet": "- FY2026E: revenue $829,231.8 million (range $824,285.0 million to $837,435.0 million, 57 analysts), growth +15.7%; EPS $12.80 (range $12.04 to..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$12.80",
+      "value": 12.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...FY2026 revenue of $829.2 billion, growth of 15.7%, and EPS of $12.80 from 57 analysts  . These figures are dated...",
+      "section": "Business Overview",
+      "source": "[2][3] Liquidity and consensus",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "hl": "12.80",
+        "snippet": "...$829,231.8 million (range $824,285.0 million to $837,435.0 million, 57 analysts), growth +15.7%; EPS $12.80 (range $12.04 to $13.08); forward P/E 19.9x; EV/Sales 3.5x"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "12.4%",
+      "value": 12.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "Amazon.com, Inc. (AMZN) reported 2025 net sales of $716.9 billion, up 12.4% (derived: net sales 716,924 / prior-year net...",
+      "section": "Business Overview",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": null,
+        "snippet": "Revenue Growth 2025: 12.4%"
+      },
+      "has_formula": true
+    },
+    {
+      "kind": "pct",
+      "text": "59%",
+      "value": 59.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...for cloud computing  . North America generated $426.3 billion, or 59% of net sales, International $161.9 billion (23%)...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "international",
+          "america",
+          "north",
+          "net",
+          "revenue"
+        ],
+        "hl": "59 %",
+        "snippet": "...North America 10 % 10 % International 10 10 AWS 19 20 Consolidated 11 12 Net Sales Mix: North America 61 % 59 % International 22 23 AWS 17 18 Consolidated 100 % 100 %"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "23%",
+      "value": 23.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...$426.3 billion, or 59% of net sales, International $161.9 billion (23%) and AWS $128.7 billion (18%), which grew...",
+      "section": "Business Overview",
+      "source": "[2] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "EBITDA Margin 2025: 23.1%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "18%",
+      "value": 18.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...sales, International $161.9 billion (23%) and AWS $128.7 billion (18%), which grew fastest at 20%  . AWS's $45.6...",
+      "section": "Business Overview",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[4] Peer data",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": null,
+        "snippet": "MSFT Revenue Growth 2026: 17.8%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "20%",
+      "value": 20.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...billion (23%) and AWS $128.7 billion (18%), which grew fastest at 20%  . AWS's $45.6 billion of operating income was...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "aws"
+        ],
+        "hl": "20%",
+        "snippet": "AWS sales increased 20% in 2025, compared to the prior year. The sales growth primarily reflects increased customer usage, partially..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "57.0%",
+      "value": 57.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...grew fastest at 20%  . AWS's $45.6 billion of operating income was 57.0% of consolidated operating income of $80.0...",
+      "section": "Business Overview",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "6.9%",
+      "value": 6.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...place from revenue. North America earned an operating margin of 6.9% (derived: operating income 29,619 / net sales...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "7 %",
+        "snippet": "...4,639 Total operating expenses $ 569,366 $ 636,949 Year-over-year Percentage Growth (Decline): Cost of sales 7 % 9 % Fulfillment 9 11 Technology and infrastructure 3 23 Sales and marketing (1) 7 General and administrative..."
+      },
+      "has_formula": true
+    },
+    {
+      "kind": "pct",
+      "text": "2.9%",
+      "value": 2.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...operating income 29,619 / net sales 426,305) and International 2.9% (derived: operating income 4,750 / net sales...",
+      "section": "Business Overview",
+      "source": "Calculated from sourced figures (formula checked)",
+      "context_ok": null,
+      "has_formula": true,
+      "derived": true
+    },
+    {
+      "kind": "pct",
+      "text": "35.4%",
+      "value": 35.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...operating income 4,750 / net sales 161,894), while AWS earned 35.4% (derived: operating income 45,606 / net sales...",
+      "section": "Business Overview",
+      "source": "Calculated from sourced figures (formula checked)",
+      "context_ok": null,
+      "has_formula": true,
+      "derived": true
+    },
+    {
+      "kind": "pct",
+      "text": "37.0%",
+      "value": 37.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...revenue, but AWS carries most of the profit. Its margin fell from 37.0% in 2024 (derived: operating income 39,834 / net...",
+      "section": "Business Overview",
+      "source": "Calculated from sourced figures (formula checked)",
+      "context_ok": null,
+      "has_formula": true,
+      "derived": true
+    },
+    {
+      "kind": "pct",
+      "text": "15.7%",
+      "value": 15.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "....  Consensus expects FY2026 revenue of $829.2 billion, growth of 15.7%, and EPS of $12.80 from 57 analysts  . These...",
+      "section": "Business Overview",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "context_words": [
+          "analyst",
+          "revenue"
+        ],
+        "hl": "15.7%",
+        "snippet": "- FY2026E: revenue $829,231.8 million (range $824,285.0 million to $837,435.0 million, 57 analysts), growth +15.7%; EPS $12.80 (range $12.04 to $13.08); forward P/E 19.9x; EV/Sales 3.5x"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "716,924",
+      "value": 716924.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...2025 net sales of $716.9 billion, up 12.4% (derived: net sales 716,924 / prior-year net sales 637,959 - 1) from $638.0...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "net",
+          "revenue"
+        ],
+        "hl": "716,924",
+        "snippet": "...North America $ 387,497 $ 426,305 International 142,906 161,894 AWS 107,556 128,725 Consolidated $ 637,959 $ 716,924 Year-over-year Percentage Growth: North America 10 % 10 % International 9 13 AWS 19 20 Consolidated 11 12..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "637,959",
+      "value": 637959.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...up 12.4% (derived: net sales 716,924 / prior-year net sales 637,959 - 1) from $638.0 billion in 2024  . It sells...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "net",
+          "revenue"
+        ],
+        "hl": "637,959",
+        "snippet": "...Sales: North America $ 387,497 $ 426,305 International 142,906 161,894 AWS 107,556 128,725 Consolidated $ 637,959 $ 716,924 Year-over-year Percentage Growth: North America 10 % 10 % International 9 13 AWS 19 20 Consolidated..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "45,606",
+      "value": 45606.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...operating income of $80.0 billion (derived: AWS operating income 45,606 / consolidated operating income 79,975)...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "consolidated",
+          "aws",
+          "income",
+          "operating"
+        ],
+        "hl": "45,606",
+        "snippet": "...December 31, 2024 2025 Operating Income North America $ 24,967 $ 29,619 International 3,792 4,750 AWS 39,834 45,606 Consolidated $ 68,593 $ 79,975"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "79,975",
+      "value": 79975.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...AWS operating income 45,606 / consolidated operating income 79,975)  .  Profit sits in a different place from...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "consolidated",
+          "aws",
+          "income",
+          "operating"
+        ],
+        "hl": "79,975",
+        "snippet": "...Income North America $ 24,967 $ 29,619 International 3,792 4,750 AWS 39,834 45,606 Consolidated $ 68,593 $ 79,975"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "29,619",
+      "value": 29619.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...earned an operating margin of 6.9% (derived: operating income 29,619 / net sales 426,305) and International 2.9%...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "international",
+          "income",
+          "operating"
+        ],
+        "hl": "29,619",
+        "snippet": "Year Ended December 31, 2024 2025 Operating Income North America $ 24,967 $ 29,619 International 3,792 4,750 AWS 39,834 45,606 Consolidated $ 68,593 $ 79,975"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "426,305",
+      "value": 426305.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...margin of 6.9% (derived: operating income 29,619 / net sales 426,305) and International 2.9% (derived: operating...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "international",
+          "net",
+          "revenue"
+        ],
+        "hl": "426,305",
+        "snippet": "Year Ended December 31, 2024 2025 Net Sales: North America $ 387,497 $ 426,305 International 142,906 161,894 AWS 107,556 128,725 Consolidated $ 637,959 $ 716,924 Year-over-year Percentage..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "4,750",
+      "value": 4750.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...sales 426,305) and International 2.9% (derived: operating income 4,750 / net sales 161,894), while AWS earned 35.4%...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "international",
+          "aws",
+          "income",
+          "operating"
+        ],
+        "hl": "4,750",
+        "snippet": "...Year Ended December 31, 2024 2025 Operating Income North America $ 24,967 $ 29,619 International 3,792 4,750 AWS 39,834 45,606 Consolidated $ 68,593 $ 79,975"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "161,894",
+      "value": 161894.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...and International 2.9% (derived: operating income 4,750 / net sales 161,894), while AWS earned 35.4% (derived: operating...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "international",
+          "aws",
+          "net",
+          "revenue"
+        ],
+        "hl": "161,894",
+        "snippet": "Year Ended December 31, 2024 2025 Net Sales: North America $ 387,497 $ 426,305 International 142,906 161,894 AWS 107,556 128,725 Consolidated $ 637,959 $ 716,924 Year-over-year Percentage Growth: North America 10 % 10..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "45,606",
+      "value": 45606.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...sales 161,894), while AWS earned 35.4% (derived: operating income 45,606 / net sales 128,725)  . The retail segments...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "aws",
+          "income",
+          "operating"
+        ],
+        "hl": "45,606",
+        "snippet": "...December 31, 2024 2025 Operating Income North America $ 24,967 $ 29,619 International 3,792 4,750 AWS 39,834 45,606 Consolidated $ 68,593 $ 79,975"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "128,725",
+      "value": 128725.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...AWS earned 35.4% (derived: operating income 45,606 / net sales 128,725)  . The retail segments carry most of the...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "aws",
+          "net",
+          "revenue"
+        ],
+        "hl": "128,725",
+        "snippet": "...31, 2024 2025 Net Sales: North America $ 387,497 $ 426,305 International 142,906 161,894 AWS 107,556 128,725 Consolidated $ 637,959 $ 716,924 Year-over-year Percentage Growth: North America 10 % 10 % International 9 13..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "39,834",
+      "value": 39834.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...Its margin fell from 37.0% in 2024 (derived: operating income 39,834 / net sales 107,556) as technology...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "income",
+          "operating"
+        ],
+        "hl": "39,834",
+        "snippet": "...Ended December 31, 2024 2025 Operating Income North America $ 24,967 $ 29,619 International 3,792 4,750 AWS 39,834 45,606 Consolidated $ 68,593 $ 79,975"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "107,556",
+      "value": 107556.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...from 37.0% in 2024 (derived: operating income 39,834 / net sales 107,556) as technology infrastructure spending rose,...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "net",
+          "revenue"
+        ],
+        "hl": "107,556",
+        "snippet": "...December 31, 2024 2025 Net Sales: North America $ 387,497 $ 426,305 International 142,906 161,894 AWS 107,556 128,725 Consolidated $ 637,959 $ 716,924 Year-over-year Percentage Growth: North America 10 % 10 %..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "57",
+      "value": 57.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...revenue of $829.2 billion, growth of 15.7%, and EPS of $12.80 from 57 analysts  . These figures are dated after the...",
+      "section": "Business Overview",
+      "source": "[2][3] Liquidity and consensus",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "context_words": [
+          "analyst",
+          "revenue"
+        ],
+        "hl": "57",
+        "snippet": "- FY2026E: revenue $829,231.8 million (range $824,285.0 million to $837,435.0 million, 57 analysts), growth +15.7%; EPS $12.80 (range $12.04 to $13.08); forward P/E 19.9x; EV/Sales 3.5x"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$716.9 billion",
+      "value": 716.9,
+      "unit": "billion",
+      "money_mn": 716900.0,
+      "decimals": 1,
+      "context": "...marketplace services, advertising and cloud. Its 2025 net sales of $716.9 billion were larger than Walmart ($681.0 billion),...",
+      "section": "Market Position",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "716,924",
+        "snippet": "...North America $ 387,497 $ 426,305 International 142,906 161,894 AWS 107,556 128,725 Consolidated $ 637,959 $ 716,924 Year-over-year Percentage Growth: North America 10 % 10 % International 9 13 AWS 19 20 Consolidated 11 12..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$681.0 billion",
+      "value": 681.0,
+      "unit": "billion",
+      "money_mn": 681000.0,
+      "decimals": 1,
+      "context": "...Its 2025 net sales of $716.9 billion were larger than Walmart ($681.0 billion), Alphabet ($402.8 billion) and Microsoft...",
+      "section": "Market Position",
+      "source": "[4] Peer data",
+      "context_ok": null,
+      "evidence": {
+        "source": "[4] Peer data",
+        "origin": null,
+        "hl": null,
+        "snippet": "WMT Revenue 2025: 680985"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$402.8 billion",
+      "value": 402.8,
+      "unit": "billion",
+      "money_mn": 402800.0,
+      "decimals": 1,
+      "context": "...$716.9 billion were larger than Walmart ($681.0 billion), Alphabet ($402.8 billion) and Microsoft ($281.7 billion)  . The...",
+      "section": "Market Position",
+      "source": "[4] Peer data",
+      "context_ok": null,
+      "evidence": {
+        "source": "[4] Peer data",
+        "origin": null,
+        "hl": null,
+        "snippet": "GOOGL Revenue 2025: 402836"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$281.7 billion",
+      "value": 281.7,
+      "unit": "billion",
+      "money_mn": 281700.0,
+      "decimals": 1,
+      "context": "...Walmart ($681.0 billion), Alphabet ($402.8 billion) and Microsoft ($281.7 billion)  . The      names competitors in physical and...",
+      "section": "Market Position",
+      "source": "[4] Peer data",
+      "context_ok": null,
+      "evidence": {
+        "source": "[4] Peer data",
+        "origin": null,
+        "hl": null,
+        "snippet": "MSFT Revenue 2025: 281724"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$161.9 billion",
+      "value": 161.9,
+      "unit": "billion",
+      "money_mn": 161900.0,
+      "decimals": 1,
+      "context": "...be verified from the       .  International revenue grew 13% to $161.9 billion, or 10% excluding foreign exchange, and the...",
+      "section": "Market Position",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "161,894",
+        "snippet": "Year Ended December 31, 2024 2025 Net Sales: North America $ 387,497 $ 426,305 International 142,906 161,894 AWS 107,556 128,725 Consolidated $ 637,959 $ 716,924 Year-over-year Percentage Growth: North America 10 % 10..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$2.7 billion",
+      "value": 2.7,
+      "unit": "billion",
+      "money_mn": 2700.0,
+      "decimals": 1,
+      "context": "...prices, which the      presents as investments  .  Amazon invested $2.7 billion in Anthropic convertible notes in 2025, and the...",
+      "section": "Market Position",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "2.7 billion",
+        "snippet": "...2025, which primarily reflect investments in convertible notes from Anthropic, PBC (“Anthropic”), including $2.7 billion we invested in 2025."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$15.3 billion",
+      "value": 15.3,
+      "unit": "billion",
+      "money_mn": 15300.0,
+      "decimals": 1,
+      "context": "...in Anthropic convertible notes in 2025, and the      states that a $15.3 billion unusual gain in net income came primarily from...",
+      "section": "Market Position",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "15.3 billion",
+        "snippet": "...short-term debt, and other, long-term debt, finance leases, and financing obligations of $17.0 billion and $15.3 billion in 2024 and 2025. Property and equipment acquired under finance leases was $854 million and $2.9 billion in..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$254.88",
+      "value": 254.88,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...or AWS competitiveness. The share price used for valuation is $254.88  . The 3-year share performance chart is attached...",
+      "section": "Market Position",
+      "source": "[2][3] Liquidity and consensus",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "hl": "254.98",
+        "snippet": "- Forward multiples use the current share price of $254.98 and the current enterprise value. EPS methodology: gaap."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "13%",
+      "value": 13.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...cannot be verified from the       .  International revenue grew 13% to $161.9 billion, or 10% excluding foreign...",
+      "section": "Market Position",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "international",
+          "revenue"
+        ],
+        "hl": "13%",
+        "snippet": "International sales increased 13% in 2025, compared to the prior year. The sales growth primarily reflects increased unit sales, including..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "10%",
+      "value": 10.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...the       .  International revenue grew 13% to $161.9 billion, or 10% excluding foreign exchange, and the segment is...",
+      "section": "Market Position",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "foreign",
+          "exchange",
+          "international"
+        ],
+        "hl": "10 %",
+        "snippet": "...11 12 Year-over-year Percentage Growth, excluding the effect of foreign exchange rates: North America 10 % 10 % International 10 10 AWS 19 20 Consolidated 11 12 Net Sales Mix: North America 61 % 59 % International..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$716.9 billion",
+      "value": 716.9,
+      "unit": "billion",
+      "money_mn": 716900.0,
+      "decimals": 1,
+      "context": "Net sales rose 12.4% to $716.9 billion in 2025, but the cost pressure came first....",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "716,924",
+        "snippet": "...North America $ 387,497 $ 426,305 International 142,906 161,894 AWS 107,556 128,725 Consolidated $ 637,959 $ 716,924 Year-over-year Percentage Growth: North America 10 % 10 % International 9 13 AWS 19 20 Consolidated 11 12..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$108.5 billion",
+      "value": 108.5,
+      "unit": "billion",
+      "money_mn": 108500.0,
+      "decimals": 1,
+      "context": "...came first. Technology and infrastructure costs rose 23% to $108.5 billion, while cost of sales grew 9.2% (derived: cost of...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "108,521",
+        "snippet": "...Expenses: Cost of sales $ 326,288 $ 356,414 Fulfillment 98,505 109,074 Technology and infrastructure 88,544 108,521 Sales and marketing 43,907 47,129 General and administrative 11,359 11,172 Other operating expense (income),..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$2.5 billion",
+      "value": 2.5,
+      "unit": "billion",
+      "money_mn": 2500.0,
+      "decimals": 1,
+      "context": "...cost of sales 326,288 - 1)  . Operating income absorbed a $2.5 billion FTC settlement and $2.7 billion of severance  ....",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "2.5 billion",
+        "snippet": "...income was $68.6 billion and $80.0 billion for 2024 and 2025. Operating income for 2025 includes charges of $2.5 billion we recorded in Q3 2025 related to the settlement of a lawsuit with the FTC and $2.7 billion, of which $1.8..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$2.7 billion",
+      "value": 2.7,
+      "unit": "billion",
+      "money_mn": 2700.0,
+      "decimals": 1,
+      "context": "...- 1)  . Operating income absorbed a $2.5 billion FTC settlement and $2.7 billion of severance  . Even so, gross margin rose to...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "2.7 billion",
+        "snippet": "...2025, which primarily reflect investments in convertible notes from Anthropic, PBC (“Anthropic”), including $2.7 billion we invested in 2025."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$77.7 billion",
+      "value": 77.7,
+      "unit": "billion",
+      "money_mn": 77700.0,
+      "decimals": 1,
+      "context": "...operating income 68,593 / revenue 637,959)  . Net income of $77.7 billion includes the $15.3 billion unusual gain, so...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "77.7 billion",
+        "snippet": "...and maturities of marketable securities and cash capital expenditures. Cash capital expenditures were $77.7 billion, and $128.3 billion in 2024 and 2025, which primarily reflect investments in technology infrastructure (the..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$15.3 billion",
+      "value": 15.3,
+      "unit": "billion",
+      "money_mn": 15300.0,
+      "decimals": 1,
+      "context": ".../ revenue 637,959)  . Net income of $77.7 billion includes the $15.3 billion unusual gain, so reported net income overstates...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "15.3 billion",
+        "snippet": "...short-term debt, and other, long-term debt, finance leases, and financing obligations of $17.0 billion and $15.3 billion in 2024 and 2025. Property and equipment acquired under finance leases was $854 million and $2.9 billion in..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$16.5",
+      "value": 16.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": ".... For Q1 2026, the      gives an operating income guidance range of $16.5 to $21.5 billion, against $18.4 billion in Q1...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "16.5 billion",
+        "snippet": "• Operating income is expected to be between $16.5 billion and $21.5 billion, compared with $18.4 billion in first quarter 2025. This guidance includes approximately..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$21.5 billion",
+      "value": 21.5,
+      "unit": "billion",
+      "money_mn": 21500.0,
+      "decimals": 1,
+      "context": "...2026, the      gives an operating income guidance range of $16.5 to $21.5 billion, against $18.4 billion in Q1 2025  .  North...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "21.5 billion",
+        "snippet": "• Operating income is expected to be between $16.5 billion and $21.5 billion, compared with $18.4 billion in first quarter 2025. This guidance includes approximately $1 billion of..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$18.4 billion",
+      "value": 18.4,
+      "unit": "billion",
+      "money_mn": 18400.0,
+      "decimals": 1,
+      "context": "...operating income guidance range of $16.5 to $21.5 billion, against $18.4 billion in Q1 2025  .  North America's operating income...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "18.4 billion",
+        "snippet": "• Operating income is expected to be between $16.5 billion and $21.5 billion, compared with $18.4 billion in first quarter 2025. This guidance includes approximately $1 billion of higher year-over-year Amazon Leo..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$29.6 billion",
+      "value": 29.6,
+      "unit": "billion",
+      "money_mn": 29600.0,
+      "decimals": 1,
+      "context": "...in Q1 2025  .  North America's operating income rose 18.6% to $29.6 billion, lifting its margin to 6.9% from 6.4%  ....",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "29,619",
+        "snippet": "Year Ended December 31, 2024 2025 Operating Income North America $ 24,967 $ 29,619 International 3,792 4,750 AWS 39,834 45,606 Consolidated $ 68,593 $ 79,975"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$4.75 billion",
+      "value": 4.75,
+      "unit": "billion",
+      "money_mn": 4750.0,
+      "decimals": 2,
+      "context": "...to 6.9% from 6.4%  . International's operating income rose 25.3% to $4.75 billion, and currency added $903 million to it  . AWS's...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "4,750",
+        "snippet": "...Year Ended December 31, 2024 2025 Operating Income North America $ 24,967 $ 29,619 International 3,792 4,750 AWS 39,834 45,606 Consolidated $ 68,593 $ 79,975"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$903 million",
+      "value": 903.0,
+      "unit": "million",
+      "money_mn": 903.0,
+      "decimals": 0,
+      "context": "...operating income rose 25.3% to $4.75 billion, and currency added $903 million to it  . AWS's operating income rose 14.5% to...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "903 million",
+        "snippet": "...fulfillment and shipping costs. Changes in foreign exchange rates positively impacted operating income by $903 million in 2025."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$45.6 billion",
+      "value": 45.6,
+      "unit": "billion",
+      "money_mn": 45600.0,
+      "decimals": 1,
+      "context": "...added $903 million to it  . AWS's operating income rose 14.5% to $45.6 billion while its margin fell to 35.4% from 37.0%  ....",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "45,606",
+        "snippet": "...December 31, 2024 2025 Operating Income North America $ 24,967 $ 29,619 International 3,792 4,750 AWS 39,834 45,606 Consolidated $ 68,593 $ 79,975"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$818.0 billion",
+      "value": 818.0,
+      "unit": "billion",
+      "money_mn": 818000.0,
+      "decimals": 1,
+      "context": "...balance sheet grew faster than the earnings. Total assets rose to $818.0 billion from $624.9 billion, and equity rose 43.7% to...",
+      "section": "Operating Results",
+      "source": "[2] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Total Assets 2025-12-31: 818,042,000,000 USD"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$624.9 billion",
+      "value": 624.9,
+      "unit": "billion",
+      "money_mn": 624900.0,
+      "decimals": 1,
+      "context": "...faster than the earnings. Total assets rose to $818.0 billion from $624.9 billion, and equity rose 43.7% to $411.1 billion  . The...",
+      "section": "Operating Results",
+      "source": "[2] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Total Assets 2024-12-31: 624,894,000,000 USD"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$411.1 billion",
+      "value": 411.1,
+      "unit": "billion",
+      "money_mn": 411100.0,
+      "decimals": 1,
+      "context": "...to $818.0 billion from $624.9 billion, and equity rose 43.7% to $411.1 billion  . The equity ratio improved to 50.3% (derived:...",
+      "section": "Operating Results",
+      "source": "[2] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Common Stock Equity 2025-12-31: 411,065,000,000 USD"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$153.0 billion",
+      "value": 153.0,
+      "unit": "billion",
+      "money_mn": 153000.0,
+      "decimals": 1,
+      "context": "...285,970 / total assets 624,894). Total debt including leases was $153.0 billion, against $130.9 billion a year earlier  . The...",
+      "section": "Operating Results",
+      "source": "[2] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Total Debt 2025-12-31: 152,987,000,000 USD"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$130.9 billion",
+      "value": 130.9,
+      "unit": "billion",
+      "money_mn": 130900.0,
+      "decimals": 1,
+      "context": "...624,894). Total debt including leases was $153.0 billion, against $130.9 billion a year earlier  . The current ratio was 1.05x,...",
+      "section": "Operating Results",
+      "source": "[2] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Total Debt 2024-12-31: 130,900,000,000 USD"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$443.1 billion",
+      "value": 443.1,
+      "unit": "billion",
+      "money_mn": 443100.0,
+      "decimals": 1,
+      "context": "...flat against 1.06x  . Net property and equipment rose 34.8% to $443.1 billion  . Operating cash flow rose 20.4% to $139.5...",
+      "section": "Operating Results",
+      "source": "[2] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Net PPE 2025-12-31: 443,079,000,000 USD"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$139.5 billion",
+      "value": 139.5,
+      "unit": "billion",
+      "money_mn": 139500.0,
+      "decimals": 1,
+      "context": "...rose 34.8% to $443.1 billion  . Operating cash flow rose 20.4% to $139.5 billion, but cash capital expenditures rose to $128.3...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "139.5 billion",
+        "snippet": "Cash provided by (used in) operating activities was $115.9 billion and $139.5 billion in 2024 and 2025. Our operating cash flows result primarily from cash received from our consumer, seller,..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$128.3 billion",
+      "value": 128.3,
+      "unit": "billion",
+      "money_mn": 128300.00000000001,
+      "decimals": 1,
+      "context": "...rose 20.4% to $139.5 billion, but cash capital expenditures rose to $128.3 billion from $77.7 billion, a 65.1% increase (derived:...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "128.3 billion",
+        "snippet": "...of marketable securities and cash capital expenditures. Cash capital expenditures were $77.7 billion, and $128.3 billion in 2024 and 2025, which primarily reflect investments in technology infrastructure (the majority of which is..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$77.7 billion",
+      "value": 77.7,
+      "unit": "billion",
+      "money_mn": 77700.0,
+      "decimals": 1,
+      "context": "...billion, but cash capital expenditures rose to $128.3 billion from $77.7 billion, a 65.1% increase (derived: capex 128.3 /...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "77.7 billion",
+        "snippet": "...and maturities of marketable securities and cash capital expenditures. Cash capital expenditures were $77.7 billion, and $128.3 billion in 2024 and 2025, which primarily reflect investments in technology infrastructure (the..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$11.2 billion",
+      "value": 11.2,
+      "unit": "billion",
+      "money_mn": 11200.0,
+      "decimals": 1,
+      "context": "...128.3 / prior-year capex 77.7 - 1)  . Free cash flow fell 70.7% to $11.2 billion on the      basis (derived: free cash flow...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "11,194",
+        "snippet": "...and equipment, net of proceeds from sales and incentives (77,658) (128,320) Free cash flow $ 38,219 $ 11,194 Net cash provided by (used in) investing activities $ (94,342) $ (142,545) Net cash provided by (used in)..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$7.7 billion",
+      "value": 7.7,
+      "unit": "billion",
+      "money_mn": 7700.0,
+      "decimals": 1,
+      "context": "...38,219 - 1)  . Yahoo Finance reports 2025 free cash flow of $7.7 billion on its own definition  . In the latest quarter (...",
+      "section": "Operating Results",
+      "source": "[2] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Free Cash Flow 2025-12-31: 7,695,000,000 USD"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$271.9 billion",
+      "value": 271.9,
+      "unit": "billion",
+      "money_mn": 271900.0,
+      "decimals": 1,
+      "context": ".... In the latest quarter (          , after the     ), total debt was $271.9 billion, net cash was -$157.7 billion and trailing free...",
+      "section": "Operating Results",
+      "source": "[2][3] Liquidity and consensus",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "hl": "271,949.0 million",
+        "snippet": "- Latest quarter (2026-09-30): cash and short-term investments $114,226.0 million, total debt $271,949.0 million, net cash -$157,723.0 million, TTM free cash flow -$37,641.0 million, cash runway at that burn 3.0 years,..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "-$157.7 billion",
+      "value": 157.7,
+      "unit": "billion",
+      "money_mn": 157700.0,
+      "decimals": 1,
+      "context": "..., after the     ), total debt was $271.9 billion, net cash was -$157.7 billion and trailing free cash flow was -$37.6 billion  .",
+      "section": "Operating Results",
+      "source": "[2][3] Liquidity and consensus",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "hl": "157,723.0 million",
+        "snippet": "...(2026-09-30): cash and short-term investments $114,226.0 million, total debt $271,949.0 million, net cash -$157,723.0 million, TTM free cash flow -$37,641.0 million, cash runway at that burn 3.0 years, current ratio 1.0x, shares..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "-$37.6 billion",
+      "value": 37.6,
+      "unit": "billion",
+      "money_mn": 37600.0,
+      "decimals": 1,
+      "context": "...net cash was -$157.7 billion and trailing free cash flow was -$37.6 billion  .",
+      "section": "Operating Results",
+      "source": "[2] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Investing Cash Flow 2022-12-31: -37,601,000,000 USD"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "12.4%",
+      "value": 12.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "Net sales rose 12.4% to $716.9 billion in 2025, but the cost pressure...",
+      "section": "Operating Results",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": null,
+        "snippet": "Revenue Growth 2025: 12.4%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "23%",
+      "value": 23.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...cost pressure came first. Technology and infrastructure costs rose 23% to $108.5 billion, while cost of sales grew 9.2%...",
+      "section": "Operating Results",
+      "source": "[2] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "EBITDA Margin 2025: 23.1%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "9.2%",
+      "value": 9.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...costs rose 23% to $108.5 billion, while cost of sales grew 9.2% (derived: cost of sales 356,414 / prior-year...",
+      "section": "Operating Results",
+      "source": "Calculated from sourced figures (formula checked)",
+      "context_ok": null,
+      "has_formula": true,
+      "derived": true
+    },
+    {
+      "kind": "pct",
+      "text": "50.3%",
+      "value": 50.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...and $2.7 billion of severance  . Even so, gross margin rose to 50.3% from 48.9% (derived: gross profit 360,510 /...",
+      "section": "Operating Results",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "gross"
+        ],
+        "hl": null,
+        "snippet": "Gross Margin 2025: 50.3%"
+      },
+      "has_formula": true
+    },
+    {
+      "kind": "pct",
+      "text": "48.9%",
+      "value": 48.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...billion of severance  . Even so, gross margin rose to 50.3% from 48.9% (derived: gross profit 360,510 / revenue...",
+      "section": "Operating Results",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "gross"
+        ],
+        "hl": null,
+        "snippet": "Gross Margin 2024: 48.9%"
+      },
+      "has_formula": true
+    },
+    {
+      "kind": "pct",
+      "text": "11.2%",
+      "value": 11.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...profit 311,671 / revenue 637,959), and operating margin rose to 11.2% from 10.8% (derived: operating income 79,975 /...",
+      "section": "Operating Results",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "10.8%",
+      "value": 10.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...311,671 / revenue 637,959), and operating margin rose to 11.2% from 10.8% (derived: operating income 79,975 / revenue...",
+      "section": "Operating Results",
+      "source": null,
+      "context_ok": null,
+      "has_formula": true
+    },
+    {
+      "kind": "pct",
+      "text": "18.6%",
+      "value": 18.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...$18.4 billion in Q1 2025  .  North America's operating income rose 18.6% to $29.6 billion, lifting its margin to 6.9%...",
+      "section": "Operating Results",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "6.9%",
+      "value": 6.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...operating income rose 18.6% to $29.6 billion, lifting its margin to 6.9% from 6.4%  . International's operating income...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "7 %",
+        "snippet": "...4,639 Total operating expenses $ 569,366 $ 636,949 Year-over-year Percentage Growth (Decline): Cost of sales 7 % 9 % Fulfillment 9 11 Technology and infrastructure 3 23 Sales and marketing (1) 7 General and administrative..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "6.4%",
+      "value": 6.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...income rose 18.6% to $29.6 billion, lifting its margin to 6.9% from 6.4%  . International's operating income rose 25.3%...",
+      "section": "Operating Results",
+      "source": "[4] Peer data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[4] Peer data",
+        "origin": null,
+        "context_words": [
+          "margin"
+        ],
+        "hl": null,
+        "snippet": "WMT EBITDA Margin 2026: 6.5%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "25.3%",
+      "value": 25.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...margin to 6.9% from 6.4%  . International's operating income rose 25.3% to $4.75 billion, and currency added $903...",
+      "section": "Operating Results",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "14.5%",
+      "value": 14.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...currency added $903 million to it  . AWS's operating income rose 14.5% to $45.6 billion while its margin fell to 35.4%...",
+      "section": "Operating Results",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "35.4%",
+      "value": 35.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...income rose 14.5% to $45.6 billion while its margin fell to 35.4% from 37.0%  . That gap is the central operating...",
+      "section": "Operating Results",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "37.0%",
+      "value": 37.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...rose 14.5% to $45.6 billion while its margin fell to 35.4% from 37.0%  . That gap is the central operating question:...",
+      "section": "Operating Results",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "20%",
+      "value": 20.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...from 37.0%  . That gap is the central operating question: AWS grew 20%, but its profit grew more slowly than its...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "aws"
+        ],
+        "hl": "20%",
+        "snippet": "AWS sales increased 20% in 2025, compared to the prior year. The sales growth primarily reflects increased customer usage, partially..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "43.7%",
+      "value": 43.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...assets rose to $818.0 billion from $624.9 billion, and equity rose 43.7% to $411.1 billion  . The equity ratio improved...",
+      "section": "Operating Results",
+      "source": "[2] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Gross Margin 2022: 43.8%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "50.3%",
+      "value": 50.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...equity rose 43.7% to $411.1 billion  . The equity ratio improved to 50.3% (derived: equity 411,065 / total assets 818,042)...",
+      "section": "Operating Results",
+      "source": "[2] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Gross Margin 2025: 50.3%"
+      },
+      "has_formula": true
+    },
+    {
+      "kind": "pct",
+      "text": "45.8%",
+      "value": 45.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...to 50.3% (derived: equity 411,065 / total assets 818,042) from 45.8% (derived: equity 285,970 / total assets...",
+      "section": "Operating Results",
+      "source": "Calculated from sourced figures (formula checked)",
+      "context_ok": null,
+      "has_formula": true,
+      "derived": true
+    },
+    {
+      "kind": "pct",
+      "text": "34.8%",
+      "value": 34.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...was 1.05x, flat against 1.06x  . Net property and equipment rose 34.8% to $443.1 billion  . Operating cash flow rose...",
+      "section": "Operating Results",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "20.4%",
+      "value": 20.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...equipment rose 34.8% to $443.1 billion  . Operating cash flow rose 20.4% to $139.5 billion, but cash capital expenditures...",
+      "section": "Operating Results",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "65.1%",
+      "value": 65.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...capital expenditures rose to $128.3 billion from $77.7 billion, a 65.1% increase (derived: capex 128.3 / prior-year...",
+      "section": "Operating Results",
+      "source": "Calculated from sourced figures (formula checked)",
+      "context_ok": null,
+      "has_formula": true,
+      "derived": true
+    },
+    {
+      "kind": "pct",
+      "text": "70.7%",
+      "value": 70.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...capex 128.3 / prior-year capex 77.7 - 1)  . Free cash flow fell 70.7% to $11.2 billion on the      basis (derived:...",
+      "section": "Operating Results",
+      "source": "Calculated from sourced figures (formula checked)",
+      "context_ok": null,
+      "has_formula": true,
+      "derived": true
+    },
+    {
+      "kind": "multiple",
+      "text": "1.05x",
+      "value": 1.05,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...against $130.9 billion a year earlier  . The current ratio was 1.05x, flat against 1.06x  . Net property and...",
+      "section": "Operating Results",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "multiple",
+      "text": "1.06x",
+      "value": 1.06,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...billion a year earlier  . The current ratio was 1.05x, flat against 1.06x  . Net property and equipment rose 34.8% to...",
+      "section": "Operating Results",
+      "source": "[2] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "FCF Conversion 2023: 1.06"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "356,414",
+      "value": 356414.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...billion, while cost of sales grew 9.2% (derived: cost of sales 356,414 / prior-year cost of sales 326,288 - 1)  ....",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "cost",
+          "revenue"
+        ],
+        "hl": "356,414",
+        "snippet": "Year Ended December 31, 2024 2025 Operating Expenses: Cost of sales $ 326,288 $ 356,414 Fulfillment 98,505 109,074 Technology and infrastructure 88,544 108,521 Sales and marketing 43,907 47,129..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "326,288",
+      "value": 326288.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...9.2% (derived: cost of sales 356,414 / prior-year cost of sales 326,288 - 1)  . Operating income absorbed a $2.5 billion...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "cost",
+          "revenue"
+        ],
+        "hl": "326,288",
+        "snippet": "Year Ended December 31, 2024 2025 Operating Expenses: Cost of sales $ 326,288 $ 356,414 Fulfillment 98,505 109,074 Technology and infrastructure 88,544 108,521 Sales and marketing 43,907..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "360,510",
+      "value": 360510.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...so, gross margin rose to 50.3% from 48.9% (derived: gross profit 360,510 / revenue 716,924; prior-year: gross profit...",
+      "section": "Operating Results",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "gross",
+          "income"
+        ],
+        "hl": null,
+        "snippet": "Gross Profit 2025-12-31: 360,510,000,000 USD"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "716,924",
+      "value": 716924.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...rose to 50.3% from 48.9% (derived: gross profit 360,510 / revenue 716,924; prior-year: gross profit 311,671 / revenue...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "income",
+          "revenue"
+        ],
+        "hl": "716,924",
+        "snippet": "...(2) As Reported Exchange Rate Effect (1) At Prior Year Rates (2) Net sales $ 637,959 $ 2,335 $ 640,294 $ 716,924 $ (4,409) $ 712,515 Operating expenses 569,366 2,466 571,832 636,949 (4,051) 632,898 Operating income 68,593..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "311,671",
+      "value": 311671.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...gross profit 360,510 / revenue 716,924; prior-year: gross profit 311,671 / revenue 637,959), and operating margin rose to...",
+      "section": "Operating Results",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "gross",
+          "income"
+        ],
+        "hl": null,
+        "snippet": "Gross Profit 2024-12-31: 311,671,000,000 USD"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "637,959",
+      "value": 637959.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": ".../ revenue 716,924; prior-year: gross profit 311,671 / revenue 637,959), and operating margin rose to 11.2% from 10.8%...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "income",
+          "operating",
+          "revenue"
+        ],
+        "hl": "637,959",
+        "snippet": "...Effect (1) At Prior Year Rates (2) As Reported Exchange Rate Effect (1) At Prior Year Rates (2) Net sales $ 637,959 $ 2,335 $ 640,294 $ 716,924 $ (4,409) $ 712,515 Operating expenses 569,366 2,466 571,832 636,949 (4,051)..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "79,975",
+      "value": 79975.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...margin rose to 11.2% from 10.8% (derived: operating income 79,975 / revenue 716,924; prior-year: operating income...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "income",
+          "operating",
+          "revenue"
+        ],
+        "hl": "79,975",
+        "snippet": "...Operating expenses 569,366 2,466 571,832 636,949 (4,051) 632,898 Operating income 68,593 (131) 68,462 79,975 (358) 79,617"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "716,924",
+      "value": 716924.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...to 11.2% from 10.8% (derived: operating income 79,975 / revenue 716,924; prior-year: operating income 68,593 / revenue...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "income",
+          "operating",
+          "revenue"
+        ],
+        "hl": "716,924",
+        "snippet": "...(2) As Reported Exchange Rate Effect (1) At Prior Year Rates (2) Net sales $ 637,959 $ 2,335 $ 640,294 $ 716,924 $ (4,409) $ 712,515 Operating expenses 569,366 2,466 571,832 636,949 (4,051) 632,898 Operating income 68,593..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "68,593",
+      "value": 68593.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...income 79,975 / revenue 716,924; prior-year: operating income 68,593 / revenue 637,959)  . Net income of $77.7...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "income",
+          "operating",
+          "revenue"
+        ],
+        "hl": "68,593",
+        "snippet": "...$ (4,409) $ 712,515 Operating expenses 569,366 2,466 571,832 636,949 (4,051) 632,898 Operating income 68,593 (131) 68,462 79,975 (358) 79,617"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "637,959",
+      "value": 637959.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": ".../ revenue 716,924; prior-year: operating income 68,593 / revenue 637,959)  . Net income of $77.7 billion includes the...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "income",
+          "operating",
+          "revenue"
+        ],
+        "hl": "637,959",
+        "snippet": "...Effect (1) At Prior Year Rates (2) As Reported Exchange Rate Effect (1) At Prior Year Rates (2) Net sales $ 637,959 $ 2,335 $ 640,294 $ 716,924 $ (4,409) $ 712,515 Operating expenses 569,366 2,466 571,832 636,949 (4,051)..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "411,065",
+      "value": 411065.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...billion  . The equity ratio improved to 50.3% (derived: equity 411,065 / total assets 818,042) from 45.8% (derived:...",
+      "section": "Operating Results",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "equity"
+        ],
+        "hl": null,
+        "snippet": "Common Stock Equity 2025-12-31: 411,065,000,000 USD"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "818,042",
+      "value": 818042.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...ratio improved to 50.3% (derived: equity 411,065 / total assets 818,042) from 45.8% (derived: equity 285,970 / total...",
+      "section": "Operating Results",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "asset"
+        ],
+        "hl": null,
+        "snippet": "Total Assets 2025-12-31: 818,042,000,000 USD"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "285,970",
+      "value": 285970.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...equity 411,065 / total assets 818,042) from 45.8% (derived: equity 285,970 / total assets 624,894). Total debt including...",
+      "section": "Operating Results",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "equity"
+        ],
+        "hl": null,
+        "snippet": "Common Stock Equity 2024-12-31: 285,970,000,000 USD"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "624,894",
+      "value": 624894.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...assets 818,042) from 45.8% (derived: equity 285,970 / total assets 624,894). Total debt including leases was $153.0...",
+      "section": "Operating Results",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "asset"
+        ],
+        "hl": null,
+        "snippet": "Total Assets 2024-12-31: 624,894,000,000 USD"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "128.3",
+      "value": 128.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...$128.3 billion from $77.7 billion, a 65.1% increase (derived: capex 128.3 / prior-year capex 77.7 - 1)  . Free cash flow...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "capital"
+        ],
+        "hl": "128.3 billion",
+        "snippet": "...of marketable securities and cash capital expenditures. Cash capital expenditures were $77.7 billion, and $128.3 billion in 2024 and 2025, which primarily reflect investments in technology infrastructure (the majority of which is..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "77.7",
+      "value": 77.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...billion, a 65.1% increase (derived: capex 128.3 / prior-year capex 77.7 - 1)  . Free cash flow fell 70.7% to $11.2...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "capital"
+        ],
+        "hl": "77.7 billion",
+        "snippet": "...and maturities of marketable securities and cash capital expenditures. Cash capital expenditures were $77.7 billion, and $128.3 billion in 2024 and 2025, which primarily reflect investments in technology infrastructure (the..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "11,194",
+      "value": 11194.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...70.7% to $11.2 billion on the      basis (derived: free cash flow 11,194 / prior-year 38,219 - 1)  . Yahoo Finance...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "free",
+          "cashflow"
+        ],
+        "hl": "11,194",
+        "snippet": "...and equipment, net of proceeds from sales and incentives (77,658) (128,320) Free cash flow $ 38,219 $ 11,194 Net cash provided by (used in) investing activities $ (94,342) $ (142,545) Net cash provided by (used in)..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "38,219",
+      "value": 38219.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...on the      basis (derived: free cash flow 11,194 / prior-year 38,219 - 1)  . Yahoo Finance reports 2025 free cash...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "free",
+          "cashflow"
+        ],
+        "hl": "38,219",
+        "snippet": "...of property and equipment, net of proceeds from sales and incentives (77,658) (128,320) Free cash flow $ 38,219 $ 11,194 Net cash provided by (used in) investing activities $ (94,342) $ (142,545) Net cash provided by..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$128.3 billion",
+      "value": 128.3,
+      "unit": "billion",
+      "money_mn": 128300.00000000001,
+      "decimals": 1,
+      "context": "The first risk is capital intensity. Cash capex of $128.3 billion in 2025 was below operating cash flow of $139.5...",
+      "section": "Risk Assessment",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "128.3 billion",
+        "snippet": "...of marketable securities and cash capital expenditures. Cash capital expenditures were $77.7 billion, and $128.3 billion in 2024 and 2025, which primarily reflect investments in technology infrastructure (the majority of which is..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$139.5 billion",
+      "value": 139.5,
+      "unit": "billion",
+      "money_mn": 139500.0,
+      "decimals": 1,
+      "context": "...capex of $128.3 billion in 2025 was below operating cash flow of $139.5 billion, but free cash flow still fell 70.7% to $11.2...",
+      "section": "Risk Assessment",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "139.5 billion",
+        "snippet": "Cash provided by (used in) operating activities was $115.9 billion and $139.5 billion in 2024 and 2025. Our operating cash flows result primarily from cash received from our consumer, seller,..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$11.2 billion",
+      "value": 11.2,
+      "unit": "billion",
+      "money_mn": 11200.0,
+      "decimals": 1,
+      "context": "...cash flow of $139.5 billion, but free cash flow still fell 70.7% to $11.2 billion  . The      expects higher capital spending in...",
+      "section": "Risk Assessment",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "11,194",
+        "snippet": "...and equipment, net of proceeds from sales and incentives (77,658) (128,320) Free cash flow $ 38,219 $ 11,194 Net cash provided by (used in) investing activities $ (94,342) $ (142,545) Net cash provided by (used in)..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "-$37.6 billion",
+      "value": 37.6,
+      "unit": "billion",
+      "money_mn": 37600.0,
+      "decimals": 1,
+      "context": "...flow in the latest quarter (          , dated after the     ) was -$37.6 billion, and total debt rose to $271.9 billion from...",
+      "section": "Risk Assessment",
+      "source": "[2] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Investing Cash Flow 2022-12-31: -37,601,000,000 USD"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$271.9 billion",
+      "value": 271.9,
+      "unit": "billion",
+      "money_mn": 271900.0,
+      "decimals": 1,
+      "context": "..., dated after the     ) was -$37.6 billion, and total debt rose to $271.9 billion from $153.0 billion at year end, an increase of...",
+      "section": "Risk Assessment",
+      "source": "[2][3] Liquidity and consensus",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "hl": "271,949.0 million",
+        "snippet": "- Latest quarter (2026-09-30): cash and short-term investments $114,226.0 million, total debt $271,949.0 million, net cash -$157,723.0 million, TTM free cash flow -$37,641.0 million, cash runway at that burn 3.0 years,..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$153.0 billion",
+      "value": 153.0,
+      "unit": "billion",
+      "money_mn": 153000.0,
+      "decimals": 1,
+      "context": "...) was -$37.6 billion, and total debt rose to $271.9 billion from $153.0 billion at year end, an increase of 77.8% (derived:...",
+      "section": "Risk Assessment",
+      "source": "[2] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Total Debt 2025-12-31: 152,987,000,000 USD"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$2.5 billion",
+      "value": 2.5,
+      "unit": "billion",
+      "money_mn": 2500.0,
+      "decimals": 1,
+      "context": "...monopolisation and consumer protection claims  . Amazon paid a $2.5 billion FTC settlement in 2025  . The Indian tax...",
+      "section": "Risk Assessment",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "2.5 billion",
+        "snippet": "...income was $68.6 billion and $80.0 billion for 2024 and 2025. Operating income for 2025 includes charges of $2.5 billion we recorded in Q3 2025 related to the settlement of a lawsuit with the FTC and $2.7 billion, of which $1.8..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "70.7%",
+      "value": 70.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...cash flow of $139.5 billion, but free cash flow still fell 70.7% to $11.2 billion  . The      expects higher...",
+      "section": "Risk Assessment",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "77.8%",
+      "value": 77.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...to $271.9 billion from $153.0 billion at year end, an increase of 77.8% (derived: total debt 271,949 / 152,987 - 1)  ....",
+      "section": "Risk Assessment",
+      "source": "Calculated from sourced figures (formula checked)",
+      "context_ok": null,
+      "has_formula": true,
+      "derived": true
+    },
+    {
+      "kind": "pct",
+      "text": "6.9%",
+      "value": 6.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...against segment margins: a sustained fall below North America's 6.9% or AWS's 35.4% would show pressure reaching the...",
+      "section": "Risk Assessment",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "7 %",
+        "snippet": "...4,639 Total operating expenses $ 569,366 $ 636,949 Year-over-year Percentage Growth (Decline): Cost of sales 7 % 9 % Fulfillment 9 11 Technology and infrastructure 3 23 Sales and marketing (1) 7 General and administrative..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "35.4%",
+      "value": 35.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...margins: a sustained fall below North America's 6.9% or AWS's 35.4% would show pressure reaching the core business  .",
+      "section": "Risk Assessment",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "plain",
+      "text": "271,949",
+      "value": 271949.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...billion at year end, an increase of 77.8% (derived: total debt 271,949 / 152,987 - 1)  . If AWS demand does not absorb...",
+      "section": "Risk Assessment",
+      "source": "[2][3] Liquidity and consensus",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "context_words": [
+          "debt"
+        ],
+        "hl": "271,949.0 million",
+        "snippet": "- Latest quarter (2026-09-30): cash and short-term investments $114,226.0 million, total debt $271,949.0 million, net cash -$157,723.0 million, TTM free cash flow -$37,641.0 million, cash runway at that burn 3.0 years,..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "152,987",
+      "value": 152987.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...at year end, an increase of 77.8% (derived: total debt 271,949 / 152,987 - 1)  . If AWS demand does not absorb this...",
+      "section": "Risk Assessment",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "debt"
+        ],
+        "hl": null,
+        "snippet": "Total Debt 2025-12-31: 152,987,000,000 USD"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$12.80",
+      "value": 12.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...on capex, not a clear sign of undervaluation  . Consensus EPS of $12.80 for FY2026 gives a forward P/E of 19.9x at...",
+      "section": "Competitors Analysis",
+      "source": "[2][3] Liquidity and consensus",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "hl": "12.80",
+        "snippet": "...$829,231.8 million (range $824,285.0 million to $837,435.0 million, 57 analysts), growth +15.7%; EPS $12.80 (range $12.04 to $13.08); forward P/E 19.9x; EV/Sales 3.5x"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$254.88",
+      "value": 254.88,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": ".... Consensus EPS of $12.80 for FY2026 gives a forward P/E of 19.9x at $254.88  .",
+      "section": "Competitors Analysis",
+      "source": "[2][3] Liquidity and consensus",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "hl": "254.98",
+        "snippet": "- Forward multiples use the current share price of $254.98 and the current enterprise value. EPS methodology: gaap."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "5.1%",
+      "value": 5.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...is the closest on retail economics, but its revenue growth of 5.1% is well below Amazon's 12.4%  . The comparison...",
+      "section": "Competitors Analysis",
+      "source": "[2][3] Liquidity and consensus",
+      "context_ok": true,
+      "evidence": {
+        "source": "[4] Peer data",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": null,
+        "snippet": "WMT Revenue Growth 2025: 5.1%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "12.4%",
+      "value": 12.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...economics, but its revenue growth of 5.1% is well below Amazon's 12.4%  . The comparison set is small and the      does...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": null,
+        "snippet": "Revenue Growth 2025: 12.4%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "50.3%",
+      "value": 50.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...so the peer choice is my judgement.  Amazon's 2025 gross margin of 50.3% sits between Walmart's 24.9% and Alphabet's...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "gross"
+        ],
+        "hl": null,
+        "snippet": "Gross Margin 2025: 50.3%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "24.9%",
+      "value": 24.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...2025 gross margin of 50.3% sits between Walmart's 24.9% and Alphabet's 59.7%, and Microsoft's 68.8% is...",
+      "section": "Competitors Analysis",
+      "source": "[4] Peer data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[4] Peer data",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "gross"
+        ],
+        "hl": null,
+        "snippet": "WMT Gross Margin 2025: 24.9%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "59.7%",
+      "value": 59.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...gross margin of 50.3% sits between Walmart's 24.9% and Alphabet's 59.7%, and Microsoft's 68.8% is the highest  . Its...",
+      "section": "Competitors Analysis",
+      "source": "[4] Peer data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[4] Peer data",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "gross"
+        ],
+        "hl": null,
+        "snippet": "GOOGL Gross Margin 2025: 59.7%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "68.8%",
+      "value": 68.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...sits between Walmart's 24.9% and Alphabet's 59.7%, and Microsoft's 68.8% is the highest  . Its EBITDA margin of 23.1% is...",
+      "section": "Competitors Analysis",
+      "source": "[4] Peer data",
+      "context_ok": false,
+      "evidence": {
+        "source": "[4] Peer data",
+        "origin": null,
+        "hl": null,
+        "snippet": "MSFT Gross Margin 2025: 68.8%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "23.1%",
+      "value": 23.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...59.7%, and Microsoft's 68.8% is the highest  . Its EBITDA margin of 23.1% is well above Walmart's 6.2% but below...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "ebitda"
+        ],
+        "hl": null,
+        "snippet": "EBITDA Margin 2025: 23.1%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "6.2%",
+      "value": 6.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...the highest  . Its EBITDA margin of 23.1% is well above Walmart's 6.2% but below Alphabet's 44.9% and Microsoft's 55.2%...",
+      "section": "Competitors Analysis",
+      "source": "[4] Peer data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[4] Peer data",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "ebitda"
+        ],
+        "hl": null,
+        "snippet": "WMT EBITDA Margin 2025: 6.2%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "44.9%",
+      "value": 44.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...margin of 23.1% is well above Walmart's 6.2% but below Alphabet's 44.9% and Microsoft's 55.2%  . Return on invested...",
+      "section": "Competitors Analysis",
+      "source": "[4] Peer data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[4] Peer data",
+        "origin": null,
+        "context_words": [
+          "margin"
+        ],
+        "hl": null,
+        "snippet": "GOOGL EBITDA Margin 2025: 44.9%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "55.2%",
+      "value": 55.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...above Walmart's 6.2% but below Alphabet's 44.9% and Microsoft's 55.2%  . Return on invested capital of 16.8% is level...",
+      "section": "Competitors Analysis",
+      "source": "[4] Peer data",
+      "context_ok": false,
+      "evidence": {
+        "source": "[4] Peer data",
+        "origin": null,
+        "hl": null,
+        "snippet": "MSFT EBITDA Margin 2025: 55.2%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "16.8%",
+      "value": 16.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...44.9% and Microsoft's 55.2%  . Return on invested capital of 16.8% is level with Walmart's 17.1% and below...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "ROIC 2025: 16.8%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "17.1%",
+      "value": 17.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": ".... Return on invested capital of 16.8% is level with Walmart's 17.1% and below Alphabet's 28.7% and Microsoft's...",
+      "section": "Competitors Analysis",
+      "source": "[4] Peer data",
+      "context_ok": false,
+      "evidence": {
+        "source": "[4] Peer data",
+        "origin": null,
+        "hl": null,
+        "snippet": "WMT ROIC 2025: 17.1%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "28.7%",
+      "value": 28.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...capital of 16.8% is level with Walmart's 17.1% and below Alphabet's 28.7% and Microsoft's 26.8%, and it fell from 18.1% in...",
+      "section": "Competitors Analysis",
+      "source": "[4] Peer data",
+      "context_ok": false,
+      "evidence": {
+        "source": "[4] Peer data",
+        "origin": null,
+        "hl": null,
+        "snippet": "GOOGL ROIC 2025: 28.7%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "26.8%",
+      "value": 26.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...with Walmart's 17.1% and below Alphabet's 28.7% and Microsoft's 26.8%, and it fell from 18.1% in 2024  . The largest...",
+      "section": "Competitors Analysis",
+      "source": "[4] Peer data",
+      "context_ok": false,
+      "evidence": {
+        "source": "[4] Peer data",
+        "origin": null,
+        "hl": null,
+        "snippet": "MSFT ROIC 2025: 26.8%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "18.1%",
+      "value": 18.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...and below Alphabet's 28.7% and Microsoft's 26.8%, and it fell from 18.1% in 2024  . The largest gap is cash conversion:...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "ROIC 2024: 18.1%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "4.7%",
+      "value": 4.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...be reproduced from free cash flow divided by EBITDA, which gives 4.7% (derived: FCF 7,695 / EBITDA 165,341)  . The...",
+      "section": "Competitors Analysis",
+      "source": "[4] Peer data",
+      "context_ok": false,
+      "evidence": {
+        "source": "[4] Peer data",
+        "origin": null,
+        "hl": null,
+        "snippet": "WMT Revenue Growth 2026: 4.7%"
+      },
+      "has_formula": true
+    },
+    {
+      "kind": "pct",
+      "text": "33.5%",
+      "value": 33.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...with the weaker cash conversion and returns above. Its EBITDA grew 33.5% in 2025 (derived: EBITDA 165,341 / prior-year...",
+      "section": "Competitors Analysis",
+      "source": "Calculated from sourced figures (formula checked)",
+      "context_ok": null,
+      "has_formula": true,
+      "derived": true
+    },
+    {
+      "kind": "multiple",
+      "text": "19.9x",
+      "value": 19.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": ".... Consensus EPS of $12.80 for FY2026 gives a forward P/E of 19.9x at $254.88  .",
+      "section": "Competitors Analysis",
+      "source": "[2][3] Liquidity and consensus",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "context_words": [
+          "forward"
+        ],
+        "hl": "19.9",
+        "snippet": "...million to $837,435.0 million, 57 analysts), growth +15.7%; EPS $12.80 (range $12.04 to $13.08); forward P/E 19.9x; EV/Sales 3.5x"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "0.10",
+      "value": 0.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...the peer data gives Amazon's free cash flow conversion as 0.10 in 2025, against 0.65 for Walmart, 0.55 for...",
+      "section": "Competitors Analysis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "conversion",
+          "cashflow"
+        ],
+        "hl": null,
+        "snippet": "FCF Conversion 2025: 0.1"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "0.65",
+      "value": 0.65,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...gives Amazon's free cash flow conversion as 0.10 in 2025, against 0.65 for Walmart, 0.55 for Alphabet and 0.70 for...",
+      "section": "Competitors Analysis",
+      "source": "[4] Peer data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[4] Peer data",
+        "origin": null,
+        "context_words": [
+          "conversion",
+          "cashflow"
+        ],
+        "hl": null,
+        "snippet": "WMT FCF Conversion 2025: 0.65"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "0.55",
+      "value": 0.55,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...cash flow conversion as 0.10 in 2025, against 0.65 for Walmart, 0.55 for Alphabet and 0.70 for Microsoft  . The data...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "conversion",
+          "cashflow"
+        ],
+        "hl": null,
+        "snippet": "FCF Conversion 2024: 0.55"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "0.70",
+      "value": 0.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...as 0.10 in 2025, against 0.65 for Walmart, 0.55 for Alphabet and 0.70 for Microsoft  . The data does not define this...",
+      "section": "Competitors Analysis",
+      "source": "[4] Peer data",
+      "context_ok": false,
+      "evidence": {
+        "source": "[4] Peer data",
+        "origin": null,
+        "hl": null,
+        "snippet": "MSFT FCF Conversion 2025: 0.7"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "7,695",
+      "value": 7695.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...free cash flow divided by EBITDA, which gives 4.7% (derived: FCF 7,695 / EBITDA 165,341)  . The figure should be...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "free",
+          "cashflow"
+        ],
+        "hl": null,
+        "snippet": "Free Cash Flow 2025-12-31: 7,695,000,000 USD"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "165,341",
+      "value": 165341.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...divided by EBITDA, which gives 4.7% (derived: FCF 7,695 / EBITDA 165,341)  . The figure should be checked against the...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "ebitda"
+        ],
+        "hl": null,
+        "snippet": "EBITDA 2025-12-31: 165,341,000,000 USD"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "15.38",
+      "value": 15.38,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...before it is relied upon.  On EV/EBITDA, Amazon's 2025 multiple of 15.38 is the lowest of the four, against 19.96 for...",
+      "section": "Competitors Analysis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "ebitda"
+        ],
+        "hl": null,
+        "snippet": "EV/EBITDA 2025: 15.38"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "19.96",
+      "value": 19.96,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...Amazon's 2025 multiple of 15.38 is the lowest of the four, against 19.96 for Walmart, 21.1 for Alphabet and 23.98 for...",
+      "section": "Competitors Analysis",
+      "source": "[4] Peer data",
+      "context_ok": false,
+      "evidence": {
+        "source": "[4] Peer data",
+        "origin": null,
+        "hl": null,
+        "snippet": "WMT EV/EBITDA 2025: 19.96"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "21.1",
+      "value": 21.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...of 15.38 is the lowest of the four, against 19.96 for Walmart, 21.1 for Alphabet and 23.98 for Microsoft  . The...",
+      "section": "Competitors Analysis",
+      "source": "[4] Peer data",
+      "context_ok": false,
+      "evidence": {
+        "source": "[4] Peer data",
+        "origin": null,
+        "hl": null,
+        "snippet": "GOOGL EV/EBITDA 2025: 21.1"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "23.98",
+      "value": 23.98,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...of the four, against 19.96 for Walmart, 21.1 for Alphabet and 23.98 for Microsoft  . The discount is consistent with...",
+      "section": "Competitors Analysis",
+      "source": "[4] Peer data",
+      "context_ok": false,
+      "evidence": {
+        "source": "[4] Peer data",
+        "origin": null,
+        "hl": null,
+        "snippet": "MSFT EV/EBITDA 2025: 23.98"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "165,341",
+      "value": 165341.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...and returns above. Its EBITDA grew 33.5% in 2025 (derived: EBITDA 165,341 / prior-year EBITDA 123,815 - 1)  . The low...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "ebitda"
+        ],
+        "hl": null,
+        "snippet": "EBITDA 2025-12-31: 165,341,000,000 USD"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "123,815",
+      "value": 123815.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...grew 33.5% in 2025 (derived: EBITDA 165,341 / prior-year EBITDA 123,815 - 1)  . The low multiple therefore reflects the...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "ebitda"
+        ],
+        "hl": null,
+        "snippet": "EBITDA 2024-12-31: 123,815,000,000 USD"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$11.2 billion",
+      "value": 11.2,
+      "unit": "billion",
+      "money_mn": 11200.0,
+      "decimals": 1,
+      "context": "...growth slows relative to operating cash flow. 2025 free cash flow $11.2 billion, down 70.7%; capex $128.3 billion vs operating...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "11,194",
+        "snippet": "...and equipment, net of proceeds from sales and incentives (77,658) (128,320) Free cash flow $ 38,219 $ 11,194 Net cash provided by (used in) investing activities $ (94,342) $ (142,545) Net cash provided by (used in)..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$128.3 billion",
+      "value": 128.3,
+      "unit": "billion",
+      "money_mn": 128300.00000000001,
+      "decimals": 1,
+      "context": "...cash flow. 2025 free cash flow $11.2 billion, down 70.7%; capex $128.3 billion vs operating cash flow $139.5 billion  ;...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "128.3 billion",
+        "snippet": "...of marketable securities and cash capital expenditures. Cash capital expenditures were $77.7 billion, and $128.3 billion in 2024 and 2025, which primarily reflect investments in technology infrastructure (the majority of which is..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$139.5 billion",
+      "value": 139.5,
+      "unit": "billion",
+      "money_mn": 139500.0,
+      "decimals": 1,
+      "context": "...billion, down 70.7%; capex $128.3 billion vs operating cash flow $139.5 billion  ; trailing free cash flow -$37.6 billion in the...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "139.5 billion",
+        "snippet": "Cash provided by (used in) operating activities was $115.9 billion and $139.5 billion in 2024 and 2025. Our operating cash flows result primarily from cash received from our consumer, seller,..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "-$37.6 billion",
+      "value": 37.6,
+      "unit": "billion",
+      "money_mn": 37600.0,
+      "decimals": 1,
+      "context": "...vs operating cash flow $139.5 billion  ; trailing free cash flow -$37.6 billion in the latest quarter  . Trailing twelve-month...",
+      "section": "Investment Thesis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Investing Cash Flow 2022-12-31: -37,601,000,000 USD"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "35.4%",
+      "value": 35.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...AWS stays the main source of operating profit. AWS operating margin 35.4% vs 37.0% in 2024; AWS produced 57.0% of 2025...",
+      "section": "Investment Thesis",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "37.0%",
+      "value": 37.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...the main source of operating profit. AWS operating margin 35.4% vs 37.0% in 2024; AWS produced 57.0% of 2025 operating...",
+      "section": "Investment Thesis",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "57.0%",
+      "value": 57.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...profit. AWS operating margin 35.4% vs 37.0% in 2024; AWS produced 57.0% of 2025 operating income  . AWS operating margin...",
+      "section": "Investment Thesis",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "35%",
+      "value": 35.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...57.0% of 2025 operating income  . AWS operating margin at or above 35% in each 2026 quarter reported. AWS margin below...",
+      "section": "Investment Thesis",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "33%",
+      "value": 33.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...at or above 35% in each 2026 quarter reported. AWS margin below 33% in any 2026 quarter, or AWS growth falling below...",
+      "section": "Investment Thesis",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "15%",
+      "value": 15.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...margin below 33% in any 2026 quarter, or AWS growth falling below 15%. Free cash flow turns positive as capex growth...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "context_words": [
+          "margin"
+        ],
+        "hl": "15.0%",
+        "snippet": "...million -> about $4,084,111.7 million in FY2035), assuming the free cash flow margin moves from 1.1% to 15.0% by year 10, a WACC of 12.3% (10y US Treasury (^TNX) 5.0% + beta 1.46 x 5.0% equity risk premium) and 2.5%..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "70.7%",
+      "value": 70.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...to operating cash flow. 2025 free cash flow $11.2 billion, down 70.7%; capex $128.3 billion vs operating cash flow...",
+      "section": "Investment Thesis",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "6.9%",
+      "value": 6.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...keep improving as fulfilment scale grows. North America margin 6.9% vs 6.4%; International 2.9% vs 2.7%  . North...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "7 %",
+        "snippet": "...4,639 Total operating expenses $ 569,366 $ 636,949 Year-over-year Percentage Growth (Decline): Cost of sales 7 % 9 % Fulfillment 9 11 Technology and infrastructure 3 23 Sales and marketing (1) 7 General and administrative..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "6.4%",
+      "value": 6.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...improving as fulfilment scale grows. North America margin 6.9% vs 6.4%; International 2.9% vs 2.7%  . North America...",
+      "section": "Investment Thesis",
+      "source": "[4] Peer data",
+      "context_ok": true,
+      "evidence": {
+        "source": "[4] Peer data",
+        "origin": null,
+        "context_words": [
+          "margin"
+        ],
+        "hl": null,
+        "snippet": "WMT EBITDA Margin 2026: 6.5%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "2.9%",
+      "value": 2.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...scale grows. North America margin 6.9% vs 6.4%; International 2.9% vs 2.7%  . North America operating margin above...",
+      "section": "Investment Thesis",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "2.7%",
+      "value": 2.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...grows. North America margin 6.9% vs 6.4%; International 2.9% vs 2.7%  . North America operating margin above 7.0% in...",
+      "section": "Investment Thesis",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "7.0%",
+      "value": 7.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...International 2.9% vs 2.7%  . North America operating margin above 7.0% in the FY2026     . North America margin flat or...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "7 %",
+        "snippet": "...4,639 Total operating expenses $ 569,366 $ 636,949 Year-over-year Percentage Growth (Decline): Cost of sales 7 % 9 % Fulfillment 9 11 Technology and infrastructure 3 23 Sales and marketing (1) 7 General and administrative..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$426305.0 million",
+      "value": 426305.0,
+      "unit": "million",
+      "money_mn": 426305.0,
+      "decimals": 1,
+      "context": "North America: $426305.0 million, prior $387497.0 million; International:...",
+      "section": "Segment table",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "426,305",
+        "snippet": "Year Ended December 31, 2024 2025 Net Sales: North America $ 387,497 $ 426,305 International 142,906 161,894 AWS 107,556 128,725 Consolidated $ 637,959 $ 716,924 Year-over-year Percentage..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$387497.0 million",
+      "value": 387497.0,
+      "unit": "million",
+      "money_mn": 387497.0,
+      "decimals": 1,
+      "context": "North America: $426305.0 million, prior $387497.0 million; International: $161894.0 million, prior...",
+      "section": "Segment table",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "387,497",
+        "snippet": "Year Ended December 31, 2024 2025 Net Sales: North America $ 387,497 $ 426,305 International 142,906 161,894 AWS 107,556 128,725 Consolidated $ 637,959 $ 716,924 Year-over-year..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$161894.0 million",
+      "value": 161894.0,
+      "unit": "million",
+      "money_mn": 161894.0,
+      "decimals": 1,
+      "context": "...America: $426305.0 million, prior $387497.0 million; International: $161894.0 million, prior $142906.0 million; AWS: $128725.0...",
+      "section": "Segment table",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "161,894",
+        "snippet": "Year Ended December 31, 2024 2025 Net Sales: North America $ 387,497 $ 426,305 International 142,906 161,894 AWS 107,556 128,725 Consolidated $ 637,959 $ 716,924 Year-over-year Percentage Growth: North America 10 % 10..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$142906.0 million",
+      "value": 142906.0,
+      "unit": "million",
+      "money_mn": 142906.0,
+      "decimals": 1,
+      "context": "...prior $387497.0 million; International: $161894.0 million, prior $142906.0 million; AWS: $128725.0 million, prior $107556.0 million",
+      "section": "Segment table",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "142,906",
+        "snippet": "Year Ended December 31, 2024 2025 Net Sales: North America $ 387,497 $ 426,305 International 142,906 161,894 AWS 107,556 128,725 Consolidated $ 637,959 $ 716,924 Year-over-year Percentage Growth: North America..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$128725.0 million",
+      "value": 128725.0,
+      "unit": "million",
+      "money_mn": 128725.0,
+      "decimals": 1,
+      "context": "...International: $161894.0 million, prior $142906.0 million; AWS: $128725.0 million, prior $107556.0 million",
+      "section": "Segment table",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "128,725",
+        "snippet": "...31, 2024 2025 Net Sales: North America $ 387,497 $ 426,305 International 142,906 161,894 AWS 107,556 128,725 Consolidated $ 637,959 $ 716,924 Year-over-year Percentage Growth: North America 10 % 10 % International 9 13..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$107556.0 million",
+      "value": 107556.0,
+      "unit": "million",
+      "money_mn": 107556.0,
+      "decimals": 1,
+      "context": "...million, prior $142906.0 million; AWS: $128725.0 million, prior $107556.0 million",
+      "section": "Segment table",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "107,556",
+        "snippet": "...December 31, 2024 2025 Net Sales: North America $ 387,497 $ 426,305 International 142,906 161,894 AWS 107,556 128,725 Consolidated $ 637,959 $ 716,924 Year-over-year Percentage Growth: North America 10 % 10 %..."
+      }
+    }
+  ],
+  "peer_tickers": [
+    "WMT",
+    "GOOGL",
+    "MSFT"
+  ],
+  "build_round": 1,
+  "self_correct": true
+}

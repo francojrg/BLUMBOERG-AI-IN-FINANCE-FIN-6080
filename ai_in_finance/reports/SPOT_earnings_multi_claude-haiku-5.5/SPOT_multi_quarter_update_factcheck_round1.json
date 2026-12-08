@@ -1,0 +1,3164 @@
+{
+  "context_kinds": [
+    "pct",
+    "plain",
+    "multiple"
+  ],
+  "context_matched": 126,
+  "context_match_rate": 0.863,
+  "number_only": [
+    {
+      "kind": "plain",
+      "text": "175",
+      "value": 175.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...million, and the effective tax rate was 24.3% (derived: income tax 175 / income before tax 720)  . Quarterly EPS beat...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "175",
+        "snippet": "Income tax expense 5 175 134 391 237"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "720",
+      "value": 720.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...tax rate was 24.3% (derived: income tax 175 / income before tax 720)  . Quarterly EPS beat the consensus by 18.0% in...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "720",
+        "snippet": "Income before tax 720 48 1,657 376"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "2,361",
+      "value": 2361.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...nine-month net income of EUR 1,784 million (derived: free cash flow 2,361 / net income 1,784)  . Nine-month revenue grew...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "2,362",
+        "snippet": "Income before tax 705 827 2,362 1,203"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "1,784",
+      "value": 1784.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...of EUR 1,784 million (derived: free cash flow 2,361 / net income 1,784)  . Nine-month revenue grew 12.8% (derived:...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "1,784",
+        "snippet": "Net income attributable to owners of the parent 518 899 1,784 1,038"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "14,279",
+      "value": 14279.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...income 1,784)  . Nine-month revenue grew 12.8% (derived: revenue 14,279 / prior-year revenue 12,655 - 1) and operating...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "14,279",
+        "snippet": "Revenue 20 4,969 4,272 14,279 12,655"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "12,655",
+      "value": 12655.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...revenue grew 12.8% (derived: revenue 14,279 / prior-year revenue 12,655 - 1) and operating income grew 36.4% (derived:...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "12,655",
+        "snippet": "Revenue 20 4,969 4,272 14,279 12,655 Cost of revenue 3,330 2,921 9,549 8,658"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "831",
+      "value": 831.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...was above net income of EUR 721 million (derived: free cash flow 831 / net income 721 = 115.3%), but net income...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "832)",
+        "snippet": "Accumulated deficit (124) (832)"
+      }
+    }
+  ],
+  "total_claims": 146,
+  "matched": 133,
+  "match_rate": 0.911,
+  "by_kind": {
+    "pct": {
+      "total": 61,
+      "matched": 49,
+      "context_matched": 49
+    },
+    "money": {
+      "total": 61,
+      "matched": 60,
+      "context_matched": 60
+    },
+    "multiple": {
+      "total": 2,
+      "matched": 2,
+      "context_matched": 2
+    },
+    "plain": {
+      "total": 22,
+      "matched": 22,
+      "context_matched": 15
+    }
+  },
+  "by_source": {
+    "[1] Earnings releases": 78,
+    "[2] Forms 10-Q": 0,
+    "[3] Yahoo Finance": 50,
+    "[4] Annual report and thesis log": 1,
+    "Calculated from sourced figures (formula checked)": 4
+  },
+  "derivations": [
+    {
+      "claim": "24.3%",
+      "formula": "income tax 175 / income before tax 720",
+      "computed": 24.31,
+      "ok": true,
+      "note": "",
+      "section": "Results and drivers",
+      "inputs_found": true
+    },
+    {
+      "claim": "25.8%",
+      "formula": "opex 967 / prior-year opex 769 - 1",
+      "computed": 25.75,
+      "ok": true,
+      "note": "",
+      "section": "Results and drivers",
+      "inputs_found": true
+    },
+    {
+      "claim": "EUR 2,361 million",
+      "formula": "operating cash flow 2,392 - capex 31",
+      "computed": 2361.0,
+      "ok": true,
+      "note": "",
+      "section": "Results and drivers",
+      "inputs_found": true
+    },
+    {
+      "claim": "132.3%",
+      "formula": "free cash flow 2,361 / net income 1,784",
+      "computed": 132.34,
+      "ok": true,
+      "note": "",
+      "section": "Results and drivers",
+      "inputs_found": true
+    },
+    {
+      "claim": "12.8%",
+      "formula": "revenue 14,279 / prior-year revenue 12,655 - 1",
+      "computed": 12.83,
+      "ok": true,
+      "note": "",
+      "section": "Results and drivers",
+      "inputs_found": true
+    },
+    {
+      "claim": "36.4%",
+      "formula": "operating income 2,042 / prior-year operating income 1,497 - 1",
+      "computed": 36.41,
+      "ok": true,
+      "note": "",
+      "section": "Results and drivers",
+      "inputs_found": true
+    },
+    {
+      "claim": "EUR 721 million",
+      "formula": "free cash flow 831 / net income 721 = 115.3%",
+      "computed": null,
+      "ok": null,
+      "note": "formula not readable (needs two named inputs and + - * /)",
+      "section": "Thesis check",
+      "inputs_found": false
+    }
+  ],
+  "derived_summary": {
+    "formulas": 7,
+    "correct": 6,
+    "wrong": 0,
+    "unreadable": 1,
+    "inputs_missing": 1,
+    "accepted_by_formula": 4,
+    "unsourced_without_formula": 13
+  },
+  "unmatched": [
+    {
+      "kind": "pct",
+      "text": "8.2%",
+      "value": 8.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...gross margins, but operating leverage stalled in Q3. Revenue rose 8.2% in Q1, 13.9% in Q2 and 16.3% in Q3 FY2026, to...",
+      "section": "Summary",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "13.9%",
+      "value": 13.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...but operating leverage stalled in Q3. Revenue rose 8.2% in Q1, 13.9% in Q2 and 16.3% in Q3 FY2026, to EUR 4,969...",
+      "section": "Summary",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "8.2%",
+      "value": 8.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...2026) was the first quarter after the annual report. Revenue rose 8.2% to EUR 4,533 million from EUR 4,190 million  ....",
+      "section": "Results and drivers",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "12.1%",
+      "value": 12.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...widened to 33.0% from 31.6%, and operating margin to 15.8% from 12.1%  . Net margin of 15.9% was flattered by finance...",
+      "section": "Results and drivers",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "13.9%",
+      "value": 13.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...million  . Q2 FY2026 (ended 30 June 2026) accelerated. Revenue rose 13.9% to EUR 4,777 million from EUR 4,193 million,...",
+      "section": "Results and drivers",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "money",
+      "text": "EUR 2,301 million",
+      "value": 2301.0,
+      "unit": "million",
+      "money_mn": 2301.0,
+      "decimals": 0,
+      "context": "...operating cash flow of EUR 2,392 million is above the 2024 level of EUR 2,301 million, so the invalidation condition is not met  . The...",
+      "section": "Thesis check",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "8.2%",
+      "value": 8.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...three releases, so the test uses total revenue growth as a proxy: 8.2% in Q1, 13.9% in Q2 and 16.3% in Q3  . Growth is...",
+      "section": "Thesis check",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "13.9%",
+      "value": 13.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...so the test uses total revenue growth as a proxy: 8.2% in Q1, 13.9% in Q2 and 16.3% in Q3  . Growth is consistent...",
+      "section": "Thesis check",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "8.2%",
+      "value": 8.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...so the primary signpost stays unverified. Revenue growth of 8.2%, 13.9% and 16.3% is the only proxy, and it may...",
+      "section": "Thesis check",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "13.9%",
+      "value": 13.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...so the primary signpost stays unverified. Revenue growth of 8.2%, 13.9% and 16.3% is the only proxy, and it may include...",
+      "section": "Thesis check",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "115.3%",
+      "value": 115.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...of EUR 721 million (derived: free cash flow 831 / net income 721 = 115.3%), but net income included net finance income of...",
+      "section": "Thesis check",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "24.3%",
+      "value": 24.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...supported by finance income of EUR 65 million, and the tax rate was 24.3%  . Q3 is weakened per the record: nine-month...",
+      "section": "Thesis check",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "25.8%",
+      "value": 25.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...operating expenses grew faster than revenue in Q3 (opex up 25.8%, derived, against revenue up 16.3%)  . The...",
+      "section": "Risk update",
+      "source": null,
+      "context_ok": null
+    }
+  ],
+  "name_issues": [],
+  "claims": [
+    {
+      "kind": "pct",
+      "text": "16.3%",
+      "value": 16.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "Three quarters since the 2025 report: revenue growth accelerated to 16.3% in Q3, but opex outgrew revenue, EPS missed in...",
+      "section": "Headline",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": "16.3%",
+        "snippet": "...growth y/y: FY2025 9.7%; Q1 FY2026 n/a (year-ago n/a, n/a); Q2 FY2026 n/a (year-ago n/a, n/a); Q3 FY2026 16.3% (year-ago n/a, n/a); trend n/a"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "EUR 4,969 million",
+      "value": 4969.0,
+      "unit": "million",
+      "money_mn": 4969.0,
+      "decimals": 0,
+      "context": "...Q3. Revenue rose 8.2% in Q1, 13.9% in Q2 and 16.3% in Q3 FY2026, to EUR 4,969 million in Q3  . Gross margin reached 33.0% in Q3...",
+      "section": "Summary",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "4,969",
+        "snippet": "Revenue 20 4,969 4,272 14,279 12,655"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "EUR 518 million",
+      "value": 518.0,
+      "unit": "million",
+      "money_mn": 518.0,
+      "decimals": 0,
+      "context": "...opex rose to 19.5% of revenue from 18.0%  . Net income fell to EUR 518 million from EUR 899 million, mainly because the...",
+      "section": "Summary",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "518",
+        "snippet": "Net income attributable to owners of the parent 518 899 1,784 1,038"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "EUR 899 million",
+      "value": 899.0,
+      "unit": "million",
+      "money_mn": 899.0,
+      "decimals": 0,
+      "context": "...of revenue from 18.0%  . Net income fell to EUR 518 million from EUR 899 million, mainly because the year-ago quarter had a tax...",
+      "section": "Summary",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "899",
+        "snippet": "Net income attributable to owners of the parent 518 899 1,784 1,038"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "EUR 72 million",
+      "value": 72.0,
+      "unit": "million",
+      "money_mn": 72.0,
+      "decimals": 0,
+      "context": "...million, mainly because the year-ago quarter had a tax benefit of EUR 72 million  . Nine-month free cash flow of EUR 2,361...",
+      "section": "Summary",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "72",
+        "snippet": "Income tax payable 5 150 72 Deferred revenue 750 711"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "EUR 2,361 million",
+      "value": 2361.0,
+      "unit": "million",
+      "money_mn": 2361.0,
+      "decimals": 0,
+      "context": "...had a tax benefit of EUR 72 million  . Nine-month free cash flow of EUR 2,361 million was above nine-month net income of EUR 1,784...",
+      "section": "Summary",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "2,362",
+        "snippet": "Income before tax 705 827 2,362 1,203"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "EUR 1,784 million",
+      "value": 1784.0,
+      "unit": "million",
+      "money_mn": 1784.0,
+      "decimals": 0,
+      "context": "...cash flow of EUR 2,361 million was above nine-month net income of EUR 1,784 million  . T1 is intact after two strengthened quarters....",
+      "section": "Summary",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "1,784",
+        "snippet": "Net income attributable to owners of the parent 518 899 1,784 1,038"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "8.2%",
+      "value": 8.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...gross margins, but operating leverage stalled in Q3. Revenue rose 8.2% in Q1, 13.9% in Q2 and 16.3% in Q3 FY2026, to...",
+      "section": "Summary",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "13.9%",
+      "value": 13.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...but operating leverage stalled in Q3. Revenue rose 8.2% in Q1, 13.9% in Q2 and 16.3% in Q3 FY2026, to EUR 4,969...",
+      "section": "Summary",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "16.3%",
+      "value": 16.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...leverage stalled in Q3. Revenue rose 8.2% in Q1, 13.9% in Q2 and 16.3% in Q3 FY2026, to EUR 4,969 million in Q3  ....",
+      "section": "Summary",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": "16.3%",
+        "snippet": "...growth y/y: FY2025 9.7%; Q1 FY2026 n/a (year-ago n/a, n/a); Q2 FY2026 n/a (year-ago n/a, n/a); Q3 FY2026 16.3% (year-ago n/a, n/a); trend n/a"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "33.0%",
+      "value": 33.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...in Q3 FY2026, to EUR 4,969 million in Q3  . Gross margin reached 33.0% in Q3 against 31.6% a year earlier  . Operating...",
+      "section": "Summary",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "gross",
+          "margin"
+        ],
+        "hl": "33.0%",
+        "snippet": "- Gross margin: FY2025 32.0%; Q1 FY2026 33.0% (year-ago n/a, n/a); Q2 FY2026 33.4% (year-ago n/a, n/a); Q3 FY2026 33.0% (year-ago 31.6%, better); trend..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "31.6%",
+      "value": 31.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...EUR 4,969 million in Q3  . Gross margin reached 33.0% in Q3 against 31.6% a year earlier  . Operating margin was 13.5%...",
+      "section": "Summary",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "margin"
+        ],
+        "hl": "31.6%",
+        "snippet": "...32.0%; Q1 FY2026 33.0% (year-ago n/a, n/a); Q2 FY2026 33.4% (year-ago n/a, n/a); Q3 FY2026 33.0% (year-ago 31.6%, better); trend stable"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "13.5%",
+      "value": 13.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...33.0% in Q3 against 31.6% a year earlier  . Operating margin was 13.5% against 13.6%, because opex rose to 19.5% of...",
+      "section": "Summary",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "operating",
+          "margin"
+        ],
+        "hl": "13.5%",
+        "snippet": "...margin: FY2025 12.8%; Q1 FY2026 15.8% (year-ago n/a, n/a); Q2 FY2026 13.7% (year-ago n/a, n/a); Q3 FY2026 13.5% (year-ago 13.6%, stable); trend deteriorating"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "13.6%",
+      "value": 13.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...against 31.6% a year earlier  . Operating margin was 13.5% against 13.6%, because opex rose to 19.5% of revenue from...",
+      "section": "Summary",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "operating",
+          "margin"
+        ],
+        "hl": "13.7%",
+        "snippet": "- Operating margin: FY2025 12.8%; Q1 FY2026 15.8% (year-ago n/a, n/a); Q2 FY2026 13.7% (year-ago n/a, n/a); Q3 FY2026 13.5% (year-ago 13.6%, stable); trend deteriorating"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "19.5%",
+      "value": 19.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": ".... Operating margin was 13.5% against 13.6%, because opex rose to 19.5% of revenue from 18.0%  . Net income fell to EUR...",
+      "section": "Summary",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": "19.5%",
+        "snippet": "...revenue: FY2025 19.2%; Q1 FY2026 17.2% (year-ago n/a, n/a); Q2 FY2026 19.7% (year-ago n/a, n/a); Q3 FY2026 19.5% (year-ago 18.0%, worse); trend deteriorating"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "18.0%",
+      "value": 18.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...was 13.5% against 13.6%, because opex rose to 19.5% of revenue from 18.0%  . Net income fell to EUR 518 million from EUR...",
+      "section": "Summary",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": "18.0%",
+        "snippet": "...19.2%; Q1 FY2026 17.2% (year-ago n/a, n/a); Q2 FY2026 19.7% (year-ago n/a, n/a); Q3 FY2026 19.5% (year-ago 18.0%, worse); trend deteriorating"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "3.6%",
+      "value": 3.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...and Q3 on the earnings mix, not on cash. Consensus FY2026 EPS fell 3.6% in 90 days, and the stock trades at 53.9x FY2026...",
+      "section": "Summary",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "days"
+        ],
+        "hl": "3.6%",
+        "snippet": "...EPS consensus current fiscal year: 11.86 today, 11.86 30 days ago, 12.30 90 days ago, change vs 90 days ago -3.6%; analysts raising/cutting in last 30 days: 3/22"
+      }
+    },
+    {
+      "kind": "multiple",
+      "text": "53.9x",
+      "value": 53.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...Consensus FY2026 EPS fell 3.6% in 90 days, and the stock trades at 53.9x FY2026 EPS  .",
+      "section": "Summary",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "pershare"
+        ],
+        "hl": "53.9",
+        "snippet": "- FY2026E: revenue n/a, growth n/a; EPS 11.86 (range 9.88 to 13.68); forward P/E 53.9x; EV/Sales n/a"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "90",
+      "value": 90.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...on the earnings mix, not on cash. Consensus FY2026 EPS fell 3.6% in 90 days, and the stock trades at 53.9x FY2026 EPS  .",
+      "section": "Summary",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "consensu",
+          "days",
+          "pershare"
+        ],
+        "hl": "90",
+        "snippet": "- EPS consensus current fiscal year: 11.86 today, 11.86 30 days ago, 12.30 90 days ago, change vs 90 days ago -3.6%; analysts raising/cutting in last 30 days: 3/22"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "EUR 4,533 million",
+      "value": 4533.0,
+      "unit": "million",
+      "money_mn": 4533.0,
+      "decimals": 0,
+      "context": "...was the first quarter after the annual report. Revenue rose 8.2% to EUR 4,533 million from EUR 4,190 million  . Gross margin widened...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "4,533",
+        "snippet": "Revenue 20 4,533 4,190"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "EUR 4,190 million",
+      "value": 4190.0,
+      "unit": "million",
+      "money_mn": 4190.0,
+      "decimals": 0,
+      "context": "...the annual report. Revenue rose 8.2% to EUR 4,533 million from EUR 4,190 million  . Gross margin widened to 33.0% from 31.6%, and...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "4,190",
+        "snippet": "Revenue 20 4,533 4,190 Cost of revenue 3,038 2,864"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "EUR 222 million",
+      "value": 222.0,
+      "unit": "million",
+      "money_mn": 222.0,
+      "decimals": 0,
+      "context": "...of 15.9% was flattered by finance income: net finance income of EUR 222 million, against a cost of EUR 181 million a year...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "222",
+        "snippet": "Finance income/(costs) - net 222 (181)"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "EUR 181 million",
+      "value": 181.0,
+      "unit": "million",
+      "money_mn": 181.0,
+      "decimals": 0,
+      "context": "...income: net finance income of EUR 222 million, against a cost of EUR 181 million a year earlier, took net income to EUR 721...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "181)",
+        "snippet": "Finance income/(costs) - net 222 (181)"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "EUR 721 million",
+      "value": 721.0,
+      "unit": "million",
+      "money_mn": 721.0,
+      "decimals": 0,
+      "context": "...a cost of EUR 181 million a year earlier, took net income to EUR 721 million, while income tax rose to EUR 216 million from...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "721",
+        "snippet": "Net income attributable to owners of the parent 721 225"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "EUR 216 million",
+      "value": 216.0,
+      "unit": "million",
+      "money_mn": 216.0,
+      "decimals": 0,
+      "context": "...took net income to EUR 721 million, while income tax rose to EUR 216 million from EUR 103 million  . Q2 FY2026 (ended 30 June...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "216",
+        "snippet": "Income tax expense 5 216 103"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "EUR 103 million",
+      "value": 103.0,
+      "unit": "million",
+      "money_mn": 103.0,
+      "decimals": 0,
+      "context": "...to EUR 721 million, while income tax rose to EUR 216 million from EUR 103 million  . Q2 FY2026 (ended 30 June 2026) accelerated....",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "103",
+        "snippet": "Income tax expense 5 216 103 Net income attributable to owners of the parent 721 225"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "EUR 4,777 million",
+      "value": 4777.0,
+      "unit": "million",
+      "money_mn": 4777.0,
+      "decimals": 0,
+      "context": ".... Q2 FY2026 (ended 30 June 2026) accelerated. Revenue rose 13.9% to EUR 4,777 million from EUR 4,193 million, operating income rose to...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "4,777",
+        "snippet": "Revenue 20 4,777 4,193 9,310 8,383"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "EUR 4,193 million",
+      "value": 4193.0,
+      "unit": "million",
+      "money_mn": 4193.0,
+      "decimals": 0,
+      "context": "...2026) accelerated. Revenue rose 13.9% to EUR 4,777 million from EUR 4,193 million, operating income rose to EUR 655 million from...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "4,193",
+        "snippet": "Revenue 20 4,777 4,193 9,310 8,383"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "EUR 655 million",
+      "value": 655.0,
+      "unit": "million",
+      "money_mn": 655.0,
+      "decimals": 0,
+      "context": "...EUR 4,777 million from EUR 4,193 million, operating income rose to EUR 655 million from EUR 406 million, and operating margin...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "655",
+        "snippet": "Operating income 655 406 1,370 915"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "EUR 406 million",
+      "value": 406.0,
+      "unit": "million",
+      "money_mn": 406.0,
+      "decimals": 0,
+      "context": "...EUR 4,193 million, operating income rose to EUR 655 million from EUR 406 million, and operating margin reached 13.7% against 9.7%...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "406",
+        "snippet": "Operating income 655 406 1,370 915"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "EUR 545 million",
+      "value": 545.0,
+      "unit": "million",
+      "money_mn": 545.0,
+      "decimals": 0,
+      "context": "...and operating margin reached 13.7% against 9.7%  . Net income of EUR 545 million again included finance income of EUR 65 million,...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "545",
+        "snippet": "Net income/(loss) attributable to owners of the parent 545 (86) 1,266 139"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "EUR 65 million",
+      "value": 65.0,
+      "unit": "million",
+      "money_mn": 65.0,
+      "decimals": 0,
+      "context": ".... Net income of EUR 545 million again included finance income of EUR 65 million, and the effective tax rate was 24.3% (derived:...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "65",
+        "snippet": "Finance income/(costs) - net 65 (358) 287 (539)"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "EUR 4,969 million",
+      "value": 4969.0,
+      "unit": "million",
+      "money_mn": 4969.0,
+      "decimals": 0,
+      "context": "...acceleration and the first margin stall. Revenue rose 16.3% to EUR 4,969 million from EUR 4,272 million  . Gross profit rose to...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "4,969",
+        "snippet": "Revenue 20 4,969 4,272 14,279 12,655"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "EUR 4,272 million",
+      "value": 4272.0,
+      "unit": "million",
+      "money_mn": 4272.0,
+      "decimals": 0,
+      "context": "...first margin stall. Revenue rose 16.3% to EUR 4,969 million from EUR 4,272 million  . Gross profit rose to EUR 1,639 million from...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "4,272",
+        "snippet": "Revenue 20 4,969 4,272 14,279 12,655"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "EUR 1,639 million",
+      "value": 1639.0,
+      "unit": "million",
+      "money_mn": 1639.0,
+      "decimals": 0,
+      "context": "...to EUR 4,969 million from EUR 4,272 million  . Gross profit rose to EUR 1,639 million from EUR 1,351 million, and gross margin reached...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "1,639",
+        "snippet": "Gross profit 1,639 1,351 4,730 3,997"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "EUR 1,351 million",
+      "value": 1351.0,
+      "unit": "million",
+      "money_mn": 1351.0,
+      "decimals": 0,
+      "context": "...EUR 4,272 million  . Gross profit rose to EUR 1,639 million from EUR 1,351 million, and gross margin reached 33.0% against 31.6%  ....",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "1,351",
+        "snippet": "Gross profit 1,639 1,351 4,730 3,997"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "EUR 967 million",
+      "value": 967.0,
+      "unit": "million",
+      "money_mn": 967.0,
+      "decimals": 0,
+      "context": ".... Opex rose 25.8% (derived: opex 967 / prior-year opex 769 - 1) to EUR 967 million, which is 19.5% of revenue against 18.0%  ....",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "967",
+        "snippet": "967 769 2,688 2,500"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "EUR 417 million",
+      "value": 417.0,
+      "unit": "million",
+      "money_mn": 417.0,
+      "decimals": 0,
+      "context": "...is 19.5% of revenue against 18.0%  . Research and development (EUR 417 million against EUR 309 million), sales and marketing...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "417",
+        "snippet": "Research and development 417 309 1,151 1,103"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "EUR 309 million",
+      "value": 309.0,
+      "unit": "million",
+      "money_mn": 309.0,
+      "decimals": 0,
+      "context": "...against 18.0%  . Research and development (EUR 417 million against EUR 309 million), sales and marketing (EUR 406 million against...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "309",
+        "snippet": "Research and development 417 309 1,151 1,103"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "EUR 406 million",
+      "value": 406.0,
+      "unit": "million",
+      "money_mn": 406.0,
+      "decimals": 0,
+      "context": "...(EUR 417 million against EUR 309 million), sales and marketing (EUR 406 million against EUR 349 million) and G&A (EUR 144...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "406",
+        "snippet": "Operating income 655 406 1,370 915"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "EUR 349 million",
+      "value": 349.0,
+      "unit": "million",
+      "money_mn": 349.0,
+      "decimals": 0,
+      "context": "...EUR 309 million), sales and marketing (EUR 406 million against EUR 349 million) and G&A (EUR 144 million against EUR 111...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "349",
+        "snippet": "Sales and marketing 406 349 1,138 1,027"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "EUR 144 million",
+      "value": 144.0,
+      "unit": "million",
+      "money_mn": 144.0,
+      "decimals": 0,
+      "context": "...and marketing (EUR 406 million against EUR 349 million) and G&A (EUR 144 million against EUR 111 million) were all higher  ....",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "144",
+        "snippet": "General and administrative 144 111 399 370"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "EUR 111 million",
+      "value": 111.0,
+      "unit": "million",
+      "money_mn": 111.0,
+      "decimals": 0,
+      "context": "...million against EUR 349 million) and G&A (EUR 144 million against EUR 111 million) were all higher  . Operating margin was 13.5%...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "111",
+        "snippet": "Other current assets 12 136 111 9,659 10,496"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "EUR 518 million",
+      "value": 518.0,
+      "unit": "million",
+      "money_mn": 518.0,
+      "decimals": 0,
+      "context": "...so the gross-margin gain was absorbed by opex. Net income fell to EUR 518 million from EUR 899 million, mainly because the...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "518",
+        "snippet": "Net income attributable to owners of the parent 518 899 1,784 1,038"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "EUR 899 million",
+      "value": 899.0,
+      "unit": "million",
+      "money_mn": 899.0,
+      "decimals": 0,
+      "context": "...gain was absorbed by opex. Net income fell to EUR 518 million from EUR 899 million, mainly because the year-ago quarter had a tax...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "899",
+        "snippet": "Net income attributable to owners of the parent 518 899 1,784 1,038"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "EUR 72 million",
+      "value": 72.0,
+      "unit": "million",
+      "money_mn": 72.0,
+      "decimals": 0,
+      "context": "...million, mainly because the year-ago quarter had a tax benefit of EUR 72 million, against a tax charge of EUR 187 million this...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "72",
+        "snippet": "Income tax payable 5 150 72 Deferred revenue 750 711"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "EUR 187 million",
+      "value": 187.0,
+      "unit": "million",
+      "money_mn": 187.0,
+      "decimals": 0,
+      "context": "...had a tax benefit of EUR 72 million, against a tax charge of EUR 187 million this year  . The EPS surprise was -12.7% against...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "187",
+        "snippet": "Income tax expense/(benefit) 5 187 (72) 578 165"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "EUR 2,392 million",
+      "value": 2392.0,
+      "unit": "million",
+      "money_mn": 2392.0,
+      "decimals": 0,
+      "context": "...than the Q3 earnings line. Nine-month operating cash flow was EUR 2,392 million against EUR 2,077 million  . Nine-month free...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "2,392",
+        "snippet": "Net cash flows from operating activities 2,392 2,077"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "EUR 2,077 million",
+      "value": 2077.0,
+      "unit": "million",
+      "money_mn": 2077.0,
+      "decimals": 0,
+      "context": "...line. Nine-month operating cash flow was EUR 2,392 million against EUR 2,077 million  . Nine-month free cash flow of EUR 2,361...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "2,077",
+        "snippet": "Net cash flows from operating activities 2,392 2,077 Investing activities"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "EUR 2,361 million",
+      "value": 2361.0,
+      "unit": "million",
+      "money_mn": 2361.0,
+      "decimals": 0,
+      "context": "...million against EUR 2,077 million  . Nine-month free cash flow of EUR 2,361 million (derived: operating cash flow 2,392 - capex 31)...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "2,362",
+        "snippet": "Income before tax 705 827 2,362 1,203"
+      },
+      "has_formula": true
+    },
+    {
+      "kind": "money",
+      "text": "EUR 1,784 million",
+      "value": 1784.0,
+      "unit": "million",
+      "money_mn": 1784.0,
+      "decimals": 0,
+      "context": "...cash flow 2,392 - capex 31) was 132.3% of nine-month net income of EUR 1,784 million (derived: free cash flow 2,361 / net income...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "1,784",
+        "snippet": "Net income attributable to owners of the parent 518 899 1,784 1,038"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "EUR 851 million",
+      "value": 851.0,
+      "unit": "million",
+      "money_mn": 851.0,
+      "decimals": 0,
+      "context": "...2,042 / prior-year operating income 1,497 - 1)  . Buybacks reached EUR 851 million in nine months against EUR 58 million  . The...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "851)",
+        "snippet": "Repurchases of ordinary shares 13 (851) (58)"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "EUR 58 million",
+      "value": 58.0,
+      "unit": "million",
+      "money_mn": 58.0,
+      "decimals": 0,
+      "context": "...- 1)  . Buybacks reached EUR 851 million in nine months against EUR 58 million  . The open question is opex: if it keeps...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "58)",
+        "snippet": "Repurchases of ordinary shares 13 (851) (58)"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "8.2%",
+      "value": 8.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...2026) was the first quarter after the annual report. Revenue rose 8.2% to EUR 4,533 million from EUR 4,190 million  ....",
+      "section": "Results and drivers",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "33.0%",
+      "value": 33.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...EUR 4,533 million from EUR 4,190 million  . Gross margin widened to 33.0% from 31.6%, and operating margin to 15.8% from...",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "gross",
+          "margin"
+        ],
+        "hl": "33.0%",
+        "snippet": "- Gross margin: FY2025 32.0%; Q1 FY2026 33.0% (year-ago n/a, n/a); Q2 FY2026 33.4% (year-ago n/a, n/a); Q3 FY2026 33.0% (year-ago 31.6%, better); trend..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "31.6%",
+      "value": 31.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...from EUR 4,190 million  . Gross margin widened to 33.0% from 31.6%, and operating margin to 15.8% from 12.1%  . Net...",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "operating",
+          "margin"
+        ],
+        "hl": "31.6%",
+        "snippet": "...32.0%; Q1 FY2026 33.0% (year-ago n/a, n/a); Q2 FY2026 33.4% (year-ago n/a, n/a); Q3 FY2026 33.0% (year-ago 31.6%, better); trend stable"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "15.8%",
+      "value": 15.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": ".... Gross margin widened to 33.0% from 31.6%, and operating margin to 15.8% from 12.1%  . Net margin of 15.9% was flattered...",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "operating",
+          "margin"
+        ],
+        "hl": "15.8%",
+        "snippet": "- Operating margin: FY2025 12.8%; Q1 FY2026 15.8% (year-ago n/a, n/a); Q2 FY2026 13.7% (year-ago n/a, n/a); Q3 FY2026 13.5% (year-ago 13.6%, stable); trend..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "12.1%",
+      "value": 12.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...widened to 33.0% from 31.6%, and operating margin to 15.8% from 12.1%  . Net margin of 15.9% was flattered by finance...",
+      "section": "Results and drivers",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "15.9%",
+      "value": 15.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...31.6%, and operating margin to 15.8% from 12.1%  . Net margin of 15.9% was flattered by finance income: net finance...",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "net",
+          "margin"
+        ],
+        "hl": "15.9%",
+        "snippet": "- Net margin: FY2025 12.9%; Q1 FY2026 15.9% (year-ago n/a, n/a); Q2 FY2026 11.4% (year-ago n/a, n/a); Q3 FY2026 10.4% (year-ago 21.0%, worse); trend..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "13.9%",
+      "value": 13.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...million  . Q2 FY2026 (ended 30 June 2026) accelerated. Revenue rose 13.9% to EUR 4,777 million from EUR 4,193 million,...",
+      "section": "Results and drivers",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "13.7%",
+      "value": 13.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...EUR 655 million from EUR 406 million, and operating margin reached 13.7% against 9.7%  . Net income of EUR 545 million...",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "operating",
+          "margin"
+        ],
+        "hl": "13.7%",
+        "snippet": "- Operating margin: FY2025 12.8%; Q1 FY2026 15.8% (year-ago n/a, n/a); Q2 FY2026 13.7% (year-ago n/a, n/a); Q3 FY2026 13.5% (year-ago 13.6%, stable); trend deteriorating"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "9.7%",
+      "value": 9.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...from EUR 406 million, and operating margin reached 13.7% against 9.7%  . Net income of EUR 545 million again included...",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[4] Annual report and thesis log",
+        "origin": null,
+        "context_words": [
+          "against"
+        ],
+        "hl": "9.7%",
+        "snippet": "...to keep rising [3]. Valuation asks for more than 2025 delivered: 53.9x FY2026 EPS at USD 639.60 [3], against 9.7% revenue growth in 2025 [1]. Balance sheet is not the constraint: net cash of €7,511 million [2], but about..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "24.3%",
+      "value": 24.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...finance income of EUR 65 million, and the effective tax rate was 24.3% (derived: income tax 175 / income before tax...",
+      "section": "Results and drivers",
+      "source": "Calculated from sourced figures (formula checked)",
+      "context_ok": null,
+      "has_formula": true,
+      "derived": true
+    },
+    {
+      "kind": "pct",
+      "text": "18.0%",
+      "value": 18.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...175 / income before tax 720)  . Quarterly EPS beat the consensus by 18.0% in Q1 and missed by 6.7% in Q2  .  Q3 FY2026...",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "pershare"
+        ],
+        "hl": "18.0%",
+        "snippet": "- Quarter ending 2026-03-31: EPS 3.45 vs estimate 2.92 (surprise +18.0%)"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "6.7%",
+      "value": 6.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": ".... Quarterly EPS beat the consensus by 18.0% in Q1 and missed by 6.7% in Q2  .  Q3 FY2026 (ended 30 September 2026)...",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "pershare"
+        ],
+        "hl": "6.7%",
+        "snippet": "- Quarter ending 2026-06-30: EPS 2.61 vs estimate 2.80 (surprise -6.7%)"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "16.3%",
+      "value": 16.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...the revenue acceleration and the first margin stall. Revenue rose 16.3% to EUR 4,969 million from EUR 4,272 million  ....",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": "16.3%",
+        "snippet": "...growth y/y: FY2025 9.7%; Q1 FY2026 n/a (year-ago n/a, n/a); Q2 FY2026 n/a (year-ago n/a, n/a); Q3 FY2026 16.3% (year-ago n/a, n/a); trend n/a"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "33.0%",
+      "value": 33.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...EUR 1,639 million from EUR 1,351 million, and gross margin reached 33.0% against 31.6%  . Opex rose 25.8% (derived: opex...",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "gross",
+          "margin"
+        ],
+        "hl": "33.0%",
+        "snippet": "- Gross margin: FY2025 32.0%; Q1 FY2026 33.0% (year-ago n/a, n/a); Q2 FY2026 33.4% (year-ago n/a, n/a); Q3 FY2026 33.0% (year-ago 31.6%, better); trend..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "31.6%",
+      "value": 31.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...from EUR 1,351 million, and gross margin reached 33.0% against 31.6%  . Opex rose 25.8% (derived: opex 967 /...",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "margin"
+        ],
+        "hl": "31.6%",
+        "snippet": "...32.0%; Q1 FY2026 33.0% (year-ago n/a, n/a); Q2 FY2026 33.4% (year-ago n/a, n/a); Q3 FY2026 33.0% (year-ago 31.6%, better); trend stable"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "25.8%",
+      "value": 25.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...million, and gross margin reached 33.0% against 31.6%  . Opex rose 25.8% (derived: opex 967 / prior-year opex 769 - 1) to...",
+      "section": "Results and drivers",
+      "source": "Calculated from sourced figures (formula checked)",
+      "context_ok": null,
+      "has_formula": true,
+      "derived": true
+    },
+    {
+      "kind": "pct",
+      "text": "19.5%",
+      "value": 19.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...opex 967 / prior-year opex 769 - 1) to EUR 967 million, which is 19.5% of revenue against 18.0%  . Research and...",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": "19.5%",
+        "snippet": "...revenue: FY2025 19.2%; Q1 FY2026 17.2% (year-ago n/a, n/a); Q2 FY2026 19.7% (year-ago n/a, n/a); Q3 FY2026 19.5% (year-ago 18.0%, worse); trend deteriorating"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "18.0%",
+      "value": 18.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...opex 769 - 1) to EUR 967 million, which is 19.5% of revenue against 18.0%  . Research and development (EUR 417 million...",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": "18.0%",
+        "snippet": "...19.2%; Q1 FY2026 17.2% (year-ago n/a, n/a); Q2 FY2026 19.7% (year-ago n/a, n/a); Q3 FY2026 19.5% (year-ago 18.0%, worse); trend deteriorating"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "13.5%",
+      "value": 13.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...against EUR 111 million) were all higher  . Operating margin was 13.5% against 13.6%, so the gross-margin gain was...",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "operating",
+          "margin"
+        ],
+        "hl": "13.5%",
+        "snippet": "...margin: FY2025 12.8%; Q1 FY2026 15.8% (year-ago n/a, n/a); Q2 FY2026 13.7% (year-ago n/a, n/a); Q3 FY2026 13.5% (year-ago 13.6%, stable); trend deteriorating"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "13.6%",
+      "value": 13.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...111 million) were all higher  . Operating margin was 13.5% against 13.6%, so the gross-margin gain was absorbed by opex....",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "operating",
+          "margin"
+        ],
+        "hl": "13.7%",
+        "snippet": "- Operating margin: FY2025 12.8%; Q1 FY2026 15.8% (year-ago n/a, n/a); Q2 FY2026 13.7% (year-ago n/a, n/a); Q3 FY2026 13.5% (year-ago 13.6%, stable); trend deteriorating"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "-12.7%",
+      "value": 12.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...a tax charge of EUR 187 million this year  . The EPS surprise was -12.7% against consensus  .  Cash has held up better...",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "surprise",
+          "pershare"
+        ],
+        "hl": "12.7%",
+        "snippet": "- Quarter ending 2026-09-30: EPS 2.48 vs estimate 2.84 (surprise -12.7%)"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "132.3%",
+      "value": 132.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...2,361 million (derived: operating cash flow 2,392 - capex 31) was 132.3% of nine-month net income of EUR 1,784 million...",
+      "section": "Results and drivers",
+      "source": "Calculated from sourced figures (formula checked)",
+      "context_ok": null,
+      "has_formula": true,
+      "derived": true
+    },
+    {
+      "kind": "pct",
+      "text": "12.8%",
+      "value": 12.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...free cash flow 2,361 / net income 1,784)  . Nine-month revenue grew 12.8% (derived: revenue 14,279 / prior-year revenue...",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[4] Annual report and thesis log",
+        "origin": null,
+        "context_words": [
+          "derived",
+          "revenue"
+        ],
+        "hl": "12.8%",
+        "snippet": "...due in March 2026 [1]. Spotify grew revenue 9.7% to €17,186 million in 2025 and lifted operating margin to 12.8% (derived: operating income 2,198 / revenue 17,186) from 8.7% [1]. Premium carried growth, while Ad-Supported..."
+      },
+      "has_formula": true
+    },
+    {
+      "kind": "pct",
+      "text": "36.4%",
+      "value": 36.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...14,279 / prior-year revenue 12,655 - 1) and operating income grew 36.4% (derived: operating income 2,042 / prior-year...",
+      "section": "Results and drivers",
+      "source": "Calculated from sourced figures (formula checked)",
+      "context_ok": null,
+      "has_formula": true,
+      "derived": true
+    },
+    {
+      "kind": "plain",
+      "text": "175",
+      "value": 175.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...million, and the effective tax rate was 24.3% (derived: income tax 175 / income before tax 720)  . Quarterly EPS beat...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "175",
+        "snippet": "Income tax expense 5 175 134 391 237"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "720",
+      "value": 720.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...tax rate was 24.3% (derived: income tax 175 / income before tax 720)  . Quarterly EPS beat the consensus by 18.0% in...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "720",
+        "snippet": "Income before tax 720 48 1,657 376"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "967",
+      "value": 967.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...reached 33.0% against 31.6%  . Opex rose 25.8% (derived: opex 967 / prior-year opex 769 - 1) to EUR 967 million,...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "operating"
+        ],
+        "hl": "967",
+        "snippet": "967 769 2,688 2,500"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "769",
+      "value": 769.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...31.6%  . Opex rose 25.8% (derived: opex 967 / prior-year opex 769 - 1) to EUR 967 million, which is 19.5% of...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "operating"
+        ],
+        "hl": "769",
+        "snippet": "967 769 2,688 2,500"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "2,392",
+      "value": 2392.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...free cash flow of EUR 2,361 million (derived: operating cash flow 2,392 - capex 31) was 132.3% of nine-month net income...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "operating",
+          "cashflow",
+          "net"
+        ],
+        "hl": "2,392",
+        "snippet": "Net cash flows from operating activities 2,392 2,077"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "31",
+      "value": 31.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...of EUR 2,361 million (derived: operating cash flow 2,392 - capex 31) was 132.3% of nine-month net income of EUR...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "operating",
+          "net"
+        ],
+        "hl": "31",
+        "snippet": "Three months ended March 31,"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "2,361",
+      "value": 2361.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...nine-month net income of EUR 1,784 million (derived: free cash flow 2,361 / net income 1,784)  . Nine-month revenue grew...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "2,362",
+        "snippet": "Income before tax 705 827 2,362 1,203"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "1,784",
+      "value": 1784.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...of EUR 1,784 million (derived: free cash flow 2,361 / net income 1,784)  . Nine-month revenue grew 12.8% (derived:...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "1,784",
+        "snippet": "Net income attributable to owners of the parent 518 899 1,784 1,038"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "14,279",
+      "value": 14279.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...income 1,784)  . Nine-month revenue grew 12.8% (derived: revenue 14,279 / prior-year revenue 12,655 - 1) and operating...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "14,279",
+        "snippet": "Revenue 20 4,969 4,272 14,279 12,655"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "12,655",
+      "value": 12655.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...revenue grew 12.8% (derived: revenue 14,279 / prior-year revenue 12,655 - 1) and operating income grew 36.4% (derived:...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "12,655",
+        "snippet": "Revenue 20 4,969 4,272 14,279 12,655 Cost of revenue 3,330 2,921 9,549 8,658"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "2,042",
+      "value": 2042.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...- 1) and operating income grew 36.4% (derived: operating income 2,042 / prior-year operating income 1,497 - 1)  ....",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "operating"
+        ],
+        "hl": "2,042",
+        "snippet": "Operating income 672 582 2,042 1,497"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "1,497",
+      "value": 1497.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...(derived: operating income 2,042 / prior-year operating income 1,497 - 1)  . Buybacks reached EUR 851 million in nine...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "operating"
+        ],
+        "hl": "1,497",
+        "snippet": "Operating income 672 582 2,042 1,497 Finance income 4 62 262 396 422"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "EUR 831 million",
+      "value": 831.0,
+      "unit": "million",
+      "money_mn": 831.0,
+      "decimals": 0,
+      "context": "...the tax reduction. Q1 is intact on my assessment: free cash flow of EUR 831 million was above net income of EUR 721 million...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "832)",
+        "snippet": "Accumulated deficit (124) (832)"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "EUR 721 million",
+      "value": 721.0,
+      "unit": "million",
+      "money_mn": 721.0,
+      "decimals": 0,
+      "context": "...free cash flow of EUR 831 million was above net income of EUR 721 million (derived: free cash flow 831 / net income 721 =...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "721",
+        "snippet": "Net income attributable to owners of the parent 721 225"
+      },
+      "has_formula": true
+    },
+    {
+      "kind": "money",
+      "text": "EUR 222 million",
+      "value": 222.0,
+      "unit": "million",
+      "money_mn": 222.0,
+      "decimals": 0,
+      "context": "...income 721 = 115.3%), but net income included net finance income of EUR 222 million  . Q2 is weakened per the Q2 record headline,...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "222",
+        "snippet": "Finance income/(costs) - net 222 (181)"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "EUR 545 million",
+      "value": 545.0,
+      "unit": "million",
+      "money_mn": 545.0,
+      "decimals": 0,
+      "context": "...the Q2 record body lists no separate T4 status. Net income of EUR 545 million was supported by finance income of EUR 65...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "545",
+        "snippet": "Net income/(loss) attributable to owners of the parent 545 (86) 1,266 139"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "EUR 65 million",
+      "value": 65.0,
+      "unit": "million",
+      "money_mn": 65.0,
+      "decimals": 0,
+      "context": "...Net income of EUR 545 million was supported by finance income of EUR 65 million, and the tax rate was 24.3%  . Q3 is weakened...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "65",
+        "snippet": "Finance income/(costs) - net 65 (358) 287 (539)"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "EUR 2,361 million",
+      "value": 2361.0,
+      "unit": "million",
+      "money_mn": 2361.0,
+      "decimals": 0,
+      "context": ".... Q3 is weakened per the record: nine-month free cash flow of EUR 2,361 million stayed above net income of EUR 1,784 million,...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "2,362",
+        "snippet": "Income before tax 705 827 2,362 1,203"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "EUR 1,784 million",
+      "value": 1784.0,
+      "unit": "million",
+      "money_mn": 1784.0,
+      "decimals": 0,
+      "context": "...free cash flow of EUR 2,361 million stayed above net income of EUR 1,784 million, and nine-month operating cash flow of EUR 2,392...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "1,784",
+        "snippet": "Net income attributable to owners of the parent 518 899 1,784 1,038"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "EUR 2,392 million",
+      "value": 2392.0,
+      "unit": "million",
+      "money_mn": 2392.0,
+      "decimals": 0,
+      "context": "...income of EUR 1,784 million, and nine-month operating cash flow of EUR 2,392 million is above the 2024 level of EUR 2,301 million, so...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "2,392",
+        "snippet": "Net cash flows from operating activities 2,392 2,077"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "EUR 2,301 million",
+      "value": 2301.0,
+      "unit": "million",
+      "money_mn": 2301.0,
+      "decimals": 0,
+      "context": "...operating cash flow of EUR 2,392 million is above the 2024 level of EUR 2,301 million, so the invalidation condition is not met  . The...",
+      "section": "Thesis check",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "money",
+      "text": "EUR 187 million",
+      "value": 187.0,
+      "unit": "million",
+      "money_mn": 187.0,
+      "decimals": 0,
+      "context": "...met  . The weakening comes from the earnings base, with Q3 tax of EUR 187 million replacing a year-ago benefit of EUR 72 million.",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "187",
+        "snippet": "Income tax expense/(benefit) 5 187 (72) 578 165"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "EUR 72 million",
+      "value": 72.0,
+      "unit": "million",
+      "money_mn": 72.0,
+      "decimals": 0,
+      "context": "...with Q3 tax of EUR 187 million replacing a year-ago benefit of EUR 72 million.",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "72",
+        "snippet": "Income tax payable 5 150 72 Deferred revenue 750 711"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "33.0%",
+      "value": 33.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...Q2 were strengthened in the thesis tracker: group gross margin was 33.0% (Q1) and 33.4% (Q2), against 31.6% and 31.5% a...",
+      "section": "Thesis check",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "gross",
+          "margin"
+        ],
+        "hl": "33.0%",
+        "snippet": "- Gross margin: FY2025 32.0%; Q1 FY2026 33.0% (year-ago n/a, n/a); Q2 FY2026 33.4% (year-ago n/a, n/a); Q3 FY2026 33.0% (year-ago 31.6%, better); trend..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "33.4%",
+      "value": 33.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...in the thesis tracker: group gross margin was 33.0% (Q1) and 33.4% (Q2), against 31.6% and 31.5% a year earlier,...",
+      "section": "Thesis check",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "gross",
+          "margin"
+        ],
+        "hl": "33.4%",
+        "snippet": "- Gross margin: FY2025 32.0%; Q1 FY2026 33.0% (year-ago n/a, n/a); Q2 FY2026 33.4% (year-ago n/a, n/a); Q3 FY2026 33.0% (year-ago 31.6%, better); trend stable"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "31.6%",
+      "value": 31.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...tracker: group gross margin was 33.0% (Q1) and 33.4% (Q2), against 31.6% and 31.5% a year earlier, and operating margin...",
+      "section": "Thesis check",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "operating",
+          "margin"
+        ],
+        "hl": "31.6%",
+        "snippet": "...32.0%; Q1 FY2026 33.0% (year-ago n/a, n/a); Q2 FY2026 33.4% (year-ago n/a, n/a); Q3 FY2026 33.0% (year-ago 31.6%, better); trend stable"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "31.5%",
+      "value": 31.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...group gross margin was 33.0% (Q1) and 33.4% (Q2), against 31.6% and 31.5% a year earlier, and operating margin was 15.8%...",
+      "section": "Thesis check",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "operating",
+          "margin"
+        ],
+        "hl": "31.6%",
+        "snippet": "...32.0%; Q1 FY2026 33.0% (year-ago n/a, n/a); Q2 FY2026 33.4% (year-ago n/a, n/a); Q3 FY2026 33.0% (year-ago 31.6%, better); trend stable"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "15.8%",
+      "value": 15.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...against 31.6% and 31.5% a year earlier, and operating margin was 15.8% and 13.7%  . Q3 is intact, not strengthened:...",
+      "section": "Thesis check",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "operating",
+          "margin"
+        ],
+        "hl": "15.8%",
+        "snippet": "- Operating margin: FY2025 12.8%; Q1 FY2026 15.8% (year-ago n/a, n/a); Q2 FY2026 13.7% (year-ago n/a, n/a); Q3 FY2026 13.5% (year-ago 13.6%, stable); trend..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "13.7%",
+      "value": 13.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...31.6% and 31.5% a year earlier, and operating margin was 15.8% and 13.7%  . Q3 is intact, not strengthened: gross margin...",
+      "section": "Thesis check",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "operating",
+          "margin"
+        ],
+        "hl": "13.7%",
+        "snippet": "- Operating margin: FY2025 12.8%; Q1 FY2026 15.8% (year-ago n/a, n/a); Q2 FY2026 13.7% (year-ago n/a, n/a); Q3 FY2026 13.5% (year-ago 13.6%, stable); trend deteriorating"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "33.0%",
+      "value": 33.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...15.8% and 13.7%  . Q3 is intact, not strengthened: gross margin was 33.0% against 31.6%, but operating margin was 13.5%...",
+      "section": "Thesis check",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "gross",
+          "margin"
+        ],
+        "hl": "33.0%",
+        "snippet": "- Gross margin: FY2025 32.0%; Q1 FY2026 33.0% (year-ago n/a, n/a); Q2 FY2026 33.4% (year-ago n/a, n/a); Q3 FY2026 33.0% (year-ago 31.6%, better); trend..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "31.6%",
+      "value": 31.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": ".... Q3 is intact, not strengthened: gross margin was 33.0% against 31.6%, but operating margin was 13.5% against 13.6%...",
+      "section": "Thesis check",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "operating",
+          "margin"
+        ],
+        "hl": "31.6%",
+        "snippet": "...32.0%; Q1 FY2026 33.0% (year-ago n/a, n/a); Q2 FY2026 33.4% (year-ago n/a, n/a); Q3 FY2026 33.0% (year-ago 31.6%, better); trend stable"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "13.5%",
+      "value": 13.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...gross margin was 33.0% against 31.6%, but operating margin was 13.5% against 13.6% because opex rose to 19.5% of...",
+      "section": "Thesis check",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "operating",
+          "margin"
+        ],
+        "hl": "13.5%",
+        "snippet": "...margin: FY2025 12.8%; Q1 FY2026 15.8% (year-ago n/a, n/a); Q2 FY2026 13.7% (year-ago n/a, n/a); Q3 FY2026 13.5% (year-ago 13.6%, stable); trend deteriorating"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "13.6%",
+      "value": 13.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...was 33.0% against 31.6%, but operating margin was 13.5% against 13.6% because opex rose to 19.5% of revenue from 18.0%...",
+      "section": "Thesis check",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "operating",
+          "margin"
+        ],
+        "hl": "13.7%",
+        "snippet": "- Operating margin: FY2025 12.8%; Q1 FY2026 15.8% (year-ago n/a, n/a); Q2 FY2026 13.7% (year-ago n/a, n/a); Q3 FY2026 13.5% (year-ago 13.6%, stable); trend deteriorating"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "19.5%",
+      "value": 19.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...but operating margin was 13.5% against 13.6% because opex rose to 19.5% of revenue from 18.0%  . The Premium gross...",
+      "section": "Thesis check",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": "19.5%",
+        "snippet": "...revenue: FY2025 19.2%; Q1 FY2026 17.2% (year-ago n/a, n/a); Q2 FY2026 19.7% (year-ago n/a, n/a); Q3 FY2026 19.5% (year-ago 18.0%, worse); trend deteriorating"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "18.0%",
+      "value": 18.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...was 13.5% against 13.6% because opex rose to 19.5% of revenue from 18.0%  . The Premium gross margin signpost is still...",
+      "section": "Thesis check",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": "18.0%",
+        "snippet": "...19.2%; Q1 FY2026 17.2% (year-ago n/a, n/a); Q2 FY2026 19.7% (year-ago n/a, n/a); Q3 FY2026 19.5% (year-ago 18.0%, worse); trend deteriorating"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "8.2%",
+      "value": 8.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...three releases, so the test uses total revenue growth as a proxy: 8.2% in Q1, 13.9% in Q2 and 16.3% in Q3  . Growth is...",
+      "section": "Thesis check",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "13.9%",
+      "value": 13.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...so the test uses total revenue growth as a proxy: 8.2% in Q1, 13.9% in Q2 and 16.3% in Q3  . Growth is consistent...",
+      "section": "Thesis check",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "16.3%",
+      "value": 16.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...uses total revenue growth as a proxy: 8.2% in Q1, 13.9% in Q2 and 16.3% in Q3  . Growth is consistent with the thesis...",
+      "section": "Thesis check",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": "16.3%",
+        "snippet": "...growth y/y: FY2025 9.7%; Q1 FY2026 n/a (year-ago n/a, n/a); Q2 FY2026 n/a (year-ago n/a, n/a); Q3 FY2026 16.3% (year-ago n/a, n/a); trend n/a"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "8.2%",
+      "value": 8.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...so the primary signpost stays unverified. Revenue growth of 8.2%, 13.9% and 16.3% is the only proxy, and it may...",
+      "section": "Thesis check",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "13.9%",
+      "value": 13.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...so the primary signpost stays unverified. Revenue growth of 8.2%, 13.9% and 16.3% is the only proxy, and it may include...",
+      "section": "Thesis check",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "16.3%",
+      "value": 16.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...signpost stays unverified. Revenue growth of 8.2%, 13.9% and 16.3% is the only proxy, and it may include currency...",
+      "section": "Thesis check",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": "16.3%",
+        "snippet": "...growth y/y: FY2025 9.7%; Q1 FY2026 n/a (year-ago n/a, n/a); Q2 FY2026 n/a (year-ago n/a, n/a); Q3 FY2026 16.3% (year-ago n/a, n/a); trend n/a"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "115.3%",
+      "value": 115.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...of EUR 721 million (derived: free cash flow 831 / net income 721 = 115.3%), but net income included net finance income of...",
+      "section": "Thesis check",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "24.3%",
+      "value": 24.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...supported by finance income of EUR 65 million, and the tax rate was 24.3%  . Q3 is weakened per the record: nine-month...",
+      "section": "Thesis check",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "plain",
+      "text": "831",
+      "value": 831.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...was above net income of EUR 721 million (derived: free cash flow 831 / net income 721 = 115.3%), but net income...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "832)",
+        "snippet": "Accumulated deficit (124) (832)"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "721",
+      "value": 721.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...income of EUR 721 million (derived: free cash flow 831 / net income 721 = 115.3%), but net income included net finance...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "finance",
+          "net"
+        ],
+        "hl": "720",
+        "snippet": "Income before tax 720 48 1,657 376"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "EUR 518 million",
+      "value": 518.0,
+      "unit": "million",
+      "money_mn": 518.0,
+      "decimals": 0,
+      "context": ".... The year-ago tax benefit has reversed, so Q3 net income fell to EUR 518 million from EUR 899 million  . This is the main reason...",
+      "section": "Risk update",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "518",
+        "snippet": "Net income attributable to owners of the parent 518 899 1,784 1,038"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "EUR 899 million",
+      "value": 899.0,
+      "unit": "million",
+      "money_mn": 899.0,
+      "decimals": 0,
+      "context": "...benefit has reversed, so Q3 net income fell to EUR 518 million from EUR 899 million  . This is the main reason T4 is weakened....",
+      "section": "Risk update",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "899",
+        "snippet": "Net income attributable to owners of the parent 518 899 1,784 1,038"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "EUR 1,304 million",
+      "value": 1304.0,
+      "unit": "million",
+      "money_mn": 1304.0,
+      "decimals": 0,
+      "context": "...weakened. Eased: the Exchangeable Notes were fully repaid in Q1 for EUR 1,304 million  , which removes a maturity the annual report...",
+      "section": "Risk update",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "1,304)",
+        "snippet": "Repayment of Exchangeable Notes 15 (1,304) —"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "EUR 452 million",
+      "value": 452.0,
+      "unit": "million",
+      "money_mn": 452.0,
+      "decimals": 0,
+      "context": "...removes a maturity the annual report flagged  ; total debt fell to EUR 452 million  . New: long-term investments fell to EUR 1,066...",
+      "section": "Risk update",
+      "source": "[3] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "452.0 million",
+        "snippet": "- Latest quarter (2026-09-30): cash and short-term investments €9,888.0 million, total debt €452.0 million, net cash €9,436.0 million, TTM free cash flow €3,195.0 million, cash runway at that burn self-funded,..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "EUR 1,066 million",
+      "value": 1066.0,
+      "unit": "million",
+      "money_mn": 1066.0,
+      "decimals": 0,
+      "context": "...debt fell to EUR 452 million  . New: long-term investments fell to EUR 1,066 million from EUR 2,181 million at 31 December 2025  ,...",
+      "section": "Risk update",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "1,066",
+        "snippet": "Long term investments 19 1,066 2,181"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "EUR 2,181 million",
+      "value": 2181.0,
+      "unit": "million",
+      "money_mn": 2181.0,
+      "decimals": 0,
+      "context": ".... New: long-term investments fell to EUR 1,066 million from EUR 2,181 million at 31 December 2025  , and the nine-month other...",
+      "section": "Risk update",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "2,181",
+        "snippet": "Long term investments 19 1,194 2,181 Restricted cash and other non-current assets 10 59 61"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "EUR 850 million",
+      "value": 850.0,
+      "unit": "million",
+      "money_mn": 850.0,
+      "decimals": 0,
+      "context": "...nine-month other comprehensive loss on long-term investments was EUR 850 million  . This affects equity, not the operating...",
+      "section": "Risk update",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "850)",
+        "snippet": "Net (losses)/gains in the fair value of long term investments 13, 19 (3) 374 (850) 1,002"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "EUR 2.7 billion",
+      "value": 2.7,
+      "unit": "billion",
+      "money_mn": 2700.0,
+      "decimals": 1,
+      "context": "...a non-operating asset. Unchanged: the licence commitments of EUR 2.7 billion and the MLC claim of up to about EUR 358 million...",
+      "section": "Risk update",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "2,707",
+        "snippet": "Balance at January 1, 2025 — 6,124 (262) 2,707 (3,044) 5,525"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "EUR 358 million",
+      "value": 358.0,
+      "unit": "million",
+      "money_mn": 358.0,
+      "decimals": 0,
+      "context": "...commitments of EUR 2.7 billion and the MLC claim of up to about EUR 358 million   are not updated in the releases reviewed, so...",
+      "section": "Risk update",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "358)",
+        "snippet": "Finance income/(costs) - net 65 (358) 287 (539)"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "25.8%",
+      "value": 25.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...operating expenses grew faster than revenue in Q3 (opex up 25.8%, derived, against revenue up 16.3%)  . The...",
+      "section": "Risk update",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "16.3%",
+      "value": 16.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...than revenue in Q3 (opex up 25.8%, derived, against revenue up 16.3%)  . The year-ago tax benefit has reversed, so Q3...",
+      "section": "Risk update",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": "16.3%",
+        "snippet": "...growth y/y: FY2025 9.7%; Q1 FY2026 n/a (year-ago n/a, n/a); Q2 FY2026 n/a (year-ago n/a, n/a); Q3 FY2026 16.3% (year-ago n/a, n/a); trend n/a"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "USD 639.60",
+      "value": 639.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...was not available in the data. The valuation of 53.9x FY2026 EPS at USD 639.60   needs opex growth to slow below revenue growth....",
+      "section": "Outlook",
+      "source": "[3] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "639.60",
+        "snippet": "- Forward multiples use the current share price of $639.60 and the current enterprise value. EPS methodology: normalized."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "3.6%",
+      "value": 3.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...in any of the three quarters  . Consensus FY2026 EPS of 11.86 is 3.6% below its level 90 days earlier, and FY2027 EPS...",
+      "section": "Outlook",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "days"
+        ],
+        "hl": "3.6%",
+        "snippet": "...EPS consensus current fiscal year: 11.86 today, 11.86 30 days ago, 12.30 90 days ago, change vs 90 days ago -3.6%; analysts raising/cutting in last 30 days: 3/22"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "1.3%",
+      "value": 1.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...is 3.6% below its level 90 days earlier, and FY2027 EPS of 15.30 is 1.3% below  ; the 90-day revisions were 9 of 14...",
+      "section": "Outlook",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "days"
+        ],
+        "hl": "1.3%",
+        "snippet": "- EPS consensus next fiscal year: 15.30 today, 15.24 30 days ago, 15.51 90 days ago, change vs 90 days ago -1.3%; analysts raising/cutting in last 30 days: 9/14"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "34%",
+      "value": 34.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...slow below revenue growth. What to watch: Premium gross margin of 34% or more in the Q4 FY2026 report  ; opex as a...",
+      "section": "Outlook",
+      "source": "[4] Annual report and thesis log",
+      "context_ok": true,
+      "evidence": {
+        "source": "[4] Annual report and thesis log",
+        "origin": null,
+        "context_words": [
+          "gross",
+          "premium",
+          "margin"
+        ],
+        "hl": "34%",
+        "snippet": "Margin gains should hold as Premium scales: group gross margin rose to 32% from 30%, with Premium at 34% [1]. Ad-Supported must return to growth: revenue fell 1% to €1,836 million [1], and consensus EPS growth of..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "19.5%",
+      "value": 19.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...more in the Q4 FY2026 report  ; opex as a share of revenue against 19.5% in Q3  ; full-year 2026 Ad-Supported growth in...",
+      "section": "Outlook",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": "19.5%",
+        "snippet": "...revenue: FY2025 19.2%; Q1 FY2026 17.2% (year-ago n/a, n/a); Q2 FY2026 19.7% (year-ago n/a, n/a); Q3 FY2026 19.5% (year-ago 18.0%, worse); trend deteriorating"
+      }
+    },
+    {
+      "kind": "multiple",
+      "text": "53.9x",
+      "value": 53.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": ".... Consensus revenue was not available in the data. The valuation of 53.9x FY2026 EPS at USD 639.60   needs opex growth to...",
+      "section": "Outlook",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "pershare"
+        ],
+        "hl": "53.9",
+        "snippet": "- FY2026E: revenue n/a, growth n/a; EPS 11.86 (range 9.88 to 13.68); forward P/E 53.9x; EV/Sales n/a"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "11.86",
+      "value": 11.86,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...reported in any of the three quarters  . Consensus FY2026 EPS of 11.86 is 3.6% below its level 90 days earlier, and...",
+      "section": "Outlook",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "consensu",
+          "days",
+          "pershare"
+        ],
+        "hl": "11.86",
+        "snippet": "- EPS consensus current fiscal year: 11.86 today, 11.86 30 days ago, 12.30 90 days ago, change vs 90 days ago -3.6%; analysts raising/cutting in last 30..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "90",
+      "value": 90.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...quarters  . Consensus FY2026 EPS of 11.86 is 3.6% below its level 90 days earlier, and FY2027 EPS of 15.30 is 1.3%...",
+      "section": "Outlook",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "consensu",
+          "days",
+          "pershare"
+        ],
+        "hl": "90",
+        "snippet": "- EPS consensus current fiscal year: 11.86 today, 11.86 30 days ago, 12.30 90 days ago, change vs 90 days ago -3.6%; analysts raising/cutting in last 30 days: 3/22"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "15.30",
+      "value": 15.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...of 11.86 is 3.6% below its level 90 days earlier, and FY2027 EPS of 15.30 is 1.3% below  ; the 90-day revisions were 9 of...",
+      "section": "Outlook",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "days",
+          "pershare"
+        ],
+        "hl": "15.30",
+        "snippet": "- EPS consensus next fiscal year: 15.30 today, 15.24 30 days ago, 15.51 90 days ago, change vs 90 days ago -1.3%; analysts raising/cutting in last 30..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "9",
+      "value": 9.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...and FY2027 EPS of 15.30 is 1.3% below  ; the 90-day revisions were 9 of 14 analysts for FY2027 and 3 of 22 for FY2026...",
+      "section": "Outlook",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "analyst"
+        ],
+        "hl": "9",
+        "snippet": "...15.24 30 days ago, 15.51 90 days ago, change vs 90 days ago -1.3%; analysts raising/cutting in last 30 days: 9/14"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "14",
+      "value": 14.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...FY2027 EPS of 15.30 is 1.3% below  ; the 90-day revisions were 9 of 14 analysts for FY2027 and 3 of 22 for FY2026  ....",
+      "section": "Outlook",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "analyst"
+        ],
+        "hl": "14",
+        "snippet": "...30 days ago, 15.51 90 days ago, change vs 90 days ago -1.3%; analysts raising/cutting in last 30 days: 9/14 - Quarter ending 2026-09-30: EPS 2.48 vs estimate 2.84 (surprise -12.7%)"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "3",
+      "value": 3.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...below  ; the 90-day revisions were 9 of 14 analysts for FY2027 and 3 of 22 for FY2026  . Consensus revenue was not...",
+      "section": "Outlook",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "analyst"
+        ],
+        "hl": "3",
+        "snippet": "...11.86 30 days ago, 12.30 90 days ago, change vs 90 days ago -3.6%; analysts raising/cutting in last 30 days: 3/22"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "22",
+      "value": 22.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...; the 90-day revisions were 9 of 14 analysts for FY2027 and 3 of 22 for FY2026  . Consensus revenue was not...",
+      "section": "Outlook",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "analyst"
+        ],
+        "hl": "22",
+        "snippet": "...30 days ago, 12.30 90 days ago, change vs 90 days ago -3.6%; analysts raising/cutting in last 30 days: 3/22 - EPS consensus next fiscal year: 15.30 today, 15.24 30 days ago, 15.51 90 days ago, change vs 90 days ago..."
+      }
+    }
+  ],
+  "build_round": 1
+}

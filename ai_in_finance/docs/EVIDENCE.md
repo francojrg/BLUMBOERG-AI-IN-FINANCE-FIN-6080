@@ -81,7 +81,7 @@ On the second model the news step alone cost USD 1.50 and USD 1.52.
 
 ## 6. Components cut or parked
 
-- **Weekly price forecaster.** 17 of 27 forecasts were exactly "UP 1–3%", and its scoring never ran. Removed.
+- **Weekly price forecaster.** 17 of 27 forecasts were exactly "UP 1–3%", and its scoring never ran. Removed from the automatic run. Since 8 December it can be started by hand per company as "Short-term view" (Ratings & Forecast tab): the card shows the reasons for and against first and the direction only as a footnote with this 17-of-27 figure, and new runs are fact-checked against the data the agent fetched. Not yet run with the model in this form.
 - **Investment committee.** 1 of 4 runs ended with a vote. It remains as a beta feature, switched off by default.
 - **From FinRobot.** The shadow agent (the model took its analysis for invented and discarded it) and retrieval over embeddings (hard to verify) were replaced by analysis as a tool result and a keyword search in the filing.
 - **News search for fund letters.** Replaced by the funds' own websites after it surfaced news reports instead of letters.
@@ -127,3 +127,86 @@ The fact check only looks for numbers. The auditor (`lib/auditor.py`, `scripts/a
 
 **Limits.** How often a "supported" verdict is wrong has not been measured; that needs the 50 hand labels. The auditor uses the same model as the author of the reports, so both can share a blind spot. It sees only the files in the report folder.
 
+## 10. Calculated figures: marker and formula check (7 December)
+
+The number check cannot confirm a figure the model computed itself, and the correction round used to delete such figures (27 of 28, section 1). Two changes address this:
+
+1. Every number the check does not find carries a red star in the PDF.
+2. The style rules require the calculation behind each derived figure, for example `11.2% (derived: operating income 79,975 / net sales 716,924)`. Python recomputes it. A correct formula whose inputs stand in the sources counts as supported, labelled "Calculated from sourced figures".
+
+**First data**, from the seven reports rebuilt on 7 December (annual reports for Amazon and Mastercard; earnings reviews for Amazon, ASML, Mastercard, Moody's and Nvidia):
+
+| | Count |
+| --- | --- |
+| Formulas written by the model | 86 |
+| Reproduce the figure | 81 |
+| Not readable | 3 |
+| Flagged: the formula gives another value | 2 (the same sum twice: buybacks 3,000 + dividends 763 written as 3,800) |
+| Figures without a source and without a formula | 45 (26 of them in the Amazon annual report, 10 in the Nvidia review) |
+
+**An error of the checker, not of the model.** The first version attached each formula to the number directly before it. In "net sales rose 12.4% to $716,924 million (derived: 716,924 / 637,959 - 1)" that is the amount, not the growth rate. Eight correct formulas in the Amazon report were reported as calculation errors, and eight sourced amounts lost their source. Reading the eight cases showed the cause. The formula now belongs to the number in the sentence that it reproduces. The stored fact-check file of that report still shows the old result (192 of 226 numbers).
+
+**Limits.** Five companies and one day. A formula is accepted when it reproduces any number in the 110 characters before it, which is lenient. Figures without a formula are not all calculations; some are numbers the check could not find for other reasons.
+
+## 11. Manual sample of 50 numbers (prepared 6 December)
+
+From the six evaluation reports: six numbers per report that the check found, and 14 of the 34 it did not find, drawn at random with a fixed seed. The file is `eval/manual_review_50.xlsx`.
+
+**Pre-check by the AI assistant** (7 December, from the sentence, the passage named by the check and the source files; a suggestion, not a hand label):
+
+| Result of the fact check | Rows | Right | Right by calculation | Wrong | Threshold, not checkable |
+| --- | --- | --- | --- | --- | --- |
+| Found | 36 | 31 | 1 | 2 | 2 |
+| Not found | 14 | 0 | 11 | 0 | 3 |
+
+- **Found for the wrong reason.** In 12 of the 36 found rows the passage named by the check does not support the number: 8 numbers are right but stand elsewhere in the sources, 2 are thresholds the model set itself, and 2 are wrong ratios (American Express at 2.0 times Mastercard's revenue instead of 2.2; Amazon at 1.7 times Alphabet's instead of 1.8).
+- **Not found, yet right.** All 11 checkable numbers the check did not find are the model's own calculations and recompute correctly from the financial tables.
+
+The author's own verdicts are entered in column J of the file. Until then this section reports the pre-check only.
+
+## 12. One set of theses; a report saved without theses (7 December)
+
+**Three sets of theses on one page.** A rebuilt annual report for Mastercard wrote four new theses. The earnings review written minutes later kept the four older ones from its thesis log, and the quarter records had been judged against a still earlier set of three. The company page showed eight theses, and the tracker showed statuses that belonged to other theses with the same number. The author noticed it on the page. A check on the stored data found the same mismatch for Amazon, unnoticed since 27 November.
+
+Changes: quarter records written before the current thesis book count as missing and are reviewed again; a rebuild of the annual report includes the quarter records; the earnings review is rejected unless it rates exactly the current theses; the plan schedules a review that rates earlier theses or is older than the quarter records; the page shows only current theses and says when the review is behind.
+
+**A report saved without theses.** The rebuild for Amazon ran into the model's output limit (16,000 tokens including its reasoning): three answers came back empty, the fourth was cut off, and the repair asked only for the missing required texts. The theses were not required, so the report was saved without them and the step reported "ok". No thesis book was built. An annual report without theses is now rejected, and after a rejection the agent only has to send what is missing.
+
+**Confirmed for the theses the same evening.** A regular run at 17:29 planned the missing work by itself: it reviewed Mastercard's four quarters against the new theses (USD 0.02), rewrote the Mastercard review ("the last earnings review still rates the theses of an earlier annual report") and the reviews of ASML, Moody's and Nvidia ("quarter records newer than the last earnings review"). For these four companies and for Broadcom, tracker and review now show the same status for every thesis. Open: the reviews for S&P Global and TSMC failed because the spending limit of the API key was reached; Amazon's review covers the thesis status only up to the second quarter although a record for the third exists; one Nvidia quarter still has no matching quarter in the data. The rejection of an annual report without theses has not been triggered since.
+
+## 13. Key ratios from Python and a period check (8 December)
+
+Two changes to the annual report, both without a model call. Neither has run with the model yet; the figures below come from the reports already stored.
+
+**Key ratios computed in Python.** Margins, growth rates and balance-sheet ratios of the last three fiscal years are computed from the Yahoo statements (`lib/ratios.py`) and handed to the analysis tools as a finished table, with the instruction to copy them. The fact check receives the same values as source [2]. Measured against the three reports rebuilt on 7 December: of the 66 formulas the model wrote there, the result of 27 (41%) is a value of this table. The rest are segment figures, sums and figures in the company's own definition (Amazon's free cash flow in the 10-K is not Yahoo's), which the model still has to calculate and show. Side effect to watch: about 80 more percentages in the source pool make a chance match of a wrong percentage slightly more likely; the context check still applies to them.
+
+**Period check.** The number check cannot see a figure taken from the prior-year column of the same line. The period check looks at sentences that name a statement item (revenue, operating income, free cash flow, a margin and so on) with a figure that stands in the statements for that item, works out which fiscal year the sentence refers to (a named year, "from", "a year earlier", or none), and flags the figure in amber if it belongs to the neighbouring year instead. Sentences that are not clear-cut (quarters, guidance, thresholds, averages, several years) are left unchecked.
+
+| | |
+|---|---|
+| Stored annual reports checked | 26 |
+| Amounts and percentages in them | 3,854 |
+| Checkable by these rules | 416 (11%) |
+| In the fiscal year the sentence refers to | 416 |
+| Flagged | 0 |
+| Swap test: figure replaced by the neighbouring year's value | 264 of 278 detected (95%) |
+
+Limits. The rules were set on these same 26 reports: a first version raised 14 flags, all of them false alarms (thresholds in theses, a GAAP margin against Yahoo's operating income, whole percentages that matched another year by chance), and the rules were tightened until none remained. Zero flags is therefore partly by construction, and the false-alarm rate on new reports is unknown. The check covers one figure in nine and only the annual report. It shows that the prior-year mix-up is rare where a sentence is unambiguous; it says nothing about the other 89%.
+
+## 14. Figure placeholders: the model writes ids, Python inserts the numbers (8 December, experimental, off by default)
+
+The checks above look for errors after the model has typed a number. This change avoids the typing for statement figures. It is behind a switch on the Agents page (Annual Report, "Figure placeholders", default 0) and has not run with the model yet; with the switch off the pipeline behaves as before.
+
+**How it works** (`lib/placeholders.py`, no model call). Every figure that Python knows from the three Yahoo statements gets an id made of item and fiscal year: 22 statement items and net debt, 11 ratios and 14 growth rates, about 160 to 180 ids per company. With the switch on, the analysis tools receive a table of ids and values instead of the key-ratio table and are told to write `{{revenue.FY2025}}` instead of the number; the report agent is told to copy placeholders unchanged. `build_annual_report` first replaces every placeholder with the formatted value ("$32.8 billion", "16.4%", "2.46x"). Unknown ids are rejected with a list, at most twice; after that they are inserted as "n/a". A log next to the report (`*_placeholders.json`) records what was inserted, which ids were unknown, which figures the model still typed although an id existed, and ids whose fiscal year differs from the year the sentence names.
+
+**Tested without the model.**
+
+| | |
+|---|---|
+| Ids in seven demo companies with stored statements | 1,173 |
+| Formatted values found again by the fact check | 1,173 |
+| Figures in the seven stored annual reports that have an id | 288 of 1,428 (20%) |
+| Switch off: texts and prompts unchanged | yes |
+| Unknown id: build refused with a list; inserted text reaches the saved report arguments | yes |
+
+Limits. The mode covers about one figure in five of an annual report; segment figures, company KPIs and everything else from the filing text are typed and checked as before. Whether the model keeps to the placeholders is unknown until a run; the formula rule of section 10 was followed for about two figures in three. A wrong id for the right item (the prior year) inserts a correct number in the wrong sentence; the period check of section 13 flags such a case after insertion (tested with one constructed sentence). Annual report only.

@@ -1,24 +1,24 @@
 {
  "ticker": "TSM",
  "fyear": "2025",
- "created": "2026-12-04T12:34",
+ "created": "2026-12-07T19:31",
  "model": "anthropic/claude-haiku-5.5",
- "cost": 0.001144,
+ "cost": 0.0012968,
  "annual_report": "../reports/TSM_2025_claude-haiku-5.5_pipeline/TSM_2025_annual_report.pdf",
  "theses": [
   {
    "id": "T1",
-   "thesis": "Advanced-node and HPC mix keeps gross margin near 60% through 2026, so margin is not a cyclical casualty of the capex cycle.",
-   "signpost": "Reported quarterly gross margin at or above 58% in each 2026 quarter, confirmed in Q4 2026 results (early 2027).",
-   "short": "Advanced-node mix sustains near-60% gross margin",
+   "thesis": "HPC demand keeps the mix moving toward advanced nodes, so gross margin stays at or above the 2024 level of 56.1% through 2026.",
+   "signpost": "Gross margin at or above 56.1% in each 2026 quarterly report, starting with the Q1 2026 release [1][2].",
+   "short": "Gross margin holds at or above 56.1%",
    "milestones": [
     {
      "kpi": "Gross margin",
      "measure": "level",
      "op": ">=",
-     "threshold": 58.0,
+     "threshold": 56.1,
      "unit": "%",
-     "text": "Gross margin >= 58% in each 2026 quarter, confirmed in Q4 2026 results (early 2027)"
+     "text": "Gross margin >= 56.1% in each 2026 quarterly report, starting Q1 2026"
     },
     {
      "kpi": "Advanced nodes (7nm and below) share of wafer revenue",
@@ -26,49 +26,84 @@
      "op": ">=",
      "threshold": 70.0,
      "unit": "%",
-     "text": "Advanced nodes (7nm and below) share of wafer revenue >= 70% each quarter"
+     "text": "Advanced nodes share of wafer revenue >= 70% each quarter, showing the mix shift that supp"
     }
    ]
   },
   {
    "id": "T2",
-   "thesis": "Operating cash flow can fund the 2026 capex plan without a rise in debt, so the balance sheet stays net-cash.",
-   "signpost": "Trailing free cash flow above about NT$1.3 trillion, matching 2025 capex, in the Q4 2026 filing (early 2027), with total debt flat near NT$1.06 trillion.",
-   "short": "Operating cash funds capex, balance sheet stays net-cash",
+   "thesis": "Revenue growth stays above the 24.7% the reverse DCF requires, at least through 2027.",
+   "signpost": "Year-on-year revenue growth above 25% in each 2026 quarterly report, with FY2026 consensus revenue held near NT$5,586,709.9 million [3].",
+   "short": "Revenue growth stays above 25% through 2027",
    "milestones": [
     {
-     "kpi": "Free cash flow margin",
-     "measure": "level",
+     "kpi": "Revenue growth y/y",
+     "measure": "yoy",
      "op": ">=",
-     "threshold": 20.0,
+     "threshold": 25.0,
      "unit": "%",
-     "text": "Free cash flow margin >= 20% per quarter, supporting trailing FCF above about NT$1.3 trill"
+     "text": "Revenue growth y/y >= 25% in each 2026 quarterly report"
     }
    ]
   },
   {
    "id": "T3",
-   "thesis": "Consensus earnings revisions keep rising, so the stock can grow into its forward multiple rather than rely only on rerating.",
-   "signpost": "FY2027 EPS consensus holding at or above US$23 and at least one more quarterly EPS beat in the Q4 2026 results (early 2027).",
-   "short": "Rising EPS revisions let earnings growth carry the multiple",
-   "milestones": []
+   "thesis": "Customer concentration rises further, so the top-ten share stays above 75% and single-customer order cycles matter more.",
+   "signpost": "The 2026 annual report shows a top-ten share above 75% [1].",
+   "short": "Customer concentration rises; advanced-node dependence grows",
+   "milestones": [
+    {
+     "kpi": "Advanced nodes (7nm and below) share of wafer revenue",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 70.0,
+     "unit": "%",
+     "text": "Advanced nodes share >= 70% each quarter as a proxy for concentration in leading customers"
+    }
+   ]
+  },
+  {
+   "id": "T4",
+   "thesis": "The 2026 capex plan of US$52 to 56 billion is funded from operating cash, and net cash does not fall.",
+   "signpost": "Net cash stays above the year-end 2025 level of NT$2,063,485.4 million at each 2026 quarter-end [2].",
+   "short": "Capex funded internally; net cash not falling",
+   "milestones": [
+    {
+     "kpi": "Free cash flow margin",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 15.0,
+     "unit": "%",
+     "text": "Free cash flow margin >= 15% each quarter, showing capex is covered by operating cash"
+    }
+   ]
   }
  ],
  "kpis": [
   {
-   "name": "Gross margin",
+   "name": "Revenue growth y/y",
    "unit": "%",
-   "definition": "Gross profit as a percentage of net sales for the quarter."
+   "definition": "Change in quarterly net revenue versus the same quarter of the prior year, in percent."
   },
   {
-   "name": "Advanced nodes (7nm and below) share of wafer revenue",
+   "name": "Gross margin",
    "unit": "%",
-   "definition": "Share of quarterly wafer revenue from 7nm and below process nodes."
+   "definition": "Gross profit as a percentage of net revenue."
+  },
+  {
+   "name": "Operating margin",
+   "unit": "%",
+   "definition": "Operating income as a percentage of net revenue."
   },
   {
    "name": "Free cash flow margin",
    "unit": "%",
-   "definition": "Operating cash flow minus capital expenditures, divided by net sales."
+   "definition": "Operating cash flow minus capital expenditure, as a percentage of net revenue."
+  },
+  {
+   "name": "Advanced nodes (7nm and below) share of wafer revenue",
+   "unit": "%",
+   "definition": ""
   }
  ]
 }

@@ -1,0 +1,25 @@
+**Company Overview**
+
+Founded in 1994, Amazon.com, Inc. is a consumer internet and technology company that provides online and physical retail, third-party seller services, cloud computing (AWS), advertising, subscriptions, and digital content to consumers, sellers, developers, enterprises, content creators, and advertisers. It reports three segments: North America, International, and AWS. The filing describes an intensely competitive industry that includes retailers, cloud and IT providers, search and social platforms, logistics providers, and advertising services.
+
+**Core Strengths and Key Offerings**
+
+Amazon's stated strengths are selection (hundreds of millions of products), price, and convenience, supported by its own fulfillment networks, fast and free shipping offers, and Amazon Prime. Other offerings include AWS (compute, storage, database, analytics, and AI/machine learning services), advertising (sponsored ads, display, and video), and Amazon-manufactured devices such as Kindle, Echo, Fire TV, and Ring. AWS is the largest profit contributor: its $45.6 billion of 2025 operating income was 57.0% of consolidated operating income (derived: AWS operating income 45,606 / consolidated operating income 79,975).
+
+**Market Position**
+
+Consolidated 2025 net sales were $716.9 billion, up 12% from $638.0 billion in 2024. North America generated 59% of net sales ($426.3 billion), International 23% ($161.9 billion), and AWS 18% ($128.7 billion, up 20%). The filing does not report market share data and does not identify any individual major customers.
+
+**Industry Trends, Opportunities, and Challenges**
+
+Management identifies rising spending on technology infrastructure and artificial intelligence as a major trend. Opportunities include advertising, subscriptions, and AWS growth. Challenges include tariff and trade policy, memory chip supply, foreign exchange, inflation, and constrained labor markets.
+
+**Strategic Initiatives and Response**
+
+Cash capital expenditures rose to $128.3 billion in 2025 from $77.7 billion, mainly for technology infrastructure and fulfillment capacity. Amazon invested $2.7 billion in Anthropic convertible notes in 2025, and it is developing a satellite broadband network (Amazon Leo) and autonomous ride-hailing vehicles. The company is also investing in quick commerce and lower international prices.
+
+---
+
+**Summary**
+
+Amazon grew 2025 net sales 12% to $716.9 billion and raised operating income to $80.0 billion from $68.6 billion, an 11.2% operating margin (derived: operating income 79,975 / net sales 716,924). Free cash flow, however, fell 70.7% to $11.2 billion (derived: free cash flow 11,194 / prior-year free cash flow 38,219 - 1) as capital expenditures rose. Results absorbed a $2.5 billion FTC settlement and $2.7 billion of severance. AWS, growing 20%, produced 57.0% of operating income. Q1 2026 guidance of $16.5–21.5 billion operating income is below the $18.4 billion of Q1 2025. The thesis depends on whether AI-driven spending converts into returns; free cash flow and AWS growth are the measures that would show whether it does.

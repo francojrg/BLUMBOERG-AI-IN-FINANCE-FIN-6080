@@ -1,0 +1,73 @@
+{
+  "ticker_symbol": "SPOT",
+  "fyear": "2025",
+  "save_dir": "../reports/SPOT_earnings_multi_claude-haiku-5.5",
+  "headline": "Three quarters since the 2025 report: revenue growth accelerated to 16.3% in Q3, but opex outgrew revenue, EPS missed in Q2 and Q3, and T4 is weakened.",
+  "summary": "Spotify's three quarters since the FY2025 annual report show faster revenue growth and higher gross margins, but operating leverage stalled in Q3. Revenue rose 8.2% in Q1 (derived: 4,533 / 4,190 - 1), 13.9% in Q2 (derived: 4,777 / 4,193 - 1) and 16.3% in Q3 FY2026 (derived: 4,969 / 4,272 - 1), to EUR 4,969 million in Q3 [1]. Gross margin reached 33.0% in Q3 against 31.6% a year earlier [1]. Operating margin was 13.5% against 13.6%, because opex rose to 19.5% of revenue from 18.0% [1]. Net income fell to EUR 518 million from EUR 899 million, mainly because the year-ago quarter had a tax benefit of EUR 72 million [1]. Nine-month free cash flow of EUR 2,361 million was above nine-month net income of EUR 1,784 million [1][2]. T1 is intact after two strengthened quarters. T4 is weakened in Q2 and Q3 on the earnings mix, not on cash. Consensus FY2026 EPS fell 3.6% in 90 days, and the stock trades at 53.9x FY2026 EPS [3].",
+  "results_commentary": "Q1 FY2026 (ended 31 March 2026) was the first quarter after the annual report. Revenue rose 8.2% to EUR 4,533 million from EUR 4,190 million (derived: 4,533 / 4,190 - 1) [1]. Gross margin widened to 33.0% from 31.6%, and operating margin to 15.8% [1]. Net margin of 15.9% was flattered by finance income: net finance income of EUR 222 million, against a cost of EUR 181 million a year earlier, took net income to EUR 721 million, while income tax rose to EUR 216 million from EUR 103 million [1]. Q2 FY2026 (ended 30 June 2026) accelerated. Revenue rose 13.9% to EUR 4,777 million from EUR 4,193 million (derived: 4,777 / 4,193 - 1), operating income rose to EUR 655 million from EUR 406 million, and operating margin reached 13.7% [1]. Net income of EUR 545 million again included finance income of EUR 65 million, and the effective tax rate was 24.3% (derived: income tax 175 / income before tax 720) [1]. Quarterly EPS beat the consensus by 18.0% in Q1 and missed by 6.7% in Q2 [3].\n\nQ3 FY2026 (ended 30 September 2026) shows the revenue acceleration and the first margin stall. Revenue rose 16.3% to EUR 4,969 million from EUR 4,272 million (derived: 4,969 / 4,272 - 1) [1]. Gross profit rose to EUR 1,639 million from EUR 1,351 million, and gross margin reached 33.0% against 31.6% [1]. Opex rose 25.8% (derived: opex 967 / prior-year opex 769 - 1) to EUR 967 million, which is 19.5% of revenue against 18.0% [1]. Research and development (EUR 417 million against EUR 309 million), sales and marketing (EUR 406 million against EUR 349 million) and G&A (EUR 144 million against EUR 111 million) were all higher [1]. Operating margin was 13.5% against 13.6%, so the gross-margin gain was absorbed by opex. Net income fell to EUR 518 million from EUR 899 million, mainly because the year-ago quarter had a tax benefit of EUR 72 million, against a tax charge of EUR 187 million this year [1]. The EPS surprise was -12.7% against consensus [3].\n\nCash has held up better than the Q3 earnings line. Nine-month operating cash flow was EUR 2,392 million against EUR 2,077 million [1]. Nine-month free cash flow of EUR 2,361 million (derived: operating cash flow 2,392 - capex 31) was 132.3% of nine-month net income of EUR 1,784 million (derived: free cash flow 2,361 / net income 1,784) [1]. Nine-month revenue grew 12.8% (derived: revenue 14,279 / prior-year revenue 12,655 - 1) and operating income grew 36.4% (derived: operating income 2,042 / prior-year operating income 1,497 - 1) [1]. Buybacks reached EUR 851 million in nine months against EUR 58 million [1]. The open question is opex: if it keeps growing faster than revenue, the operating margin gains of the first half will not carry into Q4.",
+  "thesis_check": [
+    {
+      "thesis": "T1: Premium gross margin keeps rising, so group margin expansion continues while subscriber growth slows.",
+      "signpost": "Premium gross margin at or above 34% in each quarterly report from Q4 2026 onwards [1]. Premium gross margin is not disclosed in the releases reviewed, so the group gross margin is used as a proxy.",
+      "statuses": {
+        "Q1 FY2026": "strengthened",
+        "Q2 FY2026": "strengthened",
+        "Q3 FY2026": "intact"
+      },
+      "current_status": "intact",
+      "evidence": "Q1 and Q2 were strengthened in the thesis tracker: group gross margin was 33.0% (Q1) and 33.4% (Q2), against 31.6% and 31.5% a year earlier, and operating margin was 15.8% and 13.7% [1]. Q3 is intact, not strengthened: gross margin was 33.0% against 31.6%, but operating margin was 13.5% against 13.6% because opex rose to 19.5% of revenue from 18.0% [1]. The Premium gross margin signpost is still untested.",
+      "from_records": [
+        "Q1 FY2026",
+        "Q2 FY2026",
+        "Q3 FY2026"
+      ]
+    },
+    {
+      "thesis": "T2: Ad-Supported returns to revenue growth after the 2025 decline.",
+      "signpost": "Ad-Supported revenue growth above 0% in the full-year 2026 results, reported in early 2027 [1]. The Ad-Supported segment revenue is not disclosed in the releases reviewed.",
+      "statuses": {
+        "Q1 FY2026": "intact",
+        "Q2 FY2026": "intact",
+        "Q3 FY2026": "intact"
+      },
+      "current_status": "intact",
+      "evidence": "Ad-Supported revenue is not disclosed in any of the three releases, so the test uses total revenue growth as a proxy: 8.2% in Q1 (derived: 4,533 / 4,190 - 1), 13.9% in Q2 (derived: 4,777 / 4,193 - 1) and 16.3% in Q3 (derived: 4,969 / 4,272 - 1) [1]. Growth is consistent with the thesis but does not show Ad-Supported growth; the full-year test is pending. Q1 status was set here because the Q1 record does not cover T2.",
+      "from_records": [
+        "Q2 FY2026",
+        "Q3 FY2026"
+      ]
+    },
+    {
+      "thesis": "T3: Premium ARPU grows excluding currency effects, so subscriber growth converts into revenue per user.",
+      "signpost": "Premium ARPU growth excluding foreign exchange in each 2026 quarterly report [1]. Premium ARPU is not disclosed in the releases reviewed.",
+      "statuses": {
+        "Q1 FY2026": "intact",
+        "Q2 FY2026": "intact",
+        "Q3 FY2026": "intact"
+      },
+      "current_status": "intact",
+      "evidence": "Premium ARPU excluding foreign exchange is not disclosed in the three releases, so the primary signpost stays unverified. Revenue growth of 8.2%, 13.9% and 16.3% (derived, as above) is the only proxy, and it may include currency effects that cannot be separated [1]. Q1 status was set here because the Q1 record does not cover T3.",
+      "from_records": [
+        "Q2 FY2026",
+        "Q3 FY2026"
+      ]
+    },
+    {
+      "thesis": "T4: Free cash flow stays above net income, so the earnings base is not flattered by the tax reduction.",
+      "signpost": "Free cash flow above net income in the full-year 2026 results, reported in early 2027 [1][2]. Invalidation: free cash flow below net income, or operating cash flow falling back toward the 2024 level [4].",
+      "statuses": {
+        "Q1 FY2026": "intact",
+        "Q2 FY2026": "weakened",
+        "Q3 FY2026": "weakened"
+      },
+      "current_status": "weakened",
+      "evidence": "Q1 is intact on my assessment: free cash flow of EUR 831 million was above net income of EUR 721 million (115.3%, derived: free cash flow 831 / net income 721), but net income included net finance income of EUR 222 million [1][2]. Q2 is weakened per the Q2 record headline, which names T4 as weakened; the Q2 record body lists no separate T4 status. Net income of EUR 545 million was supported by finance income of EUR 65 million, and the tax rate was 24.3% (derived: income tax 175 / income before tax 720) [1]. Q3 is weakened per the record: nine-month free cash flow of EUR 2,361 million stayed above net income of EUR 1,784 million, and nine-month operating cash flow of EUR 2,392 million is above the 2024 operating cash flow cited in the annual report, so the invalidation condition is not met [1][4]. The weakening comes from the earnings base, with Q3 tax of EUR 187 million replacing a year-ago benefit of EUR 72 million.",
+      "from_records": [
+        "Q3 FY2026"
+      ]
+    }
+  ],
+  "risk_update": "Materialised: operating expenses grew faster than revenue in Q3 (opex up 25.8%, derived: opex 967 / prior-year opex 769 - 1, against revenue up 16.3%) [1]. The year-ago tax benefit has reversed, so Q3 net income fell to EUR 518 million from EUR 899 million [1]. This is the main reason T4 is weakened. Eased: the Exchangeable Notes were fully repaid in Q1 for EUR 1,304 million [1][2], which removes a maturity the annual report flagged [4]; total debt fell to EUR 452 million [2]. New: long-term investments fell to EUR 1,066 million from EUR 2,181 million at 31 December 2025 [1], and the nine-month other comprehensive loss on long-term investments was EUR 850 million [1]. This affects equity, not the operating result, but it reduces a non-operating asset. Unchanged: the licence commitments of EUR 2.7 billion and the MLC claim of up to about EUR 358 million [4] are not updated in the releases reviewed, so their status is unknown from this data.",
+  "outlook": "No guidance change was reported in any of the three quarters [1]. Consensus FY2026 EPS of 11.86 is 3.6% below its level 90 days earlier, and FY2027 EPS of 15.30 is 1.3% below [3]; the 90-day revisions were 9 of 14 analysts for FY2027 and 3 of 22 for FY2026 [3]. Consensus revenue was not available in the data. The valuation of 53.9x FY2026 EPS at USD 639.60 [3] needs opex growth to slow below revenue growth. What to watch: Premium gross margin of 34% or more in the Q4 FY2026 report [4]; opex as a share of revenue against 19.5% in Q3 [1]; full-year 2026 Ad-Supported growth in early 2027 [4]; and full-year free cash flow against net income [1][2]. If opex keeps outgrowing revenue into Q4, the thesis on margin expansion would be weaker than this update shows.",
+  "company_kpis": []
+}

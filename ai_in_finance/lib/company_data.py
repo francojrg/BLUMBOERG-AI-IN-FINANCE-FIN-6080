@@ -138,6 +138,12 @@ def archive_reports(build_pages=True):
         fc = _fc_path(args)
         if fc:
             shutil.copy2(fc, dest / (stem + "_factcheck.json"))
+        pc = Path(str(args)[: -len("_build_args.json")] + "_periodcheck.json")
+        if pc.exists():
+            shutil.copy2(pc, dest / pc.name)
+        ph = Path(str(args)[: -len("_build_args.json")] + "_placeholders.json")
+        if ph.exists():
+            shutil.copy2(ph, dest / ph.name)
         pdf = _pdf_path(args)
         if pdf:
             shutil.copy2(pdf, dest / Path(pdf).name)

@@ -94,11 +94,21 @@ TIP_HEAD = {"ok": "Found in {src}", "ctx": "Figure appears in {src}, but in a di
             "un": "Not part of the fact check"}
 
 
+def _period_check(rep):
+    """Ergebnis der Periodenpruefung (lib/ratios.py) zum Report, falls vorhanden."""
+    try:
+        return json.load(open(str(rep["args"])[: -len("_build_args.json")] + "_periodcheck.json", encoding="utf-8"))
+    except Exception:
+        return {}
+
+
 def _tip_attrs(st, src, ev):
     """data-Attribute fuer den ausfuehrlichen Tooltip (TIP_JS): Kopfzeile, Textstelle, markierte Zahl, gemeinsame Woerter."""
     ev = ev or {}
     where = ev.get("origin") or src or ""
     head = TIP_HEAD[st].format(src=where + (f" ({src})" if ev.get("origin") and src else ""))
+    if st == "ctx" and ev.get("period_note"):
+        head = ev["period_note"]
     a = [f'data-head="{escape(head)}"']
     if st in ("ok", "ctx") and ev.get("snippet"):
         a.append(f'data-snip="{escape(ev["snippet"][:320])}"')
@@ -113,6 +123,8 @@ def _tip(st, src, ev):
     if st == "ctx":
         ev = ev or {}
         snip = ev.get("snippet")
+        if ev.get("period_note"):
+            return ev["period_note"]
         return TIP_HEAD["ctx"].format(src=ev.get("origin") or src) + (f"\n\u201c{snip[:260]}\u201d" if snip else "")
     if st == "ok":
         ev = ev or {}
@@ -231,6 +243,11 @@ def report_page(rep, out_dir):
     args = json.load(open(rep["args"], encoding="utf-8"))
     fc = json.load(open(rep["factcheck"], encoding="utf-8")) if rep.get("factcheck") and Path(rep["factcheck"]).exists() else {}
     by_key, by_text = _claims_index(fc)
+    per = _period_check(rep)
+    for i in per.get("issues") or []:              # Zahl steht im Abschluss, aber in einem anderen Geschaeftsjahr
+        k = (i.get("text"), i.get("claim_context") or "")
+        if k in by_key and by_key[k][0]:
+            by_key[k] = (by_key[k][0], dict(by_key[k][1] or {}, ctx_mismatch=True, period_note=i.get("note")))
     rate, r = _rate(fc)
     n_ctx = sum(1 for c in fc.get("claims", []) if c.get("source") and c.get("context_ok") is False)
     body = [f"<div class='card legend'><span class='num ok'>green</span> figure found in the sources (hover: source and the exact "
@@ -238,6 +255,9 @@ def report_page(rep, out_dir):
             f"different context &nbsp; <span class='num no'>red</span> not found &nbsp; <span class='num un'>grey</span> not part of "
             f"the check<br><span class='sub'>Fact check: {_bar(r)}{rate} figures found"
             + (f", {n_ctx} of them only as a number without matching context" if n_ctx else "") + "."
+            + (f" Period check: {per.get('ok')} of {per.get('checked')} statement figures sit in the fiscal year the "
+               f"sentence refers to" + (f", {len(per['issues'])} flagged amber" if per.get("issues") else "") + "."
+               if per.get("checked") else "")
             + (f" Self-correction rounds: {fc.get('build_round')}." if fc.get("build_round") else "")
             + (f" Recomputed offline with source origins (at build time: {fc['original']['matched']} of "
                f"{fc['original']['total_claims']})." if fc.get("original") else "") + "</span>"

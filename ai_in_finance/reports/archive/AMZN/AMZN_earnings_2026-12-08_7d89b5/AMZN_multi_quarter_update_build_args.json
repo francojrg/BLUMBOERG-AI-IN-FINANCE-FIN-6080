@@ -1,0 +1,109 @@
+{
+  "ticker_symbol": "AMZN",
+  "fyear": "2025",
+  "save_dir": "../reports/AMZN_earnings_multi_claude-haiku-5.5",
+  "headline": "Q1-Q2 FY2026: AWS margin stayed above its 35.4% signpost, but trailing free cash flow turned negative on AI capex, so T2 stays weakened.",
+  "summary": "Q1 and Q2 FY2026 kept the AWS margin above the 35.4% signpost, while free cash flow moved further from its thesis. Revenue grew 17% to $181.5bn in Q1 and 20% to $200.6bn in Q2, and operating margin rose to 13.1% and 13.7% from 11.8% and 11.4% a year earlier [1]. AWS margin was 37.8% in Q1 (derived: AWS operating income 14.2 / AWS sales 37.6) and 39.3% in Q2 (derived: AWS operating income 16.6 / AWS sales 42.2), so T1 is strengthened in Q2 [1][4]. Trailing free cash flow fell to $1.2bn at Q1 from $25.9bn a year earlier, and to an outflow of $7.6bn at Q2 from an inflow of $18.2bn, as cash capex rose to $53.1bn [1][2]. T2 stays weakened. North America margin was 8.0% in Q1 (derived: North America operating income 8.3 / sales 104.1) and 7.8% in Q2 (derived: North America operating income 9.1 / sales 116.2), above the 6.9% signpost, so T3 is intact in Q2 [1][4]. Consensus FY2026 EPS is $12.80, down 0.9% over 90 days [3].",
+  "results_commentary": "Cash generation is where the two quarters went wrong. Trailing twelve-month free cash flow was $1.2bn at Q1 FY2026, against $25.9bn a year earlier, and an outflow of $7.6bn at Q2 against $18.2bn [1][2]. The cause is capex. Cash capex rose to $43.2bn in Q1 from $24.3bn and to $53.1bn in Q2 [1]. Trailing operating cash flow still grew 30% to $148.5bn in Q1 [1], but capex grew faster, the opposite of what T2 needs. The Q2 free cash flow margin was -3.8% against 0.7% a year earlier [1]. Management ties the spend to AI infrastructure, and the 10-Q expects cash capex to rise in 2026 [1][2]. Net cash moved from -$29,958 million at year end to -$157,723 million in the latest balance sheet, dated 30 September 2026, and total debt reached $271,949 million from $152,987 million [2][3].\n\nOperating profit held up far better than cash flow. Operating margin rose to 13.1% in Q1 from 11.8% and to 13.7% in Q2 from 11.4% [1]. AWS carried most of the gain: sales grew 28% to $37.6bn in Q1 and 37% to $42.2bn in Q2, and AWS operating income rose to $14.2bn and $16.6bn [1]. The AWS margin was 39.1% a year earlier in Q1 (derived: AWS operating income 11.5 / AWS sales 29.4). It eased to 37.8% in Q1 and recovered to 39.3% in Q2, and stayed above the 35.4% signpost in both quarters. Management attributes the growth to AI demand. Custom chips passed a $20bn run rate in Q1, and the AI and chips businesses were each above $25bn annualised in Q2 [1]. OpenAI and Anthropic capacity commitments are ramping, with OpenAI's starting in 2027 [1]. This is where T1 will be tested as the new capacity fills.\n\nNorth America stayed above the 6.9% signpost in both quarters, though it slipped in Q2. Its margin was 8.0% in Q1 and 7.8% in Q2 [1]. Stores unit growth reached 15% in Q1, the highest since the tail end of COVID lockdowns, and advertising grew 26% in Q2 [1]. Reported EPS is distorted by Anthropic gains of $16.8bn in Q1 and $53.4bn in Q2 in net income [1], so this update relies on operating margin and cash flow instead.",
+  "thesis_check": [
+    {
+      "thesis": "T1: AWS margins stabilise as new capacity fills, so AWS stays the main source of operating profit.",
+      "signpost": "AWS operating margin at or above 35.4% in each 2026 quarter reported.",
+      "statuses": {
+        "Q1 FY2026": "intact",
+        "Q2 FY2026": "strengthened"
+      },
+      "current_status": "strengthened",
+      "evidence": "Q1 FY2026 AWS operating margin was 37.8% (derived: AWS operating income 14.2 / AWS sales 37.6) [1]. It is above the 35.4% signpost but below the 39.1% of a year earlier (derived: AWS operating income 11.5 / AWS sales 29.4), so the status stays intact [4]. Q2 FY2026 margin was 39.3% (derived: AWS operating income 16.6 / AWS sales 42.2) with sales up 37% [1], met with room to spare, so the status moves to strengthened [4].",
+      "from_records": [
+        "Q1 FY2026",
+        "Q2 FY2026"
+      ]
+    },
+    {
+      "thesis": "T2: Free cash flow turns positive as capex growth slows relative to operating cash flow.",
+      "signpost": "Trailing twelve-month free cash flow positive in the FY2026 10-K, filed in early 2027.",
+      "statuses": {
+        "Q1 FY2026": "weakened",
+        "Q2 FY2026": "weakened"
+      },
+      "current_status": "weakened",
+      "evidence": "Trailing free cash flow fell to $1.2bn at Q1 from $25.9bn a year earlier, as Q1 cash capex rose to $43.2bn from $24.3bn [1][2]. At Q2 it was an outflow of $7.6bn against an $18.2bn inflow a year earlier, with Q2 cash capex at $53.1bn and a free cash flow margin of -3.8% against 0.7% [1][2]. Capex grew faster than trailing operating cash flow, which rose 30% to $148.5bn in Q1 [1], so the trend runs against the signpost. The invalidation condition is not yet met, so the status stays weakened [4].",
+      "from_records": [
+        "Q1 FY2026"
+      ]
+    },
+    {
+      "thesis": "T3: Retail margins keep improving as fulfilment scale grows.",
+      "signpost": "North America operating margin above 6.9% in the FY2026 10-K.",
+      "statuses": {
+        "Q1 FY2026": "strengthened",
+        "Q2 FY2026": "intact"
+      },
+      "current_status": "intact",
+      "evidence": "North America operating margin was 8.0% in Q1 (derived: North America operating income 8.3 / sales 104.1) [1], above the 6.9% signpost, and the record marks it strengthened [4]. In Q2 it was 7.8% (derived: North America operating income 9.1 / sales 116.2) [1]. This is still above the signpost but lower than in Q1, so no further improvement shows and the status is intact [4].",
+      "from_records": [
+        "Q1 FY2026"
+      ]
+    }
+  ],
+  "risk_update": "Capital intensity has materialised. Trailing free cash flow turned from a $1.2bn inflow at Q1 to a $7.6bn outflow at Q2 [1][2], and total debt reached $271,949 million in the latest balance sheet, against $152,987 million at year end [2][3]. Management expects capex to rise in 2026 [1][2], so this risk is not easing. Regulatory and tax exposures from the 10-K remain open, and the 10-K does not quantify them [4]. Q2 net income includes $53.4bn of non-operating Anthropic gains [1], so reported EPS is a poor guide to operating performance; this is a reporting quality point. The North America margin held above 6.9% in both quarters, so the retail risk eased relative to the 10-K [1][4]. Data caveat: the scorecard and balance-sheet data label the quarter ended 30 September 2026 as Q2, while the quarter records label it Q3 and mark it context only. This update uses the records' labels for statuses.",
+  "outlook": "No numeric guidance appears in the material provided, and the Q2 release reports no guidance change [1]. The 10-Q expects cash capex for technology infrastructure and fulfilment capacity to rise in 2026 [2]. Consensus FY2026 EPS is $12.80, down 0.9% over 90 days, and FY2026 revenue growth is 15.7%; FY2027 EPS is $10.69, up 1.5% over 90 days [3]. Consensus data are dated after the 10-K. What to watch: whether cash capex growth stops outpacing trailing operating cash flow, whether the AWS margin holds above 35.4% as OpenAI capacity starts in 2027, and whether North America stays above 6.9%. Two consecutive AWS quarters below 35.4% would break T1 [4]. If T2 is still weakened at the FY2026 year end, trimming is an option to consider. For academic purposes, not investment advice.",
+  "company_kpis": [
+    {
+      "name": "Operating margin",
+      "unit": "%",
+      "good_direction": "up",
+      "values": {
+        "Q1 FY2026": 13.1,
+        "Q2 FY2026": 13.7
+      },
+      "prior_values": {
+        "Q1 FY2026": 11.8,
+        "Q2 FY2026": 11.4
+      },
+      "source": "[1] quarter records (Q1 and Q2 FY2026 KPIs)"
+    },
+    {
+      "name": "AWS operating margin (derived)",
+      "unit": "%",
+      "good_direction": "up",
+      "values": {
+        "Q1 FY2026": 37.8,
+        "Q2 FY2026": 39.3
+      },
+      "prior_values": {
+        "Q1 FY2026": 39.1
+      },
+      "source": "[1] derived from AWS segment operating income and sales in the quarter records"
+    },
+    {
+      "name": "Trailing twelve-month free cash flow",
+      "unit": "USD bn",
+      "good_direction": "up",
+      "values": {
+        "Q1 FY2026": 1.2,
+        "Q2 FY2026": -7.6
+      },
+      "prior_values": {
+        "Q1 FY2026": 25.9,
+        "Q2 FY2026": 18.2
+      },
+      "source": "[1][2] quarter records"
+    },
+    {
+      "name": "Revenue growth y/y",
+      "unit": "%",
+      "good_direction": "up",
+      "values": {
+        "Q1 FY2026": 17.0,
+        "Q2 FY2026": 19.6
+      },
+      "prior_values": {
+        "Q1 FY2026": 8.6,
+        "Q2 FY2026": 13.3
+      },
+      "source": "[1] quarter records; Q1 prior-year growth from scorecard [3]"
+    }
+  ]
+}

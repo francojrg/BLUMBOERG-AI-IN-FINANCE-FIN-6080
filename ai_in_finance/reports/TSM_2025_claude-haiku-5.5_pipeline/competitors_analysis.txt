@@ -1,318 +1,47 @@
-Company names (use exactly these names): TSM = Taiwan Semiconductor Manufacturing Company Limited; UMC = United Microelectronics Corporation; ASX = ASE Technology Holding Co., Ltd.; GFS = GLOBALFOUNDRIES Inc.
+# TSM Financial Metrics Analysis, Fiscal 2022 to 2025
 
+Taiwan Semiconductor Manufacturing Company Limited (TSM) reported revenue of 3,809,054 in fiscal 2025, up from 2,894,308 in fiscal 2024 and 2,263,891 in fiscal 2022. Its margins and returns held up through a period in which the three peers, United Microelectronics Corporation (UMC), GLOBALFOUNDRIES Inc. (GFS) and Intel Corporation (INTC), mostly weakened. The valuation has risen faster than earnings, and by fiscal 2025 TSM carries the highest EV/EBITDA multiple of the four companies. The figures below are taken from the provided tables, which do not state their currency or units, and the data does not explain the causes of the changes it shows, so this analysis describes the patterns without attributing them to specific events.
 
-Revenue:
-TSM: 2022    2263891
-2023    2161736
-2024    2894308
-2025    3809054
-Name: Revenue, dtype: object
-UMC: 2022    278705
-2023    222533
-2024    232303
-2025    237553
-Name: Revenue, dtype: object
-ASX: 2022    670873
-2023    581914
-2024    595410
-2025    645388
-Name: Revenue, dtype: object
-GFS: 2022    8108
-2023    7392
-2024    6750
-2025    6791
-Name: Revenue, dtype: object
+## Revenue and Revenue Growth
 
+TSM's revenue fell first. Revenue declined 4.5% in fiscal 2023 to 2,161,736, then grew 33.9% in fiscal 2024 and 31.6% in fiscal 2025. Fiscal 2025 revenue is 68.3% above fiscal 2022 (derived: revenue 3,809,054 / revenue 2,263,891 - 1), so the company ended the period well above its starting level after a single down year.
 
-Revenue Growth:
-TSM: 2022      n/a
-2023    -4.5%
-2024    33.9%
-2025    31.6%
-Name: Revenue Growth, dtype: object
-UMC: 2022       n/a
-2023    -20.2%
-2024      4.4%
-2025      2.3%
-Name: Revenue Growth, dtype: object
-ASX: 2022       n/a
-2023    -13.3%
-2024      2.3%
-2025      8.4%
-Name: Revenue Growth, dtype: object
-GFS: 2022      n/a
-2023    -8.8%
-2024    -8.7%
-2025     0.6%
-Name: Revenue Growth, dtype: object
+The peers moved differently. UMC's revenue fell 20.2% in fiscal 2023, then grew only 4.4% in fiscal 2024 and 2.3% in fiscal 2025. Its fiscal 2025 revenue is 14.8% below fiscal 2022 (derived: revenue 237,553 / revenue 278,705 - 1). GFS declined in fiscal 2023 (-8.8%) and fiscal 2024 (-8.7%) and was roughly flat in fiscal 2025 (+0.6%). Intel declined in each year after fiscal 2022: -14.0%, -2.1% and -0.5%. Against this background, TSM was the only company in the group whose revenue grew by more than a few percent in any year after fiscal 2023. Its fiscal 2025 revenue is also larger than the combined fiscal 2025 revenue of the three peers by a wide margin, but the table's units are not labeled, so the scale comparison is limited to the figures as shown.
 
+## Gross Margin
 
-Gross Profit:
-TSM: 2022    1348355
-2023    1175111
-2024    1624354
-2025    2281294
-Name: Gross Profit, dtype: object
-UMC: 2022    125764
-2023     77744
-2024     75654
-2025     68906
-Name: Gross Profit, dtype: object
-ASX: 2022    134930
-2023     91757
-2024     96932
-2025    114193
-Name: Gross Profit, dtype: object
-GFS: 2022    2239
-2023    2101
-2024    1651
-2025    1690
-Name: Gross Profit, dtype: object
+TSM's gross margin moved from 59.6% in fiscal 2022 to 54.4% in fiscal 2023, the low point of the period, then recovered to 56.1% in fiscal 2024 and 59.9% in fiscal 2025. Fiscal 2025 is 0.3 percentage points above fiscal 2022 (derived: 59.9 - 59.6). The fall in fiscal 2023 was 5.2 points, and the company recovered all of it by fiscal 2025 while revenue was higher than in fiscal 2022.
 
+The peers did not recover. UMC's gross margin fell in every year, from 45.1% to 29.0%, a decline of 16.1 points. Intel fell from 42.6% to 32.7% in fiscal 2024 and then edged up to 34.8% in fiscal 2025, still 7.8 points below its fiscal 2022 level. GFS stayed in a narrow range between 24.5% and 28.4%, ending at 24.9% in fiscal 2025. In every year, TSM's gross margin was the highest of the four companies, and the gap widened in the later years. In fiscal 2025 TSM was 59.9% against 34.8% for Intel, 29.0% for UMC and 24.9% for GFS.
 
-Gross Margin:
-TSM: 2022    59.6%
-2023    54.4%
-2024    56.1%
-2025    59.9%
-Name: Gross Margin, dtype: object
-UMC: 2022    45.1%
-2023    34.9%
-2024    32.6%
-2025    29.0%
-Name: Gross Margin, dtype: object
-ASX: 2022    20.1%
-2023    15.8%
-2024    16.3%
-2025    17.7%
-Name: Gross Margin, dtype: object
-GFS: 2022    27.6%
-2023    28.4%
-2024    24.5%
-2025    24.9%
-Name: Gross Margin, dtype: object
+## EBITDA Margin
 
+TSM's EBITDA margin was stable and rising: 70.4% in fiscal 2022, 70.5% in fiscal 2023, 71.8% in fiscal 2024 and 72.0% in fiscal 2025. The margin did not show the dip that appears in gross margin in fiscal 2023, which suggests that the fiscal 2023 gross margin drop was largely absorbed at the EBITDA line; the data does not show the cost items behind either line.
 
-EBITDA:
-TSM: 2022    1593076
-2023    1523507
-2024    2079132
-2025    2742122
-Name: EBITDA, dtype: object
-UMC: 2022    155581
-2023    110408
-2024    106891
-2025    108870
-Name: EBITDA, dtype: object
-ASX: 2022    141205
-2023    106953
-2024    108296
-2025    126221
-Name: EBITDA, dtype: object
-GFS: 2022    3247
-2023    2636
-2024    1504
-2025    2275
-Name: EBITDA, dtype: object
+The peers moved in the opposite direction. UMC fell from 55.8% to 45.8%. GFS was volatile, at 40.0%, 35.7%, 22.3% and 33.5%. Intel fell to 2.3% in fiscal 2024, its weakest year in the table, and then recovered to 27.2% in fiscal 2025. In fiscal 2025, TSM's EBITDA margin of 72.0% was 26.2 points above UMC's 45.8%, 38.5 points above GFS's 33.5% and 44.8 points above Intel's 27.2%. TSM led on this metric in every year. The gap to the next-best company was narrowest in fiscal 2022, when UMC was at 55.8%, and widest in fiscal 2025.
 
+## FCF Conversion
 
-EBITDA Margin:
-TSM: 2022    70.4%
-2023    70.5%
-2024    71.8%
-2025    72.0%
-Name: EBITDA Margin, dtype: object
-UMC: 2022    55.8%
-2023    49.6%
-2024    46.0%
-2025    45.8%
-Name: EBITDA Margin, dtype: object
-ASX: 2022    21.0%
-2023    18.4%
-2024    18.2%
-2025    19.6%
-Name: EBITDA Margin, dtype: object
-GFS: 2022    40.0%
-2023    35.7%
-2024    22.3%
-2025    33.5%
-Name: EBITDA Margin, dtype: object
+The table gives TSM's FCF conversion as 0.52 in fiscal 2022, 0.34 in fiscal 2023, 0.74 in fiscal 2024 and 0.58 in fiscal 2025. The definition is not in the data. The stated fiscal 2022 figure cannot be reproduced from the EBITDA and FCF values in the same table, since FCF divided by EBITDA gives 32.7% (derived: FCF 520,973 / EBITDA 1,593,076), so the conversion figures should be read as the table's own measure and not as a simple ratio of the other rows. On the table's own measure, TSM converted less of its value into cash in fiscal 2025 than in fiscal 2024, although its absolute FCF rose from 861,196 to 992,378, a gain of 15.2% (derived: FCF 992,378 / FCF 861,196 - 1). The fall in conversion therefore reflects a faster rise in the measure's denominator than in free cash flow, which the data does not explain.
 
+The peers show weaker and less consistent conversion. UMC was negative in fiscal 2023 (-0.13) and only 0.05 in fiscal 2024 before reaching 1.22 in fiscal 2025, a year in which its FCF was 49,131. GFS was -0.3 in fiscal 2022, 0.31 in fiscal 2023, not meaningful in fiscal 2024 and 1.14 in fiscal 2025. Intel was negative in every year where a value is given (-1.17 and -8.45), and its fiscal 2024 and fiscal 2025 values are not meaningful. Intel's FCF was negative in all four years, from -9,411 in fiscal 2022 to -4,949 in fiscal 2025. TSM's conversion was positive in every year, and its FCF was the largest of the group in each year by a wide margin. The fiscal 2025 conversion values of UMC (1.22) and GFS (1.14) are higher than TSM's (0.58), but both come from very small FCF amounts, 49,131 and 1,009 respectively, which the table's scale makes difficult to compare with TSM's figures.
 
-FCF:
-TSM: 2022    520973
-2023    286569
-2024    861196
-2025    992378
-Name: FCF, dtype: object
-UMC: 2022    62977
-2023    -8020
-2024     2529
-2025    49131
-Name: FCF, dtype: object
-ASX: 2022     37296
-2023     59832
-2024      9105
-2025    -23599
-Name: FCF, dtype: object
-GFS: 2022    -435
-2023     321
-2024    1097
-2025    1009
-Name: FCF, dtype: object
+## ROIC
 
+TSM's ROIC fell from 26.7% in fiscal 2022 to 19.8% in fiscal 2023, rose to 22.2% in fiscal 2024 and returned to 26.7% in fiscal 2025. The fiscal 2025 figure equals the fiscal 2022 figure, so the company recovered its earlier return level over the period. The 6.9-point decline in fiscal 2023 was the main weak point. The recovery came with higher revenue and a higher EBITDA margin, but the data does not show how invested capital changed in each year, so the return improvement cannot be split between profit growth and capital changes.
 
-FCF Conversion:
-TSM: 2022    0.52
-2023    0.34
-2024    0.74
-2025    0.58
-Name: FCF Conversion, dtype: object
-UMC: 2022     0.7
-2023   -0.13
-2024    0.05
-2025    1.22
-Name: FCF Conversion, dtype: object
-ASX: 2022    0.61
-2023    1.69
-2024    0.28
-2025   -0.59
-Name: FCF Conversion, dtype: object
-GFS: 2022    -0.3
-2023    0.31
-2024     n/m
-2025    1.14
-Name: FCF Conversion, dtype: object
+The peers have lower returns and weaker trends. UMC declined every year, from 25.3% to 9.9%. GFS went from 12.3% to 8.3%, then -0.4% in fiscal 2024 and 7.2% in fiscal 2025. Intel went from 4.3% to 0.8%, then -5.1% in fiscal 2024 and 1.2% in fiscal 2025. TSM's fiscal 2025 ROIC of 26.7% is 16.8 points above UMC's 9.9% (derived: ROIC 26.7 - ROIC 9.9) and far above the other two. TSM was the highest of the four companies in every year.
 
+## EV/EBITDA
 
-ROIC:
-TSM: 2022    26.7%
-2023    19.8%
-2024    22.2%
-2025    26.7%
-Name: ROIC, dtype: object
-UMC: 2022    25.3%
-2023    15.3%
-2024    11.7%
-2025     9.9%
-Name: ROIC, dtype: object
-ASX: 2022    14.2%
-2023     9.2%
-2024     7.6%
-2025     7.9%
-Name: ROIC, dtype: object
-GFS: 2022    12.3%
-2023     8.3%
-2024    -0.4%
-2025     7.2%
-Name: ROIC, dtype: object
+TSM's EV/EBITDA rose every year, from 7.15 in fiscal 2022 to 10.53, 15.62 and 17.34 in fiscal 2025. The fiscal 2025 multiple is 2.43 times the fiscal 2022 multiple (derived: 17.34 / 7.15). Over the same years, EBITDA rose 1.72 times (derived: EBITDA 2,742,122 / EBITDA 1,593,076). The multiple therefore expanded faster than EBITDA, so investors are paying more for each unit of EBITDA than they did in fiscal 2022, even though EBITDA itself grew.
 
+Relative to peers, TSM's multiple moved from the middle of the group to the top. In fiscal 2022 it was 7.15, above UMC (2.39) and below GFS (9.25) and Intel (6.58) when ranked by value. In fiscal 2023 it was 10.53, above UMC (5.26) and below GFS (12.86) and Intel (22.65). In fiscal 2024 it was 15.62, close to GFS (15.86), below an Intel value of 106.88 that reflects Intel's EBITDA margin of 2.3% in that year, and well above UMC (4.66). In fiscal 2025 it was 17.34, the highest in the group, against 15.09 for Intel, 8.49 for GFS and 5.2 for UMC. The average of the three peers in fiscal 2025 is 9.59 (derived: (5.2 + 8.49 + 15.09) / 3), and TSM's multiple is about 1.81 times that average (derived: 17.34 / 9.59). On this measure, TSM was not undervalued relative to these peers in fiscal 2025; it was the most expensive of the four. The EV/EBITDA figures cannot be used to identify a company as over- or undervalued on an absolute basis, because the data contains no target or fair-value estimate.
 
-EV/EBITDA:
-TSM: 2022     7.15
-2023    10.53
-2024    15.62
-2025    17.34
-Name: EV/EBITDA, dtype: object
-UMC: 2022    2.38
-2023    5.25
-2024    4.65
-2025    5.19
-Name: EV/EBITDA, dtype: object
-ASX: 2022     3.89
-2023     6.92
-2024     7.83
-2025    10.15
-Name: EV/EBITDA, dtype: object
-GFS: 2022     9.25
-2023    12.86
-2024    15.86
-2025     8.49
-Name: EV/EBITDA, dtype: object
+## Conclusion
 
+TSM's financial position across these metrics is strong and improved over the period. Revenue is 68.3% above fiscal 2022 after a 4.5% decline in fiscal 2023. Gross margin recovered from 54.4% to 59.9%. EBITDA margin rose from 70.4% to 72.0% and led the group in every year. ROIC returned to 26.7% after falling to 19.8%. The peers weakened over the same years, with UMC, GFS and Intel showing lower margins, lower or negative returns and, in Intel's case, negative FCF in every year.
 
-EV/Sales:
-TSM: 2022     5.03
-2023     7.42
-2024    11.22
-2025    12.48
-Name: EV/Sales, dtype: object
-UMC: 2022    1.33
-2023    2.61
-2024    2.14
-2025    2.38
-Name: EV/Sales, dtype: object
-ASX: 2022    0.82
-2023    1.27
-2024    1.42
-2025    1.99
-Name: EV/Sales, dtype: object
-GFS: 2022     3.7
-2023    4.59
-2024    3.53
-2025    2.84
-Name: EV/Sales, dtype: object
+Those results support a premium valuation in a relative sense, since TSM is ahead of every peer on margin, return and revenue trend. They do not by themselves show that the current multiple is justified, because the EV/EBITDA rose 2.43 times while EBITDA rose 1.72 times, so part of the price gain has come from a higher multiple rather than from earnings alone. The data also contains no forward estimates, so the valuation cannot be tested against expected future EBITDA.
 
-
-PE Ratio:
-TSM: 2022    11.94
-2023    19.44
-2024    28.97
-2025    29.01
-Name: PE Ratio, dtype: object
-UMC: 2022     5.58
-2023    10.86
-2024    10.91
-2025    15.26
-Name: PE Ratio, dtype: object
-ASX: 2022     6.78
-2023    17.73
-2024    22.33
-2025    27.75
-Name: PE Ratio, dtype: object
-GFS: 2022    20.57
-2023    33.11
-2024      n/m
-2025    21.96
-Name: PE Ratio, dtype: object
-
-
-PB Ratio:
-TSM: 2022    4.08
-2023    4.83
-2024    7.91
-2025     9.2
-Name: PB Ratio, dtype: object
-UMC: 2022    1.55
-2023    1.89
-2024    1.46
-2025    1.68
-Name: PB Ratio, dtype: object
-ASX: 2022    1.42
-2023    2.13
-2024    2.26
-2025    3.25
-Name: PB Ratio, dtype: object
-GFS: 2022    2.98
-2023    3.02
-2024     2.2
-2025    1.63
-Name: PB Ratio, dtype: object
-
-
-Resource: Financial metrics for TSM and ['UMC', 'ASX', 'GFS'].
-
-Instruction: 
-Analyze the financial metrics for {company}/ticker_symbol and its competitors: {competitors} across multiple fiscal years (the year labels in the data are the fiscal years; note that fiscal year ends can differ between companies). Focus on the following metrics: EBITDA Margin, EV/EBITDA, FCF Conversion, Gross Margin, ROIC, Revenue, and Revenue Growth. 
-For each year: Year-over-Year Trends: Identify and discuss the trends for each metric from the earliest to the latest fiscal year for {company}, using the fiscal year labels exactly as given in the data. Highlight any significant improvements, declines, or stability in these metrics over time.
-Competitor Comparison: For each year, compare {company} against its {competitors} for each metric. Evaluate how {company} performs relative to its {competitors}, noting where it outperforms or lags behind.
-Metric-Specific Insights:
-
-EBITDA Margin: Discuss the profitability of {company} compared to its {competitors}, particularly in the most recent year.
-EV/EBITDA: Provide insights on the valuation and whether {company} is over or undervalued compared to its {competitors} in each year.
-FCF Conversion: Evaluate the cash flow efficiency of {company} relative to its {competitors} over time.
-Gross Margin: Analyze the cost efficiency and profitability in each year.
-ROIC: Discuss the return on invested capital and what it suggests about the company's efficiency in generating returns from its investments, especially focusing on recent trends.
-Revenue and Revenue Growth: Provide a comprehensive view of {company}’s revenue performance and growth trajectory, noting any significant changes or patterns.
-Conclusion: Summarize the overall financial health of {company} based on these metrics. Discuss how {company}’s performance over these years and across these metrics might justify or contradict its current market valuation (as reflected in the EV/EBITDA ratio).
-Avoid using any bullet points.
+Several results would show this view to be wrong. A fall in EBITDA margin from 72.0% would reduce the gap to peers that currently supports the premium. A return on invested capital that drops back toward the 19.8% recorded in fiscal 2023 would indicate that the fiscal 2025 recovery was not durable. A further decline in FCF conversion from 0.58 would show that cash generation is lagging earnings, and a fall in the gross margin below 54.4%, the fiscal 2023 level, would indicate a return of the pressure seen in that year. If revenue growth slowed sharply from the 31.6% of fiscal 2025 while the EV/EBITDA stayed near 17.34, the multiple would be resting on expectations the historical figures in this table do not show.

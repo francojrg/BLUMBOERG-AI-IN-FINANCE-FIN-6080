@@ -374,5 +374,128 @@
         "current_status": "intact"
       }
     ]
+  },
+  {
+    "date": "2026-12-07",
+    "fyear": "2025",
+    "quarters": [
+      "Q1 FY2026",
+      "Q2 FY2026"
+    ],
+    "report": "../reports/AMZN_earnings_multi_claude-haiku-5.5\\AMZN_multi_quarter_update.pdf",
+    "theses": [
+      {
+        "thesis": "T1: AWS keeps compounding fast enough to fund the capex build-out.",
+        "signpost": "AWS sales growth at least 18% and AWS operating margin at least 35%",
+        "statuses": {
+          "Q1 FY2026": "strengthened",
+          "Q2 FY2026": "strengthened"
+        },
+        "current_status": "strengthened"
+      },
+      {
+        "thesis": "T2: Capex peaks and free cash flow recovers in 2026.",
+        "signpost": "Capex growth slows in 2026 and trailing free cash flow recovers toward the above $25 billion FY2026 level",
+        "statuses": {
+          "Q1 FY2026": "broken",
+          "Q2 FY2026": "broken"
+        },
+        "current_status": "broken"
+      },
+      {
+        "thesis": "T3: The valuation requires above-trend growth, so returns are exposed to any slowdown.",
+        "signpost": "Revenue growth at least 12% y/y",
+        "statuses": {
+          "Q1 FY2026": "intact",
+          "Q2 FY2026": "strengthened"
+        },
+        "current_status": "strengthened"
+      },
+      {
+        "thesis": "T4: Regulatory and legal costs stay contained relative to the earnings base.",
+        "signpost": "Operating margin at least 10%, net margin at least 8%, and no new settlement or tax reserve above $2.5 billion",
+        "statuses": {
+          "Q1 FY2026": "intact",
+          "Q2 FY2026": "intact"
+        },
+        "current_status": "intact"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "fyear": "2025",
+    "quarters": [
+      "Q1 FY2026",
+      "Q2 FY2026"
+    ],
+    "report": "../reports/AMZN_earnings_multi_claude-haiku-5.5\\AMZN_multi_quarter_update.pdf",
+    "theses": [
+      {
+        "thesis": "T1: AWS margins stabilise as new capacity fills, so AWS stays the main source of operating profit.",
+        "signpost": "AWS operating margin at or above 35.4% in each 2026 quarter reported. Invalidation: below 35.4% in two consecutive 2026 quarters.",
+        "statuses": {
+          "Q1 FY2026": "intact",
+          "Q2 FY2026": "strengthened"
+        },
+        "current_status": "strengthened"
+      },
+      {
+        "thesis": "T2: Free cash flow turns positive as capex growth slows relative to operating cash flow.",
+        "signpost": "Trailing twelve-month free cash flow positive in the FY2026 10-K, filed in early 2027. Invalidation: trailing free cash flow still negative at FY2026 year end, or capex guidance raised again.",
+        "statuses": {
+          "Q1 FY2026": "weakened",
+          "Q2 FY2026": "weakened"
+        },
+        "current_status": "weakened"
+      },
+      {
+        "thesis": "T3: Retail margins keep improving as fulfilment scale grows.",
+        "signpost": "North America operating margin above 6.9% in the FY2026 10-K. Invalidation: at or below 6.9% in the FY2026 10-K as shipping and fulfilment costs rise.",
+        "statuses": {
+          "Q1 FY2026": "strengthened",
+          "Q2 FY2026": "intact"
+        },
+        "current_status": "intact"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "fyear": "2025",
+    "quarters": [
+      "Q1 FY2026",
+      "Q2 FY2026"
+    ],
+    "report": "../reports/AMZN_earnings_multi_claude-haiku-5.5\\AMZN_multi_quarter_update.pdf",
+    "theses": [
+      {
+        "thesis": "T1: AWS margins stabilise as new capacity fills, so AWS stays the main source of operating profit.",
+        "signpost": "AWS operating margin at or above 35.4% in each 2026 quarter reported.",
+        "statuses": {
+          "Q1 FY2026": "intact",
+          "Q2 FY2026": "strengthened"
+        },
+        "current_status": "strengthened"
+      },
+      {
+        "thesis": "T2: Free cash flow turns positive as capex growth slows relative to operating cash flow.",
+        "signpost": "Trailing twelve-month free cash flow positive in the FY2026 10-K, filed in early 2027.",
+        "statuses": {
+          "Q1 FY2026": "weakened",
+          "Q2 FY2026": "weakened"
+        },
+        "current_status": "weakened"
+      },
+      {
+        "thesis": "T3: Retail margins keep improving as fulfilment scale grows.",
+        "signpost": "North America operating margin above 6.9% in the FY2026 10-K.",
+        "statuses": {
+          "Q1 FY2026": "strengthened",
+          "Q2 FY2026": "intact"
+        },
+        "current_status": "intact"
+      }
+    ]
   }
 ]

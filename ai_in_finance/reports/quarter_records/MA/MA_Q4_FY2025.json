@@ -5,38 +5,110 @@
  "release_date": "2026-01-29",
  "fyear": "2025",
  "book_fy": "2025",
- "created": "2026-12-04T12:27",
+ "created": "2026-12-07T17:32",
  "model": "anthropic/claude-haiku-5.5",
- "cost": 0.002322,
- "headline": "Mastercard Q4 2025: revenue up 18%, value-added services up 26%; theses intact, though quarterly adjusted margin sits below 59%.",
- "summary": "Q4 2025 net revenue rose 18% to $8.8 billion (15% currency-neutral; 1 point from acquisitions). Adjusted diluted EPS was $4.76, up 25% from $3.82. Adjusted operating margin reached 57.7% versus 56.3%. Gross margin was 79.4% (Yahoo computed metric, derived from the statements, not from the release). Value-added services net revenue grew 26% (22% currency-neutral). Payment network net revenue rose 12%, with rebates and incentives up 20%. Adjusted opex grew 14%. Government grants and a one-time tax interest benefit flattered other income. Full-year adjusted operating margin was 59.2%.",
- "guidance": "No guidance change: the release excerpt provided contains no FY2026 outlook. It does disclose $16.7 billion remaining under share repurchase programs and $715 million of repurchases quarter-to-date through January 26.",
+ "cost": 0.0027252,
+ "headline": "Q4 2025: revenue up 18%, adjusted operating margin 57.7%; services outgrowing network, buybacks covered by free cash flow",
+ "summary": "Q4 2025 net revenue rose 18% to $8.8 billion (15% currency-neutral). Value-added services grew 26% against 12% for the payment network. GAAP operating margin was 55.8% (52.6% a year earlier) and adjusted 57.7% (56.3%), helped by new government grants and a one-time tax interest benefit. The adjusted effective tax rate rose to 17.0% from 14.9%. Buybacks of $3.6 billion and dividends of $684 million totalled $4.28 billion, against derived free cash flow of about $4.71 billion (53.5% x $8,806.0m). Gross margin and FCF margin are Yahoo-computed. Yahoo's 58.2% operating margin conflicts with the release's 55.8% and was not used.",
+ "guidance": "no guidance change",
  "narrative": [
-  "Management says 2025 was a strong year, with net revenue up 16% and value-added services and solutions up 23%.",
-  "Management credits the Apple Card program, healthy consumer and business spending, and a supportive macro backdrop for growth.",
-  "Management attributes higher operating expenses mainly to general and administrative costs, partly offset by new government grants.",
-  "Management attributes the higher effective tax rate mainly to Singapore operations and the 15% global minimum tax (Pillar 2) that took effect in 2025."
+  "Management described 2025 as a strong year, with net revenue up 16% and value-added services and solutions up 23%.",
+  "Management expects a supportive macro backdrop with healthy consumer and business spending.",
+  "Management said the Apple Card program and new partner deals are driving growth.",
+  "Management noted that the Pillar 2 global minimum tax and a shift in earnings mix raised the effective tax rate.",
+  "Management highlighted continued shareholder returns, with $715 million of buybacks quarter-to-date through January 26."
  ],
- "risks": [
-  "Adjusted opex grew 14% against 18% reported revenue growth, so operating leverage may narrow if cost growth persists.",
-  "Payment network rebates and incentives rose 20%, faster than payment network revenue (12%), which could pressure network take rates.",
-  "Q4 other income benefited from one-time items (government grants and a tax interest benefit), so underlying profit growth is flattered."
- ],
+ "risks": [],
  "theses": [
   {
    "id": "T1",
-   "status": "intact",
-   "evidence": "Value-added services net revenue grew 26% reported and 22% currency-neutral, or about 23% and 19% excluding the 3-point acquisition contribution (derived). Gross margin of 79.4% is above the 77.9% 2025 level, but adjusted operating margin of 57.7% is below the 59% milestone in Q4, while full-year 2025 was 59.2%."
+   "status": "strengthened",
+   "evidence": "Value-added services grew 26% (22% currency-neutral) versus 12% for the payment network, and gross margin was 79.4%, above the 77% milestone. The FY2026 10-K services-share signpost is still pending."
   },
   {
    "id": "T2",
-   "status": "intact",
-   "evidence": "Adjusted diluted EPS was $4.76, up 25% from $3.82, and full-year 2025 adjusted diluted EPS was $17.01. The FY2026 EPS signpost of $20.06 cannot be tested until the February 2027 10-K, and no consensus EPS figure was provided to confirm a beat."
+   "status": "strengthened",
+   "evidence": "Q4 net revenue growth was 18% reported and 15% currency-neutral, both above the 14% milestone. About 1 percentage point came from acquisitions. The FY2026 $37.05 billion revenue signpost is still pending."
   },
   {
    "id": "T3",
    "status": "intact",
-   "evidence": "Q4 revenue growth was 18% reported and 15% currency-neutral, above the 14% threshold. Consensus FY2026 revenue of $37.4 billion implies about 14.0% growth over FY2025's $32.8 billion (derived). The $635 share price was not provided, so the price leg of the signpost could not be checked."
+   "evidence": "Adjusted operating margin was 57.7%, just above the 57.6% milestone, and GAAP operating margin was 55.8%, below it. Adjusted operating margin rose from 56.3%, but the adjusted tax rate increased to 17.0% from 14.9%. Payment network rebates and incentives grew 20%, which is a margin headwind."
+  },
+  {
+   "id": "T4",
+   "status": "intact",
+   "evidence": "Q4 buybacks of $3.6 billion plus dividends of $684 million totalled about $4.28 billion, rough"
+  }
+ ],
+ "thesis_texts": [
+  {
+   "id": "T1",
+   "thesis": "Services keep outgrowing the payment network, so services' share of net revenue keeps rising above its 2025 level.",
+   "short": "Services outgrow network, lifting services share",
+   "milestones": [
+    {
+     "kpi": "Gross margin",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 77.0,
+     "unit": "%",
+     "text": "Gross margin >= 77% as services mix rises; FY2026 10-K services share above 40.6% and serv"
+    }
+   ]
+  },
+  {
+   "id": "T2",
+   "thesis": "Revenue growth of about 14% holds through 2027, so the current price is supported by delivery and not by a higher multiple.",
+   "short": "About 14% revenue growth through 2027",
+   "milestones": [
+    {
+     "kpi": "Revenue growth y/y",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 14.0,
+     "unit": "%",
+     "text": "Revenue growth y/y >= 14% each quarter; FY2026 net revenue at least $37.05 billion, the lo"
+    }
+   ]
+  },
+  {
+   "id": "T3",
+   "thesis": "Operating margin holds at or above the 2025 level of 57.6% despite the higher tax rate and rising incentives.",
+   "short": "Operating margin holds at or above 57.6%",
+   "milestones": [
+    {
+     "kpi": "Operating margin",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 57.6,
+     "unit": "%",
+     "text": "Operating margin >= 57.6% despite higher tax rate and incentives; FY2026 10-K operating ma"
+    },
+    {
+     "kpi": "Adjusted operating margin",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 57.6,
+     "unit": "%",
+     "text": "Adjusted operating margin >= 57.6% on a like-for-like basis excluding one-offs"
+    }
+   ]
+  },
+  {
+   "id": "T4",
+   "thesis": "Buybacks stay within free cash flow, so the rising debt does not fund shareholder returns.",
+   "short": "Buybacks funded within free cash flow",
+   "milestones": [
+    {
+     "kpi": "Free cash flow margin",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 40.0,
+     "unit": "%",
+     "text": "Free cash flow margin >= 40% so cash generation covers shareholder returns; TTM dividends "
+    }
+   ]
   }
  ],
  "kpis": [
@@ -53,6 +125,24 @@
    "name": "Gross margin",
    "unit": "%",
    "value": 79.4,
+   "prior": null,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "release"
+  },
+  {
+   "name": "Operating margin",
+   "unit": "%",
+   "value": 55.8,
+   "prior": 52.6,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "release"
+  },
+  {
+   "name": "Free cash flow margin",
+   "unit": "%",
+   "value": 53.5,
    "prior": null,
    "good_direction": "up",
    "verified": "yes",
@@ -135,29 +225,26 @@
    "unit": "mn"
   }
  },
+ "metrics_source": "Yahoo Finance",
  "fc": {
   "matched": 38,
-  "total": 43,
+  "total": 42,
   "unmatched": [
    {
-    "section": "Theses",
-    "text": "$20.06"
+    "section": "Summary",
+    "text": "$4.28 billion"
    },
    {
     "section": "Theses",
-    "text": "$37.4 billion"
+    "text": "$37.05 billion"
    },
    {
     "section": "Theses",
-    "text": "$32.8 billion"
+    "text": "$4.28 billion"
    },
    {
     "section": "Theses",
-    "text": "$635"
-   },
-   {
-    "section": "Theses",
-    "text": "77.9%"
+    "text": "77%"
    }
   ]
  },

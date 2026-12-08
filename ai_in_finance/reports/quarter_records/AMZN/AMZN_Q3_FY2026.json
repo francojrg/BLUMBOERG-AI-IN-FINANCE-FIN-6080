@@ -5,56 +5,70 @@
  "release_date": "2026-10-29",
  "fyear": "2025",
  "book_fy": "2025",
- "created": "2026-12-04T12:21",
+ "created": "2026-12-07T20:08",
  "model": "anthropic/claude-haiku-5.5",
- "cost": 0.0026897,
- "headline": "Record 13.9% operating margin and 39.3% AWS growth, but capex keeps free cash flow deeply negative; T2 stays broken.",
- "summary": "Revenue rose 12.1% to 201,944.0 (year-ago 180,169.0), and operating margin reached a record 13.9% (year-ago 9.7%) on operating income of $28.1B. AWS sales grew 39.3% to $46.0B with $17.8B operating income (derived AWS operating margin 38.7% = 17.8/46.0). Net margin fell to 10.2% from 11.8% because the year-ago quarter included $9.5B of Anthropic gains. Free cash flow remained negative: trailing-twelve-month outflow of $42.4B, with Q3 cash capex of $75.9B versus $34.2B. Management said the Prime Day shift cost about 400 basis points of Q3 growth.",
- "guidance": "No formal numeric guidance change in the provided excerpt. CEO Andy Jassy projected AWS revenue growth above 40% in both 2027 and 2028.",
+ "cost": 0.00303,
+ "headline": "AWS-led profit lifts operating margin to 13.9%, a record, while trailing free cash flow turns negative on AI capex.",
+ "summary": "Q3 FY2026 net sales rose 12% to 201,944.0 (year-ago 180,169.0; USD millions per Yahoo data). Operating margin reached 13.9% versus 9.7%, which Amazon calls its highest ever. AWS sales grew 39% to 46.0 billion with 17.8 billion operating income (derived margin 38.7%). North America operating margin was about 7.7% (derived: 8.7/112.9). Trailing twelve-month free cash flow was an outflow of 42.4 billion versus an inflow of 14.8 billion a year earlier, as quarterly cash capex rose to 75.9 billion from 34.2 billion. A Prime Day timing shift reduced reported growth by roughly 400 basis points.",
+ "guidance": "No quantified guidance change is visible in the supplied release, which cuts off at the 'Financial Guidance' heading. Management's AWS growth outlook of over 40% for 2027 and 2028 is CEO commentary, not formal guidance.",
  "narrative": [
-  "AWS investment is working, with 39%+ growth and a $184B annualized run rate.",
-  "Prime Day timing moved into Q2 for most large countries, depressing Q3 growth by about 400 basis points.",
-  "Retail share gains and improving margins are attributed to broader selection and faster delivery.",
-  "Capex is driven mainly by AI infrastructure, and trailing free cash flow turned to an outflow.",
-  "Newer businesses such as Grocery, Pharmacy, Amazon Leo and Zoox are progressing, and management sees potential for two trillion-dollar revenue businesses in 5-10 years."
+  "AWS investment in functionality and infrastructure is working, with management projecting over 40% AWS revenue growth in 2027 and 2028.",
+  "Broader selection and faster delivery are helping Amazon gain retail share with improving margins.",
+  "Newer businesses such as Grocery, Pharmacy, Amazon Leo and Zoox are progressing, and management sees potential for two trillion-dollar revenue businesses within 5-10 years.",
+  "Free cash flow decline is attributed mainly to a 94.8 billion year-over-year increase in net property and equipment purchases, which management ties to AI investment."
  ],
  "risks": [
-  "Capex intensity keeps trailing free cash flow negative (-$42.4B TTM), which pressures the T2 recovery case.",
-  "Days sales outstanding rose to 44 from 31 and the current ratio slipped to 0.99x from 1.01x, indicating looser working capital.",
-  "Net cash (debt) moved to (157,723.0) from (41,222.0), and share count rose to 10,811.0 from 10,687.0."
+  "AI capex intensity keeps trailing free cash flow negative (-42.4 billion TTM), which could delay the T2 recovery if spending grows faster than operating cash flow.",
+  "Working capital is weakening: days sales outstanding rose to 44 from 31, and the current ratio slipped to 0.99x from 1.01x.",
+  "Net income fell to 20.7 billion from 21.2 billion despite higher operating income, because the 9.5 billion pre-tax Anthropic gain in the year-ago period did not recur."
  ],
  "theses": [
   {
    "id": "T1",
    "status": "strengthened",
-   "evidence": "AWS sales grew 39.3% (signpost at least 18%) and AWS operating income of $17.8B on $46.0B sales implies a derived 38.7% margin (signpost at least 35%), both well clear of thresholds. Management projects over 40% AWS growth in 2027 and 2028."
+   "evidence": "AWS operating margin was 38.7% (derived: 17.8/46.0), above the 35.4% signpost, with AWS sales up 39% y/y to 46.0 billion. AWS remains the main source of operating profit."
   },
   {
    "id": "T2",
-   "status": "broken",
-   "evidence": "Trailing-twelve-month free cash flow is an outflow of $42.4B versus a $14.8B inflow a year earlier, against a FY2026 target above $25B. Q3 cash capex rose to $75.9B from $34.2B, so capex growth is accelerating rather than slowing."
+   "status": "weakened",
+   "evidence": "TTM free cash flow is an outflow of 42.4 billion versus an inflow of 14.8 billion a year earlier. Cash capex rose to 75.9 billion from 34.2 billion while TTM operating cash flow grew 29% to 168.3 billion, so capex is growing faster than operating cash flow, the opposite of the thesis. The FY2026 10-K signpost is at risk but the invalidation condition is not met."
   },
   {
    "id": "T3",
-   "status": "intact",
-   "evidence": "Revenue growth of 12.1% just clears the 12% milestone, and management says the Prime Day shift alone cost about 400 basis points in Q3. Full-year consensus of $829B cannot be checked until the February 2027 10-K."
+   "status": "strengthened",
+   "evidence": "North America operating margin was about 7.7% (derived: 8.7/112.9), above the 6.9% signpost and up from about 4.5% a year earlier (derived: 4.8/106.5, using the rounded 6% growth). North America sales rose 6% to 112.9 billion."
+  }
+ ],
+ "thesis_texts": [
+  {
+   "id": "T1",
+   "thesis": "AWS margins stabilise as new capacity fills, so AWS stays the main source of operating profit.",
+   "short": "AWS margins stabilise; AWS remains main profit source",
+   "milestones": []
   },
   {
-   "id": "T4",
-   "status": "intact",
-   "evidence": "Operating margin of 13.9% (milestone at least 10%) and net margin of 10.2% (milestone at least 8%) both clear thresholds. The provided excerpts disclose no new settlement or tax reserve above $2.5B, though the 10-Q text is truncated."
+   "id": "T2",
+   "thesis": "Free cash flow turns positive as capex growth slows relative to operating cash flow.",
+   "short": "Free cash flow turns positive as capex growth slows",
+   "milestones": []
+  },
+  {
+   "id": "T3",
+   "thesis": "Retail margins keep improving as fulfilment scale grows.",
+   "short": "Retail margins improve as fulfilment scale grows",
+   "milestones": [
+    {
+     "kpi": "Operating margin",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 6.9,
+     "unit": "%",
+     "text": "Operating margin >= 6.9% (proxy for signpost: North America operating margin > 6.9% in FY2"
+    }
+   ]
   }
  ],
  "kpis": [
-  {
-   "name": "Revenue growth y/y",
-   "unit": "%",
-   "value": 12.1,
-   "prior": null,
-   "good_direction": "up",
-   "verified": "yes",
-   "source": "release"
-  },
   {
    "name": "Operating margin",
    "unit": "%",
@@ -65,13 +79,22 @@
    "source": "release"
   },
   {
-   "name": "Net margin",
+   "name": "Revenue growth y/y",
    "unit": "%",
-   "value": 10.2,
-   "prior": 11.8,
+   "value": 12.1,
+   "prior": null,
    "good_direction": "up",
    "verified": "yes",
    "source": "release"
+  },
+  {
+   "name": "Free cash flow margin",
+   "unit": "%",
+   "value": -17.3,
+   "prior": 0.2,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "10-Q"
   }
  ],
  "metrics": {
@@ -141,9 +164,10 @@
    "unit": "mn"
   }
  },
+ "metrics_source": "Yahoo Finance",
  "fc": {
-  "matched": 41,
-  "total": 46,
+  "matched": 39,
+  "total": 44,
   "unmatched": [
    {
     "section": "Summary",
@@ -151,19 +175,19 @@
    },
    {
     "section": "Theses",
-    "text": "$829B"
+    "text": "35.4%"
    },
    {
     "section": "Theses",
-    "text": "18%"
+    "text": "6.9%"
    },
    {
     "section": "Theses",
-    "text": "38.7%"
+    "text": "4.5%"
    },
    {
     "section": "Theses",
-    "text": "35%"
+    "text": "106.5"
    }
   ]
  },

@@ -1,0 +1,11 @@
+## North America
+
+Net sales rose 10% to $426,305 million in 2025, from $387,497 million in 2024. Operating income rose 18.6% to $29,619 million from $24,967 million (derived: 29,619 / 24,967 - 1), lifting the operating margin to 6.9% from 6.4% (derived: 29,619 / 426,305 and 24,967 / 387,497). Unit sales, advertising, and subscriptions drove growth. Fulfillment, technology and infrastructure, and shipping costs partly offset it.
+
+## International
+
+Net sales rose 13% to $161,894 million, from $142,906 million. Excluding currency effects, growth was 10%. Operating income rose 25.3% to $4,750 million from $3,792 million (derived: 4,750 / 3,792 - 1), and the margin rose to 2.9% from 2.7% (derived: 4,750 / 161,894 and 3,792 / 142,906). Currency added $903 million to operating income. Unit sales and advertising drove growth, while fulfillment and shipping costs partly offset it.
+
+## AWS
+
+Net sales rose 20% to $128,725 million, from $107,556 million. The filing attributes this to increased customer usage, partly offset by pricing changes tied to long-term customer contracts. Operating income rose 14.5% to $45,606 million from $39,834 million (derived: 45,606 / 39,834 - 1), but the margin fell to 35.4% from 37.0% (derived: 45,606 / 128,725 and 39,834 / 107,556). The main cost pressure was technology infrastructure spending, which the filing ties to AWS growth. Cash capital expenditures, most of which support AWS, rose to $128.3 billion from $77.7 billion. The filing gives no market share data for any segment.

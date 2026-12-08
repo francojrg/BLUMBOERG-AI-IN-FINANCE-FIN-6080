@@ -1,0 +1,63 @@
+# Top Three Key Risks for Spotify Technology S.A.
+
+The three risks that matter most in the 20-F risk factors are (1) the cost and availability of content licenses, (2) competition and dependence on platforms the company does not control, and (3) regulatory, privacy, and security exposure. The risk factors do not include the revenue, margin, or cash flow tables, so none of these risks can be sized as a share of revenue or operating income. Where I quantify, I use only the figures stated in the filing.
+
+## Risk 1: Content licensing costs, rights-holder concentration, and fixed commitments
+
+**Industry vertical risk.** The filing does not benchmark Spotify against other industries, so a cross-sector ranking is not possible from this document. Within its own sector, the filing describes licensing as the company's central dependency. Its service "depends upon third-party licenses for most of the content we stream," and the risk factors say that a single rights holder or a small group could "unilaterally affect our access to music." The music industry's concentration is the source of the exposure. Spotify's licensing terms can also change because of "changes in our bargaining power, the industry, laws and regulations, or for other reasons," which makes the cost base less predictable than a contracted fixed input.
+
+**Cyclicality.** The filing does not describe content costs as cyclical. Its concern is structural: the company's "financial commitments ... are not always tied to our revenue and/or user growth forecasts." As of December 31, 2025, estimated future financial commitments under license agreements were €2.7 billion. Those minimum guarantees run "frequently between one and three years," while "subscribers ... may cancel their subscriptions at any time." If revenue slows during an economic downturn, the commitments would not shrink with it. The filing says the fixed nature of these commitments "may limit our flexibility in planning for, or reacting to, changes in our business." This is the mechanism through which any economic slowdown would reach margins, although the filing does not quantify that effect.
+
+**Risk quantification.** The filing supplies the following data points:
+- Major record labels and Merlin account for most music consumed on the service. For 2025, the content from Universal Music Group, Sony Music Entertainment, Warner Music Group, and Merlin represented approximately 72% of streams of audio content delivered by record labels.
+- Estimated future license commitments were €2.7 billion at December 31, 2025.
+- The MLC lawsuit, filed in May 2024, was dismissed with prejudice on January 29, 2025. On October 1, 2025, the MLC filed an amended complaint alleging that Spotify USA Inc. "improperly valued the components of the Premium Service bundle and improperly reported royalties for the Audiobook Access Tier product."
+- Royalty accruals depend on management estimates "while we negotiate license agreement renewals," and changes to those estimates "could either benefit or adversely affect our results."
+- The filing notes that the company has "entered into settlement agreements requiring us to make substantial payments in the past."
+
+For scale, the Apple fine of €1.84 billion (imposed by the European Commission in March 2024) is a different type of liability, but it is the same size order as the license commitments. (Illustrative: Apple fine 1.84 / license commitments 2.7 = 68.1%, derived: 1.84 / 2.7.) This comparison shows the magnitude of the figures in the filing, not an expected cash outflow.
+
+**Downside protections.** The filing names several mitigants, though it does not say how strong each one is. The company holds licenses from many rights holders, and it can rely on "government-provided statutory or compulsory licenses." In the United States, the Music Modernization Act provides "a blanket license to reproduce and/or distribute musical compositions" from January 1, 2021. The company also pays royalties "around the world" under many contracts, which spreads the licensing base across territories. These protections reduce the risk of a total loss of content, but they do not remove the concentration in the four largest rights holders or the open questions about royalty calculation.
+
+What would prove this risk more serious than the filing suggests: a renewal with one of the four largest rights holders on less favorable terms, a court ruling against the bundle treatment that the MLC is contesting, or a rise in minimum-guarantee expense that is not matched by subscription or advertising growth.
+
+## Risk 2: Competition and dependence on platforms the company does not control
+
+**Industry vertical risk.** The filing describes competition from very large companies. It names Apple, Alphabet, Amazon, Meta, and ByteDance and says some of them have "more extensive hardware, software, and service offerings, longer histories, larger user bases, increased brand recognition ... and greater overall resources." The filing states that these competitors can "offer competitive services at little or no profit or even at a loss." This places Spotify in a more exposed position than an operator with its own distribution. Two specific features of the environment are highlighted: device preloading, which creates "a visibility and access advantage," and app store fees, which the company says "may not be levied on their own applications."
+
+**Cyclicality.** The filing names the macroeconomic environment as a factor in advertiser demand: "impact from the macroeconomic environment on advertisers." It does not provide historical data on advertising revenue through a cycle, so the sensitivity of ad sales to downturns cannot be measured from this document. Subscription revenue is described as cancellable "at any time," which means the subscriber base could react quickly to pricing or to a weaker consumer environment.
+
+**Risk quantification.** The filing supplies these specific points:
+- Apple's app store changes in the United States, made in May 2025 in response to an injunction, allow developers "to include links in their apps to offers and sales on websites." The filing states that "we cannot assure you that Apple will not introduce new fees that would make it commercially unviable to include links."
+- The European Commission fined Apple €1.84 billion in March 2024. Apple has appealed, and the filing says "we cannot assure you that the courts will uphold it."
+- Google Cloud Platform provides "the vast majority of our primary data storage ... and computing." The filing notes that moving to another cloud provider "would incur significant time and expense."
+- Among the factors that could reduce growth, the filing lists "market saturation, the maturation of our business, or increased competition," and says the company "expect[s] it will become increasingly difficult to maintain the rate of growth we currently experience."
+
+**Downside protections.** The company has a legal path against Apple through the European Commission decision and the US injunction. Its revenue is split between subscription and advertising, and the filing says subscribers are "sourced primarily from converting users of our Ad-Supported Service," which means the ad-supported base functions as a feeder for paid subscriptions. The filing also references the option to move cloud operations, though it does not describe any multi-cloud arrangement in place. These protections are limited: the platform owners control access points, and the filing does not describe any contractual protection against them.
+
+What would prove this risk less serious than described: Apple complying with the EU decision in ways that improve the company's economics, or a durable rise in the share of subscribers coming from users who first came through the free tier.
+
+## Risk 3: Regulatory, privacy, cybersecurity, and AI exposure
+
+**Industry vertical risk.** The filing describes a regulatory environment that is "constantly evolving" and "new and without any established precedents" in many jurisdictions. It lists privacy, data protection, content, AI, protection of minors, consumer protection, and taxation among the areas affected. The risk is broader than the licensing or competition risks because it touches every product and every market. The filing does not compare this regulatory burden with other sectors.
+
+**Cyclicality.** The filing does not tie regulatory or cyber risk to economic cycles. Cyber risk is presented as persistent: the filing says "we expect to continue to experience cyberattacks and security incidents in the future" and that attacks "are expected to accelerate in both frequency and impact."
+
+**Risk quantification.** The data points in the filing include:
+- GDPR fines of up to €20 million or £17.5 million, or up to 4% of total worldwide annual turnover of the preceding financial year, whichever is higher. The filing states "we have been subject to GDPR penalties in the past."
+- The EU Digital Services Act allows fines "of up to 6% of total annual worldwide turnover."
+- In December 2025 the company "identified external actors that engaged in unlawful scraping of certain content and metadata from our platform."
+- The EU AI Act could "impose obligations on our business that may require us to change our products or business practices."
+- The company's reliance on Google Cloud Platform means an outage or breach at that provider would affect the company's core data storage and computing.
+
+Because the percentage-of-turnover penalties depend on figures not included in this excerpt, the maximum exposure cannot be calculated here.
+
+**Downside protections.** The filing mentions insurance but warns that "any losses, costs, or liabilities may not be covered by, or may exceed the coverage limits of, any or all of our applicable insurance policies." It also describes the company's internal security measures, such as tracking vulnerabilities and remediation efforts, but says it "cannot assure you" these will "provide absolute security." Government regulation of the sector is itself a double-edged item: some rules, such as the Directive on Copyright and Related Rights and the Section 230 immunity in the United States, can shield the company, but the filing states that these protections "could change or decrease."
+
+What would prove this risk more manageable: a clear, quantified compliance cost in future filings that stays flat as a percentage of spending, and no further GDPR or DSA penalties over the next reporting periods.
+
+## Overall assessment
+
+The three risks are linked. Licensing costs depend on the company's bargaining power, which depends on its user base, which depends on access to devices and app stores controlled by competitors, and that access is subject to the same privacy and platform rules. The most concrete near-term exposure in the filing is the license commitment base of €2.7 billion, since it is fixed and a slowdown in subscriptions or ad sales would reduce the cushion against it. The most uncertain exposure is platform access, because the filing gives no evidence of the fees Apple might introduce and states that the company cannot assure they will not be "commercially unviable."
+
+The filing is candid that many outcomes are open: the Apple appeal, the MLC amended complaint, and the EU AI Act's effect are not resolved. The main gap for an investment-style assessment is the absence of financial statements in the provided resource. Without revenue, gross margin, operating income, and cash flow, the true sensitivity of the company to each risk cannot be calculated. The view above would be wrong if the upcoming financial results show that licensing expense is growing more slowly than subscription revenue, that the Apple appeal is upheld with compliance that lowers app store fees, or that the December 2025 scraping incident leads to no material financial effect.

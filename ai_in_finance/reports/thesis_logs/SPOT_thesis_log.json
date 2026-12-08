@@ -1,0 +1,54 @@
+[
+  {
+    "date": "2026-12-08",
+    "fyear": "2025",
+    "quarters": [
+      "Q1 FY2026",
+      "Q2 FY2026",
+      "Q3 FY2026"
+    ],
+    "report": "../reports/SPOT_earnings_multi_claude-haiku-5.5\\SPOT_multi_quarter_update.pdf",
+    "theses": [
+      {
+        "thesis": "T1: Premium gross margin keeps rising, so group margin expansion continues while subscriber growth slows.",
+        "signpost": "Premium gross margin at or above 34% in each quarterly report from Q4 2026 onwards [1]. Premium gross margin is not disclosed in the releases reviewed, so the group gross margin is used as a proxy.",
+        "statuses": {
+          "Q1 FY2026": "strengthened",
+          "Q2 FY2026": "strengthened",
+          "Q3 FY2026": "intact"
+        },
+        "current_status": "intact"
+      },
+      {
+        "thesis": "T2: Ad-Supported returns to revenue growth after the 2025 decline.",
+        "signpost": "Ad-Supported revenue growth above 0% in the full-year 2026 results, reported in early 2027 [1]. The Ad-Supported segment revenue is not disclosed in the releases reviewed.",
+        "statuses": {
+          "Q1 FY2026": "intact",
+          "Q2 FY2026": "intact",
+          "Q3 FY2026": "intact"
+        },
+        "current_status": "intact"
+      },
+      {
+        "thesis": "T3: Premium ARPU grows excluding currency effects, so subscriber growth converts into revenue per user.",
+        "signpost": "Premium ARPU growth excluding foreign exchange in each 2026 quarterly report [1]. Premium ARPU is not disclosed in the releases reviewed.",
+        "statuses": {
+          "Q1 FY2026": "intact",
+          "Q2 FY2026": "intact",
+          "Q3 FY2026": "intact"
+        },
+        "current_status": "intact"
+      },
+      {
+        "thesis": "T4: Free cash flow stays above net income, so the earnings base is not flattered by the tax reduction.",
+        "signpost": "Free cash flow above net income in the full-year 2026 results, reported in early 2027 [1][2]. Invalidation: free cash flow below net income, or operating cash flow falling back toward the 2024 level [4].",
+        "statuses": {
+          "Q1 FY2026": "intact",
+          "Q2 FY2026": "weakened",
+          "Q3 FY2026": "weakened"
+        },
+        "current_status": "weakened"
+      }
+    ]
+  }
+]

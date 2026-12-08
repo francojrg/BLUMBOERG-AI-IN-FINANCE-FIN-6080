@@ -4682,5 +4682,982 @@
   "id": "MA_earnings_2026-12-07_672bd9",
   "pdf": "reports/archive/MA/MA_earnings_2026-12-07_672bd9/MA_multi_quarter_update.pdf",
   "args": "reports/archive/MA/MA_earnings_2026-12-07_672bd9/MA_multi_quarter_update_build_args.json"
+ },
+ {
+  "ticker": "AMZN",
+  "kind": "annual",
+  "fy": "2025",
+  "date": "2026-12-07",
+  "fc_matched": 192,
+  "fc_total": 226,
+  "title": "Annual Report FY2025",
+  "headline": "AWS's 20% growth keeps the operating case intact, though its margin fell to 35.4% (derived: 45,606 / 128,725).",
+  "theses": [],
+  "filing_date": "2026-02-06",
+  "md5": "dde9e0d15494c1ab79d41d138f3e29d8",
+  "id": "AMZN_annual_2026-12-07_dde9e0",
+  "pdf": "reports/archive/AMZN/AMZN_annual_2026-12-07_dde9e0/AMZN_2025_annual_report.pdf",
+  "args": "reports/archive/AMZN/AMZN_annual_2026-12-07_dde9e0/AMZN_2025_annual_report_build_args.json"
+ },
+ {
+  "ticker": "AMZN",
+  "kind": "earnings",
+  "fy": "2025",
+  "date": "2026-12-07",
+  "fc_matched": 184,
+  "fc_total": 186,
+  "title": "Earnings Review bis Q3 FY2026",
+  "quarters": [
+   "Q1 FY2026",
+   "Q2 FY2026",
+   "Q3 FY2026"
+  ],
+  "headline": "AWS growth rose to 39.3% and operating margin hit a record 13.9%, but trailing free cash flow is a $42.4 billion outflow and the capex-recovery thesis stays broken.",
+  "theses": [
+   {
+    "thesis": "T1: AWS keeps compounding fast enough to fund the capex build-out.",
+    "status": "strengthened",
+    "statuses": {
+     "Q1 FY2026": "strengthened",
+     "Q2 FY2026": "strengthened"
+    },
+    "evidence": "AWS sales grew 28% in Q1 FY2026 to $37.6 billion, 37% in Q2 to $42.2 billion and 39.3% in Q3 to $46.0 billion. AWS operating margin was 37.8% (derived: 14.2 / 37.6), 39.3% (derived: 16.6 / 42.2) and 38.7% (derived: 17.8 / 46.0), above the 35% signpost in every quarter. Management projects AWS growth above 40% in 2027 and 2028."
+   },
+   {
+    "thesis": "T2: Capex peaks and free cash flow recovers in 2026.",
+    "status": "broken",
+    "statuses": {
+     "Q1 FY2026": "broken",
+     "Q2 FY2026": "broken"
+    },
+    "evidence": "Cash capex rose to $43.2 billion in Q1 from $24.3 billion, to $53.1 billion in Q2 from $31.4 billion and to $75.9 billion in Q3 from $34.2 billion. Trailing free cash flow fell from $1.2 billion (Q1) to an outflow of $7.6 billion (Q2) and $42.4 billion (Q3), and the 10-Q expects cash capex to increase in 2026 and meaningfully in 2027. The status was broken in Q1 after the signpost was missed, and it stays broken because Q2 and Q3 show no peak and no recovery, so the miss is not a one-off."
+   },
+   {
+    "thesis": "T3: The valuation requires above-trend growth, so returns are exposed to any slowdown.",
+    "status": "strengthened",
+    "statuses": {
+     "Q1 FY2026": "intact",
+     "Q2 FY2026": "strengthened"
+    },
+    "evidence": "Net sales grew 17% in Q1 to $181.5 billion (15% ex-FX), 19.6% in Q2 (derived: 200,606 / 167,702 - 1) and 12% in Q3 to $201.9 billion. Q2 growth lifted the status to strengthened; Q3 growth fell back to a level that just meets the milestone, and management says the Prime Day shift cost about 400 basis points of Q3 growth. The reverse DCF needs 19.0% revenue growth for ten years against 15.7% consensus growth for FY2026."
+   },
+   {
+    "thesis": "T4: Regulatory and legal costs stay contained relative to the earnings base.",
+    "status": "intact",
+    "statuses": {
+     "Q1 FY2026": "intact",
+     "Q2 FY2026": "intact"
+    },
+    "evidence": "Operating margin was 13.1% in Q1, 13.7% (derived: operating income 27.5 / net sales 200.6) in Q2 and 13.9% in Q3, against 11.8%, 11.4% and 9.7% a year earlier. Net margin of 16.7% (Q1) and 31.2% (derived: net income 62.6 / net sales 200.6) in Q2 is inflated by Anthropic gains of $16.8 billion and $53.4 billion of non-operating income, so it is not a clean test; Q3 net margin of 10.2% clears 8%. The excerpts provided show no new settlement or tax reserve above $2.5 billion, but the 10-Q text is truncated, so this cannot be fully confirmed."
+   }
+  ],
+  "kpis": [
+   {
+    "name": "Operating margin",
+    "unit": "%",
+    "values": {
+     "Q1 FY2026": 13.1,
+     "Q2 FY2026": 13.7,
+     "Q3 FY2026": 13.9
+    },
+    "good": "up"
+   },
+   {
+    "name": "Cash capital expenditures",
+    "unit": "USD bn",
+    "values": {
+     "Q1 FY2026": 43.2,
+     "Q2 FY2026": 53.1,
+     "Q3 FY2026": 75.9
+    },
+    "good": "down"
+   },
+   {
+    "name": "Trailing-twelve-month free cash flow",
+    "unit": "USD bn",
+    "values": {
+     "Q1 FY2026": 1.2,
+     "Q2 FY2026": -7.6,
+     "Q3 FY2026": -42.4
+    },
+    "good": "up"
+   }
+  ],
+  "md5": "877b6fbd29c85b7828db39202c004761",
+  "id": "AMZN_earnings_2026-12-07_877b6f",
+  "pdf": "reports/archive/AMZN/AMZN_earnings_2026-12-07_877b6f/AMZN_multi_quarter_update.pdf",
+  "args": "reports/archive/AMZN/AMZN_earnings_2026-12-07_877b6f/AMZN_multi_quarter_update_build_args.json"
+ },
+ {
+  "ticker": "ASML",
+  "kind": "earnings",
+  "fy": "2025",
+  "date": "2026-12-07",
+  "fc_matched": 142,
+  "fc_total": 143,
+  "title": "Earnings Review bis Q3 FY2026",
+  "quarters": [
+   "Q1 FY2026",
+   "Q2 FY2026",
+   "Q3 FY2026"
+  ],
+  "headline": "Q3 FY2026 sales rose 55.2% to €11.7bn and FY2026 guidance rose to €44–45bn; receivables and the valuation gap remain open issues.",
+  "theses": [
+   {
+    "thesis": "T1: EUV and service growth can sustain revenue expansion above 15% a year as AI capacity spending continues.",
+    "status": "strengthened",
+    "statuses": {
+     "Q1 FY2026": "intact",
+     "Q2 FY2026": "strengthened",
+     "Q3 FY2026": "strengthened"
+    },
+    "evidence": "Q1 is intact per the tracker record: sales fell 9.8% q/q, and the earlier thesis log had recorded strengthened, which the binding record overrides. Q2 is strengthened: H1 revenue rose 17.2% y/y and service sales 28.1%, well above the 20% signpost. Q3 is strengthened: revenue rose 55.2% y/y and the €44–45bn FY2026 guide is above the €34–39bn range; EUV system sales are not reported separately, so the decline test uses total new system units of 67, 86 and 113."
+   },
+   {
+    "thesis": "T2: Margins can stay near 50%+ gross as mix shifts to EUV and service, supporting earnings growth.",
+    "status": "strengthened",
+    "statuses": {
+     "Q1 FY2026": "intact",
+     "Q2 FY2026": "intact",
+     "Q3 FY2026": "strengthened"
+    },
+    "evidence": "Q1 gross margin was 53.0% and Q2 54.0%; H1 was reported at 50.9% because of higher capitalised development amortisation, and that figure does not reconcile with the quarters (see results). Q3 gross margin of 57.5% is well above the 50% floor and the around-57% guide; EPS beat consensus in Q1 (7.15 vs 6.62), Q2 (7.58 vs 6.95) and Q3 (11.82 vs 10.76). The invalidation test is not met: the only EPS miss in the series is Q4 FY2025 (7.34 vs 7.55, -2.7%)."
+   },
+   {
+    "thesis": "T3: Customer concentration is a material risk that could cut revenue faster than the cycle would otherwise imply.",
+    "status": "intact",
+    "statuses": {
+     "Q1 FY2026": "intact",
+     "Q2 FY2026": "intact",
+     "Q3 FY2026": "intact"
+    },
+    "evidence": "No quarterly release discloses the largest-customer share, so the test waits for the FY2026 20-F; the last figure remains 23.9% for FY2025. New system units rose to 67, 86 and 113 in Q1 to Q3 FY2026, but the year-on-year unit test cannot yet be scored because the FY2025 unit comparison is not in this quarterly series. Management says some customers want to order for 2029 and 2030, which broadens the order base but gives no evidence on the share of any single customer."
+   },
+   {
+    "thesis": "T4: The current price is fully valued: the shares need growth that history has not delivered for a decade.",
+    "status": "weakened",
+    "statuses": {
+     "Q1 FY2026": "intact",
+     "Q2 FY2026": "intact",
+     "Q3 FY2026": "weakened"
+    },
+    "evidence": "Q3 is weakened per the binding tracker record: both bear milestones were missed, with revenue growth of 55.2% above 15% and a free cash flow margin of 97.3% above 20%. Consensus FY2027 revenue of €57,653.6m is 0.4% above the €57.4bn baseline (derived: 57,653.6 / 57,400 - 1), so the cut trigger is not met. The reverse DCF now implies 21.7% growth a year for ten years, against 20.1% at the annual report, and the implied return of 10.6% sits 1.2 points below the 11.8% WACC (derived: 10.6 - 11.8); the WACC was 11.5% at the annual report, so the two valuation outputs are not fully comparable."
+   }
+  ],
+  "kpis": [],
+  "md5": "4734302ea166f8b64c7454c395a81e1c",
+  "id": "ASML_earnings_2026-12-07_473430",
+  "pdf": "reports/archive/ASML/ASML_earnings_2026-12-07_473430/ASML_multi_quarter_update.pdf",
+  "args": "reports/archive/ASML/ASML_earnings_2026-12-07_473430/ASML_multi_quarter_update_build_args.json"
+ },
+ {
+  "ticker": "MA",
+  "kind": "earnings",
+  "fy": "2025",
+  "date": "2026-12-07",
+  "fc_matched": 144,
+  "fc_total": 149,
+  "title": "Earnings Review bis Q3 FY2026",
+  "quarters": [
+   "Q1 FY2026",
+   "Q2 FY2026",
+   "Q3 FY2026"
+  ],
+  "headline": "Nine months FY2026: revenue +15%, services outgrew the network, margins above 57.6%; shareholder returns still ran ahead of operating cash flow.",
+  "theses": [
+   {
+    "thesis": "T1: Services keep outgrowing the payment network, so services' share of net revenue keeps rising above its 2025 level.",
+    "status": "strengthened",
+    "statuses": {
+     "Q1 FY2026": "strengthened",
+     "Q2 FY2026": "strengthened",
+     "Q3 FY2026": "strengthened"
+    },
+    "evidence": "Value-added services grew 22% against 12% for the payment network in Q1, 20% against 10% in Q2 and 19% against 11% in Q3. Services outgrew the network in all three quarters, so the signpost is on track; the services-share test is for the FY2026 10-K."
+   },
+   {
+    "thesis": "T2: Revenue growth of about 14% holds through 2027, so the current price is supported by delivery and not by a higher multiple.",
+    "status": "intact",
+    "statuses": {
+     "Q1 FY2026": "strengthened",
+     "Q2 FY2026": "intact",
+     "Q3 FY2026": "intact"
+    },
+    "evidence": "Net revenue growth was 16% in Q1, 14% in Q2 and 14% in Q3; Q1 cleared the 14% bar with room to spare, Q2 and Q3 sat on it. Consensus FY2026 revenue is 37,370.4 million with a low end of 37,051.0 million, and FY2027 growth is 12.6%, so the FY2026 signpost is still pending."
+   },
+   {
+    "thesis": "T3: Operating margin holds at or above the 2025 level of 57.6% despite the higher tax rate and rising incentives.",
+    "status": "intact",
+    "statuses": {
+     "Q1 FY2026": "intact",
+     "Q2 FY2026": "strengthened",
+     "Q3 FY2026": "intact"
+    },
+    "evidence": "GAAP operating margin was 58.4% in Q1, 60.2% in Q2 and 59.8% in Q3, above 57.6% each quarter. Rebates and incentives rose 23%, 22% and 18%, faster than net revenue, and the Q3 tax rate of 19.4% was lower than a year earlier, so the higher-tax condition is not yet tested."
+   },
+   {
+    "thesis": "T4: Buybacks stay within free cash flow, so the rising debt does not fund shareholder returns.",
+    "status": "weakened",
+    "statuses": {
+     "Q1 FY2026": "weakened",
+     "Q2 FY2026": "weakened",
+     "Q3 FY2026": "weakened"
+    },
+    "evidence": "Q1 buybacks plus dividends of about 4,800 million (derived: buybacks 4,000 + dividends 800) exceeded operating cash flow of 3.0 billion. Nine-month returns of 14,200 million (derived: buybacks 11,900 + dividends 2,300) exceeded 11,900 million of operating cash flow, and total debt rose to 23,938 million after the 5.0 billion June issue. Q3 returns of about 3,800 million (derived: buybacks 3,000 + dividends 763) were within derived Q3 free cash flow of about 4,800 million, so the invalidation test is not yet met."
+   }
+  ],
+  "kpis": [
+   {
+    "name": "GAAP operating margin",
+    "unit": "%",
+    "values": {
+     "Q1 FY2026": 58.4,
+     "Q2 FY2026": 60.2,
+     "Q3 FY2026": 59.8
+    },
+    "good": "up"
+   },
+   {
+    "name": "Adjusted operating margin",
+    "unit": "%",
+    "values": {
+     "Q1 FY2026": 60.8,
+     "Q2 FY2026": 61.1,
+     "Q3 FY2026": 60.5
+    },
+    "good": "up"
+   },
+   {
+    "name": "Diluted EPS",
+    "unit": "USD",
+    "values": {
+     "Q1 FY2026": 4.35,
+     "Q2 FY2026": 4.97,
+     "Q3 FY2026": 5.28
+    },
+    "good": "up"
+   }
+  ],
+  "md5": "2521ab1c15cf3f4e827f04948cb97002",
+  "id": "MA_earnings_2026-12-07_2521ab",
+  "pdf": "reports/archive/MA/MA_earnings_2026-12-07_2521ab/MA_multi_quarter_update.pdf",
+  "args": "reports/archive/MA/MA_earnings_2026-12-07_2521ab/MA_multi_quarter_update_build_args.json"
+ },
+ {
+  "ticker": "MCO",
+  "kind": "earnings",
+  "fy": "2025",
+  "date": "2026-12-07",
+  "fc_matched": 175,
+  "fc_total": 175,
+  "title": "Earnings Review bis Q3 FY2026",
+  "quarters": [
+   "Q1 FY2026",
+   "Q2 FY2026",
+   "Q3 FY2026"
+  ],
+  "headline": "Q3 FY2026: revenue +1% and Corporate Finance -8% as payouts outran free cash flow; margins and FY2026 guidance still hold.",
+  "theses": [
+   {
+    "thesis": "T1: Operating leverage keeps margins expanding, because operating and SG&A cost growth stays well below revenue growth.",
+    "status": "intact",
+    "statuses": {
+     "Q1 FY2026": "intact",
+     "Q2 FY2026": "strengthened",
+     "Q3 FY2026": "intact"
+    },
+    "evidence": "Q1 FY2026 (intact): operating margin 44.3% vs 44.0% a year earlier, with operating and SG&A up 8% including a one-off international non-income tax reserve. Q2 FY2026 (strengthened): operating margin 47.9% vs 43.1%, with operating and SG&A up 5% against revenue up 15%; full-year guidance of 44% to 45% stays above the 43.4% signpost. Q3 FY2026 (intact per tracker record): operating margin 44.8% vs 45.7%, already above the signpost, but operating and SG&A rose 2% against revenue up 1%, so the cost mechanism weakened."
+   },
+   {
+    "thesis": "T2: The share price assumes growth well above consensus, so at consensus growth the implied return falls short of the cost of capital.",
+    "status": "strengthened",
+    "statuses": {
+     "Q1 FY2026": "intact",
+     "Q2 FY2026": "weakened",
+     "Q3 FY2026": "strengthened"
+    },
+    "evidence": "Q1 FY2026 (intact): revenue up 8.0% to $2,079 million. Q2 FY2026 (weakened): revenue up 15.0% to $2,185 million, above the 9% pace, and reaffirmed high-single-digit guidance put the 9% signpost at risk. Q3 FY2026 (strengthened per tracker record): revenue up 1% to $2,023 million, 3% organic constant currency, and year-to-date revenue growth of 7.9%. Reverse DCF implied growth of 18.5% a year against consensus FY2026 growth of 6.5% makes the gap to the current price still wide."
+   },
+   {
+    "thesis": "T3: Deleveraging continues, but payouts near 94% of free cash flow will limit further debt reduction.",
+    "status": "weakened",
+    "statuses": {
+     "Q1 FY2026": "weakened",
+     "Q2 FY2026": "weakened",
+     "Q3 FY2026": "weakened"
+    },
+    "evidence": "Q1 FY2026 (weakened): about $1.7 billion returned against quarterly free cash flow of $844 million. Q2 FY2026 (weakened): H1 returns of about $2,500 million were 163% of year-to-date free cash flow (derived: H1 returns 2,500 / year-to-date free cash flow 1,532). Q3 FY2026 (weakened): year-to-date returns of $3.1 billion exceed free cash flow of $2.2 billion, and total debt of $7,492 million is above the $7.35 billion level in the invalidation condition; if year-end total debt stays above it, the thesis would be broken."
+   },
+   {
+    "thesis": "T4: Debt-issuance cyclicality will show up in MIS earnings within a year, so the stock is exposed to a weaker issuance cycle.",
+    "status": "weakened",
+    "statuses": {
+     "Q1 FY2026": "intact",
+     "Q2 FY2026": "intact",
+     "Q3 FY2026": "weakened"
+    },
+    "evidence": "Q1 FY2026 (intact): Corporate Finance up 12%. Q2 FY2026 (intact per tracker record): Corporate Finance up 27%, with no sign yet of the cyclical downturn. Q3 FY2026 (weakened): Corporate Finance fell 8% to $530 million from $576 million, with high-yield transaction revenue down 40% and leveraged loans down 27%, against a signpost of at least 5% growth."
+   }
+  ],
+  "kpis": [
+   {
+    "name": "Operating margin",
+    "unit": "%",
+    "values": {
+     "Q1 FY2026": 44.3,
+     "Q2 FY2026": 47.9,
+     "Q3 FY2026": 44.8
+    },
+    "good": "up"
+   },
+   {
+    "name": "Free cash flow margin",
+    "unit": "%",
+    "values": {
+     "Q1 FY2026": 40.6,
+     "Q3 FY2026": 33.0
+    },
+    "good": "up"
+   }
+  ],
+  "md5": "943a8424826d23359f2d0f6078737fd2",
+  "id": "MCO_earnings_2026-12-07_943a84",
+  "pdf": "reports/archive/MCO/MCO_earnings_2026-12-07_943a84/MCO_multi_quarter_update.pdf",
+  "args": "reports/archive/MCO/MCO_earnings_2026-12-07_943a84/MCO_multi_quarter_update_build_args.json"
+ },
+ {
+  "ticker": "NVDA",
+  "kind": "earnings",
+  "fy": "2026",
+  "date": "2026-12-07",
+  "fc_matched": 194,
+  "fc_total": 208,
+  "title": "Earnings Review bis Q3 FY2027",
+  "quarters": [
+   "Q1 FY2027",
+   "Q2 FY2027",
+   "Q3 FY2027"
+  ],
+  "headline": "Growth and gross margin stayed strong through Q3 FY2027, but cash conversion weakened and Q4 gross-margin guidance of 71.0% to 72.0% sits at the signpost floor.",
+  "theses": [
+   {
+    "thesis": "T1: Data center demand keeps NVIDIA's growth well above peers through fiscal 2027.",
+    "status": "strengthened",
+    "statuses": {
+     "Q1 FY2027": "strengthened",
+     "Q2 FY2027": "strengthened"
+    },
+    "evidence": "Data Center revenue grew 92% y/y to $75,246 million in Q1, 117% to $89,023 million in Q2 and 110% to $107.6 billion in Q3, all well above the 50% signpost, and the growth rate held as the base rose. The Q2 10-Q states Vera Rubin began production shipments in Q3 FY2027, and the Q3 release calls Rubin the fastest architecture ramp the company has had, so the second-half Rubin part of the signpost is met. The thesis log shows Q2 FY2027 as intact; the binding tracker record for Q2 is strengthened, which this update follows."
+   },
+   {
+    "thesis": "T2: Gross margin recovers above 72% as Blackwell yields mature and the H20 charge does not recur.",
+    "status": "strengthened",
+    "statuses": {
+     "Q1 FY2027": "strengthened",
+     "Q2 FY2027": "strengthened"
+    },
+    "evidence": "GAAP gross margin was 74.9% in Q1 (the prior-year $4.5 billion H20 charge did not recur), 75.0% in Q2 and 74.8% in Q3, each above 72%. Q3 slipped 0.2 points sequentially, which the release attributes to the initial Rubin ramp. Q4 FY2027 guidance is 71.0% to 72.0% GAAP and non-GAAP, so the end-of-year signpost is at risk. The invalidation level in the annual report is not met, and the guided decline is a ramp effect that management has named, so the status is weakened rather than broken. The thesis log shows Q2 FY2027 as intact; the binding record for Q2 is strengthened."
+   },
+   {
+    "thesis": "T3: The stock is priced for a steep growth fade, so returns depend on consensus EPS being delivered.",
+    "status": "intact",
+    "statuses": {
+     "Q1 FY2027": "intact",
+     "Q2 FY2027": "intact"
+    },
+    "evidence": "Non-GAAP diluted EPS beat consensus each quarter: $1.87 vs $1.77 in Q1, $2.22 vs $2.09 in Q2 and $2.68 vs $2.48 in Q3, surprises of 5.5%, 6.2% and 8.3%. Non-GAAP EPS through Q3 totals $6.77 (derived: 1.87 + 2.22 + 2.68), so Q4 must reach $2.89 for the $9.66 consensus (derived: 9.66 - 6.77). FY2027 consensus of $9.66 is $0.01 below the $9.67 signpost and rose 3.8% over 90 days from $9.31. FY2028 consensus is $16.61, above the $16 level, after a 27.7% rise over 90 days. The annual-report invalidation test (FY2027 consensus below its level from 90 days earlier) is not met. Consensus figures are dated after the 10-K. The thesis log shows Q2 FY2027 as strengthened; the binding record is intact."
+   },
+   {
+    "thesis": "T4: Free cash flow and net cash can absorb the China and customer shocks without strain.",
+    "status": "weakened",
+    "statuses": {
+     "Q1 FY2027": "intact",
+     "Q2 FY2027": "weakened"
+    },
+    "evidence": "Net cash was 68,224 at Q1 and 24,118 at Q2, down from 43,393 a year earlier, and it stayed positive. Q2 operating cash flow was $24.1 billion against $50.3 billion in Q1, and DSO rose to 60 days from 45. In Q3, receivables reached $81.0 billion at 64 days DSO and operating cash flow recovered to $48.3 billion, partly due to the timing of federal cash taxes. Illustrative Q3 net cash is 16,149 (derived: 53,500 - (38,351 - 1,000)). Maximum guarantee exposure reached $118.0 billion, and supply commitments rose to $390 billion. No H200 revenue was reported in Q1 or Q2, and Q3 disclosed $2.4 billion of Data Center Hopper shipments to China without a separate H200 figure. The net cash signpost is still met, but the cushion is thinner against the guarantees, so the status stays weakened."
+   }
+  ],
+  "kpis": [
+   {
+    "name": "Data Center revenue",
+    "unit": "USD bn",
+    "values": {
+     "Q1 FY2027": 75.2,
+     "Q2 FY2027": 89.0,
+     "Q3 FY2027": 107.6
+    },
+    "good": "up"
+   },
+   {
+    "name": "Gross margin (GAAP)",
+    "unit": "%",
+    "values": {
+     "Q1 FY2027": 74.9,
+     "Q2 FY2027": 75.0,
+     "Q3 FY2027": 74.8
+    },
+    "good": "up"
+   },
+   {
+    "name": "Free cash flow margin",
+    "unit": "%",
+    "values": {
+     "Q1 FY2027": 59.5,
+     "Q2 FY2027": 22.2
+    },
+    "good": "up"
+   },
+   {
+    "name": "Net cash",
+    "unit": "USD mn",
+    "values": {
+     "Q1 FY2027": 68224,
+     "Q2 FY2027": 24118
+    },
+    "good": "up"
+   },
+   {
+    "name": "Days sales outstanding",
+    "unit": "days",
+    "values": {
+     "Q1 FY2027": 45,
+     "Q2 FY2027": 60,
+     "Q3 FY2027": 64
+    },
+    "good": "down"
+   }
+  ],
+  "md5": "da232f8656c71086b6a9b594b8e72763",
+  "id": "NVDA_earnings_2026-12-07_da232f",
+  "pdf": "reports/archive/NVDA/NVDA_earnings_2026-12-07_da232f/NVDA_multi_quarter_update.pdf",
+  "args": "reports/archive/NVDA/NVDA_earnings_2026-12-07_da232f/NVDA_multi_quarter_update_build_args.json"
+ },
+ {
+  "ticker": "TSM",
+  "kind": "annual",
+  "fy": "2025",
+  "date": "2026-12-07",
+  "fc_matched": 238,
+  "fc_total": 238,
+  "title": "Annual Report FY2025",
+  "headline": "Margin expansion should hold as HPC keeps growing: gross margin rose to 59.9% from 56.1% with HPC at 58% of revenue.",
+  "theses": [
+   {
+    "thesis": "HPC demand keeps the mix moving toward advanced nodes, so gross margin stays at or above the 2024 level of 56.1% through 2026.",
+    "status": "baseline",
+    "evidence": "HPC rose to 58% of 2025 net revenue from 51%; advanced nodes at 7 nanometers and below were 74% of wafer revenue; gross margin was 59.9% against 56.1% in 2024 and the 54.4% low of 2023."
+   },
+   {
+    "thesis": "Revenue growth stays above the 24.7% the reverse DCF requires, at least through 2027.",
+    "status": "baseline",
+    "evidence": "Revenue grew 31.6% in 2025; consensus expects 46.7% growth in FY2026 and 38.1% in FY2027; FY2026 EPS estimates rose 3.6% in 90 days."
+   },
+   {
+    "thesis": "Customer concentration rises further, so the top-ten share stays above 75% and single-customer order cycles matter more.",
+    "status": "baseline",
+    "evidence": "Top-ten share was 78% in 2025, up from 70% in 2023; the second-largest customer rose to 17% from 11%."
+   },
+   {
+    "thesis": "The 2026 capex plan of US$52 to 56 billion is funded from operating cash, and net cash does not fall.",
+    "status": "baseline",
+    "evidence": "Illustrative 2025 free cash flow was NT$1,002,565 million after capex (derived: 2,274,976 - 1,272,411); net cash was NT$3,028,664.4 million at 2026-09-30."
+   }
+  ],
+  "filing_date": "2026-04-16",
+  "md5": "0cdd7702dc637957d82637c4ef0613ac",
+  "id": "TSM_annual_2026-12-07_0cdd77",
+  "pdf": "reports/archive/TSM/TSM_annual_2026-12-07_0cdd77/TSM_2025_annual_report.pdf",
+  "args": "reports/archive/TSM/TSM_annual_2026-12-07_0cdd77/TSM_2025_annual_report_build_args.json"
+ },
+ {
+  "ticker": "TSM",
+  "kind": "earnings",
+  "fy": "2025",
+  "date": "2026-12-07",
+  "fc_matched": 151,
+  "fc_total": 183,
+  "title": "Earnings Review bis Q3 FY2026",
+  "quarters": [
+   "Q1 FY2026",
+   "Q2 FY2026",
+   "Q3 FY2026"
+  ],
+  "headline": "Q1 to Q3 FY2026: revenue growth accelerated to 50.9% and gross margin held above 66%, but Q4 margin guidance is lower and customer concentration remains untested.",
+  "theses": [
+   {
+    "thesis": "T1: HPC demand keeps the mix moving toward advanced nodes, so gross margin stays at or above the 2024 level of 56.1% through 2026.",
+    "status": "strengthened",
+    "statuses": {
+     "Q1 FY2026": "strengthened",
+     "Q2 FY2026": "strengthened",
+     "Q3 FY2026": "strengthened"
+    },
+    "evidence": "Gross margin was 66.2% in Q1, 67.7% in Q2 and 66.4% in Q3 FY2026, against the 56.1% signpost and 54.4% invalidation level. Advanced nodes were 74%, 77% and 79% of wafer revenue, above the 70% milestone. Q3 is 1.3 points below Q2 (derived: 66.4 - 67.7), and the Q4 guide of 65% to 67% stays above the signpost; the status stays strengthened as recorded, with the margin trend to watch."
+   },
+   {
+    "thesis": "T2: Revenue growth stays above the 24.7% the reverse DCF requires, at least through 2027.",
+    "status": "strengthened",
+    "statuses": {
+     "Q1 FY2026": "intact",
+     "Q2 FY2026": "strengthened",
+     "Q3 FY2026": "strengthened"
+    },
+    "evidence": "Revenue growth was 35.1% in Q1 (recovering from the Q4 FY2025 miss at 20.5% in NT dollars), 36.0% in Q2 and 50.9% in Q3. US dollar growth was 33.7% in Q2 and 41.2% in Q3, so the NT dollar added 2.3 and 9.7 points (derived: 36.0 - 33.7; 50.9 - 41.2). Consensus FY2026 revenue of NT$5,586,709.9 million lies inside the range implied by Q1 to Q3 actuals plus the Q4 guide (see outlook). Consensus FY2026 EPS is 17.50, equal to the invalidation level, so there is no headroom on that test."
+   },
+   {
+    "thesis": "T3: Customer concentration rises further, so the top-ten share stays above 75% and single-customer order cycles matter more.",
+    "status": "intact",
+    "statuses": {
+     "Q1 FY2026": "intact",
+     "Q2 FY2026": "intact",
+     "Q3 FY2026": "intact"
+    },
+    "evidence": "The top-ten customer share was not disclosed in the Q1, Q2 or Q3 FY2026 releases, so the signpost cannot be tested before the 2026 annual report. The proxy, advanced-node share of wafer revenue, rose to 74%, 77% and 79%, consistent with continued concentration in leading customers. Status stays intact as recorded."
+   },
+   {
+    "thesis": "T4: The 2026 capex plan of US$52 to 56 billion is funded from operating cash, and net cash does not fall.",
+    "status": "strengthened",
+    "statuses": {
+     "Q1 FY2026": "strengthened",
+     "Q2 FY2026": "strengthened",
+     "Q3 FY2026": "strengthened"
+    },
+    "evidence": "Net cash was NT$2,361,828.0 million at Q1, NT$2,532,487.9 million at Q2 and NT$3,028,664.4 million at Q3; Q3 is 46.8% above year-end 2025 (derived: 3,028,664.4 / 2,063,485.4 - 1). Trailing free cash flow was NT$1,457,584.3 million at Q3. At 31.8 NT dollars per US dollar the US$52 to 56 billion plan equals about NT$1,653.6 to 1,780.8 billion (illustrative, derived: 52 * 31.8; 56 * 31.8), so the plan is larger than trailing free cash flow. Quarterly capex is not in the data provided. Q2 cash figures and FCF margins rely on Yahoo data, not the release."
+   }
+  ],
+  "kpis": [
+   {
+    "name": "Gross margin",
+    "unit": "%",
+    "values": {
+     "Q1 FY2026": 66.2,
+     "Q2 FY2026": 67.7,
+     "Q3 FY2026": 66.4
+    },
+    "good": "up"
+   },
+   {
+    "name": "Operating margin",
+    "unit": "%",
+    "values": {
+     "Q1 FY2026": 58.1,
+     "Q2 FY2026": 60.3,
+     "Q3 FY2026": 58.7
+    },
+    "good": "up"
+   },
+   {
+    "name": "Advanced nodes (7nm and below) share of wafer revenue",
+    "unit": "%",
+    "values": {
+     "Q1 FY2026": 74.0,
+     "Q2 FY2026": 77.0,
+     "Q3 FY2026": 79.0
+    },
+    "good": "up"
+   }
+  ],
+  "md5": "aaac9e0094691a3609079b845a2f9904",
+  "id": "TSM_earnings_2026-12-07_aaac9e",
+  "pdf": "reports/archive/TSM/TSM_earnings_2026-12-07_aaac9e/TSM_multi_quarter_update.pdf",
+  "args": "reports/archive/TSM/TSM_earnings_2026-12-07_aaac9e/TSM_multi_quarter_update_build_args.json"
+ },
+ {
+  "ticker": "TSM",
+  "kind": "earnings",
+  "fy": "2025",
+  "date": "2026-12-07",
+  "fc_matched": 133,
+  "fc_total": 144,
+  "title": "Earnings Review bis Q3 FY2026",
+  "quarters": [
+   "Q1 FY2026",
+   "Q2 FY2026",
+   "Q3 FY2026"
+  ],
+  "headline": "Q1–Q3 FY2026: revenue growth accelerated to 50.9% and gross margin held above 66%, but Q4 margin guidance is lower and concentration remains untested.",
+  "theses": [
+   {
+    "thesis": "T1: HPC demand keeps the mix moving toward advanced nodes, so gross margin stays at or above the 2024 level of 56.1% through 2026.",
+    "status": "strengthened",
+    "statuses": {
+     "Q1 FY2026": "strengthened",
+     "Q2 FY2026": "strengthened",
+     "Q3 FY2026": "strengthened"
+    },
+    "evidence": "Gross margin was 66.2% in Q1, 67.7% in Q2 and 66.4% in Q3 FY2026, against the 56.1% signpost. Advanced nodes were 74%, 77% and 79% of wafer revenue, above the 70 percent milestone. Q3 eased from Q2, and the Q4 guide of 65% to 67% stays above the signpost. The status stays strengthened as recorded; the margin trend is the item to watch."
+   },
+   {
+    "thesis": "T2: Revenue growth stays above the 24.7% the reverse DCF requires, at least through 2027.",
+    "status": "strengthened",
+    "statuses": {
+     "Q1 FY2026": "intact",
+     "Q2 FY2026": "strengthened",
+     "Q3 FY2026": "strengthened"
+    },
+    "evidence": "Revenue growth was 35.1% in Q1, recovering from the Q4 FY2025 miss at 20.5 percent in NT dollars. It was 36.0% in Q2 and 50.9% in Q3. US dollar growth was 33.7% in Q2 and 41.2% in Q3. Consensus FY2026 EPS is 17.50, equal to the invalidation level, so there is no headroom on that test."
+   },
+   {
+    "thesis": "T3: Customer concentration rises further, so the top-ten share stays above 75% and single-customer order cycles matter more.",
+    "status": "intact",
+    "statuses": {
+     "Q1 FY2026": "intact",
+     "Q2 FY2026": "intact",
+     "Q3 FY2026": "intact"
+    },
+    "evidence": "The top-ten customer share was not disclosed in the Q1, Q2 or Q3 FY2026 releases, so the signpost cannot be tested before the 2026 annual report. The proxy, the advanced-node share of wafer revenue, rose to 74%, 77% and 79%, consistent with continued concentration in leading customers. The status stays intact as recorded."
+   },
+   {
+    "thesis": "T4: The 2026 capex plan of US$52 to 56 billion is funded from operating cash, and net cash does not fall.",
+    "status": "strengthened",
+    "statuses": {
+     "Q1 FY2026": "strengthened",
+     "Q2 FY2026": "strengthened",
+     "Q3 FY2026": "strengthened"
+    },
+    "evidence": "Net cash was NT$2,361,828.0 million at Q1, NT$2,532,487.9 million at Q2 and NT$3,028,664.4 million at Q3, all above the year-end 2025 level. Trailing free cash flow was NT$1,457,584.3 million at Q3. Quarterly capex is not in the data provided, so the capex funding test is partly open. Q2 cash figures and FCF margins come from Yahoo data, not the release."
+   }
+  ],
+  "kpis": [
+   {
+    "name": "Gross margin",
+    "unit": "%",
+    "values": {
+     "Q1 FY2026": 66.2,
+     "Q2 FY2026": 67.7,
+     "Q3 FY2026": 66.4
+    },
+    "good": "up"
+   },
+   {
+    "name": "Operating margin",
+    "unit": "%",
+    "values": {
+     "Q1 FY2026": 58.1,
+     "Q2 FY2026": 60.3,
+     "Q3 FY2026": 58.7
+    },
+    "good": "up"
+   },
+   {
+    "name": "Advanced nodes (7nm and below) share of wafer revenue",
+    "unit": "%",
+    "values": {
+     "Q1 FY2026": 74,
+     "Q2 FY2026": 77,
+     "Q3 FY2026": 79
+    },
+    "good": "up"
+   }
+  ],
+  "md5": "0dfdd07127d1d25a510b651771db11f1",
+  "id": "TSM_earnings_2026-12-07_0dfdd0",
+  "pdf": "reports/archive/TSM/TSM_earnings_2026-12-07_0dfdd0/TSM_multi_quarter_update.pdf",
+  "args": "reports/archive/TSM/TSM_earnings_2026-12-07_0dfdd0/TSM_multi_quarter_update_build_args.json"
+ },
+ {
+  "ticker": "AMZN",
+  "kind": "annual",
+  "fy": "2025",
+  "date": "2026-12-07",
+  "fc_matched": 232,
+  "fc_total": 242,
+  "title": "Annual Report FY2025",
+  "headline": "Cash conversion must recover: free cash flow fell to $11,194 million from $38,219 million as capex rose.",
+  "theses": [
+   {
+    "thesis": "AWS margins stabilise as new capacity fills, so AWS stays the main source of operating profit.",
+    "status": "baseline",
+    "evidence": "AWS operating margin 35.4% (derived: operating income 45,606 / net sales 128,725) vs 37.0% in 2024 (derived: operating income 39,834 / net sales 107,556); AWS produced 57.0% of 2025 operating income (derived: AWS operating income 45,606 / consolidated operating income 79,975)."
+   },
+   {
+    "thesis": "Free cash flow turns positive as capex growth slows relative to operating cash flow.",
+    "status": "baseline",
+    "evidence": "2025 free cash flow $11,194 million vs $38,219 million in 2024; capex $128.3 billion vs operating cash flow $139.5 billion; trailing free cash flow -$37.6 billion in the latest quarter."
+   },
+   {
+    "thesis": "Retail margins keep improving as fulfilment scale grows.",
+    "status": "baseline",
+    "evidence": "North America operating margin 6.9% (derived: operating income 29,619 / net sales 426,305) vs 6.4% (derived: operating income 24,967 / net sales 387,497)."
+   }
+  ],
+  "filing_date": "2026-02-06",
+  "md5": "8474901363f7c593ab69be9438eeb8c3",
+  "id": "AMZN_annual_2026-12-07_847490",
+  "pdf": "reports/archive/AMZN/AMZN_annual_2026-12-07_847490/AMZN_2025_annual_report.pdf",
+  "args": "reports/archive/AMZN/AMZN_annual_2026-12-07_847490/AMZN_2025_annual_report_build_args.json"
+ },
+ {
+  "ticker": "AMZN",
+  "kind": "earnings",
+  "fy": "2025",
+  "date": "2026-12-07",
+  "fc_matched": 166,
+  "fc_total": 166,
+  "title": "Earnings Review bis Q3 FY2026",
+  "quarters": [
+   "Q1 FY2026",
+   "Q2 FY2026",
+   "Q3 FY2026"
+  ],
+  "headline": "AWS margin beat its 35.4% signpost in all three quarters, but trailing free cash flow fell to an outflow of $42.4 billion on AI capex.",
+  "theses": [
+   {
+    "thesis": "T1: AWS margins stabilise as new capacity fills, so AWS stays the main source of operating profit.",
+    "status": "strengthened",
+    "statuses": {
+     "Q1 FY2026": "intact",
+     "Q2 FY2026": "strengthened"
+    },
+    "evidence": "Q1 AWS margin was 37.8% (derived: AWS operating income 14.2 / AWS sales 37.6), so the record rated it intact because it eased from the prior year while staying above the signpost. Q2 rose to 39.3% (derived: AWS operating income 16.6 / AWS sales 42.2) and Q3 to 38.7% (derived: AWS operating income 17.8 / AWS sales 46.0), with AWS sales up 39% to $46.0 billion. Both quarters sit about 3 to 4 percentage points above the signpost, so Q2 is rated strengthened per the record and Q3 is strengthened."
+   },
+   {
+    "thesis": "T2: Free cash flow turns positive as capex growth slows relative to operating cash flow.",
+    "status": "weakened",
+    "statuses": {
+     "Q1 FY2026": "weakened",
+     "Q2 FY2026": "weakened"
+    },
+    "evidence": "Trailing free cash flow moved from +$1.2 billion at Q1 to an outflow of $7.6 billion at Q2 and $42.4 billion at Q3, while quarterly cash capex rose to $75.9 billion from $34.2 billion. The Q2 record does not carry a T2 status, so the scale is applied here: capex grew faster than operating cash flow. The Q3 10-Q says cash capital expenditures will meaningfully increase in 2027, which points against the thesis. The invalidation test is not yet formally met, because the FY2026 year end has not come, and no quantified capex guidance was given in the material."
+   },
+   {
+    "thesis": "T3: Retail margins keep improving as fulfilment scale grows.",
+    "status": "intact",
+    "statuses": {
+     "Q1 FY2026": "strengthened",
+     "Q2 FY2026": "intact"
+    },
+    "evidence": "North America margin was 8.0% in Q1 (derived: operating income 8.3 / sales 104.1), above the 6.9% signpost, so the record rated it strengthened. Q2 was 7.8% (derived: operating income 9.1 / sales 116.2), above 6.9% but below Q1, with no year-ago margin in the data, so it is rated intact. Q3 was 7.7% (derived: operating income 8.7 / sales 112.9) against North America operating income of $4.8 billion a year earlier. Amazon says broader selection and faster delivery are lifting share with improving margins. The Q3 sales comparison is flattered down by the Prime Day shift."
+   }
+  ],
+  "kpis": [
+   {
+    "name": "Trailing twelve-month free cash flow",
+    "unit": "USD mn",
+    "values": {
+     "Q1 FY2026": 1200,
+     "Q2 FY2026": -7600,
+     "Q3 FY2026": -42400
+    },
+    "good": "up"
+   },
+   {
+    "name": "Cash capital expenditures (quarter)",
+    "unit": "USD mn",
+    "values": {
+     "Q1 FY2026": 43200,
+     "Q2 FY2026": 53100,
+     "Q3 FY2026": 75900
+    },
+    "good": "down"
+   },
+   {
+    "name": "Consolidated operating income (quarter)",
+    "unit": "USD mn",
+    "values": {
+     "Q1 FY2026": 23900,
+     "Q2 FY2026": 27500,
+     "Q3 FY2026": 28100
+    },
+    "good": "up"
+   },
+   {
+    "name": "AWS segment operating income (quarter)",
+    "unit": "USD mn",
+    "values": {
+     "Q1 FY2026": 14200,
+     "Q2 FY2026": 16600,
+     "Q3 FY2026": 17800
+    },
+    "good": "up"
+   }
+  ],
+  "md5": "3e6fd7ed32d83ae1bd0bc0fde116fe4e",
+  "id": "AMZN_earnings_2026-12-07_3e6fd7",
+  "pdf": "reports/archive/AMZN/AMZN_earnings_2026-12-07_3e6fd7/AMZN_multi_quarter_update.pdf",
+  "args": "reports/archive/AMZN/AMZN_earnings_2026-12-07_3e6fd7/AMZN_multi_quarter_update_build_args.json"
+ },
+ {
+  "ticker": "AMZN",
+  "kind": "earnings",
+  "fy": "2025",
+  "date": "2026-12-08",
+  "fc_matched": 118,
+  "fc_total": 131,
+  "title": "Earnings Review bis Q2 FY2026",
+  "quarters": [
+   "Q1 FY2026",
+   "Q2 FY2026"
+  ],
+  "headline": "Q1-Q2 FY2026: AWS margin stayed above its 35.4% signpost, but trailing free cash flow turned negative on AI capex, so T2 stays weakened.",
+  "theses": [
+   {
+    "thesis": "T1: AWS margins stabilise as new capacity fills, so AWS stays the main source of operating profit.",
+    "status": "strengthened",
+    "statuses": {
+     "Q1 FY2026": "intact",
+     "Q2 FY2026": "strengthened"
+    },
+    "evidence": "Q1 FY2026 AWS operating margin was 37.8% (derived: AWS operating income 14.2 / AWS sales 37.6). It is above the 35.4% signpost but below the 39.1% of a year earlier (derived: AWS operating income 11.5 / AWS sales 29.4), so the status stays intact. Q2 FY2026 margin was 39.3% (derived: AWS operating income 16.6 / AWS sales 42.2) with sales up 37%, met with room to spare, so the status moves to strengthened."
+   },
+   {
+    "thesis": "T2: Free cash flow turns positive as capex growth slows relative to operating cash flow.",
+    "status": "weakened",
+    "statuses": {
+     "Q1 FY2026": "weakened",
+     "Q2 FY2026": "weakened"
+    },
+    "evidence": "Trailing free cash flow fell to $1.2bn at Q1 from $25.9bn a year earlier, as Q1 cash capex rose to $43.2bn from $24.3bn. At Q2 it was an outflow of $7.6bn against an $18.2bn inflow a year earlier, with Q2 cash capex at $53.1bn and a free cash flow margin of -3.8% against 0.7%. Capex grew faster than trailing operating cash flow, which rose 30% to $148.5bn in Q1, so the trend runs against the signpost. The invalidation condition is not yet met, so the status stays weakened."
+   },
+   {
+    "thesis": "T3: Retail margins keep improving as fulfilment scale grows.",
+    "status": "intact",
+    "statuses": {
+     "Q1 FY2026": "strengthened",
+     "Q2 FY2026": "intact"
+    },
+    "evidence": "North America operating margin was 8.0% in Q1 (derived: North America operating income 8.3 / sales 104.1), above the 6.9% signpost, and the record marks it strengthened. In Q2 it was 7.8% (derived: North America operating income 9.1 / sales 116.2). This is still above the signpost but lower than in Q1, so no further improvement shows and the status is intact."
+   }
+  ],
+  "kpis": [
+   {
+    "name": "Operating margin",
+    "unit": "%",
+    "values": {
+     "Q1 FY2026": 13.1,
+     "Q2 FY2026": 13.7
+    },
+    "good": "up"
+   },
+   {
+    "name": "AWS operating margin (derived)",
+    "unit": "%",
+    "values": {
+     "Q1 FY2026": 37.8,
+     "Q2 FY2026": 39.3
+    },
+    "good": "up"
+   },
+   {
+    "name": "Trailing twelve-month free cash flow",
+    "unit": "USD bn",
+    "values": {
+     "Q1 FY2026": 1.2,
+     "Q2 FY2026": -7.6
+    },
+    "good": "up"
+   },
+   {
+    "name": "Revenue growth y/y",
+    "unit": "%",
+    "values": {
+     "Q1 FY2026": 17.0,
+     "Q2 FY2026": 19.6
+    },
+    "good": "up"
+   }
+  ],
+  "md5": "7d89b56b797e67932c75ec08cc1a7591",
+  "id": "AMZN_earnings_2026-12-08_7d89b5",
+  "pdf": "reports/archive/AMZN/AMZN_earnings_2026-12-08_7d89b5/AMZN_multi_quarter_update.pdf",
+  "args": "reports/archive/AMZN/AMZN_earnings_2026-12-08_7d89b5/AMZN_multi_quarter_update_build_args.json"
+ },
+ {
+  "ticker": "SPOT",
+  "kind": "annual",
+  "fy": "2025",
+  "date": "2026-12-08",
+  "fc_matched": null,
+  "fc_total": null,
+  "title": "Annual Report FY2025",
+  "headline": "Margin gains should hold as Premium scales: group gross margin rose to 32% from 30%, with Premium at 34%.",
+  "theses": [
+   {
+    "thesis": "Premium gross margin keeps rising, so group margin expansion continues while subscriber growth slows.",
+    "status": "baseline",
+    "evidence": "Premium gross margin rose to 34% from 33% and Premium gross profit rose 15% to €5,166 million."
+   },
+   {
+    "thesis": "Ad-Supported returns to revenue growth after the 2025 decline.",
+    "status": "baseline",
+    "evidence": "Ad-Supported revenue fell 1% to €1,836 million, with direct music and podcast ad sales down €116 million and automated channels up €103 million."
+   },
+   {
+    "thesis": "Premium ARPU grows excluding currency effects, so subscriber growth converts into revenue per user.",
+    "status": "baseline",
+    "evidence": "Premium ARPU fell 1% to €4.63: foreign exchange -€0.17, product and market mix -€0.14, price increases +€0.25."
+   },
+   {
+    "thesis": "Free cash flow stays above net income, so the earnings base is not flattered by the tax reduction.",
+    "status": "baseline",
+    "evidence": "Free cash flow of €2,874 million was 129.9% of net income of €2,212 million (derived: free cash flow 2,874 / net income 2,212), while income tax fell to €12 million from €203 million."
+   }
+  ],
+  "filing_date": "2026-02-10",
+  "md5": "0b022da73b964bc2e3ce2b42d9d71c28",
+  "id": "SPOT_annual_2026-12-08_0b022d",
+  "args": "reports/archive/SPOT/SPOT_annual_2026-12-08_0b022d/SPOT_2025_annual_report_build_args.json"
+ },
+ {
+  "ticker": "SPOT",
+  "kind": "earnings",
+  "fy": "2025",
+  "date": "2026-12-08",
+  "fc_matched": 161,
+  "fc_total": 165,
+  "title": "Earnings Review bis Q3 FY2026",
+  "quarters": [
+   "Q1 FY2026",
+   "Q2 FY2026",
+   "Q3 FY2026"
+  ],
+  "headline": "Three quarters since the 2025 report: revenue growth accelerated to 16.3% in Q3, but opex outgrew revenue, EPS missed in Q2 and Q3, and T4 is weakened.",
+  "theses": [
+   {
+    "thesis": "T1: Premium gross margin keeps rising, so group margin expansion continues while subscriber growth slows.",
+    "status": "intact",
+    "statuses": {
+     "Q1 FY2026": "strengthened",
+     "Q2 FY2026": "strengthened",
+     "Q3 FY2026": "intact"
+    },
+    "evidence": "Q1 and Q2 were strengthened in the thesis tracker: group gross margin was 33.0% (Q1) and 33.4% (Q2), against 31.6% and 31.5% a year earlier, and operating margin was 15.8% and 13.7%. Q3 is intact, not strengthened: gross margin was 33.0% against 31.6%, but operating margin was 13.5% against 13.6% because opex rose to 19.5% of revenue from 18.0%. The Premium gross margin signpost is still untested."
+   },
+   {
+    "thesis": "T2: Ad-Supported returns to revenue growth after the 2025 decline.",
+    "status": "intact",
+    "statuses": {
+     "Q1 FY2026": "intact",
+     "Q2 FY2026": "intact",
+     "Q3 FY2026": "intact"
+    },
+    "evidence": "Ad-Supported revenue is not disclosed in any of the three releases, so the test uses total revenue growth as a proxy: 8.2% in Q1 (derived: 4,533 / 4,190 - 1), 13.9% in Q2 (derived: 4,777 / 4,193 - 1) and 16.3% in Q3 (derived: 4,969 / 4,272 - 1). Growth is consistent with the thesis but does not show Ad-Supported growth; the full-year test is pending. Q1 status was set here because the Q1 record does not cover T2."
+   },
+   {
+    "thesis": "T3: Premium ARPU grows excluding currency effects, so subscriber growth converts into revenue per user.",
+    "status": "intact",
+    "statuses": {
+     "Q1 FY2026": "intact",
+     "Q2 FY2026": "intact",
+     "Q3 FY2026": "intact"
+    },
+    "evidence": "Premium ARPU excluding foreign exchange is not disclosed in the three releases, so the primary signpost stays unverified. Revenue growth of 8.2%, 13.9% and 16.3% (derived, as above) is the only proxy, and it may include currency effects that cannot be separated. Q1 status was set here because the Q1 record does not cover T3."
+   },
+   {
+    "thesis": "T4: Free cash flow stays above net income, so the earnings base is not flattered by the tax reduction.",
+    "status": "weakened",
+    "statuses": {
+     "Q1 FY2026": "intact",
+     "Q2 FY2026": "weakened",
+     "Q3 FY2026": "weakened"
+    },
+    "evidence": "Q1 is intact on my assessment: free cash flow of EUR 831 million was above net income of EUR 721 million (115.3%, derived: free cash flow 831 / net income 721), but net income included net finance income of EUR 222 million. Q2 is weakened per the Q2 record headline, which names T4 as weakened; the Q2 record body lists no separate T4 status. Net income of EUR 545 million was supported by finance income of EUR 65 million, and the tax rate was 24.3% (derived: income tax 175 / income before tax 720). Q3 is weakened per the record: nine-month free cash flow of EUR 2,361 million stayed above net income of EUR 1,784 million, and nine-month operating cash flow of EUR 2,392 million is above the 2024 operating cash flow cited in the annual report, so the invalidation condition is not met. The weakening comes from the earnings base, with Q3 tax of EUR 187 million replacing a year-ago benefit of EUR 72 million."
+   }
+  ],
+  "kpis": [],
+  "md5": "db365611b6fa32d9f5f912b30996677c",
+  "id": "SPOT_earnings_2026-12-08_db3656",
+  "pdf": "reports/archive/SPOT/SPOT_earnings_2026-12-08_db3656/SPOT_multi_quarter_update.pdf",
+  "args": "reports/archive/SPOT/SPOT_earnings_2026-12-08_db3656/SPOT_multi_quarter_update_build_args.json"
  }
 ]

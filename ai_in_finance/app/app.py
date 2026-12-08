@@ -1479,6 +1479,7 @@ def page_research():
                 st.rerun()
     payload = cd.company_payload(t)
     payload, wb_cards = _wb_enrich(t, payload)
+    payload = {**payload, "reports": list(payload.get("reports") or []) + _quarter_reports(t)}
     tab_key = f"co_tab_{t}"
     nxt = st.session_state.pop(f"co_tab_next_{t}", None)        # Sprungziel aus dem letzten Durchlauf
     if nxt in CO_TABS:
@@ -1515,6 +1516,7 @@ def page_research():
         funds_section(t)
         committee_section(t)
         forecast_model_section(t)
+        short_term_section(t)
     elif tab == "valuation":
         valuation_section(t)
     else:
@@ -2270,6 +2272,84 @@ def forecast_model_section(t):
                 st.rerun()
 
 
+def short_term_section(t):
+    """Short-term view (Beta): Analyse des Forecasters fuer die naechste Woche. Die Begruendung steht vorn, die
+    Richtung nur als Zeile darunter. Ein Lauf startet nur ueber den Knopf (nicht in der Automatik)."""
+    from lib import forecaster as fcr
+
+    def num(x):
+        try:
+            return f"{float(x):g}"
+        except Exception:
+            return ""
+    try:
+        o = fcr.latest(t)
+    except Exception:
+        o = None
+    with st.container(border=True, key=f"stv_box_{t}"):
+        c1, c2 = st.columns([5, 1.4])
+        if o:
+            fc = o.get("fc") or {}
+            chk = (f"fact check {fc.get('matched')}/{fc.get('total')} numbers found in the agent's inputs"
+                   if fc.get("total") is not None else "not fact-checked")
+            sub_ = f"next week · written {escape(o['date'])} from news, key figures and prices · {chk}"
+        else:
+            sub_ = ("No view yet – one agent run reads the latest news, key figures and prices and writes what speaks for "
+                    "and against the stock next week (about 40 seconds, about $0.01).")
+        c1.markdown(f"**Short-term view** {BETA_BADGE} <span class='ii' data-tip='Written by the forecaster agent from "
+                    "FinRobot with our changes: latest news without duplicates, fixed sections, a fact check against the "
+                    "data the agent fetched. Read it for the reasons. The direction for next week is a rough guess whose "
+                    "hit rate has never been evaluated.'>i</span><br>"
+                    f"<span class='small'>{sub_}</span>", unsafe_allow_html=True)
+        if c2.button("Update view" if o else "Write view", key=f"stv_run_{t}", icon=":material/refresh:",
+                     help="One agent run for this company: about 40 seconds, about $0.01. Runs in the background."):
+            _start_company_run(t, steps=["forecast"], label=f"{t}: short-term view",
+                               extra={"plan_args": {"include_forecast": True, "forecast_days": -1}})
+        if not o:
+            return
+        v = o["view"]
+        if v.get("ok"):
+            def box(title, items, col, bg):
+                rows = "".join(
+                    "<div style='margin-bottom:6px'>" + (f"<b>{escape(i['title'])}.</b> " if i.get("title") else "")
+                    + f"{escape(i.get('text') or '')}</div>" for i in items)
+                return (f"<div style='flex:1 1 280px;background:{bg};border-radius:10px;padding:12px 14px'>"
+                        f"<div style='font-weight:600;color:{col};margin-bottom:6px;font-size:calc(15px*var(--bfs,1))'>{title}</div>"
+                        f"<div style='font-size:calc(15px*var(--bfs,1));line-height:1.5'>{rows}</div></div>")
+            st.markdown("<div style='display:flex;flex-wrap:wrap;gap:12px;margin-top:6px'>"
+                        + box("What speaks for the stock", v["positives"], "#1D9E75", "rgba(29,158,117,.10)")
+                        + box("What speaks against it", v["concerns"], "#E24B4A", "rgba(226,75,74,.10)") + "</div>",
+                        unsafe_allow_html=True)
+            if v.get("summary"):
+                st.markdown(f"<div style='margin-top:12px;font-size:calc(15px*var(--bfs,1));line-height:1.55'><b>Why.</b> "
+                            f"{escape(v['summary'])}</div>", unsafe_allow_html=True)
+            if v.get("intro"):
+                st.caption(v["intro"].replace("$", "\\$"))
+        else:
+            st.markdown(o["answer"].replace("TERMINATE", "").replace("$", "\\$"))
+        pr = o.get("pred") or {}
+        if pr.get("direction"):
+            rng = (f" {num(pr.get('low'))}–{num(pr.get('high'))}%" if pr.get("low") is not None
+                   and pr.get("high") not in (None, pr.get("low")) else
+                   (f" {num(pr.get('low'))}%" if pr.get("low") is not None else ""))
+            line = f"Direction for next week: <b>{escape(str(pr['direction']).lower())}{rng}</b>"
+        else:
+            line = "No direction given"
+        try:
+            ls = fcr.log_stats()
+        except Exception:
+            ls = {"n": 0}
+        note = "Hit rate not evaluated."
+        if ls.get("n", 0) >= 5 and ls.get("top"):
+            d_, lo_, hi_ = ls["top"]
+            note += (f" Of {ls['n']} runs so far, {ls['top_n']} gave {str(d_).lower()} {num(lo_)}–{num(hi_)}%, "
+                     "so read the reasons, not the number.")
+        if (o.get("fc") or {}).get("unmatched"):
+            note += " Not found in the inputs: " + ", ".join(escape(str(x)) for x in o["fc"]["unmatched"]) + "."
+        st.markdown(f"<div class='small' style='margin-top:10px;padding-top:8px;border-top:1px solid rgba(128,128,128,.25)'>"
+                    f"{line} · {note}</div>", unsafe_allow_html=True)
+
+
 def committee_section(t):
     """Letztes Votum des Investment Committee (bisher nur als Datei vorhanden)."""
     from lib import pipeline as pl
@@ -2354,6 +2434,14 @@ def _wb_enrich(t, payload):
     except Exception:
         rows, old = list(payload.get("theses") or []), []
     payload = {**payload, "theses": rows, "theses_old": old}
+    try:                                       # Quarter Records juenger als die letzte Earnings Review? Dann Hinweis
+        from lib.pipeline import last_review
+        rev = last_review(t)
+        why = tt.review_outdated(t, rev.get("date")) if rev else ""
+        if why.startswith("quarter records"):
+            payload["review_note"] = {"date": rev.get("date"), "why": why}
+    except Exception:
+        pass
     try:
         cs = tw.cards(t, payload)
     except Exception:
@@ -2489,11 +2577,26 @@ def thesis_workbench_section(t, cs):
                         unsafe_allow_html=True)
 
 
+def _quarter_reports(t):
+    """Quarter Records als Eintraege der Report-Liste auf der Firmenseite (je Quartal eine Seite, lib/quarter_pdf.py)."""
+    try:
+        from lib import quarter_pdf as qp
+        return [{"id": f"qr_{t}_{x['label'].replace(' ', '_')}", "kind": "quarter", "date": x.get("release") or x["end"],
+                 "title": f"Quarter Record {x['label']}", "headline": x.get("headline") or "",
+                 "fc_matched": x.get("fc_matched"), "fc_total": x.get("fc_total"), "stale": bool(x.get("stale")),
+                 "pdf": os.path.relpath(x["pdf"], ab.AIF).replace("\\", "/")}
+                for x in reversed(qp.ensure(t)) if x.get("pdf")]
+    except Exception:
+        return []
+
+
 def report_viewer(t, rid):
     """Geoeffneter Report direkt unter der Report-Liste; klappt animiert auf und beim Schliessen wieder zu."""
     from lib import company_data as cd
     closing = st.session_state.get("report_closing") == rid
     e = next((x for x in cd.load_index() if x["id"] == rid), None)
+    if e is None and str(rid).startswith("qr_"):          # Quarter Record (einseitiges PDF, nicht im Archiv-Index)
+        e = next((x for x in _quarter_reports(t) if x["id"] == rid), None)
     box = st.container(border=True, key=f"rv{'x' if closing else ''}_{rid}")
     with box:
         c1, c2, c3 = st.columns([6, 1.4, 1])
@@ -2506,7 +2609,8 @@ def report_viewer(t, rid):
         if c3.button("Close", key=f"rv_close_{rid}", icon=":material/close:"):
             st.session_state["report_closing"] = rid
             st.rerun()
-        view = st.segmented_control("View", ["PDF", "With fact check"] if has_pdf else ["With fact check"],
+        view = st.segmented_control("View", ["PDF"] if has_pdf and (e or {}).get("kind") == "quarter" else
+                                    ["PDF", "With fact check"] if has_pdf else ["With fact check"],
                                     default="PDF" if has_pdf else "With fact check", key=f"rview_{rid}",
                                     label_visibility="collapsed")
         if view == "PDF" and has_pdf:
@@ -2728,10 +2832,10 @@ def reads_section():
     with st.container(border=True, height=NEWS_BOX_H):
         c1, c2 = st.columns([5, 1])
         when = f" · picked on {d['created'][:10]}" if d.get("created") else ""
-        c1.markdown(f"**Interesting reads** <span class='ii' data-tip='Once a week (or on request) the app collects candidates from your sources and a Google News search for interviews, podcasts and deep dives on your holdings, watchlist and interests; the model picks 5–7 and says why in one sentence. It can only pick real candidates. About 1–3 cents per pick.'>i</span> {BETA_BADGE}<br><span class='small'>picked by AI for your "
+        c1.markdown(f"**Interesting reads** <span class='ii' data-tip='Discovery list: once a week (or on request) the app searches Google News for interviews, podcasts, investor letters and deep dives on your holdings, watchlist, portfolio themes and interests. Sources you already follow under Bank research, podcasts and videos are left out. The model picks 5–7, at most one per publisher, and says why in one sentence. It can only pick real candidates. Under 1 cent per list.'>i</span> {BETA_BADGE}<br><span class='small'>picked by AI for your "
                     f"interests, portfolio and watchlist{when}</span>", unsafe_allow_html=True)
         if c2.button("", icon=":material/autorenew:", key="reads_go",
-                     help="Collects candidates from your sources and the search; one model call, about 1–3 cents"):
+                     help="Searches for new candidates outside your own sources; one model call, under 1 cent"):
             with st.spinner("Collecting candidates and picking (about 20–40 seconds) …"):
                 try:
                     d = rd.run()

@@ -231,6 +231,26 @@ def book_is_current(t, book=None):
     return all(thesis_id(x["thesis"], book) for x in th) if th else True
 
 
+def review_outdated(t, review_date):
+    """Grund (englischer Satz fuer den Plan), warum die letzte Earnings Review neu geschrieben werden sollte; sonst "".
+    1. Sie bewertet noch die Thesen eines frueheren Annual Reports (Thesen-Protokoll passt nicht zum Thesis Book).
+    2. Es gibt Quarter Records, die juenger sind als die Review: deren Status steht dann noch nicht in der Review."""
+    t = t.upper()
+    book = load_book(t) or {}
+    if not book.get("theses"):
+        return ""
+    log = _load(AIF / "reports" / "thesis_logs" / f"{t}_thesis_log.json") or []
+    last = log[-1] if log else {}
+    if last.get("theses") and book_is_current(t, book) and \
+            any(not thesis_id(x.get("thesis"), book) for x in last["theses"]):
+        return "the last earnings review still rates the theses of an earlier annual report"
+    newer = [r["label"] for r in load_records(t) if r.get("theses") and record_current(r, book)
+             and str(r.get("created") or "")[:10] > str(review_date or "")]
+    if newer:
+        return f"quarter records newer than the last earnings review ({', '.join(newer)})"
+    return ""
+
+
 def missing_releases(t, releases, tenk_period):
     """Pressemitteilungen seit dem Geschaeftsjahresende (inkl. Q4), fuer die kein aktueller Quarter Record existiert.
     Records ohne Thesen-Status oder aus der Zeit vor dem aktuellen Thesis Book zaehlen als fehlend."""

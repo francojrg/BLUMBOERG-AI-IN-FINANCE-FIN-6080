@@ -1,0 +1,269 @@
+{
+ "ticker": "SPOT",
+ "label": "Q3 FY2026",
+ "end": "2026-09-30",
+ "release_date": "2026-10-22",
+ "fyear": "2025",
+ "book_fy": "2025",
+ "created": "2026-12-08T09:57",
+ "model": "anthropic/claude-haiku-5.5",
+ "cost": 0.0055885,
+ "headline": "Spotify Q3 FY2026: revenue up 16.3%, gross margin up to 33.0%, operating margin flat at 13.5%",
+ "summary": "Q3 FY2026 revenue rose 16.3% y/y to 4969 (year-ago 4272), and gross margin widened to 33.0% from 31.6%. Operating margin was 13.5% versus 13.6%, as opex rose to 19.5% of revenue from 18.0%. Net margin fell to 10.4% from 21.0%, mainly because tax expense was 187 against a year-ago benefit of 72. The quarterly FCF margin of 14.8% comes from Yahoo Finance, not the release. The filing gives nine-month FCF of 2361 (derived: operating cash flow 2392 less capex 31), which is above nine-month net income of 1784.",
+ "guidance": "no guidance change",
+ "narrative": [
+  "Gross margin improved year-on-year to 33.0%, while operating margin was roughly flat at 13.5%.",
+  "Operating expenses rose as a share of revenue, with R&D, sales and marketing, and G&A all higher than a year earlier.",
+  "Capital was returned through share repurchases of 318 in the quarter, and the Exchangeable Notes were repaid during the nine months."
+ ],
+ "risks": [
+  "Net margin is well below the year-ago level, and nine-month net margin of 12.5% is above the 9% milestone threshold.",
+  "Opex rose to 19.5% of revenue from 18.0%, which could limit operating margin expansion if it continues."
+ ],
+ "theses": [
+  {
+   "id": "T1",
+   "status": "intact",
+   "evidence": "The group gross margin proxy of 32% or more was met at 33.0%, and the operating margin of 13.5% cleared the 12% milestone. The premium gross margin signpost of 34% is not disclosed in the release, so it cannot be verified this quarter."
+  },
+  {
+   "id": "T2",
+   "status": "intact",
+   "evidence": "The signpost is full-year 2026 revenue growth above 0%, so it cannot be tested this quarter. Q3 revenue grew 16.3% y/y, which is consistent with the thesis, but this does not confirm Ad-Supported growth specifically."
+  },
+  {
+   "id": "T3",
+   "status": "intact",
+   "evidence": "Revenue growth of 16.3% clears the 8% milestone. Premium ARPU growth excluding FX is not disclosed in the provided data, so the primary signpost remains unverified."
+  },
+  {
+   "id": "T4",
+   "status": "weakened",
+   "evidence": "Free cash flow stayed above net income, with derived nine-month FCF of 2361 against net income of 1784. However, nine-month net margin is 12.5% (derived: 1784 / 14279), above the 9% milestone, and Q3 tax expense of 187 normalised after a year-ago benefit."
+  }
+ ],
+ "thesis_texts": [
+  {
+   "id": "T1",
+   "thesis": "Premium gross margin keeps rising, so group margin expansion continues while subscriber growth slows.",
+   "short": "Premium margin rises; group margin expands as subscriber growth slows",
+   "milestones": [
+    {
+     "kpi": "Gross margin",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 32.0,
+     "unit": "%",
+     "text": "Group gross margin >= 32% each quarter from Q4 2026 (proxy for the premium gross margin si"
+    },
+    {
+     "kpi": "Operating margin",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 12.0,
+     "unit": "%",
+     "text": "Operating margin >= 12% in each 2026 quarter, showing group margin expansion continues"
+    }
+   ]
+  },
+  {
+   "id": "T2",
+   "thesis": "Ad-Supported returns to revenue growth after the 2025 decline.",
+   "short": "Ad-Supported revenue returns to growth in 2026",
+   "milestones": [
+    {
+     "kpi": "Revenue growth y/y",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 0.0,
+     "unit": "%",
+     "text": "Group revenue growth y/y > 0% in full-year 2026 results, reported early 2027 (proxy for Ad"
+    }
+   ]
+  },
+  {
+   "id": "T3",
+   "thesis": "Premium ARPU grows excluding currency effects, so subscriber growth converts into revenue per user.",
+   "short": "Premium ARPU grows ex-FX, monetising subscriber growth",
+   "milestones": [
+    {
+     "kpi": "Revenue growth y/y",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 8.0,
+     "unit": "%",
+     "text": "Revenue growth y/y >= 8% in each 2026 quarterly report, consistent with Premium ARPU growt"
+    }
+   ]
+  },
+  {
+   "id": "T4",
+   "thesis": "Free cash flow stays above net income, so the earnings base is not flattered by the tax reduction.",
+   "short": "Free cash flow stays above net income",
+   "milestones": [
+    {
+     "kpi": "Free cash flow margin",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 10.0,
+     "unit": "%",
+     "text": "Free cash flow margin >= 10% in full-year 2026 results, reported early 2027 [1][2]"
+    },
+    {
+     "kpi": "Net margin",
+     "measure": "level",
+     "op": "<=",
+     "threshold": 9.0,
+     "unit": "%",
+     "text": "Net margin <= 9% in full-year 2026 results, so free cash flow stays above net income and t"
+    }
+   ]
+  }
+ ],
+ "kpis": [
+  {
+   "name": "Revenue growth y/y",
+   "unit": "%",
+   "value": 16.3,
+   "prior": null,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "release"
+  },
+  {
+   "name": "Gross margin",
+   "unit": "%",
+   "value": 33.0,
+   "prior": 31.6,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "release"
+  },
+  {
+   "name": "Operating margin",
+   "unit": "%",
+   "value": 13.5,
+   "prior": 13.6,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "release"
+  },
+  {
+   "name": "Net margin",
+   "unit": "%",
+   "value": 10.4,
+   "prior": 21.0,
+   "good_direction": "down",
+   "verified": "yes",
+   "source": "release"
+  },
+  {
+   "name": "Free cash flow margin",
+   "unit": "%",
+   "value": 14.8,
+   "prior": 18.9,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "release"
+  }
+ ],
+ "metrics": {
+  "Revenue": {
+   "value": 4969.0,
+   "year_ago": 4272.0,
+   "unit": "mn"
+  },
+  "Revenue growth y/y": {
+   "value": 0.16315543071161054,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Gross margin": {
+   "value": 0.3298450392433085,
+   "year_ago": 0.31624531835205993,
+   "unit": "pct"
+  },
+  "Operating margin": {
+   "value": 0.13523847856711613,
+   "year_ago": 0.13623595505617977,
+   "unit": "pct"
+  },
+  "Opex in % of revenue": {
+   "value": 0.1946065606761924,
+   "year_ago": 0.18000936329588016,
+   "unit": "pct"
+  },
+  "Net margin": {
+   "value": 0.10424632722881867,
+   "year_ago": 0.21044007490636704,
+   "unit": "pct"
+  },
+  "Free cash flow margin": {
+   "value": 0.1477158381968203,
+   "year_ago": 0.18867041198501872,
+   "unit": "pct"
+  },
+  "Days sales outstanding": {
+   "value": 10.273898168645603,
+   "year_ago": 10.88506554307116,
+   "unit": "days"
+  },
+  "Diluted EPS": {
+   "value": null,
+   "year_ago": null,
+   "unit": "usd"
+  },
+  "Cash and short-term investments": {
+   "value": 9888.0,
+   "year_ago": 9062.0,
+   "unit": "mn"
+  },
+  "Net cash (debt)": {
+   "value": 9436.0,
+   "year_ago": 6816.0,
+   "unit": "mn"
+  },
+  "Current ratio": {
+   "value": 2.1287109375,
+   "year_ago": 1.6119570443981408,
+   "unit": "x"
+  },
+  "Share count": {
+   "value": 205.584205,
+   "year_ago": 206.083709,
+   "unit": "mn"
+  }
+ },
+ "metrics_source": "Yahoo Finance",
+ "fc": {
+  "matched": 29,
+  "total": 34,
+  "unmatched": [
+   {
+    "section": "Theses",
+    "text": "12%"
+   },
+   {
+    "section": "Theses",
+    "text": "34%"
+   },
+   {
+    "section": "Theses",
+    "text": "0%"
+   },
+   {
+    "section": "Theses",
+    "text": "8%"
+   },
+   {
+    "section": "Theses",
+    "text": "9%"
+   }
+  ]
+ },
+ "sources": {
+  "release": "https://www.sec.gov/Archives/edgar/data/1639920/000162828026066889/spot-20260930x6xk.htm",
+  "release_filed": "2026-10-22",
+  "tenq": null
+ }
+}

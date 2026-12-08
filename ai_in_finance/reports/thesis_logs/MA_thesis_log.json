@@ -322,5 +322,57 @@
         "current_status": "intact"
       }
     ]
+  },
+  {
+    "date": "2026-12-07",
+    "fyear": "2025",
+    "quarters": [
+      "Q1 FY2026",
+      "Q2 FY2026",
+      "Q3 FY2026"
+    ],
+    "report": "../reports/MA_earnings_multi_claude-haiku-5.5\\MA_multi_quarter_update.pdf",
+    "theses": [
+      {
+        "thesis": "T1: Services keep outgrowing the payment network, so services' share of net revenue keeps rising above its 2025 level.",
+        "signpost": "FY2026 10-K shows services share above 40.6% (derived: services 13,315 / net revenue 32,791 [4]) and services growth above network growth [1].",
+        "statuses": {
+          "Q1 FY2026": "strengthened",
+          "Q2 FY2026": "strengthened",
+          "Q3 FY2026": "strengthened"
+        },
+        "current_status": "strengthened"
+      },
+      {
+        "thesis": "T2: Revenue growth of about 14% holds through 2027, so the current price is supported by delivery and not by a higher multiple.",
+        "signpost": "FY2026 net revenue of at least $37.05 billion, the low end of consensus, in the FY2026 10-K [3].",
+        "statuses": {
+          "Q1 FY2026": "strengthened",
+          "Q2 FY2026": "intact",
+          "Q3 FY2026": "intact"
+        },
+        "current_status": "intact"
+      },
+      {
+        "thesis": "T3: Operating margin holds at or above the 2025 level of 57.6% despite the higher tax rate and rising incentives.",
+        "signpost": "FY2026 operating margin stays at or above 57.6% in the FY2026 10-K [1].",
+        "statuses": {
+          "Q1 FY2026": "intact",
+          "Q2 FY2026": "strengthened",
+          "Q3 FY2026": "intact"
+        },
+        "current_status": "intact"
+      },
+      {
+        "thesis": "T4: Buybacks stay within free cash flow, so the rising debt does not fund shareholder returns.",
+        "signpost": "Trailing-twelve-month dividends and buybacks at or below free cash flow in the Q1 2027 report [2].",
+        "statuses": {
+          "Q1 FY2026": "weakened",
+          "Q2 FY2026": "weakened",
+          "Q3 FY2026": "weakened"
+        },
+        "current_status": "weakened"
+      }
+    ]
   }
 ]

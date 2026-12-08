@@ -1,0 +1,9 @@
+I can't write this analysis yet because the financial metrics themselves did not come through. The message names the resource ("Financial metrics for SPOT and ['NFLX', 'SIRI', 'WBD']") but contains no tables, 10-K text, or figures. The instruction also still has unfilled template placeholders ({company}, {competitors}, {ticker_symbol}), so I have not assumed which company is the subject. Based on the company list, I would read SPOT as the subject and NFLX, SIRI, and WBD as its competitors, but please confirm that.
+
+To proceed, please provide:
+
+1. The data for each company, covering the seven metrics requested: EBITDA Margin, EV/EBITDA, FCF Conversion, Gross Margin, ROIC, Revenue, and Revenue Growth, with the fiscal year labels exactly as they appear in the source.
+2. The fiscal year-end for each company, since the instruction notes that these can differ.
+3. Any 10-K text you want used for explanations of shortfalls or drivers. I will use only what is in the material and will not supply causes that the sources do not state.
+
+Once I have these, I will write the analysis in prose with no bullet points. It will cover each metric's trend from earliest to latest fiscal year, the comparison against the three competitors in each year, and a conclusion on whether the results support SPOT's current EV/EBITDA. Any figure I calculate myself will show its formula, and any rough estimate will be labeled as illustrative.

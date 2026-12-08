@@ -1,0 +1,68 @@
+{
+ "ticker": "NFLX",
+ "fyear": "2025",
+ "created": "2026-12-08T09:49",
+ "model": "anthropic/claude-haiku-5.5",
+ "cost": 0.001208,
+ "annual_report": "../reports/NFLX_2025_claude-haiku-5.5_pipeline/NFLX_2025_annual_report.pdf",
+ "theses": [
+  {
+   "id": "T1",
+   "thesis": "Operating margin stays above 29% in 2026 as content amortization grows slower than revenue.",
+   "signpost": "Q4 2026 results (January 2027): full-year 2026 operating margin at or above 29%.",
+   "short": "Operating margin stays above 29% in 2026",
+   "milestones": [
+    {
+     "kpi": "Operating margin",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 29.0,
+     "unit": "%",
+     "text": "Full-year 2026 operating margin >= 29% (Q4 2026 results, January 2027)"
+    }
+   ]
+  },
+  {
+   "id": "T2",
+   "thesis": "The WBD financing will absorb cash that would otherwise fund buybacks, so the 2027 repurchase pace falls below 2025's $9.1 billion.",
+   "signpost": "Q1 2027 results (April 2027) and the WBD closing update: repurchases below $9.1 billion annualized and debt drawn under the bridge.",
+   "short": "WBD financing slows 2027 buyback pace",
+   "milestones": []
+  },
+  {
+   "id": "T3",
+   "thesis": "The current price needs growth above consensus for a decade, so returns are below the cost of capital unless growth beats expectations.",
+   "signpost": "Q4 2026 results (January 2027): FY2026 revenue at or above $51.1 billion, and FY2027 EPS consensus of $3.76 held or raised.",
+   "short": "Price needs growth above consensus",
+   "milestones": []
+  },
+  {
+   "id": "T4",
+   "thesis": "Free cash flow will keep covering buybacks, but only if operating cash flow grows faster than content spending.",
+   "signpost": "Trailing twelve-month free cash flow above $11 billion at each quarter-end through Q4 2026.",
+   "short": "FCF keeps covering buybacks",
+   "milestones": [
+    {
+     "kpi": "Free cash flow margin",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 20.0,
+     "unit": "%",
+     "text": "Free cash flow margin >= 20%, showing operating cash flow outpacing content spending"
+    }
+   ]
+  }
+ ],
+ "kpis": [
+  {
+   "name": "Operating margin",
+   "unit": "%",
+   "definition": "Operating income as a percentage of revenue."
+  },
+  {
+   "name": "Free cash flow margin",
+   "unit": "%",
+   "definition": "Free cash flow as a percentage of revenue."
+  }
+ ]
+}

@@ -212,6 +212,15 @@ def plan(tickers, today=None, committee_days=30, forecast_days=6, news_days=6, e
         new_rels = [d for d in rels if rev is None or str(rev.get("fyear")) != str(fy) or d > (rev.get("date") or "")]
         if not new_rels and "earnings_review" in force:
             new_rels = rels
+        stale_review = ""                              # Review bewertet fruehere Thesen oder kennt neuere Records nicht
+        if not new_rels and rev and rels:
+            try:
+                from .thesis_tracker import review_outdated
+                stale_review = review_outdated(t, rev.get("date"))
+            except Exception:
+                stale_review = ""
+            if stale_review:
+                new_rels = rels
         if (rep or new_report) and e.get("tenk_period"):   # Thesis Tracker: jedes Quartal seit dem 10-K einzeln (inkl. Q4)
             try:
                 from .thesis_tracker import missing_releases
@@ -230,8 +239,9 @@ def plan(tickers, today=None, committee_days=30, forecast_days=6, news_days=6, e
         new_review = False
         if (rep or new_report) and new_rels:
             steps.append({"step": "earnings_review", "ticker": t, "fyear": fy,
-                          "reason": f"{len(new_rels)} new quarterly release(s) since the 10-K (latest {new_rels[-1]})"
-                                    + ("" if rev else "; no thesis log yet")})
+                          "reason": stale_review or
+                          (f"{len(new_rels)} new quarterly release(s) since the 10-K (latest {new_rels[-1]})"
+                           + ("" if rev else "; no thesis log yet"))})
             new_review = True
         sig = (news.get("signals") or {}).get(t, {})
         alarm = [f for f in sig.get("flags", []) if "escalating" in f or "divergence" in f]
@@ -446,6 +456,21 @@ def _run_step(step, cfgs, ctx):
             except Exception as e:
                 print(f"Thesis book for {t} not built: {e}")
             _update_model(t, "annual report", cfgs)
+            try:                                   # Periodenpruefung der Abschlusszahlen (kein Modellaufruf)
+                from . import ratios
+                pc = ratios.period_check_file(t, pdfs[-1], step.get("fyear"))
+                if pc:
+                    print(f"Period check for {t}: {pc['ok']} of {pc['checked']} statement figures in the fiscal year "
+                          f"the sentence refers to, {len(pc['issues'])} flagged")
+            except Exception as e:
+                print(f"Period check for {t} skipped: {e}")
+            try:                                   # Platzhalter-Modus: was Python eingesetzt hat (nur wenn eingeschaltet)
+                from . import placeholders
+                pl = placeholders.summary_line(pdfs[-1]) if placeholders.enabled() else None
+                if pl:
+                    print(f"Figure placeholders for {t}: {pl}")
+            except Exception as e:
+                print(f"Figure placeholders for {t}: no summary ({e})")
         return {"output": pdfs[-1] if pdfs else None, "ok": bool(pdfs)}
     if k == "quarter_review":
         from . import thesis_tracker as tt

@@ -518,6 +518,10 @@ def _fcf_margin(df):
         return "n/a"
 
 
+TEXT_FILTERS = []    # Funktionen (ticker, Textargumente) -> Textargumente oder str (Ablehnung), z. B. lib/placeholders.py
+EXTRA_SOURCES = []   # Funktionen ticker -> [(Wert, Notiz)]: weitere Werte fuer Quelle [2], z. B. in Python gerechnete Kennzahlen
+
+
 def _collect_sources(ticker_symbol, filing_date, metrics, key_data, peer_metrics):
     """Baut die Quellen-Indizes fuer den Faktencheck aus genau den Daten, die der Agent bekam."""
     import glob
@@ -568,6 +572,13 @@ def _collect_sources(ticker_symbol, filing_date, metrics, key_data, peer_metrics
                     s2.add_value(v)
     except Exception:
         pass
+
+    for fn in EXTRA_SOURCES:
+        try:
+            for v, note in fn(ticker_symbol):
+                s2.add_value(v, note=note)
+        except Exception:
+            pass
 
     s4 = SourceIndex("[4] Peer data")
     for sym, df in peer_metrics.items():
@@ -1574,6 +1585,24 @@ class ReportLabUtils:
         # Angepasst: Plausibilitaetspruefung der Textabschnitte. Kleinere Modelle uebergeben hier
         # oft Dateipfade oder Platzhalter statt fertigem Text; das Original hat diese dann
         # woertlich ins PDF geschrieben. Jetzt wird das abgelehnt und dem Agenten erklaert.
+        # Textfilter (z. B. lib/placeholders.py: Platzhalter fuer Abschlusszahlen einsetzen). Ein Filter gibt die
+        # Textargumente zurueck oder, als str, eine Ablehnung mit Erklaerung fuer den Agenten.
+        for _flt in TEXT_FILTERS:
+            try:
+                _r = _flt(ticker_symbol, {"save_path": save_path, "investment_summary": investment_summary,
+                                          "business_overview": business_overview, "market_position": market_position,
+                                          "operating_results": operating_results, "risk_assessment": risk_assessment,
+                                          "competitors_analysis": competitors_analysis, "key_takeaways": key_takeaways,
+                                          "investment_theses": investment_theses})
+            except Exception as _e:
+                print(f"Text filter skipped: {_e}")
+                continue
+            if isinstance(_r, str):
+                return _r
+            investment_summary, business_overview = _r["investment_summary"], _r["business_overview"]
+            market_position, operating_results = _r["market_position"], _r["operating_results"]
+            risk_assessment, competitors_analysis = _r["risk_assessment"], _r["competitors_analysis"]
+            key_takeaways, investment_theses = _r["key_takeaways"], _r["investment_theses"]
         sections = {
             "operating_results": operating_results,
             "market_position": market_position,
@@ -1623,6 +1652,8 @@ class ReportLabUtils:
                 theses.append(th_)
             if not 2 <= len(theses) <= 5:
                 problems.append(f"investment_theses: {len(theses)} entries, expected 3-4")
+        else:                                              # z. B. wenn der Aufruf abgeschnitten ankam
+            problems.append("investment_theses is missing: pass 3-4 objects {thesis, evidence, signpost, invalidation}")
         if takeaways and len((investment_summary or "").split()) > 200:
             problems.append(f"investment_summary: {len(investment_summary.split())} Woerter, mit Key Takeaways maximal 180 "
                             "(passt sonst nicht auf Seite 1)")

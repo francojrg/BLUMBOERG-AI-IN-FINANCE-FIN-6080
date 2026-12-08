@@ -1,0 +1,3420 @@
+{
+  "context_kinds": [
+    "pct",
+    "plain",
+    "multiple"
+  ],
+  "context_matched": 114,
+  "context_match_rate": 0.792,
+  "number_only": [
+    {
+      "kind": "pct",
+      "text": "35.1%",
+      "value": 35.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...or intact. Revenue was NT$1,134,103.4 million in Q1 FY2026 (+35.1% y/y), NT$1,270,381 million in Q2 (+36.0%) and...",
+      "section": "Summary",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "35.1%",
+        "snippet": "Year-over-year, first quarter revenue increased 35.1%, while net income and diluted EPS both increased 58.3%. Compared to fourth quarter 2025, first quarter..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "35.1%",
+      "value": 35.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...the Q2 dip.  Revenue growth in NT dollars accelerated each quarter: 35.1% in Q1, 36.0% in Q2 and 50.9% in Q3  . Sequential...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "35.1%",
+        "snippet": "Year-over-year, first quarter revenue increased 35.1%, while net income and diluted EPS both increased 58.3%. Compared to fourth quarter 2025, first quarter..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "36.0%",
+      "value": 36.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...growth in NT dollars accelerated each quarter: 35.1% in Q1, 36.0% in Q2 and 50.9% in Q3  . Sequential growth was...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "36%",
+        "snippet": "...first quarter, shipments of 3-nanometer accounted for 25% of total wafer revenue; 5-nanometer accounted for 36%; 7-nanometer accounted for 13%. Advanced technologies, defined as 7-nanometer and more advanced..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "50.9%",
+      "value": 50.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...NT dollars accelerated each quarter: 35.1% in Q1, 36.0% in Q2 and 50.9% in Q3  . Sequential growth was 12.0% in Q2 and...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "50.9%",
+        "snippet": "Year-over-year, third quarter revenue increased 50.9%, while net income and diluted EPS both increased 68.7%. Compared to second quarter 2026, third quarter..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "12.0%",
+      "value": 12.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...35.1% in Q1, 36.0% in Q2 and 50.9% in Q3  . Sequential growth was 12.0% in Q2 and 17.6% in Q3  . In US dollars, growth...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "12.0%",
+        "snippet": "...and diluted EPS both increased 77.4%. Compared to first quarter 2026, second quarter results represented a 12.0% increase in revenue and a 23.4% increase in net income. All figures were prepared in accordance with TIFRS..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "17.6%",
+      "value": 17.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...in Q2 and 50.9% in Q3  . Sequential growth was 12.0% in Q2 and 17.6% in Q3  . In US dollars, growth was 33.7% in Q2...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "17.6%",
+        "snippet": "...and diluted EPS both increased 68.7%. Compared to second quarter 2026, third quarter results represented a 17.6% increase in revenue and an 8.0% increase in net income. All figures were prepared in accordance with TIFRS..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "33.7%",
+      "value": 33.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...growth was 12.0% in Q2 and 17.6% in Q3  . In US dollars, growth was 33.7% in Q2 and 41.2% in Q3  , below the NT dollar...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "33.7%",
+        "snippet": "In US dollars, second quarter revenue was $40.20 billion, which increased 33.7% year-over-year and increased 12.0% from the previous quarter."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "41.2%",
+      "value": 41.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...in Q2 and 17.6% in Q3  . In US dollars, growth was 33.7% in Q2 and 41.2% in Q3  , below the NT dollar rates. The gap...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "41.2%",
+        "snippet": "In US dollars, third quarter revenue was $46.72 billion, which increased 41.2% year-over-year and increased 16.2% from the previous quarter."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "35.1%",
+      "value": 35.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...in NT dollars against 25.5% in US dollars  . Q1 FY2026 recovered to 35.1%. Management attributes demand to leading-edge...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "35.1%",
+        "snippet": "Year-over-year, first quarter revenue increased 35.1%, while net income and diluted EPS both increased 58.3%. Compared to fourth quarter 2025, first quarter..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "65%",
+      "value": 65.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...the 70 percent milestone  . Q3 eased from Q2, and the Q4 guide of 65% to 67% stays above the signpost. The status...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "65%",
+        "snippet": "• Gross profit margin is expected to be between 65% and 67%;"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "67%",
+      "value": 67.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...percent milestone  . Q3 eased from Q2, and the Q4 guide of 65% to 67% stays above the signpost. The status stays...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "67%",
+        "snippet": "• Gross profit margin is expected to be between 65% and 67%;"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "35.1%",
+      "value": 35.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...the reverse DCF requires, at least through 2027. Revenue growth was 35.1% in Q1, recovering from the Q4 FY2025 miss at...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "35.1%",
+        "snippet": "Year-over-year, first quarter revenue increased 35.1%, while net income and diluted EPS both increased 58.3%. Compared to fourth quarter 2025, first quarter..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "33.7%",
+      "value": 33.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": ".... It was 36.0% in Q2 and 50.9% in Q3  . US dollar growth was 33.7% in Q2 and 41.2% in Q3  . Consensus FY2026 EPS is...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "33.7%",
+        "snippet": "In US dollars, second quarter revenue was $40.20 billion, which increased 33.7% year-over-year and increased 12.0% from the previous quarter."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "41.2%",
+      "value": 41.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...36.0% in Q2 and 50.9% in Q3  . US dollar growth was 33.7% in Q2 and 41.2% in Q3  . Consensus FY2026 EPS is 17.50, equal to...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "41.2%",
+        "snippet": "In US dollars, third quarter revenue was $46.72 billion, which increased 41.2% year-over-year and increased 16.2% from the previous quarter."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "52.3",
+      "value": 52.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...converts to NT$1,663,140 million to NT$1,726,740 million (derived: 52.3 * 31.8 * 1000; 54.3 * 31.8 * 1000). Q1 to Q3...",
+      "section": "Outlook",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "52.3",
+        "snippet": "751,295 493,395 52.3 651,987 15.2"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "31.8",
+      "value": 31.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...to NT$1,663,140 million to NT$1,726,740 million (derived: 52.3 * 31.8 * 1000; 54.3 * 31.8 * 1000). Q1 to Q3 revenue...",
+      "section": "Outlook",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "31.8",
+        "snippet": "And, based on the exchange rate assumption of 1 US dollar to 31.8 NT dollars,"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "31.8",
+      "value": 31.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...to NT$1,726,740 million (derived: 52.3 * 31.8 * 1000; 54.3 * 31.8 * 1000). Q1 to Q3 revenue sums to NT$3,898,727.4...",
+      "section": "Outlook",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "31.8",
+        "snippet": "And, based on the exchange rate assumption of 1 US dollar to 31.8 NT dollars,"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "1,134,103.4",
+      "value": 1134103.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...* 1000). Q1 to Q3 revenue sums to NT$3,898,727.4 million (derived: 1,134,103.4 + 1,270,381 + 1,494,243). Consensus FY2026...",
+      "section": "Outlook",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "1,134,103",
+        "snippet": "1,134,103 839,254 35.1 1,046,090 8.4"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "1,494,243",
+      "value": 1494243.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...sums to NT$3,898,727.4 million (derived: 1,134,103.4 + 1,270,381 + 1,494,243). Consensus FY2026 revenue of NT$5,586,709.9...",
+      "section": "Outlook",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "1,494,243",
+        "snippet": "1,494,243 989,918 50.9 1,270,381 17.6"
+      }
+    }
+  ],
+  "total_claims": 144,
+  "matched": 133,
+  "match_rate": 0.924,
+  "by_kind": {
+    "pct": {
+      "total": 89,
+      "matched": 86,
+      "context_matched": 72
+    },
+    "money": {
+      "total": 22,
+      "matched": 19,
+      "context_matched": 19
+    },
+    "plain": {
+      "total": 33,
+      "matched": 28,
+      "context_matched": 23
+    }
+  },
+  "by_source": {
+    "[1] Earnings releases": 102,
+    "[2] Forms 10-Q": 0,
+    "[3] Yahoo Finance": 30,
+    "[4] Annual report and thesis log": 0,
+    "Calculated from sourced figures (formula checked)": 1
+  },
+  "derivations": [
+    {
+      "claim": "NT$1,726,740 million",
+      "formula": "52.3 * 31.8 * 1000; 54.3 * 31.8 * 1000",
+      "computed": null,
+      "ok": null,
+      "note": "formula not readable (needs two named inputs and + - * /)",
+      "section": "Outlook",
+      "inputs_found": false
+    },
+    {
+      "claim": "NT$3,898,727.4 million",
+      "formula": "1,134,103.4 + 1,270,381 + 1,494,243",
+      "computed": 3898727.4,
+      "ok": true,
+      "note": "",
+      "section": "Outlook",
+      "inputs_found": true
+    },
+    {
+      "claim": "NT$1,687,982.5 million",
+      "formula": "5,586,709.9 - 3,898,727.4",
+      "computed": 1687982.5,
+      "ok": true,
+      "note": "",
+      "section": "Outlook",
+      "inputs_found": false
+    }
+  ],
+  "derived_summary": {
+    "formulas": 3,
+    "correct": 2,
+    "wrong": 0,
+    "unreadable": 1,
+    "inputs_missing": 2,
+    "accepted_by_formula": 1,
+    "unsourced_without_formula": 9
+  },
+  "unmatched": [
+    {
+      "kind": "pct",
+      "text": "20.5%",
+      "value": 20.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...releases do not quantify it. Q4 FY2025 had been the first miss, at 20.5% growth in NT dollars against 25.5% in US dollars...",
+      "section": "Results and drivers",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "25.5%",
+      "value": 25.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...had been the first miss, at 20.5% growth in NT dollars against 25.5% in US dollars  . Q1 FY2026 recovered to 35.1%....",
+      "section": "Results and drivers",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "75%",
+      "value": 75.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...concentration rises further, so the top-ten share stays above 75% and single-customer order cycles matter more....",
+      "section": "Thesis check",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "plain",
+      "text": "70",
+      "value": 70.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": ".... Advanced nodes were 74%, 77% and 79% of wafer revenue, above the 70 percent milestone  . Q3 eased from Q2, and the...",
+      "section": "Thesis check",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "plain",
+      "text": "20.5",
+      "value": 20.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...growth was 35.1% in Q1, recovering from the Q4 FY2025 miss at 20.5 percent in NT dollars  . It was 36.0% in Q2 and...",
+      "section": "Thesis check",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "money",
+      "text": "NT$1,663,140 million",
+      "value": 1663140.0,
+      "unit": "million",
+      "money_mn": 1663140.0,
+      "decimals": 0,
+      "context": "...to 58.5%, at 31.8 NT dollars per US dollar  . The guide converts to NT$1,663,140 million to NT$1,726,740 million (derived: 52.3 * 31.8 *...",
+      "section": "Outlook",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "money",
+      "text": "NT$1,726,740 million",
+      "value": 1726740.0,
+      "unit": "million",
+      "money_mn": 1726740.0,
+      "decimals": 0,
+      "context": "...per US dollar  . The guide converts to NT$1,663,140 million to NT$1,726,740 million (derived: 52.3 * 31.8 * 1000; 54.3 * 31.8 *...",
+      "section": "Outlook",
+      "source": null,
+      "context_ok": null,
+      "has_formula": true
+    },
+    {
+      "kind": "money",
+      "text": "NT$1,687,982.5 million",
+      "value": 1687982.5,
+      "unit": "million",
+      "money_mn": 1687982.5,
+      "decimals": 1,
+      "context": "...revenue of NT$5,586,709.9 million   therefore implies Q4 revenue of NT$1,687,982.5 million (derived: 5,586,709.9 - 3,898,727.4), inside the...",
+      "section": "Outlook",
+      "source": null,
+      "context_ok": null,
+      "has_formula": true
+    },
+    {
+      "kind": "plain",
+      "text": "1000",
+      "value": 1000.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...million to NT$1,726,740 million (derived: 52.3 * 31.8 * 1000; 54.3 * 31.8 * 1000). Q1 to Q3 revenue sums to...",
+      "section": "Outlook",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "plain",
+      "text": "1000",
+      "value": 1000.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...to NT$1,726,740 million (derived: 52.3 * 31.8 * 1000; 54.3 * 31.8 * 1000). Q1 to Q3 revenue sums to NT$3,898,727.4...",
+      "section": "Outlook",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "plain",
+      "text": "3,898,727.4",
+      "value": 3898727.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...Q4 revenue of NT$1,687,982.5 million (derived: 5,586,709.9 - 3,898,727.4), inside the guided range. Consensus FY2026 EPS...",
+      "section": "Outlook",
+      "source": null,
+      "context_ok": null
+    }
+  ],
+  "name_issues": [],
+  "claims": [
+    {
+      "kind": "pct",
+      "text": "50.9%",
+      "value": 50.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "Q1–Q3 FY2026: revenue growth accelerated to 50.9% and gross margin held above 66%, but Q4 margin...",
+      "section": "Headline",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "gross",
+          "margin",
+          "revenue"
+        ],
+        "hl": "50.9%",
+        "snippet": "...growth y/y: FY2025 31.6%; Q1 FY2026 n/a (year-ago n/a, n/a); Q2 FY2026 n/a (year-ago n/a, n/a); Q3 FY2026 50.9% (year-ago n/a, n/a); trend n/a"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "66%",
+      "value": 66.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...revenue growth accelerated to 50.9% and gross margin held above 66%, but Q4 margin guidance is lower and...",
+      "section": "Headline",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "gross"
+        ],
+        "hl": "66.2%",
+        "snippet": "Gross margin for the quarter was 66.2%, operating margin was 58.1%, and net profit margin was 50.5%."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "NT$1,134,103.4 million",
+      "value": 1134103.4,
+      "unit": "million",
+      "money_mn": 1134103.4,
+      "decimals": 1,
+      "context": "...and every thesis at strengthened or intact. Revenue was NT$1,134,103.4 million in Q1 FY2026 (+35.1% y/y), NT$1,270,381 million...",
+      "section": "Summary",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "1,134,103",
+        "snippet": "1,134,103 839,254 35.1 1,046,090 8.4"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "NT$1,270,381 million",
+      "value": 1270381.0,
+      "unit": "million",
+      "money_mn": 1270381.0,
+      "decimals": 0,
+      "context": "...Revenue was NT$1,134,103.4 million in Q1 FY2026 (+35.1% y/y), NT$1,270,381 million in Q2 (+36.0%) and NT$1,494,243 million in Q3...",
+      "section": "Summary",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "1,270,381",
+        "snippet": "1,270,381 933,792 36.0 1,134,103 12.0"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "NT$1,494,243 million",
+      "value": 1494243.0,
+      "unit": "million",
+      "money_mn": 1494243.0,
+      "decimals": 0,
+      "context": "...in Q1 FY2026 (+35.1% y/y), NT$1,270,381 million in Q2 (+36.0%) and NT$1,494,243 million in Q3 (+50.9%)  . Gross margin was 66.2%, 67.7%...",
+      "section": "Summary",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "1,494,243",
+        "snippet": "1,494,243 989,918 50.9 1,270,381 17.6"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "NT$2,063,485.4 million",
+      "value": 2063485.4,
+      "unit": "million",
+      "money_mn": 2063485.4,
+      "decimals": 1,
+      "context": "...67.7% and 66.4%, all above the 56.1% signpost  . Net cash rose from NT$2,063,485.4 million at year-end 2025 to NT$3,028,664.4 million at...",
+      "section": "Summary",
+      "source": "[3] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "2,063,485.4",
+        "snippet": "- Net cash (debt): FY2025 2,063,485.4; Q1 FY2026 2,361,828.0 (year-ago n/a, n/a); Q2 FY2026 2,532,487.9 (year-ago n/a, n/a); Q3 FY2026 3,028,664.4..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "NT$3,028,664.4 million",
+      "value": 3028664.4,
+      "unit": "million",
+      "money_mn": 3028664.4,
+      "decimals": 1,
+      "context": ".... Net cash rose from NT$2,063,485.4 million at year-end 2025 to NT$3,028,664.4 million at             . The Q4 FY2026 gross margin...",
+      "section": "Summary",
+      "source": "[3] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "3,028,664.4",
+        "snippet": "...2,063,485.4; Q1 FY2026 2,361,828.0 (year-ago n/a, n/a); Q2 FY2026 2,532,487.9 (year-ago n/a, n/a); Q3 FY2026 3,028,664.4 (year-ago 1,779,495.4, better); trend improving"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "35.1%",
+      "value": 35.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...or intact. Revenue was NT$1,134,103.4 million in Q1 FY2026 (+35.1% y/y), NT$1,270,381 million in Q2 (+36.0%) and...",
+      "section": "Summary",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "35.1%",
+        "snippet": "Year-over-year, first quarter revenue increased 35.1%, while net income and diluted EPS both increased 58.3%. Compared to fourth quarter 2025, first quarter..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "36.0%",
+      "value": 36.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...million in Q1 FY2026 (+35.1% y/y), NT$1,270,381 million in Q2 (+36.0%) and NT$1,494,243 million in Q3 (+50.9%)  ....",
+      "section": "Summary",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "36%",
+        "snippet": "...first quarter, shipments of 3-nanometer accounted for 25% of total wafer revenue; 5-nanometer accounted for 36%; 7-nanometer accounted for 13%. Advanced technologies, defined as 7-nanometer and more advanced..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "50.9%",
+      "value": 50.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...million in Q2 (+36.0%) and NT$1,494,243 million in Q3 (+50.9%)  . Gross margin was 66.2%, 67.7% and 66.4%, all...",
+      "section": "Summary",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "50.9%",
+        "snippet": "Year-over-year, third quarter revenue increased 50.9%, while net income and diluted EPS both increased 68.7%. Compared to second quarter 2026, third quarter..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "66.2%",
+      "value": 66.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...and NT$1,494,243 million in Q3 (+50.9%)  . Gross margin was 66.2%, 67.7% and 66.4%, all above the 56.1% signpost...",
+      "section": "Summary",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "gross"
+        ],
+        "hl": "66.2%",
+        "snippet": "Gross margin for the quarter was 66.2%, operating margin was 58.1%, and net profit margin was 50.5%."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "67.7%",
+      "value": 67.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...and NT$1,494,243 million in Q3 (+50.9%)  . Gross margin was 66.2%, 67.7% and 66.4%, all above the 56.1% signpost  . Net...",
+      "section": "Summary",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "gross"
+        ],
+        "hl": "67.7%",
+        "snippet": "Gross margin for the quarter was 67.7%, operating margin was 60.3%, and net profit margin was 55.6%."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "66.4%",
+      "value": 66.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...million in Q3 (+50.9%)  . Gross margin was 66.2%, 67.7% and 66.4%, all above the 56.1% signpost  . Net cash rose...",
+      "section": "Summary",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "gross"
+        ],
+        "hl": "66.4%",
+        "snippet": "Gross margin for the quarter was 66.4%, operating margin was 58.7%, and net profit margin was 51.1%."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "56.1%",
+      "value": 56.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...(+50.9%)  . Gross margin was 66.2%, 67.7% and 66.4%, all above the 56.1% signpost  . Net cash rose from NT$2,063,485.4...",
+      "section": "Summary",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "margin"
+        ],
+        "hl": "56%",
+        "snippet": "• Operating profit margin is expected to be between 56% and 58%."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "65%",
+      "value": 65.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...million at             . The Q4 FY2026 gross margin guide of 65% to 67% sits below the Q2 peak, the first sign...",
+      "section": "Summary",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "gross"
+        ],
+        "hl": "65.5%",
+        "snippet": "• Gross profit margin is expected to be between 65.5% and 67.5%;"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "67%",
+      "value": 67.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...million at             . The Q4 FY2026 gross margin guide of 65% to 67% sits below the Q2 peak, the first sign that...",
+      "section": "Summary",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "margin"
+        ],
+        "hl": "67.5%",
+        "snippet": "• Gross profit margin is expected to be between 65.5% and 67.5%;"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "24.7%",
+      "value": 24.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...level  . Valuation remains the constraint: the reverse DCF implies 24.7% revenue growth for ten years  .",
+      "section": "Summary",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "imply",
+          "revenue"
+        ],
+        "hl": "24.7%",
+        "snippet": "- The current enterprise value of NT$56,481,270.7 million implies revenue growth of 24.7% per year for 10 years (FY2025 revenue NT$3,809,054.3 million -> about NT$34,642,126.9 million in FY2035),..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "17.50",
+      "value": 17.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...report discloses the top-ten share  . Consensus FY2026 EPS of 17.50 equals the invalidation level  . Valuation...",
+      "section": "Summary",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "consensu",
+          "pershare"
+        ],
+        "hl": "17.50",
+        "snippet": "- EPS consensus current fiscal year: 17.50 today, 17.50 30 days ago, 16.89 90 days ago, change vs 90 days ago +3.6%; analysts raising/cutting in last 30..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "US$52.3",
+      "value": 52.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...went from 3% of wafer revenue in Q2 to 8% in Q3  . Q4 guidance of US$52.3 to 54.3 billion implies further growth, as set...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "52.3",
+        "snippet": "751,295 493,395 52.3 651,987 15.2"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "NT$2,361,828.0 million",
+      "value": 2361828.0,
+      "unit": "million",
+      "money_mn": 2361828.0,
+      "decimals": 1,
+      "context": "...generation and earnings held up. Net cash rose each quarter, to NT$2,361,828.0 million, NT$2,532,487.9 million and NT$3,028,664.4...",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "2,361,828.0",
+        "snippet": "- Net cash (debt): FY2025 2,063,485.4; Q1 FY2026 2,361,828.0 (year-ago n/a, n/a); Q2 FY2026 2,532,487.9 (year-ago n/a, n/a); Q3 FY2026 3,028,664.4 (year-ago 1,779,495.4,..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "NT$2,532,487.9 million",
+      "value": 2532487.9,
+      "unit": "million",
+      "money_mn": 2532487.9,
+      "decimals": 1,
+      "context": "...held up. Net cash rose each quarter, to NT$2,361,828.0 million, NT$2,532,487.9 million and NT$3,028,664.4 million  . Quarterly EPS beat...",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "2,532,487.9",
+        "snippet": "- Net cash (debt): FY2025 2,063,485.4; Q1 FY2026 2,361,828.0 (year-ago n/a, n/a); Q2 FY2026 2,532,487.9 (year-ago n/a, n/a); Q3 FY2026 3,028,664.4 (year-ago 1,779,495.4, better); trend improving"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "NT$3,028,664.4 million",
+      "value": 3028664.4,
+      "unit": "million",
+      "money_mn": 3028664.4,
+      "decimals": 1,
+      "context": "...each quarter, to NT$2,361,828.0 million, NT$2,532,487.9 million and NT$3,028,664.4 million  . Quarterly EPS beat consensus by 4.7% in Q1,...",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "3,028,664.4",
+        "snippet": "...2,063,485.4; Q1 FY2026 2,361,828.0 (year-ago n/a, n/a); Q2 FY2026 2,532,487.9 (year-ago n/a, n/a); Q3 FY2026 3,028,664.4 (year-ago 1,779,495.4, better); trend improving"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "66.2%",
+      "value": 66.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "The first issue is margin direction, not growth. Gross margin was 66.2% in Q1 FY2026, peaked at 67.7% in Q2 and eased to...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "gross"
+        ],
+        "hl": "66.2%",
+        "snippet": "Gross margin for the quarter was 66.2%, operating margin was 58.1%, and net profit margin was 50.5%."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "67.7%",
+      "value": 67.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...not growth. Gross margin was 66.2% in Q1 FY2026, peaked at 67.7% in Q2 and eased to 66.4% in Q3  . Operating...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "gross"
+        ],
+        "hl": "67.7%",
+        "snippet": "Gross margin for the quarter was 67.7%, operating margin was 60.3%, and net profit margin was 55.6%."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "66.4%",
+      "value": 66.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...margin was 66.2% in Q1 FY2026, peaked at 67.7% in Q2 and eased to 66.4% in Q3  . Operating margin followed the same...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "margin"
+        ],
+        "hl": "66.4%",
+        "snippet": "Gross margin for the quarter was 66.4%, operating margin was 58.7%, and net profit margin was 51.1%."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "58.1%",
+      "value": 58.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...eased to 66.4% in Q3  . Operating margin followed the same path: 58.1%, 60.3% and 58.7%  . Q3 gross margin is still...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "operating",
+          "margin"
+        ],
+        "hl": "58.1%",
+        "snippet": "Gross margin for the quarter was 66.2%, operating margin was 58.1%, and net profit margin was 50.5%."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "60.3%",
+      "value": 60.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...to 66.4% in Q3  . Operating margin followed the same path: 58.1%, 60.3% and 58.7%  . Q3 gross margin is still above the...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "operating",
+          "margin"
+        ],
+        "hl": "60.3%",
+        "snippet": "Gross margin for the quarter was 67.7%, operating margin was 60.3%, and net profit margin was 55.6%."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "58.7%",
+      "value": 58.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...in Q3  . Operating margin followed the same path: 58.1%, 60.3% and 58.7%  . Q3 gross margin is still above the 59.5% of...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "operating",
+          "margin"
+        ],
+        "hl": "58.7%",
+        "snippet": "Gross margin for the quarter was 66.4%, operating margin was 58.7%, and net profit margin was 51.1%."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "59.5%",
+      "value": 59.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...path: 58.1%, 60.3% and 58.7%  . Q3 gross margin is still above the 59.5% of Q3 FY2025  . The Q4 guide of 65% to 67% gross...",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "margin"
+        ],
+        "hl": "59.5%",
+        "snippet": "...59.9%; Q1 FY2026 66.2% (year-ago n/a, n/a); Q2 FY2026 67.7% (year-ago n/a, n/a); Q3 FY2026 66.4% (year-ago 59.5%, better); trend stable"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "65%",
+      "value": 65.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...margin is still above the 59.5% of Q3 FY2025  . The Q4 guide of 65% to 67% gross margin and 56.5% to 58.5% operating...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "operating",
+          "margin",
+          "gross"
+        ],
+        "hl": "65.5%",
+        "snippet": "• Gross profit margin is expected to be between 65.5% and 67.5%;"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "67%",
+      "value": 67.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...is still above the 59.5% of Q3 FY2025  . The Q4 guide of 65% to 67% gross margin and 56.5% to 58.5% operating margin...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "operating",
+          "margin"
+        ],
+        "hl": "67.5%",
+        "snippet": "• Gross profit margin is expected to be between 65.5% and 67.5%;"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "56.5%",
+      "value": 56.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...59.5% of Q3 FY2025  . The Q4 guide of 65% to 67% gross margin and 56.5% to 58.5% operating margin has its lower end...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "operating",
+          "margin"
+        ],
+        "hl": "56.5%",
+        "snippet": "• Operating profit margin is expected to be between 56.5% and 58.5%."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "58.5%",
+      "value": 58.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...Q3 FY2025  . The Q4 guide of 65% to 67% gross margin and 56.5% to 58.5% operating margin has its lower end below Q3's...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "margin"
+        ],
+        "hl": "58.5%",
+        "snippet": "• Operating profit margin is expected to be between 56.5% and 58.5%."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "66.4%",
+      "value": 66.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...and 56.5% to 58.5% operating margin has its lower end below Q3's 66.4% and 58.7%  . The release names the 2-nanometer...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "operating",
+          "margin"
+        ],
+        "hl": "66.4%",
+        "snippet": "Gross margin for the quarter was 66.4%, operating margin was 58.7%, and net profit margin was 51.1%."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "58.7%",
+      "value": 58.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...to 58.5% operating margin has its lower end below Q3's 66.4% and 58.7%  . The release names the 2-nanometer ramp as the...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "operating",
+          "margin"
+        ],
+        "hl": "58.7%",
+        "snippet": "Gross margin for the quarter was 66.4%, operating margin was 58.7%, and net profit margin was 51.1%."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "30.6%",
+      "value": 30.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...no cost driver for the lower guide. Free cash flow margin fell from 30.6% in Q1 to 21.6% in Q2 and recovered to 31.5% in...",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "free",
+          "cashflow",
+          "margin"
+        ],
+        "hl": "30.6%",
+        "snippet": "- Free cash flow margin: FY2025 26.1%; Q1 FY2026 30.6% (year-ago n/a, n/a); Q2 FY2026 21.6% (year-ago n/a, n/a); Q3 FY2026 31.5% (year-ago 14.0%, better); trend..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "21.6%",
+      "value": 21.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...for the lower guide. Free cash flow margin fell from 30.6% in Q1 to 21.6% in Q2 and recovered to 31.5% in Q3, on Yahoo...",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "free",
+          "cashflow",
+          "margin"
+        ],
+        "hl": "21.6%",
+        "snippet": "- Free cash flow margin: FY2025 26.1%; Q1 FY2026 30.6% (year-ago n/a, n/a); Q2 FY2026 21.6% (year-ago n/a, n/a); Q3 FY2026 31.5% (year-ago 14.0%, better); trend stable"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "31.5%",
+      "value": 31.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...flow margin fell from 30.6% in Q1 to 21.6% in Q2 and recovered to 31.5% in Q3, on Yahoo data  . The releases do not...",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "cashflow",
+          "margin"
+        ],
+        "hl": "31.5%",
+        "snippet": "...margin: FY2025 26.1%; Q1 FY2026 30.6% (year-ago n/a, n/a); Q2 FY2026 21.6% (year-ago n/a, n/a); Q3 FY2026 31.5% (year-ago 14.0%, better); trend stable"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "35.1%",
+      "value": 35.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...the Q2 dip.  Revenue growth in NT dollars accelerated each quarter: 35.1% in Q1, 36.0% in Q2 and 50.9% in Q3  . Sequential...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "35.1%",
+        "snippet": "Year-over-year, first quarter revenue increased 35.1%, while net income and diluted EPS both increased 58.3%. Compared to fourth quarter 2025, first quarter..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "36.0%",
+      "value": 36.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...growth in NT dollars accelerated each quarter: 35.1% in Q1, 36.0% in Q2 and 50.9% in Q3  . Sequential growth was...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "36%",
+        "snippet": "...first quarter, shipments of 3-nanometer accounted for 25% of total wafer revenue; 5-nanometer accounted for 36%; 7-nanometer accounted for 13%. Advanced technologies, defined as 7-nanometer and more advanced..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "50.9%",
+      "value": 50.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...NT dollars accelerated each quarter: 35.1% in Q1, 36.0% in Q2 and 50.9% in Q3  . Sequential growth was 12.0% in Q2 and...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "50.9%",
+        "snippet": "Year-over-year, third quarter revenue increased 50.9%, while net income and diluted EPS both increased 68.7%. Compared to second quarter 2026, third quarter..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "12.0%",
+      "value": 12.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...35.1% in Q1, 36.0% in Q2 and 50.9% in Q3  . Sequential growth was 12.0% in Q2 and 17.6% in Q3  . In US dollars, growth...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "12.0%",
+        "snippet": "...and diluted EPS both increased 77.4%. Compared to first quarter 2026, second quarter results represented a 12.0% increase in revenue and a 23.4% increase in net income. All figures were prepared in accordance with TIFRS..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "17.6%",
+      "value": 17.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...in Q2 and 50.9% in Q3  . Sequential growth was 12.0% in Q2 and 17.6% in Q3  . In US dollars, growth was 33.7% in Q2...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "17.6%",
+        "snippet": "...and diluted EPS both increased 68.7%. Compared to second quarter 2026, third quarter results represented a 17.6% increase in revenue and an 8.0% increase in net income. All figures were prepared in accordance with TIFRS..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "33.7%",
+      "value": 33.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...growth was 12.0% in Q2 and 17.6% in Q3  . In US dollars, growth was 33.7% in Q2 and 41.2% in Q3  , below the NT dollar...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "33.7%",
+        "snippet": "In US dollars, second quarter revenue was $40.20 billion, which increased 33.7% year-over-year and increased 12.0% from the previous quarter."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "41.2%",
+      "value": 41.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...in Q2 and 17.6% in Q3  . In US dollars, growth was 33.7% in Q2 and 41.2% in Q3  , below the NT dollar rates. The gap...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "41.2%",
+        "snippet": "In US dollars, third quarter revenue was $46.72 billion, which increased 41.2% year-over-year and increased 16.2% from the previous quarter."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "20.5%",
+      "value": 20.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...releases do not quantify it. Q4 FY2025 had been the first miss, at 20.5% growth in NT dollars against 25.5% in US dollars...",
+      "section": "Results and drivers",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "25.5%",
+      "value": 25.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...had been the first miss, at 20.5% growth in NT dollars against 25.5% in US dollars  . Q1 FY2026 recovered to 35.1%....",
+      "section": "Results and drivers",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "35.1%",
+      "value": 35.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...in NT dollars against 25.5% in US dollars  . Q1 FY2026 recovered to 35.1%. Management attributes demand to leading-edge...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "35.1%",
+        "snippet": "Year-over-year, first quarter revenue increased 35.1%, while net income and diluted EPS both increased 58.3%. Compared to fourth quarter 2025, first quarter..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "74%",
+      "value": 74.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...and the advanced-node share of wafer revenue rose from 74% in Q1 to 77% in Q2 and 79% in Q3  . The...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "wafer"
+        ],
+        "hl": "74%",
+        "snippet": "...for 13%. Advanced technologies, defined as 7-nanometer and more advanced technologies, accounted for 74% of total wafer revenue."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "77%",
+      "value": 77.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...and the advanced-node share of wafer revenue rose from 74% in Q1 to 77% in Q2 and 79% in Q3  . The 2-nanometer share...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "wafer"
+        ],
+        "hl": "77%",
+        "snippet": "...for 11%. Advanced technologies, defined as 7-nanometer and more advanced technologies, accounted for 77% of total wafer revenue."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "79%",
+      "value": 79.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...share of wafer revenue rose from 74% in Q1 to 77% in Q2 and 79% in Q3  . The 2-nanometer share went from 3% of...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "wafer"
+        ],
+        "hl": "79%",
+        "snippet": "...for 10%. Advanced technologies, defined as 7-nanometer and more advanced technologies, accounted for 79% of total wafer revenue."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "3%",
+      "value": 3.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...in Q1 to 77% in Q2 and 79% in Q3  . The 2-nanometer share went from 3% of wafer revenue in Q2 to 8% in Q3  . Q4...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "wafer",
+          "nanometer"
+        ],
+        "hl": "3%",
+        "snippet": "In the second quarter, shipments of 2-nanometer accounted for 3% of total wafer revenue; 3-nanometer accounted for 30%; 5-nanometer accounted for 33%; and 7-nanometer..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "8%",
+      "value": 8.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...Q3  . The 2-nanometer share went from 3% of wafer revenue in Q2 to 8% in Q3  . Q4 guidance of US$52.3 to 54.3 billion...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "wafer",
+          "nanometer"
+        ],
+        "hl": "8%",
+        "snippet": "In the third quarter, shipments of 2-nanometer accounted for 8% of total wafer revenue; 3-nanometer accounted for 33%; 5-nanometer accounted for 28%; and 7-nanometer..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "4.7%",
+      "value": 4.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...and NT$3,028,664.4 million  . Quarterly EPS beat consensus by 4.7% in Q1, 10.9% in Q2 and 1.7% in Q3  . Consensus...",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "pershare"
+        ],
+        "hl": "4.7%",
+        "snippet": "- Quarter ending 2026-03-31: EPS 3.49 vs estimate 3.33 (surprise +4.7%)"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "10.9%",
+      "value": 10.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...million  . Quarterly EPS beat consensus by 4.7% in Q1, 10.9% in Q2 and 1.7% in Q3  . Consensus FY2026 EPS...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "pershare"
+        ],
+        "hl": "10.9%",
+        "snippet": "- Quarter ending 2026-06-30: EPS 4.31 vs estimate 3.89 (surprise +10.9%)"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "1.7%",
+      "value": 1.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": ".... Quarterly EPS beat consensus by 4.7% in Q1, 10.9% in Q2 and 1.7% in Q3  . Consensus FY2026 EPS rose 3.6% over 90...",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "pershare"
+        ],
+        "hl": "1.7%",
+        "snippet": "- Quarter ending 2026-09-30: EPS 4.60 vs estimate 4.52 (surprise +1.7%)"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "3.6%",
+      "value": 3.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...4.7% in Q1, 10.9% in Q2 and 1.7% in Q3  . Consensus FY2026 EPS rose 3.6% over 90 days  . The top-ten customer share was...",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "days"
+        ],
+        "hl": "3.6%",
+        "snippet": "...EPS consensus current fiscal year: 17.50 today, 17.50 30 days ago, 16.89 90 days ago, change vs 90 days ago +3.6%; analysts raising/cutting in last 30 days: 9/2"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "2",
+      "value": 2.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...its lower end below Q3's 66.4% and 58.7%  . The release names the 2-nanometer ramp as the execution risk but gives...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "nanometer"
+        ],
+        "hl": "2",
+        "snippet": "In the second quarter, shipments of 2-nanometer accounted for 3% of total wafer revenue; 3-nanometer accounted for 30%; 5-nanometer accounted for..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "2",
+      "value": 2.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...wafer revenue rose from 74% in Q1 to 77% in Q2 and 79% in Q3  . The 2-nanometer share went from 3% of wafer revenue in...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": "2025",
+        "snippet": "- Revenue growth y/y: FY2025 31.6%; Q1 FY2026 n/a (year-ago n/a, n/a); Q2 FY2026 n/a (year-ago n/a, n/a); Q3 FY2026 50.9% (year-ago n/a,..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "54.3",
+      "value": 54.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...3% of wafer revenue in Q2 to 8% in Q3  . Q4 guidance of US$52.3 to 54.3 billion implies further growth, as set out in...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "united"
+        ],
+        "hl": "54.3 billion",
+        "snippet": "• Revenue is expected to be between US$52.3 billion and US$54.3 billion;"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "90",
+      "value": 90.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...10.9% in Q2 and 1.7% in Q3  . Consensus FY2026 EPS rose 3.6% over 90 days  . The top-ten customer share was not...",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "consensu",
+          "days",
+          "pershare"
+        ],
+        "hl": "90",
+        "snippet": "- EPS consensus current fiscal year: 17.50 today, 17.50 30 days ago, 16.89 90 days ago, change vs 90 days ago +3.6%; analysts raising/cutting in last 30 days: 9/2"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "US$52",
+      "value": 52.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...The status stays intact as recorded. T4: The 2026 capex plan of US$52 to 56 billion is funded from operating cash, and...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "52.3",
+        "snippet": "751,295 493,395 52.3 651,987 15.2"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "NT$2,361,828.0 million",
+      "value": 2361828.0,
+      "unit": "million",
+      "money_mn": 2361828.0,
+      "decimals": 1,
+      "context": "...from operating cash, and net cash does not fall. Net cash was NT$2,361,828.0 million at Q1, NT$2,532,487.9 million at Q2 and...",
+      "section": "Thesis check",
+      "source": "[3] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "2,361,828.0",
+        "snippet": "- Net cash (debt): FY2025 2,063,485.4; Q1 FY2026 2,361,828.0 (year-ago n/a, n/a); Q2 FY2026 2,532,487.9 (year-ago n/a, n/a); Q3 FY2026 3,028,664.4 (year-ago 1,779,495.4,..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "NT$2,532,487.9 million",
+      "value": 2532487.9,
+      "unit": "million",
+      "money_mn": 2532487.9,
+      "decimals": 1,
+      "context": "...net cash does not fall. Net cash was NT$2,361,828.0 million at Q1, NT$2,532,487.9 million at Q2 and NT$3,028,664.4 million at Q3  , all...",
+      "section": "Thesis check",
+      "source": "[3] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "2,532,487.9",
+        "snippet": "- Net cash (debt): FY2025 2,063,485.4; Q1 FY2026 2,361,828.0 (year-ago n/a, n/a); Q2 FY2026 2,532,487.9 (year-ago n/a, n/a); Q3 FY2026 3,028,664.4 (year-ago 1,779,495.4, better); trend improving"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "NT$3,028,664.4 million",
+      "value": 3028664.4,
+      "unit": "million",
+      "money_mn": 3028664.4,
+      "decimals": 1,
+      "context": "...was NT$2,361,828.0 million at Q1, NT$2,532,487.9 million at Q2 and NT$3,028,664.4 million at Q3  , all above the year-end 2025 level....",
+      "section": "Thesis check",
+      "source": "[3] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "3,028,664.4",
+        "snippet": "...2,063,485.4; Q1 FY2026 2,361,828.0 (year-ago n/a, n/a); Q2 FY2026 2,532,487.9 (year-ago n/a, n/a); Q3 FY2026 3,028,664.4 (year-ago 1,779,495.4, better); trend improving"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "NT$1,457,584.3 million",
+      "value": 1457584.3,
+      "unit": "million",
+      "money_mn": 1457584.3,
+      "decimals": 1,
+      "context": "..., all above the year-end 2025 level. Trailing free cash flow was NT$1,457,584.3 million at Q3  . Quarterly capex is not in the data...",
+      "section": "Thesis check",
+      "source": "[3] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "1,457,584.3 million",
+        "snippet": "...million, total debt NT$1,065,988.4 million, net cash NT$3,028,664.4 million, TTM free cash flow NT$1,457,584.3 million, cash runway at that burn self-funded, current ratio 2.6x, shares outstanding 25,932.4 million, change in..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "56.1%",
+      "value": 56.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...advanced nodes, so gross margin stays at or above the 2024 level of 56.1% through 2026. Gross margin was 66.2% in Q1,...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "margin"
+        ],
+        "hl": "56%",
+        "snippet": "• Operating profit margin is expected to be between 56% and 58%."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "66.2%",
+      "value": 66.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...at or above the 2024 level of 56.1% through 2026. Gross margin was 66.2% in Q1, 67.7% in Q2 and 66.4% in Q3 FY2026,...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "gross"
+        ],
+        "hl": "66.2%",
+        "snippet": "Gross margin for the quarter was 66.2%, operating margin was 58.1%, and net profit margin was 50.5%."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "67.7%",
+      "value": 67.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...the 2024 level of 56.1% through 2026. Gross margin was 66.2% in Q1, 67.7% in Q2 and 66.4% in Q3 FY2026, against the 56.1%...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "gross"
+        ],
+        "hl": "67.7%",
+        "snippet": "Gross margin for the quarter was 67.7%, operating margin was 60.3%, and net profit margin was 55.6%."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "66.4%",
+      "value": 66.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...56.1% through 2026. Gross margin was 66.2% in Q1, 67.7% in Q2 and 66.4% in Q3 FY2026, against the 56.1% signpost  ....",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "gross"
+        ],
+        "hl": "66.4%",
+        "snippet": "Gross margin for the quarter was 66.4%, operating margin was 58.7%, and net profit margin was 51.1%."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "56.1%",
+      "value": 56.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...was 66.2% in Q1, 67.7% in Q2 and 66.4% in Q3 FY2026, against the 56.1% signpost  . Advanced nodes were 74%, 77% and 79%...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[4] Annual report and thesis log",
+        "origin": null,
+        "context_words": [
+          "against"
+        ],
+        "hl": "56.1%",
+        "snippet": "...million and net income rose 46.5% to NT$1,697,604 million [1]. Gross margin reached 59.9% against 56.1% a year earlier [1]. Illustrative free cash flow after capex was NT$1,002,565 million (derived: 2,274,976 -..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "74%",
+      "value": 74.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...in Q3 FY2026, against the 56.1% signpost  . Advanced nodes were 74%, 77% and 79% of wafer revenue, above the 70...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "advanced",
+          "wafer"
+        ],
+        "hl": "74%",
+        "snippet": "...for 13%. Advanced technologies, defined as 7-nanometer and more advanced technologies, accounted for 74% of total wafer revenue."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "77%",
+      "value": 77.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...Q3 FY2026, against the 56.1% signpost  . Advanced nodes were 74%, 77% and 79% of wafer revenue, above the 70 percent...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "advanced",
+          "wafer"
+        ],
+        "hl": "77%",
+        "snippet": "...for 11%. Advanced technologies, defined as 7-nanometer and more advanced technologies, accounted for 77% of total wafer revenue."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "79%",
+      "value": 79.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...against the 56.1% signpost  . Advanced nodes were 74%, 77% and 79% of wafer revenue, above the 70 percent milestone...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "advanced",
+          "wafer"
+        ],
+        "hl": "79%",
+        "snippet": "...for 10%. Advanced technologies, defined as 7-nanometer and more advanced technologies, accounted for 79% of total wafer revenue."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "65%",
+      "value": 65.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...the 70 percent milestone  . Q3 eased from Q2, and the Q4 guide of 65% to 67% stays above the signpost. The status...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "65%",
+        "snippet": "• Gross profit margin is expected to be between 65% and 67%;"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "67%",
+      "value": 67.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...percent milestone  . Q3 eased from Q2, and the Q4 guide of 65% to 67% stays above the signpost. The status stays...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "67%",
+        "snippet": "• Gross profit margin is expected to be between 65% and 67%;"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "24.7%",
+      "value": 24.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...trend is the item to watch. T2: Revenue growth stays above the 24.7% the reverse DCF requires, at least through 2027....",
+      "section": "Thesis check",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": "24.7%",
+        "snippet": "- The current enterprise value of NT$56,481,270.7 million implies revenue growth of 24.7% per year for 10 years (FY2025 revenue NT$3,809,054.3 million -> about NT$34,642,126.9 million in FY2035),..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "35.1%",
+      "value": 35.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...the reverse DCF requires, at least through 2027. Revenue growth was 35.1% in Q1, recovering from the Q4 FY2025 miss at...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "35.1%",
+        "snippet": "Year-over-year, first quarter revenue increased 35.1%, while net income and diluted EPS both increased 58.3%. Compared to fourth quarter 2025, first quarter..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "36.0%",
+      "value": 36.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...from the Q4 FY2025 miss at 20.5 percent in NT dollars  . It was 36.0% in Q2 and 50.9% in Q3  . US dollar growth was...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "36%",
+        "snippet": "...first quarter, shipments of 3-nanometer accounted for 25% of total wafer revenue; 5-nanometer accounted for 36%; 7-nanometer accounted for 13%. Advanced technologies, defined as 7-nanometer and more advanced..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "50.9%",
+      "value": 50.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...FY2025 miss at 20.5 percent in NT dollars  . It was 36.0% in Q2 and 50.9% in Q3  . US dollar growth was 33.7% in Q2 and...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "50.9%",
+        "snippet": "Year-over-year, third quarter revenue increased 50.9%, while net income and diluted EPS both increased 68.7%. Compared to second quarter 2026, third quarter..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "33.7%",
+      "value": 33.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": ".... It was 36.0% in Q2 and 50.9% in Q3  . US dollar growth was 33.7% in Q2 and 41.2% in Q3  . Consensus FY2026 EPS is...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "33.7%",
+        "snippet": "In US dollars, second quarter revenue was $40.20 billion, which increased 33.7% year-over-year and increased 12.0% from the previous quarter."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "41.2%",
+      "value": 41.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...36.0% in Q2 and 50.9% in Q3  . US dollar growth was 33.7% in Q2 and 41.2% in Q3  . Consensus FY2026 EPS is 17.50, equal to...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "41.2%",
+        "snippet": "In US dollars, third quarter revenue was $46.72 billion, which increased 41.2% year-over-year and increased 16.2% from the previous quarter."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "75%",
+      "value": 75.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...concentration rises further, so the top-ten share stays above 75% and single-customer order cycles matter more....",
+      "section": "Thesis check",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "74%",
+      "value": 74.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...The proxy, the advanced-node share of wafer revenue, rose to 74%, 77% and 79%  , consistent with continued...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "wafer"
+        ],
+        "hl": "74%",
+        "snippet": "...for 13%. Advanced technologies, defined as 7-nanometer and more advanced technologies, accounted for 74% of total wafer revenue."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "77%",
+      "value": 77.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...The proxy, the advanced-node share of wafer revenue, rose to 74%, 77% and 79%  , consistent with continued...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "wafer"
+        ],
+        "hl": "77%",
+        "snippet": "...for 11%. Advanced technologies, defined as 7-nanometer and more advanced technologies, accounted for 77% of total wafer revenue."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "79%",
+      "value": 79.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...the advanced-node share of wafer revenue, rose to 74%, 77% and 79%  , consistent with continued concentration in...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "wafer"
+        ],
+        "hl": "79%",
+        "snippet": "...for 10%. Advanced technologies, defined as 7-nanometer and more advanced technologies, accounted for 79% of total wafer revenue."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "70",
+      "value": 70.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": ".... Advanced nodes were 74%, 77% and 79% of wafer revenue, above the 70 percent milestone  . Q3 eased from Q2, and the...",
+      "section": "Thesis check",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "plain",
+      "text": "20.5",
+      "value": 20.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...growth was 35.1% in Q1, recovering from the Q4 FY2025 miss at 20.5 percent in NT dollars  . It was 36.0% in Q2 and...",
+      "section": "Thesis check",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "plain",
+      "text": "17.50",
+      "value": 17.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...growth was 33.7% in Q2 and 41.2% in Q3  . Consensus FY2026 EPS is 17.50, equal to the invalidation level, so there is no...",
+      "section": "Thesis check",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "consensu",
+          "pershare"
+        ],
+        "hl": "17.50",
+        "snippet": "- EPS consensus current fiscal year: 17.50 today, 17.50 30 days ago, 16.89 90 days ago, change vs 90 days ago +3.6%; analysts raising/cutting in last 30..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "56",
+      "value": 56.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...stays intact as recorded. T4: The 2026 capex plan of US$52 to 56 billion is funded from operating cash, and net...",
+      "section": "Thesis check",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[4] Annual report and thesis log",
+        "origin": null,
+        "context_words": [
+          "united",
+          "capital"
+        ],
+        "hl": "56 billion",
+        "snippet": "...at 78% of 2025 revenue [1], export licensing and NT dollar strength [1], and 2026 capex of US$52 to 56 billion [1]. Consensus and the latest-quarter figures are dated after the 20-F. Customer concentration is the..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "NT$3,028,664.4 million",
+      "value": 3028664.4,
+      "unit": "million",
+      "money_mn": 3028664.4,
+      "decimals": 1,
+      "context": "...NT dollar revenue. Eased: funding risk, as net cash rose to NT$3,028,664.4 million  . Still open: the 2026 capex plan of US$52 to...",
+      "section": "Risk update",
+      "source": "[3] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "3,028,664.4",
+        "snippet": "...2,063,485.4; Q1 FY2026 2,361,828.0 (year-ago n/a, n/a); Q2 FY2026 2,532,487.9 (year-ago n/a, n/a); Q3 FY2026 3,028,664.4 (year-ago 1,779,495.4, better); trend improving"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "US$52",
+      "value": 52.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...to NT$3,028,664.4 million  . Still open: the 2026 capex plan of US$52 to 56 billion, with no quarterly capex figure in...",
+      "section": "Risk update",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "52.3",
+        "snippet": "751,295 493,395 52.3 651,987 15.2"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "65%",
+      "value": 65.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...materialised or grew: margin peak. Q4 FY2026 guidance (gross margin 65% to 67%) has its lower end below Q3's 66.4%  ....",
+      "section": "Risk update",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "gross"
+        ],
+        "hl": "65.5%",
+        "snippet": "• Gross profit margin is expected to be between 65.5% and 67.5%;"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "67%",
+      "value": 67.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...or grew: margin peak. Q4 FY2026 guidance (gross margin 65% to 67%) has its lower end below Q3's 66.4%  . This is...",
+      "section": "Risk update",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "margin"
+        ],
+        "hl": "67.5%",
+        "snippet": "• Gross profit margin is expected to be between 65.5% and 67.5%;"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "66.4%",
+      "value": 66.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...guidance (gross margin 65% to 67%) has its lower end below Q3's 66.4%  . This is new since the annual report. Node and...",
+      "section": "Risk update",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "gross"
+        ],
+        "hl": "66.4%",
+        "snippet": "Gross margin for the quarter was 66.4%, operating margin was 58.7%, and net profit margin was 51.1%."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "74%",
+      "value": 74.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...Node and customer concentration rose: advanced nodes went from 74% of wafer revenue in Q1 to 79% in Q3, and the...",
+      "section": "Risk update",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "advanced",
+          "wafer"
+        ],
+        "hl": "74%",
+        "snippet": "...for 13%. Advanced technologies, defined as 7-nanometer and more advanced technologies, accounted for 74% of total wafer revenue."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "79%",
+      "value": 79.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...rose: advanced nodes went from 74% of wafer revenue in Q1 to 79% in Q3, and the 2-nanometer share rose from 3% in...",
+      "section": "Risk update",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "advanced",
+          "wafer",
+          "nanometer"
+        ],
+        "hl": "79%",
+        "snippet": "...for 10%. Advanced technologies, defined as 7-nanometer and more advanced technologies, accounted for 79% of total wafer revenue."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "3%",
+      "value": 3.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...revenue in Q1 to 79% in Q3, and the 2-nanometer share rose from 3% in Q2 to 8% in Q3  . The 2-nanometer ramp adds...",
+      "section": "Risk update",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "nanometer"
+        ],
+        "hl": "3%",
+        "snippet": "In the second quarter, shipments of 2-nanometer accounted for 3% of total wafer revenue; 3-nanometer accounted for 30%; 5-nanometer accounted for 33%; and 7-nanometer..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "8%",
+      "value": 8.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...in Q1 to 79% in Q3, and the 2-nanometer share rose from 3% in Q2 to 8% in Q3  . The 2-nanometer ramp adds execution...",
+      "section": "Risk update",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "nanometer"
+        ],
+        "hl": "8%",
+        "snippet": "In the third quarter, shipments of 2-nanometer accounted for 8% of total wafer revenue; 3-nanometer accounted for 33%; 5-nanometer accounted for 28%; and 7-nanometer..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "2",
+      "value": 2.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...nodes went from 74% of wafer revenue in Q1 to 79% in Q3, and the 2-nanometer share rose from 3% in Q2 to 8% in Q3...",
+      "section": "Risk update",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "nanometer"
+        ],
+        "hl": "2",
+        "snippet": "In the second quarter, shipments of 2-nanometer accounted for 3% of total wafer revenue; 3-nanometer accounted for 30%; 5-nanometer accounted for..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "2",
+      "value": 2.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...Q3, and the 2-nanometer share rose from 3% in Q2 to 8% in Q3  . The 2-nanometer ramp adds execution risk. Currency:...",
+      "section": "Risk update",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "nanometer"
+        ],
+        "hl": "2",
+        "snippet": "In the second quarter, shipments of 2-nanometer accounted for 3% of total wafer revenue; 3-nanometer accounted for 30%; 5-nanometer accounted for..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "31.7",
+      "value": 31.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...2-nanometer ramp adds execution risk. Currency: guidance assumes 31.7, 32 and 31.8 NT dollars per US dollar  . A...",
+      "section": "Risk update",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "united"
+        ],
+        "hl": "31.7",
+        "snippet": "And, based on the exchange rate assumption of 1 US dollar to 31.7 NT dollars,"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "32",
+      "value": 32.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...ramp adds execution risk. Currency: guidance assumes 31.7, 32 and 31.8 NT dollars per US dollar  . A stronger...",
+      "section": "Risk update",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "united"
+        ],
+        "hl": "31.7",
+        "snippet": "And, based on the exchange rate assumption of 1 US dollar to 31.7 NT dollars,"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "31.8",
+      "value": 31.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...ramp adds execution risk. Currency: guidance assumes 31.7, 32 and 31.8 NT dollars per US dollar  . A stronger NT dollar...",
+      "section": "Risk update",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "united"
+        ],
+        "hl": "31.8",
+        "snippet": "And, based on the exchange rate assumption of 1 US dollar to 31.8 NT dollars,"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "56",
+      "value": 56.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...million  . Still open: the 2026 capex plan of US$52 to 56 billion, with no quarterly capex figure in the...",
+      "section": "Risk update",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[4] Annual report and thesis log",
+        "origin": null,
+        "context_words": [
+          "united",
+          "capital"
+        ],
+        "hl": "56 billion",
+        "snippet": "...at 78% of 2025 revenue [1], export licensing and NT dollar strength [1], and 2026 capex of US$52 to 56 billion [1]. Consensus and the latest-quarter figures are dated after the 20-F. Customer concentration is the..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "17.50",
+      "value": 17.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...no quarterly capex figure in the data  . Consensus FY2026 EPS of 17.50 sits on the invalidation line  .",
+      "section": "Risk update",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "consensu",
+          "pershare"
+        ],
+        "hl": "17.50",
+        "snippet": "- EPS consensus current fiscal year: 17.50 today, 17.50 30 days ago, 16.89 90 days ago, change vs 90 days ago +3.6%; analysts raising/cutting in last 30..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "US$52.3",
+      "value": 52.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "Q4 FY2026 guidance: revenue US$52.3 to 54.3 billion, gross margin 65% to 67%,...",
+      "section": "Outlook",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "52.3",
+        "snippet": "751,295 493,395 52.3 651,987 15.2"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "NT$1,663,140 million",
+      "value": 1663140.0,
+      "unit": "million",
+      "money_mn": 1663140.0,
+      "decimals": 0,
+      "context": "...to 58.5%, at 31.8 NT dollars per US dollar  . The guide converts to NT$1,663,140 million to NT$1,726,740 million (derived: 52.3 * 31.8 *...",
+      "section": "Outlook",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "money",
+      "text": "NT$1,726,740 million",
+      "value": 1726740.0,
+      "unit": "million",
+      "money_mn": 1726740.0,
+      "decimals": 0,
+      "context": "...per US dollar  . The guide converts to NT$1,663,140 million to NT$1,726,740 million (derived: 52.3 * 31.8 * 1000; 54.3 * 31.8 *...",
+      "section": "Outlook",
+      "source": null,
+      "context_ok": null,
+      "has_formula": true
+    },
+    {
+      "kind": "money",
+      "text": "NT$3,898,727.4 million",
+      "value": 3898727.4,
+      "unit": "million",
+      "money_mn": 3898727.4,
+      "decimals": 1,
+      "context": "...52.3 * 31.8 * 1000; 54.3 * 31.8 * 1000). Q1 to Q3 revenue sums to NT$3,898,727.4 million (derived: 1,134,103.4 + 1,270,381 + 1,494,243)....",
+      "section": "Outlook",
+      "source": "Calculated from sourced figures (formula checked)",
+      "context_ok": null,
+      "has_formula": true,
+      "derived": true
+    },
+    {
+      "kind": "money",
+      "text": "NT$5,586,709.9 million",
+      "value": 5586709.9,
+      "unit": "million",
+      "money_mn": 5586709.9,
+      "decimals": 1,
+      "context": "...1,134,103.4 + 1,270,381 + 1,494,243). Consensus FY2026 revenue of NT$5,586,709.9 million   therefore implies Q4 revenue of NT$1,687,982.5...",
+      "section": "Outlook",
+      "source": "[3] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "5,586,709.9 million",
+        "snippet": "- FY2026E: revenue NT$5,586,709.9 million (range NT$5,157,000.0 million to NT$5,728,468.1 million, 40 analysts), growth +46.7%; EPS 17.50 (range 17.18..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "NT$1,687,982.5 million",
+      "value": 1687982.5,
+      "unit": "million",
+      "money_mn": 1687982.5,
+      "decimals": 1,
+      "context": "...revenue of NT$5,586,709.9 million   therefore implies Q4 revenue of NT$1,687,982.5 million (derived: 5,586,709.9 - 3,898,727.4), inside the...",
+      "section": "Outlook",
+      "source": null,
+      "context_ok": null,
+      "has_formula": true
+    },
+    {
+      "kind": "pct",
+      "text": "65%",
+      "value": 65.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "Q4 FY2026 guidance: revenue US$52.3 to 54.3 billion, gross margin 65% to 67%, operating margin 56.5% to 58.5%, at 31.8...",
+      "section": "Outlook",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "operating",
+          "margin",
+          "gross"
+        ],
+        "hl": "65.5%",
+        "snippet": "• Gross profit margin is expected to be between 65.5% and 67.5%;"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "67%",
+      "value": 67.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...guidance: revenue US$52.3 to 54.3 billion, gross margin 65% to 67%, operating margin 56.5% to 58.5%, at 31.8 NT...",
+      "section": "Outlook",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "operating",
+          "margin"
+        ],
+        "hl": "67.5%",
+        "snippet": "• Gross profit margin is expected to be between 65.5% and 67.5%;"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "56.5%",
+      "value": 56.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...US$52.3 to 54.3 billion, gross margin 65% to 67%, operating margin 56.5% to 58.5%, at 31.8 NT dollars per US dollar  ....",
+      "section": "Outlook",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "operating",
+          "margin"
+        ],
+        "hl": "56.5%",
+        "snippet": "• Operating profit margin is expected to be between 56.5% and 58.5%."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "58.5%",
+      "value": 58.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...to 54.3 billion, gross margin 65% to 67%, operating margin 56.5% to 58.5%, at 31.8 NT dollars per US dollar  . The guide...",
+      "section": "Outlook",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "margin"
+        ],
+        "hl": "58.5%",
+        "snippet": "• Operating profit margin is expected to be between 56.5% and 58.5%."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "3.6%",
+      "value": 3.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...range. Consensus FY2026 EPS is 17.50, unchanged over 30 days and up 3.6% over 90 days  ; it equals the invalidation...",
+      "section": "Outlook",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "days"
+        ],
+        "hl": "3.6%",
+        "snippet": "...EPS consensus current fiscal year: 17.50 today, 17.50 30 days ago, 16.89 90 days ago, change vs 90 days ago +3.6%; analysts raising/cutting in last 30 days: 9/2"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "65%",
+      "value": 65.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...equals the invalidation level. Watch: Q4 gross margin against the 65% guide floor, the top-ten share in the 2026...",
+      "section": "Outlook",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "gross"
+        ],
+        "hl": "65.5%",
+        "snippet": "• Gross profit margin is expected to be between 65.5% and 67.5%;"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "54.3",
+      "value": 54.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "Q4 FY2026 guidance: revenue US$52.3 to 54.3 billion, gross margin 65% to 67%, operating...",
+      "section": "Outlook",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "united"
+        ],
+        "hl": "54.3 billion",
+        "snippet": "• Revenue is expected to be between US$52.3 billion and US$54.3 billion;"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "31.8",
+      "value": 31.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...gross margin 65% to 67%, operating margin 56.5% to 58.5%, at 31.8 NT dollars per US dollar  . The guide converts...",
+      "section": "Outlook",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "united"
+        ],
+        "hl": "31.8",
+        "snippet": "And, based on the exchange rate assumption of 1 US dollar to 31.8 NT dollars,"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "52.3",
+      "value": 52.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...converts to NT$1,663,140 million to NT$1,726,740 million (derived: 52.3 * 31.8 * 1000; 54.3 * 31.8 * 1000). Q1 to Q3...",
+      "section": "Outlook",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "52.3",
+        "snippet": "751,295 493,395 52.3 651,987 15.2"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "31.8",
+      "value": 31.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...to NT$1,663,140 million to NT$1,726,740 million (derived: 52.3 * 31.8 * 1000; 54.3 * 31.8 * 1000). Q1 to Q3 revenue...",
+      "section": "Outlook",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "31.8",
+        "snippet": "And, based on the exchange rate assumption of 1 US dollar to 31.8 NT dollars,"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "1000",
+      "value": 1000.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...million to NT$1,726,740 million (derived: 52.3 * 31.8 * 1000; 54.3 * 31.8 * 1000). Q1 to Q3 revenue sums to...",
+      "section": "Outlook",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "plain",
+      "text": "54.3",
+      "value": 54.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...million to NT$1,726,740 million (derived: 52.3 * 31.8 * 1000; 54.3 * 31.8 * 1000). Q1 to Q3 revenue sums to...",
+      "section": "Outlook",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "54.3 billion",
+        "snippet": "• Revenue is expected to be between US$52.3 billion and US$54.3 billion;"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "31.8",
+      "value": 31.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...to NT$1,726,740 million (derived: 52.3 * 31.8 * 1000; 54.3 * 31.8 * 1000). Q1 to Q3 revenue sums to NT$3,898,727.4...",
+      "section": "Outlook",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "31.8",
+        "snippet": "And, based on the exchange rate assumption of 1 US dollar to 31.8 NT dollars,"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "1000",
+      "value": 1000.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...to NT$1,726,740 million (derived: 52.3 * 31.8 * 1000; 54.3 * 31.8 * 1000). Q1 to Q3 revenue sums to NT$3,898,727.4...",
+      "section": "Outlook",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "plain",
+      "text": "1,134,103.4",
+      "value": 1134103.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...* 1000). Q1 to Q3 revenue sums to NT$3,898,727.4 million (derived: 1,134,103.4 + 1,270,381 + 1,494,243). Consensus FY2026...",
+      "section": "Outlook",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "1,134,103",
+        "snippet": "1,134,103 839,254 35.1 1,046,090 8.4"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "1,270,381",
+      "value": 1270381.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...Q3 revenue sums to NT$3,898,727.4 million (derived: 1,134,103.4 + 1,270,381 + 1,494,243). Consensus FY2026 revenue of...",
+      "section": "Outlook",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[4] Annual report and thesis log",
+        "origin": null,
+        "context_words": [
+          "derived"
+        ],
+        "hl": "1,272,411)",
+        "snippet": "...a year earlier [1]. Illustrative free cash flow after capex was NT$1,002,565 million (derived: 2,274,976 - 1,272,411) [1], and net cash was NT$2,063,485.4 million at year-end [2]."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "1,494,243",
+      "value": 1494243.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...sums to NT$3,898,727.4 million (derived: 1,134,103.4 + 1,270,381 + 1,494,243). Consensus FY2026 revenue of NT$5,586,709.9...",
+      "section": "Outlook",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "1,494,243",
+        "snippet": "1,494,243 989,918 50.9 1,270,381 17.6"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "5,586,709.9",
+      "value": 5586709.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...therefore implies Q4 revenue of NT$1,687,982.5 million (derived: 5,586,709.9 - 3,898,727.4), inside the guided range....",
+      "section": "Outlook",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "range",
+          "revenue"
+        ],
+        "hl": "5,586,709.9 million",
+        "snippet": "- FY2026E: revenue NT$5,586,709.9 million (range NT$5,157,000.0 million to NT$5,728,468.1 million, 40 analysts), growth +46.7%; EPS 17.50 (range 17.18..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "3,898,727.4",
+      "value": 3898727.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...Q4 revenue of NT$1,687,982.5 million (derived: 5,586,709.9 - 3,898,727.4), inside the guided range. Consensus FY2026 EPS...",
+      "section": "Outlook",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "plain",
+      "text": "17.50",
+      "value": 17.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...- 3,898,727.4), inside the guided range. Consensus FY2026 EPS is 17.50, unchanged over 30 days and up 3.6% over 90 days...",
+      "section": "Outlook",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "consensu",
+          "days",
+          "pershare"
+        ],
+        "hl": "17.50",
+        "snippet": "- EPS consensus current fiscal year: 17.50 today, 17.50 30 days ago, 16.89 90 days ago, change vs 90 days ago +3.6%; analysts raising/cutting in last 30..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "30",
+      "value": 30.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...the guided range. Consensus FY2026 EPS is 17.50, unchanged over 30 days and up 3.6% over 90 days  ; it equals the...",
+      "section": "Outlook",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "consensu",
+          "days",
+          "pershare"
+        ],
+        "hl": "30",
+        "snippet": "- EPS consensus current fiscal year: 17.50 today, 17.50 30 days ago, 16.89 90 days ago, change vs 90 days ago +3.6%; analysts raising/cutting in last 30 days: 9/2"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "90",
+      "value": 90.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...FY2026 EPS is 17.50, unchanged over 30 days and up 3.6% over 90 days  ; it equals the invalidation level. Watch:...",
+      "section": "Outlook",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "days",
+          "pershare"
+        ],
+        "hl": "90",
+        "snippet": "- EPS consensus current fiscal year: 17.50 today, 17.50 30 days ago, 16.89 90 days ago, change vs 90 days ago +3.6%; analysts raising/cutting in last 30 days: 9/2"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "2",
+      "value": 2.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...in the 2026 annual report, quarterly capex against net cash, and 2-nanometer mix.",
+      "section": "Outlook",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "nanometer"
+        ],
+        "hl": "2",
+        "snippet": "In the second quarter, shipments of 2-nanometer accounted for 3% of total wafer revenue; 3-nanometer accounted for 30%; 5-nanometer accounted for..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "66.2%",
+      "value": 66.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "Gross margin: 66.2% vs , 67.7% vs , 66.4% vs . Operating margin:...",
+      "section": "Company KPIs",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "gross"
+        ],
+        "hl": "66.2%",
+        "snippet": "Gross margin for the quarter was 66.2%, operating margin was 58.1%, and net profit margin was 50.5%."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "67.7%",
+      "value": 67.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "Gross margin: 66.2% vs , 67.7% vs , 66.4% vs . Operating margin: 58.1% vs ,...",
+      "section": "Company KPIs",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "gross"
+        ],
+        "hl": "67.7%",
+        "snippet": "Gross margin for the quarter was 67.7%, operating margin was 60.3%, and net profit margin was 55.6%."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "66.4%",
+      "value": 66.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "Gross margin: 66.2% vs , 67.7% vs , 66.4% vs . Operating margin: 58.1% vs , 60.3% vs ,...",
+      "section": "Company KPIs",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "gross"
+        ],
+        "hl": "66.4%",
+        "snippet": "Gross margin for the quarter was 66.4%, operating margin was 58.7%, and net profit margin was 51.1%."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "58.1%",
+      "value": 58.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "Gross margin: 66.2% vs , 67.7% vs , 66.4% vs . Operating margin: 58.1% vs , 60.3% vs , 58.7% vs . Advanced nodes (7nm...",
+      "section": "Company KPIs",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "operating",
+          "margin"
+        ],
+        "hl": "58.1%",
+        "snippet": "Gross margin for the quarter was 66.2%, operating margin was 58.1%, and net profit margin was 50.5%."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "60.3%",
+      "value": 60.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...66.2% vs , 67.7% vs , 66.4% vs . Operating margin: 58.1% vs , 60.3% vs , 58.7% vs . Advanced nodes (7nm and below)...",
+      "section": "Company KPIs",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "operating",
+          "margin"
+        ],
+        "hl": "60.3%",
+        "snippet": "Gross margin for the quarter was 67.7%, operating margin was 60.3%, and net profit margin was 55.6%."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "58.7%",
+      "value": 58.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...vs , 67.7% vs , 66.4% vs . Operating margin: 58.1% vs , 60.3% vs , 58.7% vs . Advanced nodes (7nm and below) share of...",
+      "section": "Company KPIs",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "operating",
+          "margin"
+        ],
+        "hl": "58.7%",
+        "snippet": "Gross margin for the quarter was 66.4%, operating margin was 58.7%, and net profit margin was 51.1%."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "74.0%",
+      "value": 74.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "..., 58.7% vs . Advanced nodes (7nm and below) share of wafer revenue: 74.0% vs , 77.0% vs , 79.0% vs .",
+      "section": "Company KPIs",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "advanced",
+          "wafer"
+        ],
+        "hl": "74%",
+        "snippet": "...for 13%. Advanced technologies, defined as 7-nanometer and more advanced technologies, accounted for 74% of total wafer revenue."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "77.0%",
+      "value": 77.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": ".... Advanced nodes (7nm and below) share of wafer revenue: 74.0% vs , 77.0% vs , 79.0% vs .",
+      "section": "Company KPIs",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "advanced",
+          "wafer"
+        ],
+        "hl": "77%",
+        "snippet": "...for 11%. Advanced technologies, defined as 7-nanometer and more advanced technologies, accounted for 77% of total wafer revenue."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "79.0%",
+      "value": 79.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...nodes (7nm and below) share of wafer revenue: 74.0% vs , 77.0% vs , 79.0% vs .",
+      "section": "Company KPIs",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "wafer"
+        ],
+        "hl": "79%",
+        "snippet": "...for 10%. Advanced technologies, defined as 7-nanometer and more advanced technologies, accounted for 79% of total wafer revenue."
+      }
+    }
+  ],
+  "build_round": 2,
+  "round1": {
+    "total_claims": 183,
+    "matched": 151,
+    "match_rate": 0.825
+  }
+}

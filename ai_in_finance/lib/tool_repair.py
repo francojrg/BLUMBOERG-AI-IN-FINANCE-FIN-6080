@@ -160,7 +160,15 @@ def install():
         _DRAFTS.pop(key, None)
         if repaired or cleaned or merged != args:
             func_call = {**func_call, "arguments": json.dumps(merged)}
-        return orig(self, func_call, verbose)
+        ok, out = orig(self, func_call, verbose)
+        try:                                               # abgelehnter Bericht: Texte behalten, nur Geaendertes neu senden
+            if str((out or {}).get("content") or "").lstrip().startswith("PDF NOT generated"):
+                _DRAFTS[key] = merged
+                out = {**out, "content": str(out["content"]) + f" Your arguments are stored: you may call {name} again "
+                       "with ONLY the argument(s) you add or change; the others are added automatically."}
+        except Exception:
+            pass
+        return ok, out
 
     ConversableAgent.execute_function = execute_function
     ConversableAgent._tool_repair_installed = True

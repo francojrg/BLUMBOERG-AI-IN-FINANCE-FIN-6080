@@ -1,0 +1,151 @@
+{
+ "ticker": "AMZN",
+ "label": "Q2 FY2026",
+ "end": "2026-06-30",
+ "release_date": "2026-07-30",
+ "fyear": "2025",
+ "book_fy": "2025",
+ "created": "2026-12-07T20:07",
+ "model": "anthropic/claude-haiku-5.5",
+ "cost": 0.003012,
+ "headline": "AWS margin and growth beat signposts, but trailing free cash flow turned negative on AI capex",
+ "summary": "Q2 2026 net sales rose 20% to $200.6bn and operating income rose 43% to $27.5bn, giving a 13.7% operating margin versus 11.4%. AWS sales grew 37% with $16.6bn operating income, a derived 39.3% margin (16.6/42.2). North America operating margin is a derived 7.8% (9.1/116.2). Cash capex of $53.1bn pushed trailing free cash flow to a $7.6bn outflow, versus an $18.2bn inflow a year earlier. Net income of $62.6bn includes $53.4bn of non-operating Anthropic-related gains. Derived quarterly FCF margin: (45.387-53.1)/200.606 = -3.8%.",
+ "guidance": "no guidance change",
+ "narrative": [
+  "AWS growth reached its fastest pace in 18 quarters, with AI and chips businesses each above a $25bn annualized run rate.",
+  "Anthropic and OpenAI have made multi-year, multi-gigawatt Trainium commitments, and more AI start-ups are adopting the chip.",
+  "Advertising grew 26% year-over-year, and Prime delivery speeds reached record levels in the first half.",
+  "Management is investing heavily in AI infrastructure, and this capex is the main driver of the negative trailing free cash flow.",
+  "Amazon Leo has nearly 400 satellites in orbit and expects to begin initial service this year."
+ ],
+ "risks": [],
+ "theses": [
+  {
+   "id": "T1",
+   "status": "strengthened",
+   "evidence": "The signpost of AWS operating margin at or above 35.4% was met with room to spare. Derived Q2 margin is 39.3% (16.6/42.2), and AWS sales grew 37% to $42.2bn."
+  }
+ ],
+ "thesis_texts": [
+  {
+   "id": "T1",
+   "thesis": "AWS margins stabilise as new capacity fills, so AWS stays the main source of operating profit.",
+   "short": "AWS margins stabilise; AWS remains main profit source",
+   "milestones": []
+  },
+  {
+   "id": "T2",
+   "thesis": "Free cash flow turns positive as capex growth slows relative to operating cash flow.",
+   "short": "Free cash flow turns positive as capex growth slows",
+   "milestones": []
+  },
+  {
+   "id": "T3",
+   "thesis": "Retail margins keep improving as fulfilment scale grows.",
+   "short": "Retail margins improve as fulfilment scale grows",
+   "milestones": [
+    {
+     "kpi": "Operating margin",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 6.9,
+     "unit": "%",
+     "text": "Operating margin >= 6.9% (proxy for signpost: North America operating margin > 6.9% in FY2"
+    }
+   ]
+  }
+ ],
+ "kpis": [
+  {
+   "name": "Operating margin",
+   "unit": "%",
+   "value": 13.7,
+   "prior": 11.4,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "10-Q"
+  },
+  {
+   "name": "Revenue growth y/y",
+   "unit": "%",
+   "value": 19.6,
+   "prior": 13.3,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "10-Q"
+  },
+  {
+   "name": "Free cash flow margin",
+   "unit": "%",
+   "value": -3.8,
+   "prior": 0.7,
+   "good_direction": "up",
+   "verified": "no",
+   "source": "10-Q"
+  }
+ ],
+ "metrics": {
+  "Revenue": {
+   "value": 200606.0,
+   "year_ago": 167702.0,
+   "unit": "mn"
+  },
+  "Revenue growth y/y": {
+   "value": 0.19620517346245125,
+   "year_ago": 0.13329774221669588,
+   "unit": "pct"
+  },
+  "Gross margin": {
+   "value": 0.5225566533403787,
+   "year_ago": 0.5181393185531479,
+   "unit": "pct"
+  },
+  "Operating margin": {
+   "value": 0.1368902226254449,
+   "year_ago": 0.11431586981669867,
+   "unit": "pct"
+  },
+  "Net margin": {
+   "value": 0.312288765041923,
+   "year_ago": 0.10831117100571251,
+   "unit": "pct"
+  },
+  "Diluted EPS": {
+   "value": 5.75,
+   "year_ago": 1.68,
+   "unit": "usd"
+  }
+ },
+ "metrics_source": "SEC XBRL data",
+ "fc": {
+  "matched": 28,
+  "total": 33,
+  "unmatched": [
+   {
+    "section": "Summary",
+    "text": "39.3%"
+   },
+   {
+    "section": "Summary",
+    "text": "7.8%"
+   },
+   {
+    "section": "Summary",
+    "text": "-3.8%"
+   },
+   {
+    "section": "Theses",
+    "text": "35.4%"
+   },
+   {
+    "section": "Theses",
+    "text": "39.3%"
+   }
+  ]
+ },
+ "sources": {
+  "release": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000024/amzn-20260630xex991.htm",
+  "release_filed": "2026-07-30",
+  "tenq": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000026/amzn-20260630.htm"
+ }
+}

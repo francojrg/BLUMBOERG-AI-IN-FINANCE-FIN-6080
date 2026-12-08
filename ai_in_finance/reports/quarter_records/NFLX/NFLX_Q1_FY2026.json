@@ -1,0 +1,188 @@
+{
+ "ticker": "NFLX",
+ "label": "Q1 FY2026",
+ "end": "2026-03-31",
+ "release_date": "2026-04-16",
+ "fyear": "2025",
+ "book_fy": "2025",
+ "created": "2026-12-08T09:49",
+ "model": "anthropic/claude-haiku-5.5",
+ "cost": 0.0030864,
+ "headline": "Q1 beat on revenue and margin; the WBD termination fee inflated EPS and cash flow, so the buyback thesis needs re-underwriting.",
+ "summary": "Q1 2026 revenue rose 16% to 12,249.8 (14% FX-neutral) and operating margin reached 32.3%, up from 31.7%. Net income of 5,282.8 included a $2.8B WBD termination fee, lifting diluted EPS to 1.23 from 0.66. Free cash flow was 5,094, a 41.6% margin (prior-year 25.2%, derived as 2,661/10,543). Excluding the fee, derived Q1 FCF is about 2,294 (18.7% margin), below Q1'25's 2,661. Trailing-twelve-month FCF of about 11,893 (derived) clears the $11B signpost only with the fee included.",
+ "guidance": "No change to full-year 2026 guidance: revenue $50.7B-$51.7B and operating margin 31.5%. New Q2 2026 forecast: revenue growth of 13% (12% FX-neutral) and operating margin of 32.6% versus 34.1% a year earlier.",
+ "narrative": [
+  "Q1 revenue and operating income beat internal guidance, helped by subscription revenue and favorable FX net of hedging.",
+  "Full-year 2026 revenue and 31.5% operating margin targets were reaffirmed, with advertising still on track to reach $3B, roughly double 2025.",
+  "Content amortization growth will peak in Q2 and then slow to mid-to-high single digits in the second half, which is why Q2 margin is guided lower year over year.",
+  "Q1 Diluted EPS was inflated by the $2.8B Warner Bros. transaction termination fee, recognized in interest and other income.",
+  "Engagement reached an all-time high, supported by live events, video podcasts and kids' gaming, and the company is investing in GenAI tools through the InterPositive acquisition."
+ ],
+ "risks": [],
+ "theses": [
+  {
+   "id": "T1",
+   "status": "strengthened",
+   "evidence": "Q1 operating margin was 32.3% against a 29% signpost, and the 31.5% full-year target was reaffirmed, leaving room to spare. The Q2 forecast of 32.6% versus 34.1% a year earlier is a caveat, not a break."
+  }
+ ],
+ "thesis_texts": [
+  {
+   "id": "T1",
+   "thesis": "Operating margin stays above 29% in 2026 as content amortization grows slower than revenue.",
+   "short": "Operating margin stays above 29% in 2026",
+   "milestones": [
+    {
+     "kpi": "Operating margin",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 29.0,
+     "unit": "%",
+     "text": "Full-year 2026 operating margin >= 29% (Q4 2026 results, January 2027)"
+    }
+   ]
+  },
+  {
+   "id": "T2",
+   "thesis": "The WBD financing will absorb cash that would otherwise fund buybacks, so the 2027 repurchase pace falls below 2025's $9.1 billion.",
+   "short": "WBD financing slows 2027 buyback pace",
+   "milestones": []
+  },
+  {
+   "id": "T3",
+   "thesis": "The current price needs growth above consensus for a decade, so returns are below the cost of capital unless growth beats expectations.",
+   "short": "Price needs growth above consensus",
+   "milestones": []
+  },
+  {
+   "id": "T4",
+   "thesis": "Free cash flow will keep covering buybacks, but only if operating cash flow grows faster than content spending.",
+   "short": "FCF keeps covering buybacks",
+   "milestones": [
+    {
+     "kpi": "Free cash flow margin",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 20.0,
+     "unit": "%",
+     "text": "Free cash flow margin >= 20%, showing operating cash flow outpacing content spending"
+    }
+   ]
+  }
+ ],
+ "kpis": [
+  {
+   "name": "Operating margin",
+   "unit": "%",
+   "value": 32.3,
+   "prior": 31.7,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "release"
+  },
+  {
+   "name": "Free cash flow margin",
+   "unit": "%",
+   "value": 41.6,
+   "prior": 25.2,
+   "good_direction": "up",
+   "verified": "partial",
+   "source": "release"
+  }
+ ],
+ "metrics": {
+  "Revenue": {
+   "value": 12249.757,
+   "year_ago": null,
+   "unit": "mn"
+  },
+  "Revenue growth y/y": {
+   "value": null,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Gross margin": {
+   "value": 0.5193179750422804,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Operating margin": {
+   "value": 0.3230265710576953,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Opex in % of revenue": {
+   "value": 0.19629140398458517,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Net margin": {
+   "value": 0.4312567996246783,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Free cash flow margin": {
+   "value": 0.4158511062709244,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Days sales outstanding": {
+   "value": 14.885072414089521,
+   "year_ago": null,
+   "unit": "days"
+  },
+  "Diluted EPS": {
+   "value": null,
+   "year_ago": null,
+   "unit": "usd"
+  },
+  "Cash and short-term investments": {
+   "value": 12288.45,
+   "year_ago": null,
+   "unit": "mn"
+  },
+  "Net cash (debt)": {
+   "value": -2072.066,
+   "year_ago": null,
+   "unit": "mn"
+  },
+  "Current ratio": {
+   "value": 1.4071526391702711,
+   "year_ago": null,
+   "unit": "x"
+  },
+  "Share count": {
+   "value": 4212.794271,
+   "year_ago": null,
+   "unit": "mn"
+  }
+ },
+ "metrics_source": "Yahoo Finance",
+ "fc": {
+  "matched": 30,
+  "total": 34,
+  "unmatched": [
+   {
+    "section": "Summary",
+    "text": "25.2%"
+   },
+   {
+    "section": "Summary",
+    "text": "18.7%"
+   },
+   {
+    "section": "Summary",
+    "text": "2,294"
+   },
+   {
+    "section": "Summary",
+    "text": "11,893"
+   }
+  ]
+ },
+ "sources": {
+  "release": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000137/ex991_q126.htm",
+  "release_filed": "2026-04-16",
+  "tenq": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000138/nflx-20260331.htm"
+ }
+}

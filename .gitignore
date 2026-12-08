@@ -85,3 +85,16 @@ ai_in_finance/reports/earnings_cache/
 # Demo-Datenpaket (Valley Forge) gehoert vollstaendig ins Repository, auch Grafiken und Tabellen
 !ai_in_finance/demo_data/**/*.png
 !ai_in_finance/demo_data/**/*.csv
+
+# Short-term views of the forecaster: only the companies of the demo portfolio go into the repository
+ai_in_finance/forecasts/*
+!ai_in_finance/forecasts/AMZN_*
+!ai_in_finance/forecasts/ASML_*
+!ai_in_finance/forecasts/AVGO_*
+!ai_in_finance/forecasts/FICO_*
+!ai_in_finance/forecasts/MA_*
+!ai_in_finance/forecasts/MCO_*
+!ai_in_finance/forecasts/NVDA_*
+!ai_in_finance/forecasts/SPGI_*
+!ai_in_finance/forecasts/TSM_*
+!ai_in_finance/forecasts/V_*

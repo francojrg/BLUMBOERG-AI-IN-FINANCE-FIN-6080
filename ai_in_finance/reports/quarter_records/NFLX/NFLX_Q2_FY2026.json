@@ -1,0 +1,209 @@
+{
+ "ticker": "NFLX",
+ "label": "Q2 FY2026",
+ "end": "2026-06-30",
+ "release_date": "2026-07-16",
+ "fyear": "2025",
+ "book_fy": "2025",
+ "created": "2026-12-08T09:50",
+ "model": "anthropic/claude-haiku-5.5",
+ "cost": 0.0030961,
+ "headline": "Q2 2026: margin and guidance hold, but growth is slowing and free cash flow fell sharply; T3 and T4 weaken.",
+ "summary": "Revenue rose 13% to 12,559.9 million (12% FX-neutral) and operating margin was 33.4% versus 34.1% a year earlier, with operating income up 11%. Free cash flow fell to 1,525 from 2,267, giving an FCF margin of 12.1% versus a derived 20.5% (2,267/11,079). Operating cash flow dropped to 1,744 from 2,423. Management reaffirmed a 31.5% full-year operating margin and narrowed 2026 revenue to $51.0-51.4B, but guided Q3 growth to 12%, below Q2's 13%. Derived trailing-twelve-month FCF is 11,151, just above the 11,000 threshold.",
+ "guidance": "FY2026 revenue narrowed to $51.0-51.4B and the 31.5% operating margin was reaffirmed. Q3 2026 guided to 12% revenue growth (11% FX-neutral) and a 33.2% operating margin.",
+ "narrative": [
+  "Q2 revenue and operating margin landed in line with guidance, and management says it remains on track for its 2026 objectives.",
+  "Content amortization is weighted toward the first half and is expected to grow about 10% for 2026, slower in the second half.",
+  "Engagement is healthy: H1 2026 view hours grew 2% year over year, slightly faster than 2025, despite the Winter Olympics and World Cup.",
+  "Advertising is expected to roughly double to about $3 billion in 2026, and the recent UCAN price change is only partly reflected in Q2.",
+  "Investment is shifting toward live programming, video podcasts, creators and cloud TV games, and AI is being used across production and the product."
+ ],
+ "risks": [
+  "Revenue growth is decelerating, with Q3 guided to 12% after 13.4% in Q2, which puts the $51.1B"
+ ],
+ "theses": [
+  {
+   "id": "T1",
+   "status": "intact",
+   "evidence": "Full-year 2026 operating margin guidance of 31.5% was reaffirmed, well above the 29% signpost. Q2 margin was 33.4%, but it fell about 0.7 points year over year as technology and marketing costs grew faster than revenue."
+  },
+  {
+   "id": "T2",
+   "status": "intact",
+   "evidence": "Diluted shares fell from 4,298 to 4,261 million quarter over quarter, so buybacks continued in Q2. The provided material contains no WBD financing or bridge-debt update, so this thesis cannot be tested yet."
+  },
+  {
+   "id": "T3",
+   "status": "weakened",
+   "evidence": "Revenue growth slowed from 16.2% in Q1 to 13.4% in Q2, and Q3 is guided to 12%. The narrowed $51.0-51.4B range straddles the $51.1B signpost, with a midpoint of $51.2B (derived)."
+  },
+  {
+   "id": "T4",
+   "status": "weakened",
+   "evidence": "Q2 free cash flow was 1,525 versus 2,267 a year earlier, and operating cash flow fell from 2,423 to 1,744. Derived trailing-twelve-month FCF of 11,151 clears the 11,000 threshold narrowly, and the FCF margin of 12.1% is below the 20% milestone."
+  }
+ ],
+ "thesis_texts": [
+  {
+   "id": "T1",
+   "thesis": "Operating margin stays above 29% in 2026 as content amortization grows slower than revenue.",
+   "short": "Operating margin stays above 29% in 2026",
+   "milestones": [
+    {
+     "kpi": "Operating margin",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 29.0,
+     "unit": "%",
+     "text": "Full-year 2026 operating margin >= 29% (Q4 2026 results, January 2027)"
+    }
+   ]
+  },
+  {
+   "id": "T2",
+   "thesis": "The WBD financing will absorb cash that would otherwise fund buybacks, so the 2027 repurchase pace falls below 2025's $9.1 billion.",
+   "short": "WBD financing slows 2027 buyback pace",
+   "milestones": []
+  },
+  {
+   "id": "T3",
+   "thesis": "The current price needs growth above consensus for a decade, so returns are below the cost of capital unless growth beats expectations.",
+   "short": "Price needs growth above consensus",
+   "milestones": []
+  },
+  {
+   "id": "T4",
+   "thesis": "Free cash flow will keep covering buybacks, but only if operating cash flow grows faster than content spending.",
+   "short": "FCF keeps covering buybacks",
+   "milestones": [
+    {
+     "kpi": "Free cash flow margin",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 20.0,
+     "unit": "%",
+     "text": "Free cash flow margin >= 20%, showing operating cash flow outpacing content spending"
+    }
+   ]
+  }
+ ],
+ "kpis": [
+  {
+   "name": "Operating margin",
+   "unit": "%",
+   "value": 33.4,
+   "prior": 34.1,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "release"
+  },
+  {
+   "name": "Free cash flow margin",
+   "unit": "%",
+   "value": 12.1,
+   "prior": 20.5,
+   "good_direction": "up",
+   "verified": "partial",
+   "source": "release"
+  }
+ ],
+ "metrics": {
+  "Revenue": {
+   "value": 12559.938,
+   "year_ago": null,
+   "unit": "mn"
+  },
+  "Revenue growth y/y": {
+   "value": null,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Gross margin": {
+   "value": 0.5193475477347101,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Operating margin": {
+   "value": 0.3338081764416353,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Opex in % of revenue": {
+   "value": 0.18553937129307485,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Net margin": {
+   "value": 0.27081455338394184,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Free cash flow margin": {
+   "value": 0.1214311726698014,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Days sales outstanding": {
+   "value": 14.519194123410482,
+   "year_ago": null,
+   "unit": "days"
+  },
+  "Diluted EPS": {
+   "value": null,
+   "year_ago": null,
+   "unit": "usd"
+  },
+  "Cash and short-term investments": {
+   "value": 9127.91,
+   "year_ago": null,
+   "unit": "mn"
+  },
+  "Net cash (debt)": {
+   "value": -5181.396,
+   "year_ago": null,
+   "unit": "mn"
+  },
+  "Current ratio": {
+   "value": 1.1416085244391836,
+   "year_ago": null,
+   "unit": "x"
+  },
+  "Share count": {
+   "value": 4163.939676,
+   "year_ago": null,
+   "unit": "mn"
+  }
+ },
+ "metrics_source": "Yahoo Finance",
+ "fc": {
+  "matched": 42,
+  "total": 47,
+  "unmatched": [
+   {
+    "section": "Summary",
+    "text": "20.5%"
+   },
+   {
+    "section": "Summary",
+    "text": "11,151"
+   },
+   {
+    "section": "Theses",
+    "text": "$51.1B"
+   },
+   {
+    "section": "Theses",
+    "text": "$51.2B"
+   },
+   {
+    "section": "Theses",
+    "text": "11,151"
+   }
+  ]
+ },
+ "sources": {
+  "release": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000211/ex991_q226.htm",
+  "release_filed": "2026-07-16",
+  "tenq": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000212/nflx-20260630.htm"
+ }
+}

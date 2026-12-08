@@ -1,0 +1,4328 @@
+{
+  "context_kinds": [
+    "pct",
+    "plain",
+    "multiple"
+  ],
+  "context_matched": 155,
+  "context_match_rate": 0.833,
+  "number_only": [
+    {
+      "kind": "pct",
+      "text": "12.1%",
+      "value": 12.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...in 2027  . T3 (above-trend growth) is intact; Q3 growth of 12.1% was held down by a Prime Day shift of about 400...",
+      "section": "Summary",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "12%",
+        "snippet": "• North America segment sales increased 12% year-over-year to $104.1 billion."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "400",
+      "value": 400.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...Q3 growth of 12.1% was held down by a Prime Day shift of about 400 basis points  . T4 (regulatory and legal costs)...",
+      "section": "Summary",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "400",
+        "snippet": "...launches for Amazon Leo, its low Earth orbit satellite network, bringing the total constellation to nearly 400 satellites in orbit—enough to begin initial satellite internet service this year."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "11.4%",
+      "value": 11.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...operating margin rose to 13.1%, 13.7% and 13.9% from 11.8%, 11.4% and 9.7% a year earlier  . Q3 operating income...",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "11.4%",
+        "snippet": "...10.8%; Q1 FY2026 16.7% (year-ago 11.0%, better); Q2 FY2026 10.2% (year-ago 11.8%, worse); YTD 13.3% vs 11.4% (better); trend deteriorating"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "12.1%",
+      "value": 12.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...of sales is a 3.7% margin (derived: 1.6 / 43.1)  .  Q3 growth of 12.1% understates the run rate. The Prime Day event...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "12%",
+        "snippet": "• North America segment sales increased 12% year-over-year to $104.1 billion."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "16%",
+      "value": 16.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": ".... Adding that back gives an illustrative underlying growth of about 16% (derived: 12.1% + 4.0 percentage points). Q2...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "16%",
+        "snippet": "• North America segment sales increased 16% year-over-year to $116.2 billion."
+      },
+      "has_formula": true
+    },
+    {
+      "kind": "pct",
+      "text": "12.1%",
+      "value": 12.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...back gives an illustrative underlying growth of about 16% (derived: 12.1% + 4.0 percentage points). Q2 growth of 19.6%...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "12%",
+        "snippet": "• North America segment sales increased 12% year-over-year to $104.1 billion."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "17.8",
+      "value": 17.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...37.6), 39.3% in Q2 (derived: 16.6 / 42.2) and 38.7% in Q3 (derived: 17.8 / 46.0). Consolidated operating margin rose to...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "17.8 billion",
+        "snippet": "• AWS segment operating income was $17.8 billion, compared with $11.4 billion in third quarter 2025."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "46.0",
+      "value": 46.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...39.3% in Q2 (derived: 16.6 / 42.2) and 38.7% in Q3 (derived: 17.8 / 46.0). Consolidated operating margin rose to 13.1%,...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "46.0 billion",
+        "snippet": "• AWS segment sales increased 39% year-over-year to $46.0 billion."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "1.6",
+      "value": 1.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...$1.6 billion on $43.1 billion of sales is a 3.7% margin (derived: 1.6 / 43.1)  .  Q3 growth of 12.1% understates the...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "1.6 billion",
+        "snippet": "• International segment operating income was $1.6 billion, compared with $1.2 billion in third quarter 2025."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "43.1",
+      "value": 43.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...billion on $43.1 billion of sales is a 3.7% margin (derived: 1.6 / 43.1)  .  Q3 growth of 12.1% understates the run...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "43.1 billion",
+        "snippet": "• International segment sales increased 5% year-over-year to $43.1 billion, or increased 8% excluding changes in foreign exchange rates."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "400",
+      "value": 400.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...Q2 for most large countries, and management says this cut about 400 basis points from Q3 growth  . Adding that back...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "400",
+        "snippet": "...launches for Amazon Leo, its low Earth orbit satellite network, bringing the total constellation to nearly 400 satellites in orbit—enough to begin initial satellite internet service this year."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "4.0",
+      "value": 4.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...an illustrative underlying growth of about 16% (derived: 12.1% + 4.0 percentage points). Q2 growth of 19.6% (derived:...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "4",
+        "snippet": "• Partnered with Uber to put Graviton4 chips to work on millions of daily rides and deliveries—matching riders with drivers in fractions of a second..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "167,702",
+      "value": 167702.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...Q2 growth of 19.6% (derived: net sales 200,606 / prior-year 167,702 - 1) was helped by the same shift, although the...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "167.7 billion",
+        "snippet": "• Net sales increased 20% to $200.6 billion in the second quarter, compared with $167.7 billion in second quarter 2025. Excluding the $0.1 billion favorable impact from year-over-year changes in foreign..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "271,949",
+      "value": 271949.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...million from $152,987 million at FY2025, up 77.8% (derived: 271,949 / 152,987 - 1)  .",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "271,949.0 million",
+        "snippet": "- Latest quarter (2026-09-30): cash and short-term investments $114,226.0 million, total debt $271,949.0 million, net cash -$157,723.0 million, TTM free cash flow -$37,641.0 million, cash runway at that burn 3.0 years,..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "152,987",
+      "value": 152987.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...from $152,987 million at FY2025, up 77.8% (derived: 271,949 / 152,987 - 1)  .",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "152,987.0 million",
+        "snippet": "- FY2025 (10-K): cash and short-term investments $123,029.0 million, total debt $152,987.0 million, net cash -$29,958.0 million, free cash flow $7,695.0 million, cash runway at that burn self-funded, current..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "38.7%",
+      "value": 38.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...was 37.8% (derived: 14.2 / 37.6), 39.3% (derived: 16.6 / 42.2) and 38.7% (derived: 17.8 / 46.0), above the 35% signpost...",
+      "section": "Thesis check",
+      "source": "[3] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "38.7%",
+        "snippet": "- Opex in % of revenue: FY2025 39.1%; Q1 FY2026 38.7% (year-ago n/a, n/a); Q2 FY2026 39.3% (year-ago 41.1%, better); trend stable"
+      },
+      "has_formula": true
+    },
+    {
+      "kind": "pct",
+      "text": "40%",
+      "value": 40.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...signpost in every quarter  . Management projects AWS growth above 40% in 2027 and 2028  . T2: Capex peaks and free...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "40%",
+        "snippet": "...Amazon. “In Stores, we again set record delivery speeds for Prime members in the first half of the year—over 40% more items delivered same-day or overnight, with Grocery and Everyday Essentials growing meaningfully faster..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "11.4%",
+      "value": 11.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...27.5 / net sales 200.6) in Q2 and 13.9% in Q3, against 11.8%, 11.4% and 9.7% a year earlier  . Net margin of 16.7%...",
+      "section": "Thesis check",
+      "source": "[3] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "11.4%",
+        "snippet": "...10.8%; Q1 FY2026 16.7% (year-ago 11.0%, better); Q2 FY2026 10.2% (year-ago 11.8%, worse); YTD 13.3% vs 11.4% (better); trend deteriorating"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "9.7%",
+      "value": 9.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": ".../ net sales 200.6) in Q2 and 13.9% in Q3, against 11.8%, 11.4% and 9.7% a year earlier  . Net margin of 16.7% (Q1) and...",
+      "section": "Thesis check",
+      "source": "[3] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "9.7%",
+        "snippet": "- Operating margin: FY2025 11.2%; Q1 FY2026 13.1% (year-ago 11.8%, better); Q2 FY2026 13.9% (year-ago 9.7%, better); YTD 13.5% vs 10.7% (better); trend stable"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "16.6",
+      "value": 16.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...operating margin was 37.8% (derived: 14.2 / 37.6), 39.3% (derived: 16.6 / 42.2) and 38.7% (derived: 17.8 / 46.0), above...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "16.6 billion",
+        "snippet": "• AWS segment operating income was $16.6 billion, compared with $10.2 billion in second quarter 2025."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "42.2",
+      "value": 42.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...margin was 37.8% (derived: 14.2 / 37.6), 39.3% (derived: 16.6 / 42.2) and 38.7% (derived: 17.8 / 46.0), above the 35%...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "42.2 billion",
+        "snippet": "• International segment sales increased 15% year-over-year to $42.2 billion."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "17.8",
+      "value": 17.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...14.2 / 37.6), 39.3% (derived: 16.6 / 42.2) and 38.7% (derived: 17.8 / 46.0), above the 35% signpost in every quarter...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "17.8 billion",
+        "snippet": "• AWS segment operating income was $17.8 billion, compared with $11.4 billion in third quarter 2025."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "46.0",
+      "value": 46.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": ".../ 37.6), 39.3% (derived: 16.6 / 42.2) and 38.7% (derived: 17.8 / 46.0), above the 35% signpost in every quarter  ....",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "46.0 billion",
+        "snippet": "• AWS segment sales increased 39% year-over-year to $46.0 billion."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "200,606",
+      "value": 200606.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...grew 17% in Q1 to $181.5 billion (15% ex-FX), 19.6% in Q2 (derived: 200,606 / 167,702 - 1) and 12% in Q3 to $201.9 billion...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "200.6 billion",
+        "snippet": "• Net sales increased 20% to $200.6 billion in the second quarter, compared with $167.7 billion in second quarter 2025. Excluding the $0.1 billion..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "167,702",
+      "value": 167702.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...Q1 to $181.5 billion (15% ex-FX), 19.6% in Q2 (derived: 200,606 / 167,702 - 1) and 12% in Q3 to $201.9 billion  . Q2...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "167.7 billion",
+        "snippet": "• Net sales increased 20% to $200.6 billion in the second quarter, compared with $167.7 billion in second quarter 2025. Excluding the $0.1 billion favorable impact from year-over-year changes in foreign..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "400",
+      "value": 400.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...the milestone, and management says the Prime Day shift cost about 400 basis points of Q3 growth  . The reverse DCF...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "400",
+        "snippet": "...launches for Amazon Leo, its low Earth orbit satellite network, bringing the total constellation to nearly 400 satellites in orbit—enough to begin initial satellite internet service this year."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "40%",
+      "value": 40.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...and meaningfully in 2027  , and Jassy projects AWS growth above 40% in 2027 and 2028  . What to watch: trailing free...",
+      "section": "Outlook",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "40%",
+        "snippet": "...Amazon. “In Stores, we again set record delivery speeds for Prime members in the first half of the year—over 40% more items delivered same-day or overnight, with Grocery and Everyday Essentials growing meaningfully faster..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "38.7%",
+      "value": 38.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...capex figure, whether the AWS margin holds near its Q3 level of 38.7% (derived: 17.8 / 46.0), and whether reported...",
+      "section": "Outlook",
+      "source": "[3] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "38.7%",
+        "snippet": "- Opex in % of revenue: FY2025 39.1%; Q1 FY2026 38.7% (year-ago n/a, n/a); Q2 FY2026 39.3% (year-ago 41.1%, better); trend stable"
+      },
+      "has_formula": true
+    },
+    {
+      "kind": "pct",
+      "text": "11.4%",
+      "value": 11.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "Operating margin: 13.1% vs 11.8%, 13.7% vs 11.4%. Cash capital expenditures: $43.2 billion vs...",
+      "section": "Company KPIs",
+      "source": "[3] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "11.4%",
+        "snippet": "...10.8%; Q1 FY2026 16.7% (year-ago 11.0%, better); Q2 FY2026 10.2% (year-ago 11.8%, worse); YTD 13.3% vs 11.4% (better); trend deteriorating"
+      }
+    }
+  ],
+  "total_claims": 186,
+  "matched": 184,
+  "match_rate": 0.989,
+  "by_kind": {
+    "money": {
+      "total": 75,
+      "matched": 75,
+      "context_matched": 75
+    },
+    "pct": {
+      "total": 67,
+      "matched": 65,
+      "context_matched": 53
+    },
+    "plain": {
+      "total": 42,
+      "matched": 42,
+      "context_matched": 25
+    },
+    "multiple": {
+      "total": 2,
+      "matched": 2,
+      "context_matched": 2
+    }
+  },
+  "by_source": {
+    "[1] Earnings releases": 106,
+    "[2] Forms 10-Q": 24,
+    "[3] Yahoo Finance": 44,
+    "[4] Annual report and thesis log": 1,
+    "Calculated from sourced figures (formula checked)": 9
+  },
+  "derivations": [
+    {
+      "claim": "37.8%",
+      "formula": "AWS operating income 14.2 / AWS sales 37.6",
+      "computed": 37.77,
+      "ok": true,
+      "note": "",
+      "section": "Results and drivers",
+      "inputs_found": true
+    },
+    {
+      "claim": "39.3%",
+      "formula": "16.6 / 42.2",
+      "computed": 39.34,
+      "ok": true,
+      "note": "",
+      "section": "Results and drivers",
+      "inputs_found": true
+    },
+    {
+      "claim": "38.7%",
+      "formula": "17.8 / 46.0",
+      "computed": 38.7,
+      "ok": true,
+      "note": "",
+      "section": "Results and drivers",
+      "inputs_found": true
+    },
+    {
+      "claim": "3.7%",
+      "formula": "1.6 / 43.1",
+      "computed": 3.71,
+      "ok": true,
+      "note": "",
+      "section": "Results and drivers",
+      "inputs_found": true
+    },
+    {
+      "claim": "16%",
+      "formula": "12.1% + 4.0 percentage points",
+      "computed": 16.1,
+      "ok": true,
+      "note": "",
+      "section": "Results and drivers",
+      "inputs_found": true
+    },
+    {
+      "claim": "19.6%",
+      "formula": "net sales 200,606 / prior-year 167,702 - 1",
+      "computed": 19.62,
+      "ok": true,
+      "note": "",
+      "section": "Results and drivers",
+      "inputs_found": true
+    },
+    {
+      "claim": "77.8%",
+      "formula": "271,949 / 152,987 - 1",
+      "computed": 77.76,
+      "ok": true,
+      "note": "",
+      "section": "Results and drivers",
+      "inputs_found": true
+    },
+    {
+      "claim": "37.8%",
+      "formula": "14.2 / 37.6",
+      "computed": 37.77,
+      "ok": true,
+      "note": "",
+      "section": "Thesis check",
+      "inputs_found": true
+    },
+    {
+      "claim": "39.3%",
+      "formula": "16.6 / 42.2",
+      "computed": 39.34,
+      "ok": true,
+      "note": "",
+      "section": "Thesis check",
+      "inputs_found": true
+    },
+    {
+      "claim": "38.7%",
+      "formula": "17.8 / 46.0",
+      "computed": 38.7,
+      "ok": true,
+      "note": "",
+      "section": "Thesis check",
+      "inputs_found": true
+    },
+    {
+      "claim": "19.6%",
+      "formula": "200,606 / 167,702 - 1",
+      "computed": 19.62,
+      "ok": true,
+      "note": "",
+      "section": "Thesis check",
+      "inputs_found": true
+    },
+    {
+      "claim": "13.7%",
+      "formula": "operating income 27.5 / net sales 200.6",
+      "computed": 13.71,
+      "ok": true,
+      "note": "",
+      "section": "Thesis check",
+      "inputs_found": true
+    },
+    {
+      "claim": "31.2%",
+      "formula": "net income 62.6 / net sales 200.6",
+      "computed": 31.21,
+      "ok": true,
+      "note": "",
+      "section": "Thesis check",
+      "inputs_found": true
+    },
+    {
+      "claim": "77.8%",
+      "formula": "271,949 / 152,987 - 1",
+      "computed": 77.76,
+      "ok": true,
+      "note": "",
+      "section": "Risk update",
+      "inputs_found": true
+    },
+    {
+      "claim": "38.7%",
+      "formula": "17.8 / 46.0",
+      "computed": 38.7,
+      "ok": true,
+      "note": "",
+      "section": "Outlook",
+      "inputs_found": true
+    }
+  ],
+  "derived_summary": {
+    "formulas": 15,
+    "correct": 15,
+    "wrong": 0,
+    "unreadable": 0,
+    "inputs_missing": 0,
+    "accepted_by_formula": 9,
+    "unsourced_without_formula": 2
+  },
+  "unmatched": [
+    {
+      "kind": "pct",
+      "text": "13.7%",
+      "value": 13.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...17.8 / 46.0). Consolidated operating margin rose to 13.1%, 13.7% and 13.9% from 11.8%, 11.4% and 9.7% a year...",
+      "section": "Results and drivers",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "13.7%",
+      "value": 13.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "Operating margin: 13.1% vs 11.8%, 13.7% vs 11.4%. Cash capital expenditures: $43.2...",
+      "section": "Company KPIs",
+      "source": null,
+      "context_ok": null
+    }
+  ],
+  "name_issues": [],
+  "claims": [
+    {
+      "kind": "money",
+      "text": "$42.4 billion",
+      "value": 42.4,
+      "unit": "billion",
+      "money_mn": 42400.0,
+      "decimals": 1,
+      "context": "...margin hit a record 13.9%, but trailing free cash flow is a $42.4 billion outflow and the capex-recovery thesis stays...",
+      "section": "Headline",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "42.4 billion",
+        "snippet": "• Free cash flow decreased to an outflow of $42.4 billion for the trailing twelve months, driven primarily by a year-over-year increase of $94.8 billion in purchases..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "39.3%",
+      "value": 39.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "AWS growth rose to 39.3% and operating margin hit a record 13.9%, but...",
+      "section": "Headline",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "aws",
+          "operating"
+        ],
+        "hl": "39.3%",
+        "snippet": "AWS net sales increased 39.3%—its fastest growth in nearly five years—to a $184 billion annualized revenue run rate"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "13.9%",
+      "value": 13.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "AWS growth rose to 39.3% and operating margin hit a record 13.9%, but trailing free cash flow is a $42.4 billion...",
+      "section": "Headline",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "operating"
+        ],
+        "hl": "13.9%",
+        "snippet": "Operating income was $28.1 billion and operating margin was 13.9%—Amazon’s highest operating margin ever"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$1.2 billion",
+      "value": 1.2,
+      "unit": "billion",
+      "money_mn": 1200.0,
+      "decimals": 1,
+      "context": "...moved the other way. Trailing-twelve-month free cash flow fell from $1.2 billion at Q1 to an outflow of $42.4 billion at Q3, as...",
+      "section": "Summary",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "1.2 billion",
+        "snippet": "• Free cash flow decreased to $1.2 billion for the trailing twelve months, driven primarily by a year-over-year increase of $59.3 billion in purchases..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$42.4 billion",
+      "value": 42.4,
+      "unit": "billion",
+      "money_mn": 42400.0,
+      "decimals": 1,
+      "context": "...free cash flow fell from $1.2 billion at Q1 to an outflow of $42.4 billion at Q3, as cash capex rose to $75.9 billion in Q3...",
+      "section": "Summary",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "42.4 billion",
+        "snippet": "• Free cash flow decreased to an outflow of $42.4 billion for the trailing twelve months, driven primarily by a year-over-year increase of $94.8 billion in purchases..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$75.9 billion",
+      "value": 75.9,
+      "unit": "billion",
+      "money_mn": 75900.0,
+      "decimals": 1,
+      "context": "...at Q1 to an outflow of $42.4 billion at Q3, as cash capex rose to $75.9 billion in Q3 from $34.2 billion a year earlier  ....",
+      "section": "Summary",
+      "source": "[2] Forms 10-Q",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Forms 10-Q",
+        "origin": null,
+        "hl": "75.9 billion",
+        "snippet": "...of marketable securities and cash capital expenditures. Cash capital expenditures were $34.2 billion and $75.9 billion during Q3 2025 and Q3 2026, and $89.9 billion and $172.2 billion for the nine months ended September 30,..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$34.2 billion",
+      "value": 34.2,
+      "unit": "billion",
+      "money_mn": 34200.0,
+      "decimals": 1,
+      "context": "...$42.4 billion at Q3, as cash capex rose to $75.9 billion in Q3 from $34.2 billion a year earlier  . Reported net income is...",
+      "section": "Summary",
+      "source": "[2] Forms 10-Q",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Forms 10-Q",
+        "origin": null,
+        "hl": "34.2 billion",
+        "snippet": "...and maturities of marketable securities and cash capital expenditures. Cash capital expenditures were $34.2 billion and $75.9 billion during Q3 2025 and Q3 2026, and $89.9 billion and $172.2 billion for the nine months ended..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "-$157,723 million",
+      "value": 157723.0,
+      "unit": "million",
+      "money_mn": 157723.0,
+      "decimals": 0,
+      "context": "...operating margins above 10% in every quarter  . Net cash moved to -$157,723 million from -$29,958 million at FY2025  . Consensus...",
+      "section": "Summary",
+      "source": "[3] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "157,723.0)",
+        "snippet": "- Net cash (debt): FY2025 (29,958.0); Q1 FY2026 (66,799.0) (year-ago n/a, n/a); Q2 FY2026 (157,723.0) (year-ago (41,222.0), worse); trend deteriorating"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "-$29,958 million",
+      "value": 29958.0,
+      "unit": "million",
+      "money_mn": 29958.0,
+      "decimals": 0,
+      "context": "...10% in every quarter  . Net cash moved to -$157,723 million from -$29,958 million at FY2025  . Consensus FY2026 EPS of $12.80 is...",
+      "section": "Summary",
+      "source": "[3] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "29,958.0)",
+        "snippet": "- Net cash (debt): FY2025 (29,958.0); Q1 FY2026 (66,799.0) (year-ago n/a, n/a); Q2 FY2026 (157,723.0) (year-ago (41,222.0), worse); trend..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$12.80",
+      "value": 12.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...million from -$29,958 million at FY2025  . Consensus FY2026 EPS of $12.80 is down 0.9% over 90 days  . The reverse DCF...",
+      "section": "Summary",
+      "source": "[3] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "12.80",
+        "snippet": "...$829,231.8 million (range $824,285.0 million to $837,435.0 million, 57 analysts), growth +15.7%; EPS $12.80 (range $12.04 to $13.08); forward P/E 20.1x; EV/Sales 3.5x"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "28%",
+      "value": 28.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "Across Q1 to Q3 FY2026, AWS sales growth rose from 28% to 39.3% and operating margin reached a record...",
+      "section": "Summary",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "aws",
+          "operating",
+          "revenue"
+        ],
+        "hl": "28%",
+        "snippet": "• AWS segment sales increased 28% year-over-year to $37.6 billion."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "39.3%",
+      "value": 39.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "Across Q1 to Q3 FY2026, AWS sales growth rose from 28% to 39.3% and operating margin reached a record 13.9% in...",
+      "section": "Summary",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "aws",
+          "operating",
+          "revenue"
+        ],
+        "hl": "39.3%",
+        "snippet": "AWS net sales increased 39.3%—its fastest growth in nearly five years—to a $184 billion annualized revenue run rate"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "13.9%",
+      "value": 13.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...growth rose from 28% to 39.3% and operating margin reached a record 13.9% in Q3  . Free cash flow moved the other way....",
+      "section": "Summary",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "operating"
+        ],
+        "hl": "13.9%",
+        "snippet": "Operating income was $28.1 billion and operating margin was 13.9%—Amazon’s highest operating margin ever"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "12.1%",
+      "value": 12.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...in 2027  . T3 (above-trend growth) is intact; Q3 growth of 12.1% was held down by a Prime Day shift of about 400...",
+      "section": "Summary",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "12%",
+        "snippet": "• North America segment sales increased 12% year-over-year to $104.1 billion."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "10%",
+      "value": 10.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...and legal costs) is intact, with operating margins above 10% in every quarter  . Net cash moved to -$157,723...",
+      "section": "Summary",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "operating",
+          "margin"
+        ],
+        "hl": "9.7%",
+        "snippet": "- Operating margin: FY2025 11.2%; Q1 FY2026 13.1% (year-ago 11.8%, better); Q2 FY2026 13.9% (year-ago 9.7%, better); YTD 13.5% vs 10.7% (better); trend stable"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "0.9%",
+      "value": 0.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...million at FY2025  . Consensus FY2026 EPS of $12.80 is down 0.9% over 90 days  . The reverse DCF needs 19.0%...",
+      "section": "Summary",
+      "source": "[2] Forms 10-Q",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "days"
+        ],
+        "hl": "0.9%",
+        "snippet": "...consensus current fiscal year: $12.80 today, $12.80 30 days ago, $12.92 90 days ago, change vs 90 days ago -0.9%; analysts raising/cutting in last 30 days: 14/36"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "19.0%",
+      "value": 19.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...EPS of $12.80 is down 0.9% over 90 days  . The reverse DCF needs 19.0% revenue growth for ten years, above consensus of...",
+      "section": "Summary",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": "19.0%",
+        "snippet": "- The current enterprise value of $2,942,775.1 million implies revenue growth of 19.0% per year for 10 years (FY2025 revenue $716,924.0 million -> about $4,086,812.6 million in FY2035), assuming..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "15.7%",
+      "value": 15.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...DCF needs 19.0% revenue growth for ten years, above consensus of 15.7%  .",
+      "section": "Summary",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": "15.7%",
+        "snippet": "- FY2026E: revenue $829,231.8 million (range $824,285.0 million to $837,435.0 million, 57 analysts), growth +15.7%; EPS $12.80 (range $12.04 to $13.08); forward P/E 20.1x; EV/Sales 3.5x"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "400",
+      "value": 400.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...Q3 growth of 12.1% was held down by a Prime Day shift of about 400 basis points  . T4 (regulatory and legal costs)...",
+      "section": "Summary",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "400",
+        "snippet": "...launches for Amazon Leo, its low Earth orbit satellite network, bringing the total constellation to nearly 400 satellites in orbit—enough to begin initial satellite internet service this year."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "90",
+      "value": 90.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...at FY2025  . Consensus FY2026 EPS of $12.80 is down 0.9% over 90 days  . The reverse DCF needs 19.0% revenue...",
+      "section": "Summary",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "consensu",
+          "days",
+          "pershare"
+        ],
+        "hl": "90",
+        "snippet": "- EPS consensus current fiscal year: $12.80 today, $12.80 30 days ago, $12.92 90 days ago, change vs 90 days ago -0.9%; analysts raising/cutting in last 30 days: 14/36"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$43.2 billion",
+      "value": 43.2,
+      "unit": "billion",
+      "money_mn": 43200.0,
+      "decimals": 1,
+      "context": "Cash flow is the main problem. Cash capex rose to $43.2 billion in Q1 from $24.3 billion a year earlier, to...",
+      "section": "Results and drivers",
+      "source": "[2] Forms 10-Q",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Forms 10-Q",
+        "origin": null,
+        "hl": "43.2 billion",
+        "snippet": "...of marketable securities and cash capital expenditures. Cash capital expenditures were $24.3 billion and $43.2 billion during Q1 2025 and Q1 2026, which primarily reflect investments in technology infrastructure (the majority..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$24.3 billion",
+      "value": 24.3,
+      "unit": "billion",
+      "money_mn": 24300.0,
+      "decimals": 1,
+      "context": "...is the main problem. Cash capex rose to $43.2 billion in Q1 from $24.3 billion a year earlier, to $53.1 billion in Q2 from...",
+      "section": "Results and drivers",
+      "source": "[2] Forms 10-Q",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Forms 10-Q",
+        "origin": null,
+        "hl": "24.3 billion",
+        "snippet": "...and maturities of marketable securities and cash capital expenditures. Cash capital expenditures were $24.3 billion and $43.2 billion during Q1 2025 and Q1 2026, which primarily reflect investments in technology..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$53.1 billion",
+      "value": 53.1,
+      "unit": "billion",
+      "money_mn": 53100.0,
+      "decimals": 1,
+      "context": "...rose to $43.2 billion in Q1 from $24.3 billion a year earlier, to $53.1 billion in Q2 from $31.4 billion, and to $75.9 billion...",
+      "section": "Results and drivers",
+      "source": "[2] Forms 10-Q",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Forms 10-Q",
+        "origin": null,
+        "hl": "53.1 billion",
+        "snippet": "...of marketable securities and cash capital expenditures. Cash capital expenditures were $31.4 billion and $53.1 billion during Q2 2025 and Q2 2026, and $55.6 billion and $96.3 billion for the six months ended June 30, 2025 and..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$31.4 billion",
+      "value": 31.4,
+      "unit": "billion",
+      "money_mn": 31400.0,
+      "decimals": 1,
+      "context": "...Q1 from $24.3 billion a year earlier, to $53.1 billion in Q2 from $31.4 billion, and to $75.9 billion in Q3 from $34.2 billion...",
+      "section": "Results and drivers",
+      "source": "[2] Forms 10-Q",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Forms 10-Q",
+        "origin": null,
+        "hl": "31.4 billion",
+        "snippet": "...and maturities of marketable securities and cash capital expenditures. Cash capital expenditures were $31.4 billion and $53.1 billion during Q2 2025 and Q2 2026, and $55.6 billion and $96.3 billion for the six months ended..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$75.9 billion",
+      "value": 75.9,
+      "unit": "billion",
+      "money_mn": 75900.0,
+      "decimals": 1,
+      "context": "...a year earlier, to $53.1 billion in Q2 from $31.4 billion, and to $75.9 billion in Q3 from $34.2 billion  . Trailing-twelve-month...",
+      "section": "Results and drivers",
+      "source": "[2] Forms 10-Q",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Forms 10-Q",
+        "origin": null,
+        "hl": "75.9 billion",
+        "snippet": "...of marketable securities and cash capital expenditures. Cash capital expenditures were $34.2 billion and $75.9 billion during Q3 2025 and Q3 2026, and $89.9 billion and $172.2 billion for the nine months ended September 30,..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$34.2 billion",
+      "value": 34.2,
+      "unit": "billion",
+      "money_mn": 34200.0,
+      "decimals": 1,
+      "context": "...billion in Q2 from $31.4 billion, and to $75.9 billion in Q3 from $34.2 billion  . Trailing-twelve-month free cash flow went...",
+      "section": "Results and drivers",
+      "source": "[2] Forms 10-Q",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Forms 10-Q",
+        "origin": null,
+        "hl": "34.2 billion",
+        "snippet": "...and maturities of marketable securities and cash capital expenditures. Cash capital expenditures were $34.2 billion and $75.9 billion during Q3 2025 and Q3 2026, and $89.9 billion and $172.2 billion for the nine months ended..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$1.2 billion",
+      "value": 1.2,
+      "unit": "billion",
+      "money_mn": 1200.0,
+      "decimals": 1,
+      "context": "...$34.2 billion  . Trailing-twelve-month free cash flow went from $1.2 billion at Q1 to an outflow of $7.6 billion at Q2 and...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "1.2 billion",
+        "snippet": "• Free cash flow decreased to $1.2 billion for the trailing twelve months, driven primarily by a year-over-year increase of $59.3 billion in purchases..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$7.6 billion",
+      "value": 7.6,
+      "unit": "billion",
+      "money_mn": 7600.0,
+      "decimals": 1,
+      "context": "...free cash flow went from $1.2 billion at Q1 to an outflow of $7.6 billion at Q2 and $42.4 billion at Q3, against $14.8...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "7.6 billion",
+        "snippet": "• Free cash flow decreased to an outflow of $7.6 billion for the trailing twelve months, driven primarily by a year-over-year increase of $66.1 billion in purchases..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$42.4 billion",
+      "value": 42.4,
+      "unit": "billion",
+      "money_mn": 42400.0,
+      "decimals": 1,
+      "context": "...from $1.2 billion at Q1 to an outflow of $7.6 billion at Q2 and $42.4 billion at Q3, against $14.8 billion of inflow a year...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "42.4 billion",
+        "snippet": "• Free cash flow decreased to an outflow of $42.4 billion for the trailing twelve months, driven primarily by a year-over-year increase of $94.8 billion in purchases..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$14.8 billion",
+      "value": 14.8,
+      "unit": "billion",
+      "money_mn": 14800.0,
+      "decimals": 1,
+      "context": "...an outflow of $7.6 billion at Q2 and $42.4 billion at Q3, against $14.8 billion of inflow a year earlier in Q3  . Management...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "14.8 billion",
+        "snippet": "...primarily reflects investments in artificial intelligence. This compares to free cash flow inflow of $14.8 billion for the trailing twelve months ended September 30, 2025."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$94.8 billion",
+      "value": 94.8,
+      "unit": "billion",
+      "money_mn": 94800.0,
+      "decimals": 1,
+      "context": "...to AI infrastructure; purchases of property and equipment were up $94.8 billion year over year on a trailing basis in Q3  ....",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "94.8 billion",
+        "snippet": "...outflow of $42.4 billion for the trailing twelve months, driven primarily by a year-over-year increase of $94.8 billion in purchases of property and equipment, net of proceeds from sales and incentives. This increase primarily..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$168.3 billion",
+      "value": 168.3,
+      "unit": "billion",
+      "money_mn": 168300.0,
+      "decimals": 1,
+      "context": "...year on a trailing basis in Q3  . Operating cash flow rose 29% to $168.3 billion trailing  , so the shortfall comes from...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "168.3 billion",
+        "snippet": "• Operating cash flow increased 29% to $168.3 billion for the trailing twelve months, compared with $130.7 billion for the trailing twelve months ended September..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$16.8 billion",
+      "value": 16.8,
+      "unit": "billion",
+      "money_mn": 16800.0,
+      "decimals": 1,
+      "context": "...weaker operations. Net income is not a clean signal. Q1 included $16.8 billion of pre-tax Anthropic gains  , Q2 included $53.4...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "16.8 billion",
+        "snippet": "• First quarter 2026 net income includes pre-tax gains of $16.8 billion included in non-operating income from our investments in Anthropic."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$53.4 billion",
+      "value": 53.4,
+      "unit": "billion",
+      "money_mn": 53400.0,
+      "decimals": 1,
+      "context": "...Q1 included $16.8 billion of pre-tax Anthropic gains  , Q2 included $53.4 billion of non-operating income  , and Q3 net income...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "53.4 billion",
+        "snippet": "• Second quarter 2026 net income includes non-operating pre-tax other income of $53.4 billion, primarily from our investments in Anthropic."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$20.7 billion",
+      "value": 20.7,
+      "unit": "billion",
+      "money_mn": 20700.0,
+      "decimals": 1,
+      "context": "...$53.4 billion of non-operating income  , and Q3 net income fell to $20.7 billion ($1.89 per diluted share) from $21.2 billion...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "20.7 billion",
+        "snippet": "• Net income decreased to $20.7 billion in the third quarter, or $1.89 per diluted share, compared with $21.2 billion, or $1.95 per diluted share,..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$1.89",
+      "value": 1.89,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...of non-operating income  , and Q3 net income fell to $20.7 billion ($1.89 per diluted share) from $21.2 billion because a...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "1.89",
+        "snippet": "• Net income decreased to $20.7 billion in the third quarter, or $1.89 per diluted share, compared with $21.2 billion, or $1.95 per diluted share, in third quarter 2025. This..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$21.2 billion",
+      "value": 21.2,
+      "unit": "billion",
+      "money_mn": 21200.0,
+      "decimals": 1,
+      "context": "...Q3 net income fell to $20.7 billion ($1.89 per diluted share) from $21.2 billion because a $9.5 billion Anthropic gain in the...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "21.2 billion",
+        "snippet": "• Net income decreased to $20.7 billion in the third quarter, or $1.89 per diluted share, compared with $21.2 billion, or $1.95 per diluted share, in third quarter 2025. This decrease is driven primarily by pre-tax gains of..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$9.5 billion",
+      "value": 9.5,
+      "unit": "billion",
+      "money_mn": 9500.0,
+      "decimals": 1,
+      "context": "...billion ($1.89 per diluted share) from $21.2 billion because a $9.5 billion Anthropic gain in the year-ago quarter did not...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "9.5 billion",
+        "snippet": "...or $1.95 per diluted share, in third quarter 2025. This decrease is driven primarily by pre-tax gains of $9.5 billion in third quarter 2025 included in non-operating income (expense) from our investments in Anthropic."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$1.96",
+      "value": 1.96,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...in the year-ago quarter did not recur  . Q3 EPS was 3.5% below the $1.96 consensus estimate  .  Operating performance...",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "1.96",
+        "snippet": "- Quarter ending 2026-09-30: EPS $1.89 vs estimate $1.96 (surprise -3.5%)"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$37.6 billion",
+      "value": 37.6,
+      "unit": "billion",
+      "money_mn": 37600.0,
+      "decimals": 1,
+      "context": "....  Operating performance strengthened. AWS sales grew 28% in Q1 to $37.6 billion, 37% in Q2 to $42.2 billion and 39.3% in Q3 to...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "37.6 billion",
+        "snippet": "• AWS segment sales increased 28% year-over-year to $37.6 billion."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$42.2 billion",
+      "value": 42.2,
+      "unit": "billion",
+      "money_mn": 42200.0,
+      "decimals": 1,
+      "context": "...AWS sales grew 28% in Q1 to $37.6 billion, 37% in Q2 to $42.2 billion and 39.3% in Q3 to $46.0 billion  . AWS...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "42.2 billion",
+        "snippet": "• International segment sales increased 15% year-over-year to $42.2 billion."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$46.0 billion",
+      "value": 46.0,
+      "unit": "billion",
+      "money_mn": 46000.0,
+      "decimals": 1,
+      "context": "...Q1 to $37.6 billion, 37% in Q2 to $42.2 billion and 39.3% in Q3 to $46.0 billion  . AWS operating income was $14.2 billion, $16.6...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "46.0 billion",
+        "snippet": "• AWS segment sales increased 39% year-over-year to $46.0 billion."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$14.2 billion",
+      "value": 14.2,
+      "unit": "billion",
+      "money_mn": 14200.0,
+      "decimals": 1,
+      "context": "...and 39.3% in Q3 to $46.0 billion  . AWS operating income was $14.2 billion, $16.6 billion and $17.8 billion, against $11.4...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "14.2 billion",
+        "snippet": "• AWS segment operating income was $14.2 billion, compared with $11.5 billion in first quarter 2025."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$16.6 billion",
+      "value": 16.6,
+      "unit": "billion",
+      "money_mn": 16600.0,
+      "decimals": 1,
+      "context": "...in Q3 to $46.0 billion  . AWS operating income was $14.2 billion, $16.6 billion and $17.8 billion, against $11.4 billion in the...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "16.6 billion",
+        "snippet": "• AWS segment operating income was $16.6 billion, compared with $10.2 billion in second quarter 2025."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$17.8 billion",
+      "value": 17.8,
+      "unit": "billion",
+      "money_mn": 17800.0,
+      "decimals": 1,
+      "context": ".... AWS operating income was $14.2 billion, $16.6 billion and $17.8 billion, against $11.4 billion in the year-ago Q3  . The...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "17.8 billion",
+        "snippet": "• AWS segment operating income was $17.8 billion, compared with $11.4 billion in third quarter 2025."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$11.4 billion",
+      "value": 11.4,
+      "unit": "billion",
+      "money_mn": 11400.0,
+      "decimals": 1,
+      "context": "...income was $14.2 billion, $16.6 billion and $17.8 billion, against $11.4 billion in the year-ago Q3  . The AWS margin was 37.8%...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "11.4 billion",
+        "snippet": "• AWS segment operating income was $17.8 billion, compared with $11.4 billion in third quarter 2025."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$28.1 billion",
+      "value": 28.1,
+      "unit": "billion",
+      "money_mn": 28100.0,
+      "decimals": 1,
+      "context": "...11.8%, 11.4% and 9.7% a year earlier  . Q3 operating income was $28.1 billion, and North America operating income rose to $8.7...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "28.1 billion",
+        "snippet": "Operating income was $28.1 billion and operating margin was 13.9%—Amazon’s highest operating margin ever"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$8.7 billion",
+      "value": 8.7,
+      "unit": "billion",
+      "money_mn": 8700.0,
+      "decimals": 1,
+      "context": "...was $28.1 billion, and North America operating income rose to $8.7 billion from $4.8 billion  . International is still...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "8.7 billion",
+        "snippet": "• North America segment operating income was $8.7 billion, compared with $4.8 billion in third quarter 2025."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$4.8 billion",
+      "value": 4.8,
+      "unit": "billion",
+      "money_mn": 4800.0,
+      "decimals": 1,
+      "context": "...and North America operating income rose to $8.7 billion from $4.8 billion  . International is still thin: Q3 operating...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "4.8 billion",
+        "snippet": "• North America segment operating income was $8.7 billion, compared with $4.8 billion in third quarter 2025."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$1.6 billion",
+      "value": 1.6,
+      "unit": "billion",
+      "money_mn": 1600.0,
+      "decimals": 1,
+      "context": "...$4.8 billion  . International is still thin: Q3 operating income of $1.6 billion on $43.1 billion of sales is a 3.7% margin...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "1.6 billion",
+        "snippet": "• International segment operating income was $1.6 billion, compared with $1.2 billion in third quarter 2025."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$43.1 billion",
+      "value": 43.1,
+      "unit": "billion",
+      "money_mn": 43100.0,
+      "decimals": 1,
+      "context": "...International is still thin: Q3 operating income of $1.6 billion on $43.1 billion of sales is a 3.7% margin (derived: 1.6 / 43.1)...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "43.1 billion",
+        "snippet": "• International segment sales increased 5% year-over-year to $43.1 billion, or increased 8% excluding changes in foreign exchange rates."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$271,949 million",
+      "value": 271949.0,
+      "unit": "million",
+      "money_mn": 271949.0,
+      "decimals": 0,
+      "context": "...31 and the current ratio slipped to 0.99x  . Total debt rose to $271,949 million from $152,987 million at FY2025, up 77.8%...",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "271,949.0 million",
+        "snippet": "- Latest quarter (2026-09-30): cash and short-term investments $114,226.0 million, total debt $271,949.0 million, net cash -$157,723.0 million, TTM free cash flow -$37,641.0 million, cash runway at that burn 3.0 years,..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$152,987 million",
+      "value": 152987.0,
+      "unit": "million",
+      "money_mn": 152987.0,
+      "decimals": 0,
+      "context": "...ratio slipped to 0.99x  . Total debt rose to $271,949 million from $152,987 million at FY2025, up 77.8% (derived: 271,949 / 152,987...",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "152,987.0 million",
+        "snippet": "- FY2025 (10-K): cash and short-term investments $123,029.0 million, total debt $152,987.0 million, net cash -$29,958.0 million, free cash flow $7,695.0 million, cash runway at that burn self-funded, current..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "29%",
+      "value": 29.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...over year on a trailing basis in Q3  . Operating cash flow rose 29% to $168.3 billion trailing  , so the shortfall...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "cashflow",
+          "operating"
+        ],
+        "hl": "29%",
+        "snippet": "• Operating cash flow increased 29% to $168.3 billion for the trailing twelve months, compared with $130.7 billion for the trailing twelve..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "3.5%",
+      "value": 3.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...Anthropic gain in the year-ago quarter did not recur  . Q3 EPS was 3.5% below the $1.96 consensus estimate  .  Operating...",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "estimate",
+          "pershare"
+        ],
+        "hl": "3.5%",
+        "snippet": "- Quarter ending 2026-09-30: EPS $1.89 vs estimate $1.96 (surprise -3.5%)"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "28%",
+      "value": 28.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...estimate  .  Operating performance strengthened. AWS sales grew 28% in Q1 to $37.6 billion, 37% in Q2 to $42.2...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "aws",
+          "revenue"
+        ],
+        "hl": "28%",
+        "snippet": "• AWS segment sales increased 28% year-over-year to $37.6 billion."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "37%",
+      "value": 37.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...strengthened. AWS sales grew 28% in Q1 to $37.6 billion, 37% in Q2 to $42.2 billion and 39.3% in Q3 to $46.0...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "aws",
+          "revenue"
+        ],
+        "hl": "37%",
+        "snippet": "AWS net sales increased 37%—its fastest growth in 18 quarters—to a $169 billion annualized revenue run rate"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "39.3%",
+      "value": 39.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...grew 28% in Q1 to $37.6 billion, 37% in Q2 to $42.2 billion and 39.3% in Q3 to $46.0 billion  . AWS operating income...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "39.3%",
+        "snippet": "AWS net sales increased 39.3%—its fastest growth in nearly five years—to a $184 billion annualized revenue run rate"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "37.8%",
+      "value": 37.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...against $11.4 billion in the year-ago Q3  . The AWS margin was 37.8% in Q1 (derived: AWS operating income 14.2 / AWS...",
+      "section": "Results and drivers",
+      "source": "Calculated from sourced figures (formula checked)",
+      "context_ok": null,
+      "has_formula": true,
+      "derived": true
+    },
+    {
+      "kind": "pct",
+      "text": "39.3%",
+      "value": 39.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...37.8% in Q1 (derived: AWS operating income 14.2 / AWS sales 37.6), 39.3% in Q2 (derived: 16.6 / 42.2) and 38.7% in Q3...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "aws",
+          "operating",
+          "revenue"
+        ],
+        "hl": "39.3%",
+        "snippet": "AWS net sales increased 39.3%—its fastest growth in nearly five years—to a $184 billion annualized revenue run rate"
+      },
+      "has_formula": true
+    },
+    {
+      "kind": "pct",
+      "text": "38.7%",
+      "value": 38.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...14.2 / AWS sales 37.6), 39.3% in Q2 (derived: 16.6 / 42.2) and 38.7% in Q3 (derived: 17.8 / 46.0). Consolidated...",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": "38.7%",
+        "snippet": "- Opex in % of revenue: FY2025 39.1%; Q1 FY2026 38.7% (year-ago n/a, n/a); Q2 FY2026 39.3% (year-ago 41.1%, better); trend stable"
+      },
+      "has_formula": true
+    },
+    {
+      "kind": "pct",
+      "text": "13.1%",
+      "value": 13.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...in Q3 (derived: 17.8 / 46.0). Consolidated operating margin rose to 13.1%, 13.7% and 13.9% from 11.8%, 11.4% and 9.7% a...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "operating",
+          "margin"
+        ],
+        "hl": "13.1%",
+        "snippet": "- Operating margin: FY2025 11.2%; Q1 FY2026 13.1% (year-ago 11.8%, better); Q2 FY2026 13.9% (year-ago 9.7%, better); YTD 13.5% vs 10.7% (better); trend stable"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "13.7%",
+      "value": 13.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...17.8 / 46.0). Consolidated operating margin rose to 13.1%, 13.7% and 13.9% from 11.8%, 11.4% and 9.7% a year...",
+      "section": "Results and drivers",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "13.9%",
+      "value": 13.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": ".../ 46.0). Consolidated operating margin rose to 13.1%, 13.7% and 13.9% from 11.8%, 11.4% and 9.7% a year earlier  . Q3...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "operating"
+        ],
+        "hl": "13.9%",
+        "snippet": "Operating income was $28.1 billion and operating margin was 13.9%—Amazon’s highest operating margin ever"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "11.8%",
+      "value": 11.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...Consolidated operating margin rose to 13.1%, 13.7% and 13.9% from 11.8%, 11.4% and 9.7% a year earlier  . Q3 operating...",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "operating",
+          "margin"
+        ],
+        "hl": "11.8%",
+        "snippet": "- Operating margin: FY2025 11.2%; Q1 FY2026 13.1% (year-ago 11.8%, better); Q2 FY2026 13.9% (year-ago 9.7%, better); YTD 13.5% vs 10.7% (better); trend stable"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "11.4%",
+      "value": 11.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...operating margin rose to 13.1%, 13.7% and 13.9% from 11.8%, 11.4% and 9.7% a year earlier  . Q3 operating income...",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "11.4%",
+        "snippet": "...10.8%; Q1 FY2026 16.7% (year-ago 11.0%, better); Q2 FY2026 10.2% (year-ago 11.8%, worse); YTD 13.3% vs 11.4% (better); trend deteriorating"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "9.7%",
+      "value": 9.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...margin rose to 13.1%, 13.7% and 13.9% from 11.8%, 11.4% and 9.7% a year earlier  . Q3 operating income was $28.1...",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "margin"
+        ],
+        "hl": "9.7%",
+        "snippet": "- Operating margin: FY2025 11.2%; Q1 FY2026 13.1% (year-ago 11.8%, better); Q2 FY2026 13.9% (year-ago 9.7%, better); YTD 13.5% vs 10.7% (better); trend stable"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "3.7%",
+      "value": 3.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...Q3 operating income of $1.6 billion on $43.1 billion of sales is a 3.7% margin (derived: 1.6 / 43.1)  .  Q3 growth of...",
+      "section": "Results and drivers",
+      "source": "Calculated from sourced figures (formula checked)",
+      "context_ok": null,
+      "has_formula": true,
+      "derived": true
+    },
+    {
+      "kind": "pct",
+      "text": "12.1%",
+      "value": 12.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...of sales is a 3.7% margin (derived: 1.6 / 43.1)  .  Q3 growth of 12.1% understates the run rate. The Prime Day event...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "12%",
+        "snippet": "• North America segment sales increased 12% year-over-year to $104.1 billion."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "16%",
+      "value": 16.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": ".... Adding that back gives an illustrative underlying growth of about 16% (derived: 12.1% + 4.0 percentage points). Q2...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "16%",
+        "snippet": "• North America segment sales increased 16% year-over-year to $116.2 billion."
+      },
+      "has_formula": true
+    },
+    {
+      "kind": "pct",
+      "text": "12.1%",
+      "value": 12.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...back gives an illustrative underlying growth of about 16% (derived: 12.1% + 4.0 percentage points). Q2 growth of 19.6%...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "12%",
+        "snippet": "• North America segment sales increased 12% year-over-year to $104.1 billion."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "19.6%",
+      "value": 19.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...of about 16% (derived: 12.1% + 4.0 percentage points). Q2 growth of 19.6% (derived: net sales 200,606 / prior-year 167,702...",
+      "section": "Results and drivers",
+      "source": "Calculated from sourced figures (formula checked)",
+      "context_ok": null,
+      "has_formula": true,
+      "derived": true
+    },
+    {
+      "kind": "pct",
+      "text": "77.8%",
+      "value": 77.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...debt rose to $271,949 million from $152,987 million at FY2025, up 77.8% (derived: 271,949 / 152,987 - 1)  .",
+      "section": "Results and drivers",
+      "source": "Calculated from sourced figures (formula checked)",
+      "context_ok": null,
+      "has_formula": true,
+      "derived": true
+    },
+    {
+      "kind": "multiple",
+      "text": "0.99x",
+      "value": 0.99,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...outstanding rose to 44 from 31 and the current ratio slipped to 0.99x  . Total debt rose to $271,949 million from...",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "ratio"
+        ],
+        "hl": "0.99",
+        "snippet": "- Current ratio: FY2025 1.05x; Q1 FY2026 1.18x (year-ago n/a, n/a); Q2 FY2026 0.99x (year-ago 1.01x, stable); trend deteriorating"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "14.2",
+      "value": 14.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...Q3  . The AWS margin was 37.8% in Q1 (derived: AWS operating income 14.2 / AWS sales 37.6), 39.3% in Q2 (derived: 16.6 /...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "aws",
+          "income",
+          "operating"
+        ],
+        "hl": "14.2 billion",
+        "snippet": "• AWS segment operating income was $14.2 billion, compared with $11.5 billion in first quarter 2025."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "37.6",
+      "value": 37.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...was 37.8% in Q1 (derived: AWS operating income 14.2 / AWS sales 37.6), 39.3% in Q2 (derived: 16.6 / 42.2) and 38.7%...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "aws",
+          "income",
+          "operating",
+          "revenue"
+        ],
+        "hl": "37.6 billion",
+        "snippet": "• AWS segment sales increased 28% year-over-year to $37.6 billion."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "16.6",
+      "value": 16.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...AWS operating income 14.2 / AWS sales 37.6), 39.3% in Q2 (derived: 16.6 / 42.2) and 38.7% in Q3 (derived: 17.8 / 46.0)....",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "aws",
+          "income",
+          "operating"
+        ],
+        "hl": "16.6 billion",
+        "snippet": "• AWS segment operating income was $16.6 billion, compared with $10.2 billion in second quarter 2025."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "42.2",
+      "value": 42.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...income 14.2 / AWS sales 37.6), 39.3% in Q2 (derived: 16.6 / 42.2) and 38.7% in Q3 (derived: 17.8 / 46.0)....",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "aws",
+          "income",
+          "revenue"
+        ],
+        "hl": "42.2 billion",
+        "snippet": "• AWS segment sales increased 37% year-over-year to $42.2 billion."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "17.8",
+      "value": 17.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...37.6), 39.3% in Q2 (derived: 16.6 / 42.2) and 38.7% in Q3 (derived: 17.8 / 46.0). Consolidated operating margin rose to...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "17.8 billion",
+        "snippet": "• AWS segment operating income was $17.8 billion, compared with $11.4 billion in third quarter 2025."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "46.0",
+      "value": 46.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...39.3% in Q2 (derived: 16.6 / 42.2) and 38.7% in Q3 (derived: 17.8 / 46.0). Consolidated operating margin rose to 13.1%,...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "46.0 billion",
+        "snippet": "• AWS segment sales increased 39% year-over-year to $46.0 billion."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "1.6",
+      "value": 1.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...$1.6 billion on $43.1 billion of sales is a 3.7% margin (derived: 1.6 / 43.1)  .  Q3 growth of 12.1% understates the...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "1.6 billion",
+        "snippet": "• International segment operating income was $1.6 billion, compared with $1.2 billion in third quarter 2025."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "43.1",
+      "value": 43.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...billion on $43.1 billion of sales is a 3.7% margin (derived: 1.6 / 43.1)  .  Q3 growth of 12.1% understates the run...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "43.1 billion",
+        "snippet": "• International segment sales increased 5% year-over-year to $43.1 billion, or increased 8% excluding changes in foreign exchange rates."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "400",
+      "value": 400.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...Q2 for most large countries, and management says this cut about 400 basis points from Q3 growth  . Adding that back...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "400",
+        "snippet": "...launches for Amazon Leo, its low Earth orbit satellite network, bringing the total constellation to nearly 400 satellites in orbit—enough to begin initial satellite internet service this year."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "4.0",
+      "value": 4.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...an illustrative underlying growth of about 16% (derived: 12.1% + 4.0 percentage points). Q2 growth of 19.6% (derived:...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "4",
+        "snippet": "• Partnered with Uber to put Graviton4 chips to work on millions of daily rides and deliveries—matching riders with drivers in fractions of a second..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "200,606",
+      "value": 200606.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...+ 4.0 percentage points). Q2 growth of 19.6% (derived: net sales 200,606 / prior-year 167,702 - 1) was helped by the same...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "net",
+          "revenue"
+        ],
+        "hl": "200.6 billion",
+        "snippet": "• Net sales increased 20% to $200.6 billion in the second quarter, compared with $167.7 billion in second quarter 2025. Excluding the $0.1 billion..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "167,702",
+      "value": 167702.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...Q2 growth of 19.6% (derived: net sales 200,606 / prior-year 167,702 - 1) was helped by the same shift, although the...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "167.7 billion",
+        "snippet": "• Net sales increased 20% to $200.6 billion in the second quarter, compared with $167.7 billion in second quarter 2025. Excluding the $0.1 billion favorable impact from year-over-year changes in foreign..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "44",
+      "value": 44.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...release. Working capital loosened: days sales outstanding rose to 44 from 31 and the current ratio slipped to 0.99x...",
+      "section": "Results and drivers",
+      "source": "[2] Forms 10-Q",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "outstanding",
+          "days",
+          "revenue"
+        ],
+        "hl": "44",
+        "snippet": "- Days sales outstanding: FY2025 34; Q1 FY2026 38 (year-ago n/a, n/a); Q2 FY2026 44 (year-ago 31, worse); trend deteriorating"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "31",
+      "value": 31.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...Working capital loosened: days sales outstanding rose to 44 from 31 and the current ratio slipped to 0.99x  . Total...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Forms 10-Q",
+        "origin": null,
+        "context_words": [
+          "capital"
+        ],
+        "hl": "31.4 billion",
+        "snippet": "...and maturities of marketable securities and cash capital expenditures. Cash capital expenditures were $31.4 billion and $53.1 billion during Q2 2025 and Q2 2026, and $55.6 billion and $96.3 billion for the six months ended..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "271,949",
+      "value": 271949.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...million from $152,987 million at FY2025, up 77.8% (derived: 271,949 / 152,987 - 1)  .",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "271,949.0 million",
+        "snippet": "- Latest quarter (2026-09-30): cash and short-term investments $114,226.0 million, total debt $271,949.0 million, net cash -$157,723.0 million, TTM free cash flow -$37,641.0 million, cash runway at that burn 3.0 years,..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "152,987",
+      "value": 152987.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...from $152,987 million at FY2025, up 77.8% (derived: 271,949 / 152,987 - 1)  .",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "152,987.0 million",
+        "snippet": "- FY2025 (10-K): cash and short-term investments $123,029.0 million, total debt $152,987.0 million, net cash -$29,958.0 million, free cash flow $7,695.0 million, cash runway at that burn self-funded, current..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$37.6 billion",
+      "value": 37.6,
+      "unit": "billion",
+      "money_mn": 37600.0,
+      "decimals": 1,
+      "context": "...to fund the capex build-out. AWS sales grew 28% in Q1 FY2026 to $37.6 billion, 37% in Q2 to $42.2 billion and 39.3% in Q3 to...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "37.6 billion",
+        "snippet": "• AWS segment sales increased 28% year-over-year to $37.6 billion."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$42.2 billion",
+      "value": 42.2,
+      "unit": "billion",
+      "money_mn": 42200.0,
+      "decimals": 1,
+      "context": "...AWS sales grew 28% in Q1 FY2026 to $37.6 billion, 37% in Q2 to $42.2 billion and 39.3% in Q3 to $46.0 billion  . AWS...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "42.2 billion",
+        "snippet": "• International segment sales increased 15% year-over-year to $42.2 billion."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$46.0 billion",
+      "value": 46.0,
+      "unit": "billion",
+      "money_mn": 46000.0,
+      "decimals": 1,
+      "context": "...to $37.6 billion, 37% in Q2 to $42.2 billion and 39.3% in Q3 to $46.0 billion  . AWS operating margin was 37.8% (derived: 14.2...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "46.0 billion",
+        "snippet": "• AWS segment sales increased 39% year-over-year to $46.0 billion."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$43.2 billion",
+      "value": 43.2,
+      "unit": "billion",
+      "money_mn": 43200.0,
+      "decimals": 1,
+      "context": "...Capex peaks and free cash flow recovers in 2026. Cash capex rose to $43.2 billion in Q1 from $24.3 billion, to $53.1 billion in Q2...",
+      "section": "Thesis check",
+      "source": "[2] Forms 10-Q",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Forms 10-Q",
+        "origin": null,
+        "hl": "43.2 billion",
+        "snippet": "...of marketable securities and cash capital expenditures. Cash capital expenditures were $24.3 billion and $43.2 billion during Q1 2025 and Q1 2026, which primarily reflect investments in technology infrastructure (the majority..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$24.3 billion",
+      "value": 24.3,
+      "unit": "billion",
+      "money_mn": 24300.0,
+      "decimals": 1,
+      "context": "...flow recovers in 2026. Cash capex rose to $43.2 billion in Q1 from $24.3 billion, to $53.1 billion in Q2 from $31.4 billion and...",
+      "section": "Thesis check",
+      "source": "[2] Forms 10-Q",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Forms 10-Q",
+        "origin": null,
+        "hl": "24.3 billion",
+        "snippet": "...and maturities of marketable securities and cash capital expenditures. Cash capital expenditures were $24.3 billion and $43.2 billion during Q1 2025 and Q1 2026, which primarily reflect investments in technology..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$53.1 billion",
+      "value": 53.1,
+      "unit": "billion",
+      "money_mn": 53100.0,
+      "decimals": 1,
+      "context": "...2026. Cash capex rose to $43.2 billion in Q1 from $24.3 billion, to $53.1 billion in Q2 from $31.4 billion and to $75.9 billion in...",
+      "section": "Thesis check",
+      "source": "[2] Forms 10-Q",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Forms 10-Q",
+        "origin": null,
+        "hl": "53.1 billion",
+        "snippet": "...of marketable securities and cash capital expenditures. Cash capital expenditures were $31.4 billion and $53.1 billion during Q2 2025 and Q2 2026, and $55.6 billion and $96.3 billion for the six months ended June 30, 2025 and..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$31.4 billion",
+      "value": 31.4,
+      "unit": "billion",
+      "money_mn": 31400.0,
+      "decimals": 1,
+      "context": "...$43.2 billion in Q1 from $24.3 billion, to $53.1 billion in Q2 from $31.4 billion and to $75.9 billion in Q3 from $34.2 billion  ....",
+      "section": "Thesis check",
+      "source": "[2] Forms 10-Q",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Forms 10-Q",
+        "origin": null,
+        "hl": "31.4 billion",
+        "snippet": "...and maturities of marketable securities and cash capital expenditures. Cash capital expenditures were $31.4 billion and $53.1 billion during Q2 2025 and Q2 2026, and $55.6 billion and $96.3 billion for the six months ended..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$75.9 billion",
+      "value": 75.9,
+      "unit": "billion",
+      "money_mn": 75900.0,
+      "decimals": 1,
+      "context": "...$24.3 billion, to $53.1 billion in Q2 from $31.4 billion and to $75.9 billion in Q3 from $34.2 billion  . Trailing free cash...",
+      "section": "Thesis check",
+      "source": "[2] Forms 10-Q",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Forms 10-Q",
+        "origin": null,
+        "hl": "75.9 billion",
+        "snippet": "...of marketable securities and cash capital expenditures. Cash capital expenditures were $34.2 billion and $75.9 billion during Q3 2025 and Q3 2026, and $89.9 billion and $172.2 billion for the nine months ended September 30,..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$34.2 billion",
+      "value": 34.2,
+      "unit": "billion",
+      "money_mn": 34200.0,
+      "decimals": 1,
+      "context": "...billion in Q2 from $31.4 billion and to $75.9 billion in Q3 from $34.2 billion  . Trailing free cash flow fell from $1.2...",
+      "section": "Thesis check",
+      "source": "[2] Forms 10-Q",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Forms 10-Q",
+        "origin": null,
+        "hl": "34.2 billion",
+        "snippet": "...and maturities of marketable securities and cash capital expenditures. Cash capital expenditures were $34.2 billion and $75.9 billion during Q3 2025 and Q3 2026, and $89.9 billion and $172.2 billion for the nine months ended..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$1.2 billion",
+      "value": 1.2,
+      "unit": "billion",
+      "money_mn": 1200.0,
+      "decimals": 1,
+      "context": "...in Q3 from $34.2 billion  . Trailing free cash flow fell from $1.2 billion (Q1) to an outflow of $7.6 billion (Q2) and...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "1.2 billion",
+        "snippet": "• Free cash flow decreased to $1.2 billion for the trailing twelve months, driven primarily by a year-over-year increase of $59.3 billion in purchases..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$7.6 billion",
+      "value": 7.6,
+      "unit": "billion",
+      "money_mn": 7600.0,
+      "decimals": 1,
+      "context": "...free cash flow fell from $1.2 billion (Q1) to an outflow of $7.6 billion (Q2) and $42.4 billion (Q3), and the...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "7.6 billion",
+        "snippet": "• Free cash flow decreased to an outflow of $7.6 billion for the trailing twelve months, driven primarily by a year-over-year increase of $66.1 billion in purchases..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$42.4 billion",
+      "value": 42.4,
+      "unit": "billion",
+      "money_mn": 42400.0,
+      "decimals": 1,
+      "context": "...fell from $1.2 billion (Q1) to an outflow of $7.6 billion (Q2) and $42.4 billion (Q3), and the      expects cash capex to...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "42.4 billion",
+        "snippet": "• Free cash flow decreased to an outflow of $42.4 billion for the trailing twelve months, driven primarily by a year-over-year increase of $94.8 billion in purchases..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$181.5 billion",
+      "value": 181.5,
+      "unit": "billion",
+      "money_mn": 181500.0,
+      "decimals": 1,
+      "context": "...so returns are exposed to any slowdown. Net sales grew 17% in Q1 to $181.5 billion (15% ex-FX), 19.6% in Q2 (derived: 200,606 /...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "181.5 billion",
+        "snippet": "• Net sales increased 17% to $181.5 billion in the first quarter, compared with $155.7 billion in first quarter 2025. Excluding the $2.9 billion..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$201.9 billion",
+      "value": 201.9,
+      "unit": "billion",
+      "money_mn": 201900.0,
+      "decimals": 1,
+      "context": "...19.6% in Q2 (derived: 200,606 / 167,702 - 1) and 12% in Q3 to $201.9 billion  . Q2 growth lifted the status to strengthened;...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "201.9 billion",
+        "snippet": "• Net sales increased 12% to $201.9 billion in the third quarter, compared with $180.2 billion in third quarter 2025. Excluding the $0.9 billion..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$16.8 billion",
+      "value": 16.8,
+      "unit": "billion",
+      "money_mn": 16800.0,
+      "decimals": 1,
+      "context": "...62.6 / net sales 200.6) in Q2 is inflated by Anthropic gains of $16.8 billion and $53.4 billion of non-operating income, so it...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "16.8 billion",
+        "snippet": "• First quarter 2026 net income includes pre-tax gains of $16.8 billion included in non-operating income from our investments in Anthropic."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$53.4 billion",
+      "value": 53.4,
+      "unit": "billion",
+      "money_mn": 53400.0,
+      "decimals": 1,
+      "context": "...200.6) in Q2 is inflated by Anthropic gains of $16.8 billion and $53.4 billion of non-operating income, so it is not a clean...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "53.4 billion",
+        "snippet": "• Second quarter 2026 net income includes non-operating pre-tax other income of $53.4 billion, primarily from our investments in Anthropic."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$2.5 billion",
+      "value": 2.5,
+      "unit": "billion",
+      "money_mn": 2500.0,
+      "decimals": 1,
+      "context": ".... The excerpts provided show no new settlement or tax reserve above $2.5 billion, but the      text is truncated, so this cannot...",
+      "section": "Thesis check",
+      "source": "[2] Forms 10-Q",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Forms 10-Q",
+        "origin": null,
+        "hl": "2.5) billion",
+        "snippet": "Cash provided by (used in) financing activities was $(2.5) billion and $10.1 billion for Q2 2025 and Q2 2026, and $(2.6) billion and $62.9 billion for the six months ended..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "28%",
+      "value": 28.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...compounding fast enough to fund the capex build-out. AWS sales grew 28% in Q1 FY2026 to $37.6 billion, 37% in Q2 to...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "aws",
+          "revenue"
+        ],
+        "hl": "28%",
+        "snippet": "• AWS segment sales increased 28% year-over-year to $37.6 billion."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "37%",
+      "value": 37.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...capex build-out. AWS sales grew 28% in Q1 FY2026 to $37.6 billion, 37% in Q2 to $42.2 billion and 39.3% in Q3 to $46.0...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "aws",
+          "revenue"
+        ],
+        "hl": "37%",
+        "snippet": "AWS net sales increased 37%—its fastest growth in 18 quarters—to a $169 billion annualized revenue run rate"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "39.3%",
+      "value": 39.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...28% in Q1 FY2026 to $37.6 billion, 37% in Q2 to $42.2 billion and 39.3% in Q3 to $46.0 billion  . AWS operating margin...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "39.3%",
+        "snippet": "AWS net sales increased 39.3%—its fastest growth in nearly five years—to a $184 billion annualized revenue run rate"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "37.8%",
+      "value": 37.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...and 39.3% in Q3 to $46.0 billion  . AWS operating margin was 37.8% (derived: 14.2 / 37.6), 39.3% (derived: 16.6 /...",
+      "section": "Thesis check",
+      "source": "Calculated from sourced figures (formula checked)",
+      "context_ok": null,
+      "has_formula": true,
+      "derived": true
+    },
+    {
+      "kind": "pct",
+      "text": "39.3%",
+      "value": 39.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...billion  . AWS operating margin was 37.8% (derived: 14.2 / 37.6), 39.3% (derived: 16.6 / 42.2) and 38.7% (derived: 17.8...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "aws",
+          "operating"
+        ],
+        "hl": "39.3%",
+        "snippet": "AWS net sales increased 39.3%—its fastest growth in nearly five years—to a $184 billion annualized revenue run rate"
+      },
+      "has_formula": true
+    },
+    {
+      "kind": "pct",
+      "text": "38.7%",
+      "value": 38.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...was 37.8% (derived: 14.2 / 37.6), 39.3% (derived: 16.6 / 42.2) and 38.7% (derived: 17.8 / 46.0), above the 35% signpost...",
+      "section": "Thesis check",
+      "source": "[3] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "38.7%",
+        "snippet": "- Opex in % of revenue: FY2025 39.1%; Q1 FY2026 38.7% (year-ago n/a, n/a); Q2 FY2026 39.3% (year-ago 41.1%, better); trend stable"
+      },
+      "has_formula": true
+    },
+    {
+      "kind": "pct",
+      "text": "35%",
+      "value": 35.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...(derived: 16.6 / 42.2) and 38.7% (derived: 17.8 / 46.0), above the 35% signpost in every quarter  . Management projects...",
+      "section": "Thesis check",
+      "source": "[4] Annual report and thesis log",
+      "context_ok": true,
+      "evidence": {
+        "source": "[4] Annual report and thesis log",
+        "origin": null,
+        "context_words": [
+          "derived"
+        ],
+        "hl": "35.4%",
+        "snippet": "AWS's 20% growth keeps the operating case intact, though its margin fell to 35.4% (derived: 45,606 / 128,725) [1]. Cash conversion is the weak link: free cash flow fell 70.7% (derived:..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "40%",
+      "value": 40.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...signpost in every quarter  . Management projects AWS growth above 40% in 2027 and 2028  . T2: Capex peaks and free...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "40%",
+        "snippet": "...Amazon. “In Stores, we again set record delivery speeds for Prime members in the first half of the year—over 40% more items delivered same-day or overnight, with Grocery and Everyday Essentials growing meaningfully faster..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "17%",
+      "value": 17.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...growth, so returns are exposed to any slowdown. Net sales grew 17% in Q1 to $181.5 billion (15% ex-FX), 19.6% in Q2...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "net",
+          "revenue"
+        ],
+        "hl": "17%",
+        "snippet": "• Net sales increased 17% to $181.5 billion in the first quarter, compared with $155.7 billion in first quarter 2025. Excluding the..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "15%",
+      "value": 15.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...to any slowdown. Net sales grew 17% in Q1 to $181.5 billion (15% ex-FX), 19.6% in Q2 (derived: 200,606 / 167,702...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "net",
+          "revenue"
+        ],
+        "hl": "15%",
+        "snippet": "...impact from year-over-year changes in foreign exchange rates throughout the quarter, net sales increased 15% compared with first quarter 2025."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "19.6%",
+      "value": 19.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...slowdown. Net sales grew 17% in Q1 to $181.5 billion (15% ex-FX), 19.6% in Q2 (derived: 200,606 / 167,702 - 1) and 12%...",
+      "section": "Thesis check",
+      "source": "Calculated from sourced figures (formula checked)",
+      "context_ok": null,
+      "has_formula": true,
+      "derived": true
+    },
+    {
+      "kind": "pct",
+      "text": "12%",
+      "value": 12.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...(15% ex-FX), 19.6% in Q2 (derived: 200,606 / 167,702 - 1) and 12% in Q3 to $201.9 billion  . Q2 growth lifted the...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[4] Annual report and thesis log",
+        "origin": null,
+        "context_words": [
+          "derived"
+        ],
+        "hl": "12.4%",
+        "snippet": "...one-off gain flatters 2025, so I use operating income as the earnings base [1]. Amazon grew 2025 net sales 12.4% to $716,924 million (derived: 716,924 / 637,959 - 1), and operating income rose 16.6% to $79,975 million..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "19.0%",
+      "value": 19.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...cost about 400 basis points of Q3 growth  . The reverse DCF needs 19.0% revenue growth for ten years against 15.7%...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": "19.0%",
+        "snippet": "- The current enterprise value of $2,942,775.1 million implies revenue growth of 19.0% per year for 10 years (FY2025 revenue $716,924.0 million -> about $4,086,812.6 million in FY2035), assuming..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "15.7%",
+      "value": 15.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": ".... The reverse DCF needs 19.0% revenue growth for ten years against 15.7% consensus growth for FY2026  . T4: Regulatory...",
+      "section": "Thesis check",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": "15.7%",
+        "snippet": "- FY2026E: revenue $829,231.8 million (range $824,285.0 million to $837,435.0 million, 57 analysts), growth +15.7%; EPS $12.80 (range $12.04 to $13.08); forward P/E 20.1x; EV/Sales 3.5x"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "13.1%",
+      "value": 13.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...stay contained relative to the earnings base. Operating margin was 13.1% in Q1, 13.7% (derived: operating income 27.5 /...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "operating",
+          "margin"
+        ],
+        "hl": "13.1%",
+        "snippet": "- Operating margin: FY2025 11.2%; Q1 FY2026 13.1% (year-ago 11.8%, better); Q2 FY2026 13.9% (year-ago 9.7%, better); YTD 13.5% vs 10.7% (better); trend stable"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "13.7%",
+      "value": 13.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...relative to the earnings base. Operating margin was 13.1% in Q1, 13.7% (derived: operating income 27.5 / net sales...",
+      "section": "Thesis check",
+      "source": "Calculated from sourced figures (formula checked)",
+      "context_ok": null,
+      "has_formula": true,
+      "derived": true
+    },
+    {
+      "kind": "pct",
+      "text": "13.9%",
+      "value": 13.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...13.7% (derived: operating income 27.5 / net sales 200.6) in Q2 and 13.9% in Q3, against 11.8%, 11.4% and 9.7% a year...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "income",
+          "operating"
+        ],
+        "hl": "13.9%",
+        "snippet": "Operating income was $28.1 billion and operating margin was 13.9%—Amazon’s highest operating margin ever"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "11.8%",
+      "value": 11.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...income 27.5 / net sales 200.6) in Q2 and 13.9% in Q3, against 11.8%, 11.4% and 9.7% a year earlier  . Net margin of...",
+      "section": "Thesis check",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "net"
+        ],
+        "hl": "11.8%",
+        "snippet": "- Net margin: FY2025 10.8%; Q1 FY2026 16.7% (year-ago 11.0%, better); Q2 FY2026 10.2% (year-ago 11.8%, worse); YTD 13.3% vs 11.4% (better); trend deteriorating"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "11.4%",
+      "value": 11.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...27.5 / net sales 200.6) in Q2 and 13.9% in Q3, against 11.8%, 11.4% and 9.7% a year earlier  . Net margin of 16.7%...",
+      "section": "Thesis check",
+      "source": "[3] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "11.4%",
+        "snippet": "...10.8%; Q1 FY2026 16.7% (year-ago 11.0%, better); Q2 FY2026 10.2% (year-ago 11.8%, worse); YTD 13.3% vs 11.4% (better); trend deteriorating"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "9.7%",
+      "value": 9.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": ".../ net sales 200.6) in Q2 and 13.9% in Q3, against 11.8%, 11.4% and 9.7% a year earlier  . Net margin of 16.7% (Q1) and...",
+      "section": "Thesis check",
+      "source": "[3] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "9.7%",
+        "snippet": "- Operating margin: FY2025 11.2%; Q1 FY2026 13.1% (year-ago 11.8%, better); Q2 FY2026 13.9% (year-ago 9.7%, better); YTD 13.5% vs 10.7% (better); trend stable"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "16.7%",
+      "value": 16.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...Q3, against 11.8%, 11.4% and 9.7% a year earlier  . Net margin of 16.7% (Q1) and 31.2% (derived: net income 62.6 / net...",
+      "section": "Thesis check",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "net",
+          "margin"
+        ],
+        "hl": "16.7%",
+        "snippet": "- Net margin: FY2025 10.8%; Q1 FY2026 16.7% (year-ago 11.0%, better); Q2 FY2026 10.2% (year-ago 11.8%, worse); YTD 13.3% vs 11.4% (better); trend..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "31.2%",
+      "value": 31.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...11.4% and 9.7% a year earlier  . Net margin of 16.7% (Q1) and 31.2% (derived: net income 62.6 / net sales 200.6) in...",
+      "section": "Thesis check",
+      "source": "Calculated from sourced figures (formula checked)",
+      "context_ok": null,
+      "has_formula": true,
+      "derived": true
+    },
+    {
+      "kind": "pct",
+      "text": "10.2%",
+      "value": 10.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...non-operating income, so it is not a clean test; Q3 net margin of 10.2% clears 8%  . The excerpts provided show no new...",
+      "section": "Thesis check",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "net",
+          "margin"
+        ],
+        "hl": "10.2%",
+        "snippet": "- Net margin: FY2025 10.8%; Q1 FY2026 16.7% (year-ago 11.0%, better); Q2 FY2026 10.2% (year-ago 11.8%, worse); YTD 13.3% vs 11.4% (better); trend deteriorating"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "8%",
+      "value": 8.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...income, so it is not a clean test; Q3 net margin of 10.2% clears 8%  . The excerpts provided show no new settlement...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "margin"
+        ],
+        "hl": "8.3%",
+        "snippet": "...assuming consensus revenue for two years, growth fading to 2.5% by year 10 and the same margin path yields 8.3% per year (-4.0 percentage points vs the WACC)."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "14.2",
+      "value": 14.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...in Q3 to $46.0 billion  . AWS operating margin was 37.8% (derived: 14.2 / 37.6), 39.3% (derived: 16.6 / 42.2) and 38.7%...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "aws",
+          "operating"
+        ],
+        "hl": "14.2 billion",
+        "snippet": "• AWS segment operating income was $14.2 billion, compared with $11.5 billion in first quarter 2025."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "37.6",
+      "value": 37.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...to $46.0 billion  . AWS operating margin was 37.8% (derived: 14.2 / 37.6), 39.3% (derived: 16.6 / 42.2) and 38.7%...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "aws",
+          "operating"
+        ],
+        "hl": "37.6 billion",
+        "snippet": "• AWS segment sales increased 28% year-over-year to $37.6 billion."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "16.6",
+      "value": 16.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...operating margin was 37.8% (derived: 14.2 / 37.6), 39.3% (derived: 16.6 / 42.2) and 38.7% (derived: 17.8 / 46.0), above...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "16.6 billion",
+        "snippet": "• AWS segment operating income was $16.6 billion, compared with $10.2 billion in second quarter 2025."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "42.2",
+      "value": 42.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...margin was 37.8% (derived: 14.2 / 37.6), 39.3% (derived: 16.6 / 42.2) and 38.7% (derived: 17.8 / 46.0), above the 35%...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "42.2 billion",
+        "snippet": "• International segment sales increased 15% year-over-year to $42.2 billion."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "17.8",
+      "value": 17.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...14.2 / 37.6), 39.3% (derived: 16.6 / 42.2) and 38.7% (derived: 17.8 / 46.0), above the 35% signpost in every quarter...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "17.8 billion",
+        "snippet": "• AWS segment operating income was $17.8 billion, compared with $11.4 billion in third quarter 2025."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "46.0",
+      "value": 46.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": ".../ 37.6), 39.3% (derived: 16.6 / 42.2) and 38.7% (derived: 17.8 / 46.0), above the 35% signpost in every quarter  ....",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "46.0 billion",
+        "snippet": "• AWS segment sales increased 39% year-over-year to $46.0 billion."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "200,606",
+      "value": 200606.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...grew 17% in Q1 to $181.5 billion (15% ex-FX), 19.6% in Q2 (derived: 200,606 / 167,702 - 1) and 12% in Q3 to $201.9 billion...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "200.6 billion",
+        "snippet": "• Net sales increased 20% to $200.6 billion in the second quarter, compared with $167.7 billion in second quarter 2025. Excluding the $0.1 billion..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "167,702",
+      "value": 167702.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...Q1 to $181.5 billion (15% ex-FX), 19.6% in Q2 (derived: 200,606 / 167,702 - 1) and 12% in Q3 to $201.9 billion  . Q2...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "167.7 billion",
+        "snippet": "• Net sales increased 20% to $200.6 billion in the second quarter, compared with $167.7 billion in second quarter 2025. Excluding the $0.1 billion favorable impact from year-over-year changes in foreign..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "400",
+      "value": 400.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...the milestone, and management says the Prime Day shift cost about 400 basis points of Q3 growth  . The reverse DCF...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "400",
+        "snippet": "...launches for Amazon Leo, its low Earth orbit satellite network, bringing the total constellation to nearly 400 satellites in orbit—enough to begin initial satellite internet service this year."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "27.5",
+      "value": 27.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...Operating margin was 13.1% in Q1, 13.7% (derived: operating income 27.5 / net sales 200.6) in Q2 and 13.9% in Q3,...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "net",
+          "income",
+          "operating",
+          "revenue"
+        ],
+        "hl": "27.5 billion",
+        "snippet": "Operating income was $27.5 billion, up 43% year-over-year"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "200.6",
+      "value": 200.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...was 13.1% in Q1, 13.7% (derived: operating income 27.5 / net sales 200.6) in Q2 and 13.9% in Q3, against 11.8%, 11.4% and...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "net",
+          "revenue"
+        ],
+        "hl": "200.6 billion",
+        "snippet": "• Net sales increased 20% to $200.6 billion in the second quarter, compared with $167.7 billion in second quarter 2025. Excluding the $0.1 billion..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "62.6",
+      "value": 62.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...earlier  . Net margin of 16.7% (Q1) and 31.2% (derived: net income 62.6 / net sales 200.6) in Q2 is inflated by...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "net",
+          "income"
+        ],
+        "hl": "62.6 billion",
+        "snippet": "• Net income increased to $62.6 billion in the second quarter, or $5.75 per diluted share, compared with $18.2 billion, or $1.68 per diluted share,..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "200.6",
+      "value": 200.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...of 16.7% (Q1) and 31.2% (derived: net income 62.6 / net sales 200.6) in Q2 is inflated by Anthropic gains of $16.8...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "net",
+          "revenue"
+        ],
+        "hl": "200.6 billion",
+        "snippet": "• Net sales increased 20% to $200.6 billion in the second quarter, compared with $167.7 billion in second quarter 2025. Excluding the $0.1 billion..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$271,949 million",
+      "value": 271949.0,
+      "unit": "million",
+      "money_mn": 271949.0,
+      "decimals": 0,
+      "context": "...report have materialised. Capex and funding: total debt rose to $271,949 million at            from $152,987 million at FY2025,...",
+      "section": "Risk update",
+      "source": "[3] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "271,949.0 million",
+        "snippet": "- Latest quarter (2026-09-30): cash and short-term investments $114,226.0 million, total debt $271,949.0 million, net cash -$157,723.0 million, TTM free cash flow -$37,641.0 million, cash runway at that burn 3.0 years,..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$152,987 million",
+      "value": 152987.0,
+      "unit": "million",
+      "money_mn": 152987.0,
+      "decimals": 0,
+      "context": "...and funding: total debt rose to $271,949 million at            from $152,987 million at FY2025, up 77.8% (derived: 271,949 / 152,987...",
+      "section": "Risk update",
+      "source": "[3] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "152,987.0 million",
+        "snippet": "- FY2025 (10-K): cash and short-term investments $123,029.0 million, total debt $152,987.0 million, net cash -$29,958.0 million, free cash flow $7,695.0 million, cash runway at that burn self-funded, current..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "-$157,723 million",
+      "value": 157723.0,
+      "unit": "million",
+      "money_mn": 157723.0,
+      "decimals": 0,
+      "context": "...up 77.8% (derived: 271,949 / 152,987 - 1)  , and net cash moved to -$157,723 million from -$29,958 million  . Working capital...",
+      "section": "Risk update",
+      "source": "[3] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "157,723.0)",
+        "snippet": "- Net cash (debt): FY2025 (29,958.0); Q1 FY2026 (66,799.0) (year-ago n/a, n/a); Q2 FY2026 (157,723.0) (year-ago (41,222.0), worse); trend deteriorating"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "-$29,958 million",
+      "value": 29958.0,
+      "unit": "million",
+      "money_mn": 29958.0,
+      "decimals": 0,
+      "context": ".../ 152,987 - 1)  , and net cash moved to -$157,723 million from -$29,958 million  . Working capital loosened: days sales...",
+      "section": "Risk update",
+      "source": "[3] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "29,958.0)",
+        "snippet": "- Net cash (debt): FY2025 (29,958.0); Q1 FY2026 (66,799.0) (year-ago n/a, n/a); Q2 FY2026 (157,723.0) (year-ago (41,222.0), worse); trend..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$2.5 billion",
+      "value": 2.5,
+      "unit": "billion",
+      "money_mn": 2500.0,
+      "decimals": 1,
+      "context": "...risk eased only in the sense that no new settlement above $2.5 billion appears in the excerpts; the      text is...",
+      "section": "Risk update",
+      "source": "[2] Forms 10-Q",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Forms 10-Q",
+        "origin": null,
+        "hl": "2.5) billion",
+        "snippet": "Cash provided by (used in) financing activities was $(2.5) billion and $10.1 billion for Q2 2025 and Q2 2026, and $(2.6) billion and $62.9 billion for the six months ended..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "77.8%",
+      "value": 77.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...$271,949 million at            from $152,987 million at FY2025, up 77.8% (derived: 271,949 / 152,987 - 1)  , and net cash...",
+      "section": "Risk update",
+      "source": "Calculated from sourced figures (formula checked)",
+      "context_ok": null,
+      "has_formula": true,
+      "derived": true
+    },
+    {
+      "kind": "multiple",
+      "text": "0.99x",
+      "value": 0.99,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...rose to 44 from 31 a year earlier, and the current ratio slipped to 0.99x  . Share count rose to 10,811 million from...",
+      "section": "Risk update",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "ratio"
+        ],
+        "hl": "0.99",
+        "snippet": "- Current ratio: FY2025 1.05x; Q1 FY2026 1.18x (year-ago n/a, n/a); Q2 FY2026 0.99x (year-ago 1.01x, stable); trend deteriorating"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "271,949",
+      "value": 271949.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...at            from $152,987 million at FY2025, up 77.8% (derived: 271,949 / 152,987 - 1)  , and net cash moved to...",
+      "section": "Risk update",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "net",
+          "cashflow"
+        ],
+        "hl": "271,949.0 million",
+        "snippet": "- Latest quarter (2026-09-30): cash and short-term investments $114,226.0 million, total debt $271,949.0 million, net cash -$157,723.0 million, TTM free cash flow -$37,641.0 million, cash runway at that burn 3.0 years,..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "152,987",
+      "value": 152987.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...from $152,987 million at FY2025, up 77.8% (derived: 271,949 / 152,987 - 1)  , and net cash moved to -$157,723 million...",
+      "section": "Risk update",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "net",
+          "cashflow"
+        ],
+        "hl": "152,987.0 million",
+        "snippet": "- FY2025 (10-K): cash and short-term investments $123,029.0 million, total debt $152,987.0 million, net cash -$29,958.0 million, free cash flow $7,695.0 million, cash runway at that burn self-funded, current..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "44",
+      "value": 44.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...million  . Working capital loosened: days sales outstanding rose to 44 from 31 a year earlier, and the current ratio...",
+      "section": "Risk update",
+      "source": "[2] Forms 10-Q",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "outstanding",
+          "days",
+          "revenue"
+        ],
+        "hl": "44",
+        "snippet": "- Days sales outstanding: FY2025 34; Q1 FY2026 38 (year-ago n/a, n/a); Q2 FY2026 44 (year-ago 31, worse); trend deteriorating"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "31",
+      "value": 31.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": ".... Working capital loosened: days sales outstanding rose to 44 from 31 a year earlier, and the current ratio slipped to...",
+      "section": "Risk update",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Forms 10-Q",
+        "origin": null,
+        "context_words": [
+          "capital"
+        ],
+        "hl": "31.4 billion",
+        "snippet": "...and maturities of marketable securities and cash capital expenditures. Cash capital expenditures were $31.4 billion and $53.1 billion during Q2 2025 and Q2 2026, and $55.6 billion and $96.3 billion for the six months ended..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "10,811",
+      "value": 10811.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...and the current ratio slipped to 0.99x  . Share count rose to 10,811 million from 10,687 million a year earlier  ....",
+      "section": "Risk update",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "count",
+          "pershare"
+        ],
+        "hl": "10,811.0",
+        "snippet": "- Share count: FY2025 10,731.0; Q1 FY2026 10,754.3 (year-ago n/a, n/a); Q2 FY2026 10,811.0 (year-ago 10,687.0, worse); trend deteriorating"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "10,687",
+      "value": 10687.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...ratio slipped to 0.99x  . Share count rose to 10,811 million from 10,687 million a year earlier  . New risks are the...",
+      "section": "Risk update",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "count",
+          "pershare"
+        ],
+        "hl": "10,687.0",
+        "snippet": "- Share count: FY2025 10,731.0; Q1 FY2026 10,754.3 (year-ago n/a, n/a); Q2 FY2026 10,811.0 (year-ago 10,687.0, worse); trend deteriorating"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$12.80",
+      "value": 12.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "Consensus FY2026 EPS is $12.80, down 0.9% over 90 days, and FY2027 EPS is...",
+      "section": "Outlook",
+      "source": "[3] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "12.80",
+        "snippet": "...$829,231.8 million (range $824,285.0 million to $837,435.0 million, 57 analysts), growth +15.7%; EPS $12.80 (range $12.04 to $13.08); forward P/E 20.1x; EV/Sales 3.5x"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$10.67",
+      "value": 10.67,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...FY2026 EPS is $12.80, down 0.9% over 90 days, and FY2027 EPS is $10.67, up 1.4% over 90 days  . Q3 EPS of $1.89 missed...",
+      "section": "Outlook",
+      "source": "[3] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "10.67",
+        "snippet": "...$960,554.2 million (range $902,078.0 million to $984,051.0 million, 61 analysts), growth +15.8%; EPS $10.67 (range $9.03 to $12.95); forward P/E 24.1x; EV/Sales 3.1x"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$1.89",
+      "value": 1.89,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...days, and FY2027 EPS is $10.67, up 1.4% over 90 days  . Q3 EPS of $1.89 missed the $1.96 estimate by 3.5%  . Consensus...",
+      "section": "Outlook",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "1.89",
+        "snippet": "• Net income decreased to $20.7 billion in the third quarter, or $1.89 per diluted share, compared with $21.2 billion, or $1.95 per diluted share, in third quarter 2025. This..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$1.96",
+      "value": 1.96,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...EPS is $10.67, up 1.4% over 90 days  . Q3 EPS of $1.89 missed the $1.96 estimate by 3.5%  . Consensus FY2026 revenue of...",
+      "section": "Outlook",
+      "source": "[3] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "1.96",
+        "snippet": "- Quarter ending 2026-09-30: EPS $1.89 vs estimate $1.96 (surprise -3.5%)"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$829,231.8 million",
+      "value": 829231.8,
+      "unit": "million",
+      "money_mn": 829231.8,
+      "decimals": 1,
+      "context": "...missed the $1.96 estimate by 3.5%  . Consensus FY2026 revenue of $829,231.8 million implies 15.7% growth  . The reverse DCF implies...",
+      "section": "Outlook",
+      "source": "[3] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "829,231.8 million",
+        "snippet": "- FY2026E: revenue $829,231.8 million (range $824,285.0 million to $837,435.0 million, 57 analysts), growth +15.7%; EPS $12.80 (range $12.04 to..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "0.9%",
+      "value": 0.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "Consensus FY2026 EPS is $12.80, down 0.9% over 90 days, and FY2027 EPS is $10.67, up 1.4%...",
+      "section": "Outlook",
+      "source": "[2] Forms 10-Q",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "days"
+        ],
+        "hl": "0.9%",
+        "snippet": "...consensus current fiscal year: $12.80 today, $12.80 30 days ago, $12.92 90 days ago, change vs 90 days ago -0.9%; analysts raising/cutting in last 30 days: 14/36"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "1.4%",
+      "value": 1.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...EPS is $12.80, down 0.9% over 90 days, and FY2027 EPS is $10.67, up 1.4% over 90 days  . Q3 EPS of $1.89 missed the $1.96...",
+      "section": "Outlook",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "days"
+        ],
+        "hl": "1.4%",
+        "snippet": "...EPS consensus next fiscal year: $10.67 today, $10.69 30 days ago, $10.53 90 days ago, change vs 90 days ago +1.4%; analysts raising/cutting in last 30 days: 30/18"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "3.5%",
+      "value": 3.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...1.4% over 90 days  . Q3 EPS of $1.89 missed the $1.96 estimate by 3.5%  . Consensus FY2026 revenue of $829,231.8...",
+      "section": "Outlook",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "estimate",
+          "pershare"
+        ],
+        "hl": "3.5%",
+        "snippet": "- Quarter ending 2026-09-30: EPS $1.89 vs estimate $1.96 (surprise -3.5%)"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "15.7%",
+      "value": 15.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...by 3.5%  . Consensus FY2026 revenue of $829,231.8 million implies 15.7% growth  . The reverse DCF implies an 8.3% return...",
+      "section": "Outlook",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": "15.7%",
+        "snippet": "- FY2026E: revenue $829,231.8 million (range $824,285.0 million to $837,435.0 million, 57 analysts), growth +15.7%; EPS $12.80 (range $12.04 to $13.08); forward P/E 20.1x; EV/Sales 3.5x"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "8.3%",
+      "value": 8.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...million implies 15.7% growth  . The reverse DCF implies an 8.3% return on the consensus path against a 12.3%...",
+      "section": "Outlook",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "path"
+        ],
+        "hl": "8.3%",
+        "snippet": "...assuming consensus revenue for two years, growth fading to 2.5% by year 10 and the same margin path yields 8.3% per year (-4.0 percentage points vs the WACC)."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "12.3%",
+      "value": 12.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...reverse DCF implies an 8.3% return on the consensus path against a 12.3% WACC  . Management expects capex to rise in 2026...",
+      "section": "Outlook",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "wacc"
+        ],
+        "hl": "12.3%",
+        "snippet": "...million in FY2035), assuming the free cash flow margin moves from 1.1% to 15.0% by year 10, a WACC of 12.3% (10y US Treasury (^TNX) 5.0% + beta 1.46 x 5.0% equity risk premium) and 2.5% terminal growth."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "40%",
+      "value": 40.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...and meaningfully in 2027  , and Jassy projects AWS growth above 40% in 2027 and 2028  . What to watch: trailing free...",
+      "section": "Outlook",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "40%",
+        "snippet": "...Amazon. “In Stores, we again set record delivery speeds for Prime members in the first half of the year—over 40% more items delivered same-day or overnight, with Grocery and Everyday Essentials growing meaningfully faster..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "38.7%",
+      "value": 38.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...capex figure, whether the AWS margin holds near its Q3 level of 38.7% (derived: 17.8 / 46.0), and whether reported...",
+      "section": "Outlook",
+      "source": "[3] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "38.7%",
+        "snippet": "- Opex in % of revenue: FY2025 39.1%; Q1 FY2026 38.7% (year-ago n/a, n/a); Q2 FY2026 39.3% (year-ago 41.1%, better); trend stable"
+      },
+      "has_formula": true
+    },
+    {
+      "kind": "plain",
+      "text": "90",
+      "value": 90.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "Consensus FY2026 EPS is $12.80, down 0.9% over 90 days, and FY2027 EPS is $10.67, up 1.4% over 90...",
+      "section": "Outlook",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "consensu",
+          "days",
+          "pershare"
+        ],
+        "hl": "90",
+        "snippet": "- EPS consensus current fiscal year: $12.80 today, $12.80 30 days ago, $12.92 90 days ago, change vs 90 days ago -0.9%; analysts raising/cutting in last 30 days: 14/36"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "90",
+      "value": 90.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...down 0.9% over 90 days, and FY2027 EPS is $10.67, up 1.4% over 90 days  . Q3 EPS of $1.89 missed the $1.96...",
+      "section": "Outlook",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "days",
+          "pershare"
+        ],
+        "hl": "90",
+        "snippet": "- EPS consensus current fiscal year: $12.80 today, $12.80 30 days ago, $12.92 90 days ago, change vs 90 days ago -0.9%; analysts raising/cutting in last 30 days: 14/36"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "17.8",
+      "value": 17.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...whether the AWS margin holds near its Q3 level of 38.7% (derived: 17.8 / 46.0), and whether reported earnings are...",
+      "section": "Outlook",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "aws",
+          "income"
+        ],
+        "hl": "17.8 billion",
+        "snippet": "• AWS segment operating income was $17.8 billion, compared with $11.4 billion in third quarter 2025."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "46.0",
+      "value": 46.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...the AWS margin holds near its Q3 level of 38.7% (derived: 17.8 / 46.0), and whether reported earnings are driven by...",
+      "section": "Outlook",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "aws",
+          "income"
+        ],
+        "hl": "46.0 billion",
+        "snippet": "• AWS segment sales increased 39% year-over-year to $46.0 billion."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$43.2 billion",
+      "value": 43.2,
+      "unit": "billion",
+      "money_mn": 43200.0,
+      "decimals": 1,
+      "context": "...margin: 13.1% vs 11.8%, 13.7% vs 11.4%. Cash capital expenditures: $43.2 billion vs $24.3 billion, $53.1 billion vs $31.4...",
+      "section": "Company KPIs",
+      "source": "[2] Forms 10-Q",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Forms 10-Q",
+        "origin": null,
+        "hl": "43.2 billion",
+        "snippet": "...of marketable securities and cash capital expenditures. Cash capital expenditures were $24.3 billion and $43.2 billion during Q1 2025 and Q1 2026, which primarily reflect investments in technology infrastructure (the majority..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$24.3 billion",
+      "value": 24.3,
+      "unit": "billion",
+      "money_mn": 24300.0,
+      "decimals": 1,
+      "context": "...11.8%, 13.7% vs 11.4%. Cash capital expenditures: $43.2 billion vs $24.3 billion, $53.1 billion vs $31.4 billion....",
+      "section": "Company KPIs",
+      "source": "[2] Forms 10-Q",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Forms 10-Q",
+        "origin": null,
+        "hl": "24.3 billion",
+        "snippet": "...and maturities of marketable securities and cash capital expenditures. Cash capital expenditures were $24.3 billion and $43.2 billion during Q1 2025 and Q1 2026, which primarily reflect investments in technology..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$53.1 billion",
+      "value": 53.1,
+      "unit": "billion",
+      "money_mn": 53100.0,
+      "decimals": 1,
+      "context": "...11.4%. Cash capital expenditures: $43.2 billion vs $24.3 billion, $53.1 billion vs $31.4 billion. Trailing-twelve-month free...",
+      "section": "Company KPIs",
+      "source": "[2] Forms 10-Q",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Forms 10-Q",
+        "origin": null,
+        "hl": "53.1 billion",
+        "snippet": "...of marketable securities and cash capital expenditures. Cash capital expenditures were $31.4 billion and $53.1 billion during Q2 2025 and Q2 2026, and $55.6 billion and $96.3 billion for the six months ended June 30, 2025 and..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$31.4 billion",
+      "value": 31.4,
+      "unit": "billion",
+      "money_mn": 31400.0,
+      "decimals": 1,
+      "context": "...expenditures: $43.2 billion vs $24.3 billion, $53.1 billion vs $31.4 billion. Trailing-twelve-month free cash flow: $1.2...",
+      "section": "Company KPIs",
+      "source": "[2] Forms 10-Q",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Forms 10-Q",
+        "origin": null,
+        "hl": "31.4 billion",
+        "snippet": "...and maturities of marketable securities and cash capital expenditures. Cash capital expenditures were $31.4 billion and $53.1 billion during Q2 2025 and Q2 2026, and $55.6 billion and $96.3 billion for the six months ended..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$1.2 billion",
+      "value": 1.2,
+      "unit": "billion",
+      "money_mn": 1200.0,
+      "decimals": 1,
+      "context": "...billion vs $31.4 billion. Trailing-twelve-month free cash flow: $1.2 billion vs $25.9 billion, $-7.6 billion vs $18.2 billion.",
+      "section": "Company KPIs",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "1.2 billion",
+        "snippet": "• Free cash flow decreased to $1.2 billion for the trailing twelve months, driven primarily by a year-over-year increase of $59.3 billion in purchases..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$25.9 billion",
+      "value": 25.9,
+      "unit": "billion",
+      "money_mn": 25900.0,
+      "decimals": 1,
+      "context": "...billion. Trailing-twelve-month free cash flow: $1.2 billion vs $25.9 billion, $-7.6 billion vs $18.2 billion.",
+      "section": "Company KPIs",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "25.9 billion",
+        "snippet": "...This increase primarily reflects investments in artificial intelligence. This compares to free cash flow of $25.9 billion for the trailing twelve months ended March 31, 2025."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$18.2 billion",
+      "value": 18.2,
+      "unit": "billion",
+      "money_mn": 18200.0,
+      "decimals": 1,
+      "context": "...free cash flow: $1.2 billion vs $25.9 billion, $-7.6 billion vs $18.2 billion.",
+      "section": "Company KPIs",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "18.2 billion",
+        "snippet": "• Net income increased to $62.6 billion in the second quarter, or $5.75 per diluted share, compared with $18.2 billion, or $1.68 per diluted share, in second quarter 2025."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "13.1%",
+      "value": 13.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "Operating margin: 13.1% vs 11.8%, 13.7% vs 11.4%. Cash capital...",
+      "section": "Company KPIs",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "operating",
+          "margin"
+        ],
+        "hl": "13.1%",
+        "snippet": "- Operating margin: FY2025 11.2%; Q1 FY2026 13.1% (year-ago 11.8%, better); Q2 FY2026 13.9% (year-ago 9.7%, better); YTD 13.5% vs 10.7% (better); trend stable"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "11.8%",
+      "value": 11.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "Operating margin: 13.1% vs 11.8%, 13.7% vs 11.4%. Cash capital expenditures:...",
+      "section": "Company KPIs",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "operating",
+          "margin"
+        ],
+        "hl": "11.8%",
+        "snippet": "- Operating margin: FY2025 11.2%; Q1 FY2026 13.1% (year-ago 11.8%, better); Q2 FY2026 13.9% (year-ago 9.7%, better); YTD 13.5% vs 10.7% (better); trend stable"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "13.7%",
+      "value": 13.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "Operating margin: 13.1% vs 11.8%, 13.7% vs 11.4%. Cash capital expenditures: $43.2...",
+      "section": "Company KPIs",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "11.4%",
+      "value": 11.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "Operating margin: 13.1% vs 11.8%, 13.7% vs 11.4%. Cash capital expenditures: $43.2 billion vs...",
+      "section": "Company KPIs",
+      "source": "[3] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "11.4%",
+        "snippet": "...10.8%; Q1 FY2026 16.7% (year-ago 11.0%, better); Q2 FY2026 10.2% (year-ago 11.8%, worse); YTD 13.3% vs 11.4% (better); trend deteriorating"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "-7.6",
+      "value": 7.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...Trailing-twelve-month free cash flow: $1.2 billion vs $25.9 billion, $-7.6 billion vs $18.2 billion.",
+      "section": "Company KPIs",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "free",
+          "cashflow"
+        ],
+        "hl": "7.6 billion",
+        "snippet": "• Free cash flow decreased to an outflow of $7.6 billion for the trailing twelve months, driven primarily by a year-over-year increase of $66.1 billion in purchases..."
+      }
+    }
+  ],
+  "build_round": 2,
+  "round1": {
+    "total_claims": 169,
+    "matched": 164,
+    "match_rate": 0.97
+  }
+}

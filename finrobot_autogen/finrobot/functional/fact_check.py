@@ -469,14 +469,13 @@ def find_derivations(text):
         formula = " ".join(m.group(1).split())
         win = text[max(prev_end, m.start() - 110):m.start()]          # nur der Text seit der letzten Formel
         prev_end = m.end()
-        before = sorted(extract_claims(win), key=lambda c: win.rfind(c["text"]))   # die Zahl direkt vor der Formel
+        before = sorted(extract_claims(win), key=lambda c: win.rfind(c["text"]))   # Zahlen vor der Formel, naechste zuletzt
         d = {"claim": before[-1]["text"] if before else None, "formula": formula[:200], "computed": None, "ok": None,
              "note": ""}
         out.append(d)
         if not before:
             d["note"] = "no figure before the formula"
             continue
-        c = before[-1]
         toks = _formula_tokens(formula)
         if not toks or sum(t[0] == "n" for t in toks) < 2 or not any(t[0] == "o" and t[1] in "+-*/" for t in toks):
             d["note"] = "formula not readable (needs two named inputs and + - * /)"
@@ -490,11 +489,20 @@ def find_derivations(text):
         if not results:
             d["note"] = "formula not readable"
             continue
-        v = c["value"]
-        tol = max(0.6 * 10 ** (-c["decimals"]), 0.0015 * abs(v))
         cands = [r * f for r in results for f in (1, 100, 0.01, 1e-3, 1e-6, 1e-9, 1e3, 1e6, 1e9)]
-        best = min(cands, key=lambda x: abs(abs(x) - abs(v)))
-        d["ok"] = abs(abs(best) - abs(v)) <= tol + 1e-12
+
+        def fits(c):
+            v = c["value"]
+            tol = max(0.6 * 10 ** (-c["decimals"]), 0.0015 * abs(v))
+            best = min(cands, key=lambda x: abs(abs(x) - abs(v)))
+            return abs(abs(best) - abs(v)) <= tol + 1e-12, best
+
+        # Die Formel gehoert zu der Zahl, die sie ergibt: in "rose 12.4% to $716,924 million (derived: a / b - 1)" ist
+        # das die Wachstumsrate, nicht der Betrag direkt vor der Klammer. Passt keine, gilt die naechste als falsch.
+        c = next((x for x in reversed(before) if fits(x)[0]), before[-1])
+        d["claim"] = c["text"]
+        d["ok"], best = fits(c)
+        v = c["value"]
         shown = best if d["ok"] else min((r * f for r in results for f in (1, 100, 0.01)), key=lambda x: abs(abs(x) - abs(v)))
         d["computed"] = round(abs(shown), max(c["decimals"], 1) + 1)
         if not d["ok"]:

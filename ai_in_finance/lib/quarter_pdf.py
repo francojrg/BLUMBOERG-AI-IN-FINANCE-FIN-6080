@@ -427,9 +427,12 @@ def ensure(t):
         if not _fresh(js, pdf, t):
             try:
                 build_file(js)
-            except Exception as e:
-                out.append({"label": rec.get("label"), "end": rec["end"], "pdf": None, "error": str(e)[:200]})
-                continue
+            except Exception as e:                         # z. B. Datei gerade geoeffnet: vorhandenes PDF weiter anbieten
+                if not pdf.exists():
+                    out.append({"label": rec.get("label"), "end": rec["end"], "pdf": None, "error": str(e)[:200]})
+                    continue
+        fc = rec.get("fc") or {}
         out.append({"label": rec.get("label"), "end": rec["end"], "pdf": str(pdf), "stale": is_stale(t, rec),
+                    "release": rec.get("release_date"), "fc_matched": fc.get("matched"), "fc_total": fc.get("total"),
                     "headline": rec.get("headline")})
     return sorted(out, key=lambda x: x["end"])

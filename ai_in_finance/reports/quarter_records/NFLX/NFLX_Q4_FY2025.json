@@ -1,0 +1,215 @@
+{
+ "ticker": "NFLX",
+ "label": "Q4 FY2025",
+ "end": "2025-12-31",
+ "release_date": "2026-01-20",
+ "fyear": "2025",
+ "book_fy": "2025",
+ "created": "2026-12-08T09:49",
+ "model": "anthropic/claude-haiku-5.5",
+ "cost": 0.0025209,
+ "headline": "Q4 FY2025: operating margin up 2.3 points y/y, but FCF margin of 15.5% and TTM FCF near $9.5B weaken the cash thesis.",
+ "summary": "Q4 revenue was 12,050.8 (+17.6% y/y) and operating margin was 24.5% vs 22.2% a year earlier. Operating income rose to 2,957 from 2,273 (+30%). Operating cash flow was 2,112 vs 1,537, but free cash flow of 1,872 gave a 15.5% FCF margin. The year-ago FCF margin of 13.4% is derived (1,378 / 10,247). Trailing twelve-month FCF is 9,460, derived as the sum of the four 2025 quarters, which is below the $11 billion signpost. FY2025 revenue was $45.2B with a 29.5% operating margin. Diluted EPS was 0.56 vs 0.43, and about $60M of Warner Bros. bridge-loan costs were booked in interest expense.",
+ "guidance": "New FY2026 guidance was given: revenue of $50.7B-$51.7B (+12%-14% y/y), an operating margin of 31.5% (including ~$275M of acquisition-related expenses), and content amortization growth of ~10%.",
+ "narrative": [
+  "2025 met or exceeded all financial objectives, with revenue of $45B and an operating margin of 29.5%.",
+  "2026 operating margin is targeted at 31.5%, with ad revenue expected to roughly double and content amortization growing about 10%.",
+  "Engagement grew 2% in H2 2025, driven by a 9% rise in branded originals, while non-branded viewing declined as licensed second-run content fell.",
+  "The Warner Bros. acquisition is still pending, and related bridge-loan costs hit Q4 interest expense.",
+  "Management is expanding into live events, video podcasts and cloud games, and says it will keep growing operating margin each year."
+ ],
+ "risks": [
+  "Warner Bros. acquisition financing could absorb cash and reduce buybacks, and it adds interest costs.",
+  "Non-branded viewing declined as licensed second-run content fell, which could weigh on engagement if it persists.",
+  "TTM free cash flow of about $9.5B is well below the $11B signpost, so the cash-return thesis depends on a 2026 recovery."
+ ],
+ "theses": [
+  {
+   "id": "T1",
+   "status": "strengthened",
+   "evidence": "The 2026 operating margin target of 31.5% sits above the 29% threshold, and content amortization growth of ~10% is below expected revenue growth of 12%-14%. FY2025 margin was 29.5%."
+  },
+  {
+   "id": "T2",
+   "status": "intact",
+   "evidence": "The Q4 bridge-loan costs (~$60M) and the pending Warner Bros. financing are consistent with the thesis, but no repurchase figures were disclosed this quarter. Fully diluted shares fell from 4,340 to 4,317."
+  },
+  {
+   "id": "T3",
+   "status": "intact",
+   "evidence": "The 2026 revenue guidance of $50.7B-$51.7B has a midpoint of about $51.2B, close to the $51.1B signpost, though the low end is below it. No FY2027 EPS consensus was provided in the inputs."
+  },
+  {
+   "id": "T4",
+   "status": "weakened",
+   "evidence": "Derived TTM FCF of 9,460 is below the $11B signpost, and Q4 FCF margin of 15.5% is below the 20% milestone. Operating cash flow rose 37% y/y, but content spending was not disclosed, so OCF growth versus content spend cannot be verified."
+  }
+ ],
+ "thesis_texts": [
+  {
+   "id": "T1",
+   "thesis": "Operating margin stays above 29% in 2026 as content amortization grows slower than revenue.",
+   "short": "Operating margin stays above 29% in 2026",
+   "milestones": [
+    {
+     "kpi": "Operating margin",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 29.0,
+     "unit": "%",
+     "text": "Full-year 2026 operating margin >= 29% (Q4 2026 results, January 2027)"
+    }
+   ]
+  },
+  {
+   "id": "T2",
+   "thesis": "The WBD financing will absorb cash that would otherwise fund buybacks, so the 2027 repurchase pace falls below 2025's $9.1 billion.",
+   "short": "WBD financing slows 2027 buyback pace",
+   "milestones": []
+  },
+  {
+   "id": "T3",
+   "thesis": "The current price needs growth above consensus for a decade, so returns are below the cost of capital unless growth beats expectations.",
+   "short": "Price needs growth above consensus",
+   "milestones": []
+  },
+  {
+   "id": "T4",
+   "thesis": "Free cash flow will keep covering buybacks, but only if operating cash flow grows faster than content spending.",
+   "short": "FCF keeps covering buybacks",
+   "milestones": [
+    {
+     "kpi": "Free cash flow margin",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 20.0,
+     "unit": "%",
+     "text": "Free cash flow margin >= 20%, showing operating cash flow outpacing content spending"
+    }
+   ]
+  }
+ ],
+ "kpis": [
+  {
+   "name": "Operating margin",
+   "unit": "%",
+   "value": 24.5,
+   "prior": 22.2,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "release"
+  },
+  {
+   "name": "Free cash flow margin",
+   "unit": "%",
+   "value": 15.5,
+   "prior": 13.4,
+   "good_direction": "up",
+   "verified": "partial",
+   "source": "release"
+  }
+ ],
+ "metrics": {
+  "Revenue": {
+   "value": 12050.762,
+   "year_ago": null,
+   "unit": "mn"
+  },
+  "Revenue growth y/y": {
+   "value": null,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Gross margin": {
+   "value": 0.45873787898225854,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Operating margin": {
+   "value": 0.2453507089427208,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Opex in % of revenue": {
+   "value": 0.21338717003953775,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Net margin": {
+   "value": 0.20069444571222966,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Free cash flow margin": {
+   "value": 0.1553683493209807,
+   "year_ago": null,
+   "unit": "pct"
+  },
+  "Days sales outstanding": {
+   "value": 15.340466934788026,
+   "year_ago": null,
+   "unit": "days"
+  },
+  "Diluted EPS": {
+   "value": null,
+   "year_ago": null,
+   "unit": "usd"
+  },
+  "Cash and short-term investments": {
+   "value": 9062.359,
+   "year_ago": null,
+   "unit": "mn"
+  },
+  "Net cash (debt)": {
+   "value": -5400.477,
+   "year_ago": null,
+   "unit": "mn"
+  },
+  "Current ratio": {
+   "value": 1.185709316059751,
+   "year_ago": null,
+   "unit": "x"
+  },
+  "Share count": {
+   "value": 4222.16215,
+   "year_ago": null,
+   "unit": "mn"
+  }
+ },
+ "metrics_source": "Yahoo Finance",
+ "fc": {
+  "matched": 46,
+  "total": 52,
+  "unmatched": [
+   {
+    "section": "Summary",
+    "text": "13.4%"
+   },
+   {
+    "section": "Summary",
+    "text": "9,460"
+   },
+   {
+    "section": "Theses",
+    "text": "$51.2B"
+   },
+   {
+    "section": "Theses",
+    "text": "$51.1B"
+   },
+   {
+    "section": "Theses",
+    "text": "37%"
+   },
+   {
+    "section": "Theses",
+    "text": "9,460"
+   }
+  ]
+ },
+ "sources": {
+  "release": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000033/ex991_q425.htm",
+  "release_filed": "2026-01-20",
+  "tenq": null
+ }
+}

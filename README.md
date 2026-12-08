@@ -28,7 +28,7 @@ BLUMBÖRG does not replace the database of a research terminal; it replaces the 
 | --- | --- | --- |
 | Portfolio | Imports weights, share counts or broker exports (Trade Republic, Scalable Capital, Smartbroker). Performance against a benchmark per year, dividends, ETF look-through, risk, stress tests and optimisation | None, pure Python |
 | Research | Annual report analysis, a thesis tracker with one record per quarter, earnings reviews and previews, forecast model with an own price target, questions on any report | 13 agents in total, five of them in beta |
-| News | Collects the news on every holding from Finnhub, Yahoo Finance, Google News and SEC 8-K filings, removes duplicates and rates each item for relevance, direction and materiality. Related items are linked into stories, and a weekly digest names the themes that run across the portfolio. A second agent curates five to seven reads, podcasts and videos for your interests, portfolio and watchlist | News tracker and reading picks agents |
+| News | Collects the news on every holding from Finnhub, Yahoo Finance, Google News and SEC 8-K filings, removes duplicates and rates each item for relevance, direction and materiality. Related items are linked into stories, and a weekly digest names the themes that run across the portfolio. A second agent searches for five to seven reads, podcasts and videos on your holdings, watchlist and interests from sources you do not follow yet | News tracker and reading picks agents |
 | Funds | Holdings and quarterly trades of the funds you follow from their 13F filings, matched to your portfolio. Investor letters are stored locally and summarised | One model call per letter |
 | Decision | Weekly brief, an action list in three levels (decide, read up, calm), a workbench to resolve a broken thesis, "since your last visit" | Brief and workbench agents |
 
@@ -102,7 +102,7 @@ A detailed guide in German is in [`ai_in_finance/INSTALLATION.md`](ai_in_finance
 
 ![Company research](ai_in_finance/docs/img/08_company_research.png)
 
-**Company page.** Eight tabs per company: Overview, Theses, Earnings, KPIs, News, Ratings & Forecast, Valuation & Peers, Downloads. The overview shows the latest results, the key takeaways and the reasons behind the current status. Reports are listed with their latest version; earlier runs are kept under "Earlier versions". Each quarter record is also available as a one-page PDF, set from the stored record without a model call. A rebuilt annual report sets new theses: quarter records written before it count as missing and are reviewed again, the earnings review is built only with exactly the current theses, and the page marks a review that still rates earlier ones.
+**Company page.** Eight tabs per company: Overview, Theses, Earnings, KPIs, News, Ratings & Forecast, Valuation & Peers, Downloads. The overview shows the latest results, the key takeaways and the reasons behind the current status. Reports are listed with their latest version; earlier runs are kept under "Earlier versions". Each quarter record is also available as a one-page PDF in the same list, set from the stored record without a model call. A rebuilt annual report sets new theses: quarter records written before it count as missing and are reviewed again, the earnings review is built only with exactly the current theses, and the page marks a review that still rates earlier ones.
 
 ![Company page: overview](ai_in_finance/docs/img/09_company_page.png)
 
@@ -145,6 +145,8 @@ The check itself was tested with deliberately falsified numbers: it accepts 23% 
 Further tests, each with method and full tables in [`ai_in_finance/docs/EVIDENCE.md`](ai_in_finance/docs/EVIDENCE.md):
 
 - **Auditor for whole sentences.** A separate script judges each sentence of a report against the sources and must prove its verdict with a verbatim quote, which code then verifies. On 240 sentences from the six evaluation reports it supports 106 of 206 factual sentences, rejects 46 of 49 deliberately falsified ones and found one wrong ratio that the number check had missed. The 51% is a lower bound, not an error rate (section 9).
+- **Calculated figures.** A number the model computes itself (a margin, a growth rate) cannot be found in a source. Since 7 December every number without a source carries a red star in the PDF, and the model must write its calculation behind the figure so that Python can redo it. In the seven reports rebuilt that day (two annual reports and five earnings reviews) the model wrote 86 formulas: 81 reproduce the figure, 3 could not be read, and 2 were flagged because the model had written a sum of 3,763 as 3,800. 45 further figures without a source carry no formula.
+- **Manual sample.** 50 numbers from the six evaluation reports are prepared for a hand check in `ai_in_finance/eval/manual_review_50.xlsx`. A pre-check by the AI assistant sits in separate columns; the author's own verdicts go in column J.
 - **Real broker data.** The importer was run on exports from Trade Republic, Scalable Capital and Smartbroker.
 - **Outside benchmark.** Anthropic's equity research plugin analysed Alphabet from the same filings; 43 key numbers were compared. Both reach the same conclusions; the comparison exposed two errors and one gap in BLUMBÖRG.
 - **Fund data.** Akre Capital's 13F for the third quarter of 2026 matches a second source in all 20 positions. A ticker check on 257 positions found 4 wrong and 20 missing tickers, which are corrected.
@@ -157,6 +159,8 @@ Known limits:
 - 13F filings cover US-listed long positions only and are filed up to 45 days after the quarter ends. They show a fund's positions at quarter end, not its portfolio today.
 - The forecast model gives no own price target for companies that report in one currency and trade in another (for example ASML and TSMC).
 - A summary of an investor letter is the model's reading of the manager's opinion. Companies it names are kept only if the name appears in the letter text.
+- A long report can hit the model's output limit. The app then asks for the missing parts. On 7 December one annual report was saved without its theses before that check covered them; an annual report without theses is now rejected.
+- A rebuilt annual report sets new theses. Until the quarter records and the earnings review have run again, the company page shows the new theses without a status and says so.
 - Features marked Beta in the app were not part of the evaluation.
 
 ## Business model and running costs
@@ -171,7 +175,7 @@ The portfolio layer costs nothing to run. The research layer uses Claude Haiku 5
 | News, portfolio review and brief | USD 0.06 | 52 | USD 0.26 |
 | **Total** | | | **about USD 0.50** |
 
-The figures come from the pipeline logs and hold for this one model; a run on a second, larger model cost USD 3.10. Costs grow in proportion to the number of holdings, since every step runs per company or per portfolio.
+The table describes steady use: one annual report per company and year, one review per quarter. Development costs more, because reports are rebuilt after every change: by 7 December the app's cost log shows USD 4.18 for December 2026. The figures come from the pipeline logs and hold for this one model; a run on a second, larger model cost USD 3.10. Costs grow in proportion to the number of holdings, since every step runs per company or per portfolio.
 
 Two models follow from this. As an open-source tool with the user's own API key, BLUMBÖRG is free apart from usage. As a hosted service at EUR 5 to 10 a month, the model cost would stay under 10% of revenue. The hosted option rests on two untested assumptions: that users would pay, and that market data can be licensed, because Yahoo Finance data is meant for personal use.
 
@@ -211,7 +215,7 @@ BLUMBOERG-AI-IN-FINANCE-FIN-6080
 │   ├── demo_data                      state of the demo portfolio, copied into place on a fresh installation
 │   ├── reports                        agent output per company (PDF, text, fact check), archive
 │   ├── eval                           evaluation results for the report
-│   ├── forecasts                      output of the retired weekly forecaster (kept as evidence)
+│   ├── forecasts                      output of the weekly forecaster (out of the automatic run; on demand as "Short-term view")
 │   ├── notebooks                      one notebook per agent
 │   ├── notes                          logs of the first runs of the original FinRobot
 │   ├── docs

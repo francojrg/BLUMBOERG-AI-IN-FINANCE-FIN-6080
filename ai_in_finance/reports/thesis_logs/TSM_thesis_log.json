@@ -40,5 +40,57 @@
         "current_status": "intact"
       }
     ]
+  },
+  {
+    "date": "2026-12-07",
+    "fyear": "2025",
+    "quarters": [
+      "Q1 FY2026",
+      "Q2 FY2026",
+      "Q3 FY2026"
+    ],
+    "report": "../reports/TSM_earnings_multi_claude-haiku-5.5\\TSM_multi_quarter_update.pdf",
+    "theses": [
+      {
+        "thesis": "T1: HPC demand keeps the mix moving toward advanced nodes, so gross margin stays at or above the 2024 level of 56.1% through 2026.",
+        "signpost": "Gross margin at or above 56.1% in each 2026 quarterly report, starting with the Q1 2026 release [1][2]. Invalidation: gross margin below the 2023 level in any 2026 quarter [4].",
+        "statuses": {
+          "Q1 FY2026": "strengthened",
+          "Q2 FY2026": "strengthened",
+          "Q3 FY2026": "strengthened"
+        },
+        "current_status": "strengthened"
+      },
+      {
+        "thesis": "T2: Revenue growth stays above the 24.7% the reverse DCF requires, at least through 2027.",
+        "signpost": "Year-on-year revenue growth above 25 percent in each 2026 quarterly report, with FY2026 consensus revenue near NT$5,586,709.9 million [3]. Invalidation: growth below 20 percent for two consecutive quarters, or FY2026 consensus EPS below 17.50 [3][4].",
+        "statuses": {
+          "Q1 FY2026": "intact",
+          "Q2 FY2026": "strengthened",
+          "Q3 FY2026": "strengthened"
+        },
+        "current_status": "strengthened"
+      },
+      {
+        "thesis": "T3: Customer concentration rises further, so the top-ten share stays above 75% and single-customer order cycles matter more.",
+        "signpost": "The 2026 annual report shows a top-ten share above 75 percent [1][4]. Invalidation: top-ten share below 70 percent, or second-largest customer share below 12 percent [4].",
+        "statuses": {
+          "Q1 FY2026": "intact",
+          "Q2 FY2026": "intact",
+          "Q3 FY2026": "intact"
+        },
+        "current_status": "intact"
+      },
+      {
+        "thesis": "T4: The 2026 capex plan of US$52 to 56 billion is funded from operating cash, and net cash does not fall.",
+        "signpost": "Net cash above the year-end 2025 level of NT$2,063,485.4 million at each 2026 quarter-end [2]. Invalidation: net cash below that level, or total debt rising faster than operating cash flow [2][4].",
+        "statuses": {
+          "Q1 FY2026": "strengthened",
+          "Q2 FY2026": "strengthened",
+          "Q3 FY2026": "strengthened"
+        },
+        "current_status": "strengthened"
+      }
+    ]
   }
 ]

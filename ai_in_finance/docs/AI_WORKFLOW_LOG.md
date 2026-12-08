@@ -11,6 +11,7 @@
 | 20 to 27 November | More agents, the pipeline and the app |
 | 29 November to 2 December | External benchmark; forecast model and workbench |
 | 3 to 4 December | Funds, scorecard, demo data, README |
+| 5 to 7 December | Auditor for whole sentences; marker and formula check for calculated figures; one page per quarter; one set of theses across all reports |
 
 ## 2. Cases in which AI output was checked and corrected
 
@@ -39,6 +40,12 @@
 | 21 | A letter of Giverny Capital Asset Management was filed under Giverny Capital, a different firm | Checking the funds' own websites | Source replaced |
 | 22 | Bank of America shown as Banco Bradesco in two funds | Checking the fund data against a second source and the companies' names | Fixed assignments by security number |
 | 23 | The same thesis carried two statuses for one quarter, one from the earnings review and one from the thesis tracker | Comparing both blocks on the company page | The earnings review now takes its statuses from the quarter records |
+| 24 | The auditor's first run supported only 37% of sentences and reported three contradictions that were none | The rate looked too low; reading the cases | The assistant's source filter had dropped the peer and segment tables; fixed, 51% |
+| 25 | The formula check reported eight calculation errors in one report | Reading the eight cases | The check had attached each formula to the wrong number; all eight formulas were right |
+| 26 | After a rebuilt annual report the company page showed eight theses, and the tracker showed statuses that belonged to other theses | I saw it on the Mastercard page | Reports now share one set of theses; outdated records and reviews are flagged and renewed |
+| 27 | An annual report was saved without its theses and the run reported "ok" | Reading the run log after the rebuild | An annual report without theses is rejected |
+| 28 | The assistant told me that "Create plan" would renew outdated quarter records; it would not | It read the plan code when the problem came up again | Corrected, and the plan now does it |
+| 29 | "Interesting reads" picked only from the sources I already follow | I noticed it on the News page | Candidates now come from search only; my own sources are left out |
 
 ## 3. Working rules
 
@@ -48,6 +55,7 @@
 - Demos, screenshots and the repository use the demo portfolio only; the assistant never reads the broker exports.
 - API keys are entered locally and never appear in the chat.
 - I commit and push myself.
+- The 50 hand labels are mine. The assistant's pre-check sits in separate columns and is reported as a pre-check.
 
 ## 4. Prompt structure
 

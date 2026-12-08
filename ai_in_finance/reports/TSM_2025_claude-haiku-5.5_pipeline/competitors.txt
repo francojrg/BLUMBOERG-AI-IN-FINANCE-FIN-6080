@@ -1,0 +1,318 @@
+Company names (use exactly these names): TSM = Taiwan Semiconductor Manufacturing Company Limited; UMC = United Microelectronics Corporation; GFS = GLOBALFOUNDRIES Inc.; INTC = Intel Corporation
+
+
+Revenue:
+TSM: 2022    2263891
+2023    2161736
+2024    2894308
+2025    3809054
+Name: Revenue, dtype: object
+UMC: 2022    278705
+2023    222533
+2024    232303
+2025    237553
+Name: Revenue, dtype: object
+GFS: 2022    8108
+2023    7392
+2024    6750
+2025    6791
+Name: Revenue, dtype: object
+INTC: 2022    63054
+2023    54228
+2024    53101
+2025    52853
+Name: Revenue, dtype: object
+
+
+Revenue Growth:
+TSM: 2022      n/a
+2023    -4.5%
+2024    33.9%
+2025    31.6%
+Name: Revenue Growth, dtype: object
+UMC: 2022       n/a
+2023    -20.2%
+2024      4.4%
+2025      2.3%
+Name: Revenue Growth, dtype: object
+GFS: 2022      n/a
+2023    -8.8%
+2024    -8.7%
+2025     0.6%
+Name: Revenue Growth, dtype: object
+INTC: 2022       n/a
+2023    -14.0%
+2024     -2.1%
+2025     -0.5%
+Name: Revenue Growth, dtype: object
+
+
+Gross Profit:
+TSM: 2022    1348355
+2023    1175111
+2024    1624354
+2025    2281294
+Name: Gross Profit, dtype: object
+UMC: 2022    125764
+2023     77744
+2024     75654
+2025     68906
+Name: Gross Profit, dtype: object
+GFS: 2022    2239
+2023    2101
+2024    1651
+2025    1690
+Name: Gross Profit, dtype: object
+INTC: 2022    26866
+2023    21711
+2024    17345
+2025    18375
+Name: Gross Profit, dtype: object
+
+
+Gross Margin:
+TSM: 2022    59.6%
+2023    54.4%
+2024    56.1%
+2025    59.9%
+Name: Gross Margin, dtype: object
+UMC: 2022    45.1%
+2023    34.9%
+2024    32.6%
+2025    29.0%
+Name: Gross Margin, dtype: object
+GFS: 2022    27.6%
+2023    28.4%
+2024    24.5%
+2025    24.9%
+Name: Gross Margin, dtype: object
+INTC: 2022    42.6%
+2023    40.0%
+2024    32.7%
+2025    34.8%
+Name: Gross Margin, dtype: object
+
+
+EBITDA:
+TSM: 2022    1593076
+2023    1523507
+2024    2079132
+2025    2742122
+Name: EBITDA, dtype: object
+UMC: 2022    155581
+2023    110408
+2024    106891
+2025    108870
+Name: EBITDA, dtype: object
+GFS: 2022    3247
+2023    2636
+2024    1504
+2025    2275
+Name: EBITDA, dtype: object
+INTC: 2022    21299
+2023    11242
+2024     1203
+2025    14354
+Name: EBITDA, dtype: object
+
+
+EBITDA Margin:
+TSM: 2022    70.4%
+2023    70.5%
+2024    71.8%
+2025    72.0%
+Name: EBITDA Margin, dtype: object
+UMC: 2022    55.8%
+2023    49.6%
+2024    46.0%
+2025    45.8%
+Name: EBITDA Margin, dtype: object
+GFS: 2022    40.0%
+2023    35.7%
+2024    22.3%
+2025    33.5%
+Name: EBITDA Margin, dtype: object
+INTC: 2022    33.8%
+2023    20.7%
+2024     2.3%
+2025    27.2%
+Name: EBITDA Margin, dtype: object
+
+
+FCF:
+TSM: 2022    520973
+2023    286569
+2024    861196
+2025    992378
+Name: FCF, dtype: object
+UMC: 2022    62977
+2023    -8020
+2024     2529
+2025    49131
+Name: FCF, dtype: object
+GFS: 2022    -435
+2023     321
+2024    1097
+2025    1009
+Name: FCF, dtype: object
+INTC: 2022     -9411
+2023    -14279
+2024    -15656
+2025     -4949
+Name: FCF, dtype: object
+
+
+FCF Conversion:
+TSM: 2022    0.52
+2023    0.34
+2024    0.74
+2025    0.58
+Name: FCF Conversion, dtype: object
+UMC: 2022     0.7
+2023   -0.13
+2024    0.05
+2025    1.22
+Name: FCF Conversion, dtype: object
+GFS: 2022    -0.3
+2023    0.31
+2024     n/m
+2025    1.14
+Name: FCF Conversion, dtype: object
+INTC: 2022   -1.17
+2023   -8.45
+2024     n/m
+2025     n/m
+Name: FCF Conversion, dtype: object
+
+
+ROIC:
+TSM: 2022    26.7%
+2023    19.8%
+2024    22.2%
+2025    26.7%
+Name: ROIC, dtype: object
+UMC: 2022    25.3%
+2023    15.3%
+2024    11.7%
+2025     9.9%
+Name: ROIC, dtype: object
+GFS: 2022    12.3%
+2023     8.3%
+2024    -0.4%
+2025     7.2%
+Name: ROIC, dtype: object
+INTC: 2022     4.3%
+2023     0.8%
+2024    -5.1%
+2025     1.2%
+Name: ROIC, dtype: object
+
+
+EV/EBITDA:
+TSM: 2022     7.15
+2023    10.53
+2024    15.62
+2025    17.34
+Name: EV/EBITDA, dtype: object
+UMC: 2022    2.39
+2023    5.26
+2024    4.66
+2025     5.2
+Name: EV/EBITDA, dtype: object
+GFS: 2022     9.25
+2023    12.86
+2024    15.86
+2025     8.49
+Name: EV/EBITDA, dtype: object
+INTC: 2022      6.58
+2023     22.65
+2024    106.88
+2025     15.09
+Name: EV/EBITDA, dtype: object
+
+
+EV/Sales:
+TSM: 2022     5.03
+2023     7.42
+2024    11.22
+2025    12.48
+Name: EV/Sales, dtype: object
+UMC: 2022    1.33
+2023    2.61
+2024    2.15
+2025    2.38
+Name: EV/Sales, dtype: object
+GFS: 2022     3.7
+2023    4.59
+2024    3.53
+2025    2.84
+Name: EV/Sales, dtype: object
+INTC: 2022    2.22
+2023     4.7
+2024    2.42
+2025     4.1
+Name: EV/Sales, dtype: object
+
+
+PE Ratio:
+TSM: 2022    11.94
+2023    19.44
+2024    28.97
+2025    29.01
+Name: PE Ratio, dtype: object
+UMC: 2022     5.59
+2023    10.88
+2024    10.93
+2025    15.29
+Name: PE Ratio, dtype: object
+GFS: 2022    n/m
+2023    n/m
+2024    n/m
+2025    n/m
+Name: PE Ratio, dtype: object
+INTC: 2022    n/m
+2023    n/m
+2024    n/m
+2025    n/m
+Name: PE Ratio, dtype: object
+
+
+PB Ratio:
+TSM: 2022    4.08
+2023    4.83
+2024    7.91
+2025     9.2
+Name: PB Ratio, dtype: object
+UMC: 2022    1.55
+2023    1.89
+2024    1.46
+2025    1.69
+Name: PB Ratio, dtype: object
+GFS: 2022    2.98
+2023    3.02
+2024     2.2
+2025    1.63
+Name: PB Ratio, dtype: object
+INTC: 2022    1.08
+2023    2.01
+2024    0.87
+2025    1.61
+Name: PB Ratio, dtype: object
+
+
+Resource: Financial metrics for TSM and ['UMC', 'GFS', 'INTC'].
+
+Instruction: 
+Analyze the financial metrics for {company}/ticker_symbol and its competitors: {competitors} across multiple fiscal years (the year labels in the data are the fiscal years; note that fiscal year ends can differ between companies). Focus on the following metrics: EBITDA Margin, EV/EBITDA, FCF Conversion, Gross Margin, ROIC, Revenue, and Revenue Growth. 
+For each year: Year-over-Year Trends: Identify and discuss the trends for each metric from the earliest to the latest fiscal year for {company}, using the fiscal year labels exactly as given in the data. Highlight any significant improvements, declines, or stability in these metrics over time.
+Competitor Comparison: For each year, compare {company} against its {competitors} for each metric. Evaluate how {company} performs relative to its {competitors}, noting where it outperforms or lags behind.
+Metric-Specific Insights:
+
+EBITDA Margin: Discuss the profitability of {company} compared to its {competitors}, particularly in the most recent year.
+EV/EBITDA: Provide insights on the valuation and whether {company} is over or undervalued compared to its {competitors} in each year.
+FCF Conversion: Evaluate the cash flow efficiency of {company} relative to its {competitors} over time.
+Gross Margin: Analyze the cost efficiency and profitability in each year.
+ROIC: Discuss the return on invested capital and what it suggests about the company's efficiency in generating returns from its investments, especially focusing on recent trends.
+Revenue and Revenue Growth: Provide a comprehensive view of {company}’s revenue performance and growth trajectory, noting any significant changes or patterns.
+Conclusion: Summarize the overall financial health of {company} based on these metrics. Discuss how {company}’s performance over these years and across these metrics might justify or contradict its current market valuation (as reflected in the EV/EBITDA ratio).
+Avoid using any bullet points.

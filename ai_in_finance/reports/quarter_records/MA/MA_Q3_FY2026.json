@@ -5,37 +5,113 @@
  "release_date": "2026-10-29",
  "fyear": "2025",
  "book_fy": "2025",
- "created": "2026-12-04T12:28",
+ "created": "2026-12-07T17:33",
  "model": "anthropic/claude-haiku-5.5",
- "cost": 0.0031252,
- "headline": "Q3 revenue up 14%, VAS up 19%; thesis signposts met; rebate growth is a watch item.",
- "summary": "Q3 2026 net revenue rose 14% to $9.8 billion, with reported and currency-neutral growth both at 14%. Value-added services net revenue grew 19%, while payment network net revenue grew 11%. Adjusted operating margin reached 60.5% versus 59.8%, and adjusted diluted EPS was $5.31 versus $4.38. Payment network rebates and incentives rose 18%, faster than network revenue. Year-to-date net revenue was $27.5 billion, up 15% as reported.",
- "guidance": "No guidance change.",
+ "cost": 0.0056328,
+ "headline": "Mastercard Q3 2026: revenue +14%, margins up, services outgrew network; 9M shareholder returns exceeded operating cash flow, partly debt-funded.",
+ "summary": "Q3 2026 net revenue rose 14% to 9,807 million, with payment network up 11% and value-added services up 19%. GAAP operating margin was 59.8% (58.8% a year earlier) and adjusted operating margin 60.5% (59.8%), both above the 57.6% thesis floor. Payment network rebates and incentives rose 18%. Q3 buybacks of 3.0 billion and dividends of 763 million totalled about 3.8 billion, roughly 79% of derived Q3 free cash flow of about 4.8 billion (48.5% FCF margin times 9,807 million, Yahoo). Nine-month shareholder returns of 14.2 billion exceeded 11.9 billion operating cash flow. Net cash (debt) moved to (13,474.0) from (8,335.0).",
+ "guidance": "no guidance change",
  "narrative": [
-  "Management called Q3 a strong quarter, with net revenue growth of 14% supported by a growing base of Mastercard credentials (3.8 billion cards).",
-  "Management highlighted Agentic Commerce and a new Global Money Platform through the BVNK acquisition as growth initiatives.",
-  "The Q1 2026 restructuring is intended to free savings for reinvestment in long-term growth opportunities.",
-  "Mastercard returned capital in Q3, repurchasing $3.0 billion of shares and paying $763 million in dividends, with $4.9 billion left under authorized programs.",
-  "Rebate and incentive growth was attributed to key volume drivers and new or renewed customer deals."
+  "Net revenue growth of 14% came from both the payment network and value-added services and solutions.",
+  "Payment network rebates and incentives grew 18%, tied to key volume drivers and new and renewed customer deals.",
+  "The 2026 restructuring action is intended to free savings for reinvestment in long-term growth opportunities.",
+  "Capital returns continued in Q3, with 3.0 billion of buybacks and 763 million of dividends, and 4.9 billion left under approved repurchase programmes."
  ],
  "risks": [
-  "Payment network rebates and incentives grew 18% versus 11% payment network"
+  "Shareholder returns and the June debt issue are running ahead of cash generation, which raises net debt and interest expense.",
+  "Payment network rebates and incentives grew 18%, faster than net revenue, which could pressure future revenue quality.",
+  "Litigation charges of 74 million in Q3 from merchants who opted out of the U.S. class action could recur."
  ],
  "theses": [
   {
    "id": "T1",
    "status": "strengthened",
-   "evidence": "VAS net revenue grew 19% with only a minimal acquisition effect, above the 15% signpost, and adjusted operating margin of 60.5% clears the 59% milestone. Gross margin of 79.3% (Yahoo-computed, not company-disclosed) is above the 77.9% level."
+   "evidence": "Value-added services grew 19% against 11% for the payment network, so services continued to outgrow the network. Q3 gross margin of 79.3% (78.0% a year earlier, Yahoo derived) is above the 77% milestone."
   },
   {
    "id": "T2",
    "status": "intact",
-   "evidence": "Adjusted diluted EPS was $5.31 versus $4.38 (+21%), and year-to-date reported EPS is $14.59. Consensus for Q3 was not provided, so the beat cannot be verified; reaching the $20.06 FY2026 signpost requires Q4 reported EPS of at least $5.47 (derived: 20.06 − 14.59)."
+   "evidence": "Q3 revenue growth of 14% sits exactly on the 14% quarterly floor and was reported and currency-neutral alike. The FY2026 revenue check against 37.05 billion is still pending the 10-K."
   },
   {
    "id": "T3",
    "status": "intact",
-   "evidence": "Q3 revenue growth of 14.0% (derived: 9,807 / 8,602 − 1) meets the 14% milestone. Year-to-date revenue of $27.5 billion requires Q4 revenue of about $9.9 billion (derived: 37.4 − 27.482) to reach the $37.4 billion consensus; the ~$635 share price was not in the provided data, so it is unverified."
+   "evidence": "Operating margin of 59.8% and adjusted operating margin of 60.5% are above the 57.6% floor. The lower Q3 effective tax rate of 19.4% (21.5% a year earlier) helped the margin, so it is not a clean test of the higher-tax condition."
+  },
+  {
+   "id": "T4",
+   "status": "weakened",
+   "evidence": "Q3 shareholder returns of about 3.8 billion were about 79% of derived Q3 free cash flow of about 4.8 billion. Nine-month returns of 14.2 billion exceeded 11.9 billion operating cash flow, and net debt rose to (13,474.0) from (8,335.0) after a 5.0 billion debt issue in June."
+  }
+ ],
+ "thesis_texts": [
+  {
+   "id": "T1",
+   "thesis": "Services keep outgrowing the payment network, so services' share of net revenue keeps rising above its 2025 level.",
+   "short": "Services outgrow network, lifting services share",
+   "milestones": [
+    {
+     "kpi": "Gross margin",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 77.0,
+     "unit": "%",
+     "text": "Gross margin >= 77% as services mix rises; FY2026 10-K services share above 40.6% and serv"
+    }
+   ]
+  },
+  {
+   "id": "T2",
+   "thesis": "Revenue growth of about 14% holds through 2027, so the current price is supported by delivery and not by a higher multiple.",
+   "short": "About 14% revenue growth through 2027",
+   "milestones": [
+    {
+     "kpi": "Revenue growth y/y",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 14.0,
+     "unit": "%",
+     "text": "Revenue growth y/y >= 14% each quarter; FY2026 net revenue at least $37.05 billion, the lo"
+    }
+   ]
+  },
+  {
+   "id": "T3",
+   "thesis": "Operating margin holds at or above the 2025 level of 57.6% despite the higher tax rate and rising incentives.",
+   "short": "Operating margin holds at or above 57.6%",
+   "milestones": [
+    {
+     "kpi": "Operating margin",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 57.6,
+     "unit": "%",
+     "text": "Operating margin >= 57.6% despite higher tax rate and incentives; FY2026 10-K operating ma"
+    },
+    {
+     "kpi": "Adjusted operating margin",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 57.6,
+     "unit": "%",
+     "text": "Adjusted operating margin >= 57.6% on a like-for-like basis excluding one-offs"
+    }
+   ]
+  },
+  {
+   "id": "T4",
+   "thesis": "Buybacks stay within free cash flow, so the rising debt does not fund shareholder returns.",
+   "short": "Buybacks funded within free cash flow",
+   "milestones": [
+    {
+     "kpi": "Free cash flow margin",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 40.0,
+     "unit": "%",
+     "text": "Free cash flow margin >= 40% so cash generation covers shareholder returns; TTM dividends "
+    }
+   ]
   }
  ],
  "kpis": [
@@ -44,6 +120,15 @@
    "unit": "%",
    "value": 14.0,
    "prior": null,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "release"
+  },
+  {
+   "name": "Operating margin",
+   "unit": "%",
+   "value": 59.8,
+   "prior": 58.8,
    "good_direction": "up",
    "verified": "yes",
    "source": "release"
@@ -125,37 +210,42 @@
    "unit": "mn"
   }
  },
+ "metrics_source": "Yahoo Finance",
  "fc": {
-  "matched": 34,
-  "total": 41,
+  "matched": 39,
+  "total": 47,
   "unmatched": [
    {
-    "section": "Theses",
-    "text": "$20.06"
+    "section": "Summary",
+    "text": "57.6%"
+   },
+   {
+    "section": "Summary",
+    "text": "4.8"
+   },
+   {
+    "section": "Summary",
+    "text": "14.2"
    },
    {
     "section": "Theses",
-    "text": "$5.47"
+    "text": "77%"
    },
    {
     "section": "Theses",
-    "text": "$9.9 billion"
+    "text": "57.6%"
    },
    {
     "section": "Theses",
-    "text": "$37.4 billion"
+    "text": "37.05"
    },
    {
     "section": "Theses",
-    "text": "$635"
+    "text": "4.8"
    },
    {
     "section": "Theses",
-    "text": "20.06"
-   },
-   {
-    "section": "Theses",
-    "text": "37.4"
+    "text": "14.2"
    }
   ]
  },

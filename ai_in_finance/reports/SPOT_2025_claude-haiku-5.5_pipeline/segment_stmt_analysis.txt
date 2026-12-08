@@ -1,0 +1,11 @@
+# Spotify Segment Analysis, 2025
+
+The company reports two segments, **Premium** and **Ad-Supported**. Segment net profit is not disclosed. Consolidated net income was €2,212 million in 2025 compared with €1,138 million in 2024 (derived: 2,212 / 1,138 - 1 = 94.4%).
+
+## Premium Segment
+
+Premium revenue rose 11% to €15,350 million from €13,819 million (derived: 15,350 / 13,819 - 1 = 11.1%), driven by 290 million Premium Subscribers, up 10%. Premium ARPU fell 1% to €4.63, as foreign exchange cut €0.17 and product and market mix cut €0.14, offset by €0.25 from price increases. Cost of revenue rose 9% to €10,184 million, mainly from royalties, so gross margin improved from 33% to 34%.
+
+## Ad-Supported Segment
+
+Ad-Supported revenue fell 1% to €1,836 million from €1,854 million (derived: 1,836 / 1,854 - 1 = -1.0%). Direct music and podcast ad sales fell €116 million on lower fixed-CPM rates and fewer music impressions, partly offset by a €103 million gain in automated channels. Cost of revenue fell 7% to €1,506 million, mainly from an €83 million reduction in podcast costs. Gross profit rose 44% to €330 million and gross margin rose from 12% to 18%. Ad-Supported MAUs grew 12% to 476 million.

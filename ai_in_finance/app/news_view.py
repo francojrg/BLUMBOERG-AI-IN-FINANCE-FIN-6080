@@ -21,7 +21,9 @@ CSS = HOME_CSS + r"""
 .tbl td.l{text-align:left;white-space:normal;color:var(--mut);font-size:calc(15.5px*var(--bfs,1))}
 .feed .row{align-items:flex-start}
 .tgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
-.ttile{border:1px solid var(--line);border-radius:14px;padding:12px 14px;min-width:0;background:var(--bg)}
+.ttile{border:1px solid var(--line);border-radius:14px;padding:12px 14px;min-width:0;background:var(--bg);cursor:pointer}
+.ttile .tmore{display:none}.ttile.open .tmore{display:block}.ttile.open{grid-column:1/-1}.ttile.open .tx{display:block}
+.ttile .tcue{font-size:calc(14.5px*var(--bfs,1));color:var(--acc);margin-top:4px}.ttile .tcue::after{content:'Show more'}.ttile.open .tcue::after{content:'Show less'}
 .ttile .tt{font-weight:600;font-size:calc(17px*var(--bfs,1));line-height:1.35}.ttile .tx{font-size:calc(15.5px*var(--bfs,1));color:var(--mut);margin:5px 0 7px;
  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .feed.side .row{gap:8px;padding:8px 2px}.feed.side .dt{min-width:42px!important;font-size:calc(15px*var(--bfs,1))}
@@ -40,9 +42,15 @@ export default function(component){
   h+=`<div class="top"><div><h1>News</h1><div class="sub">${D.tickers.length} holdings · signals from ${esc(fmtDate(D.date))}${G?' · news digest from '+esc(fmtDate(G.date)):''}${K.notable!=null?` · ${K.notable} material headlines in 7 days (<span class="pos">${K.pos||0} positive</span>, <span class="neg">${K.neg||0} negative</span>)${K.escalating?`, <span class="neg">${K.escalating} storylines escalating</span>`:''}`:''}</div></div>
    <div style="flex:1"></div>${G?'<button class="btn" id="dg">'+svgIco('M4 5h16v14H4zM8 9h8M8 13h5')+' Week in review</button>':''}</div>`;
   const RISK={concentration:'Concentration risk',opportunity:'Opportunity',contagion:'Contagion'};
-  h+=`<div style="display:flex;align-items:baseline;gap:10px;margin:2px 0 10px"><h3 style="margin:0;font-size:calc(19px*var(--bfs,1));font-weight:600">Themes across holdings${ii('From the weekly news digest: topics that affect several of your positions at once (e.g. AI capex, rates, regulation), flagged as concentration risk, opportunity or contagion.')}</h3><span class="meta">where your portfolio depends on a common theme · click a ticker to open the company</span></div>
+  // aufgeklappte Kachel: ganzer Text und die passendsten Schlagzeilen zu den betroffenen Positionen (mit Link zur Quelle)
+  const REL=t=>{const W=[...new Set(((t.theme||'')+' '+(t.explanation||'')).toLowerCase().match(/[a-z]{5,}/g)||[])];
+   const L=(D.items||[]).filter(x=>t.tickers.includes(x.t)&&x.mat>=2).map(x=>{const s=(x.title+' '+(x.sum||'')).toLowerCase();return [W.filter(w=>s.includes(w)).length,x]})
+    .sort((a,b)=>b[0]-a[0]||(a[1].date<b[1].date?1:-1)).slice(0,4).map(a=>a[1]);
+   return L.length?`<div class="sm" style="font-weight:600;margin:10px 0 2px">Related headlines</div>`+L.map(x=>`<div class="sm" style="margin:6px 0"><span class="mut">${esc(fmtDate(x.date).slice(0,6))}</span> <span class="tk">${esc(x.t)}</span> <a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a>${x.pub?` <span class="mut">· ${esc(x.pub)}</span>`:''}${x.sum?`<div class="mut" style="margin-top:1px">${esc(x.sum)}</div>`:''}</div>`).join('')
+    :'<div class="sm mut" style="margin-top:10px">No material headlines on these holdings in the last three weeks.</div>'};
+  h+=`<div style="display:flex;align-items:baseline;gap:10px;margin:2px 0 10px"><h3 style="margin:0;font-size:calc(19px*var(--bfs,1));font-weight:600">Themes across holdings${ii('From the weekly news digest: topics that affect several of your positions at once (e.g. AI capex, rates, regulation), flagged as concentration risk, opportunity or contagion.')}</h3><span class="meta">where your portfolio depends on a common theme · click a tile to read it in full, a ticker to open the company</span></div>
    <div class="tgrid">${(D.themes||[]).length?D.themes.map(t=>`<div class="ttile"><div class="tt">${esc(t.theme)}${t.risk?` <span class="pill ${t.risk==='opportunity'?'p-none':'p-read'}" style="font-size:calc(14px*var(--bfs,1));vertical-align:1px">${esc(RISK[t.risk]||t.risk)}</span>`:''}</div>
-    <div class="tx" title="${esc(t.explanation)}">${esc(t.explanation)}</div>${t.tickers.map(x=>`<span class="pill tf" data-t="${esc(x)}" style="background:var(--soft);color:var(--mut);margin:0 4px 3px 0;cursor:pointer">${esc(x)}</span>`).join('')}</div>`).join('')
+    <div class="tx" title="${esc(t.explanation)}">${esc(t.explanation)}</div>${t.tickers.map(x=>`<span class="pill tf" data-t="${esc(x)}" style="background:var(--soft);color:var(--mut);margin:0 4px 3px 0;cursor:pointer">${esc(x)}</span>`).join('')}<div class="tmore">${REL(t)}</div><div class="tcue"></div></div>`).join('')
     :'<div class="empty">No cross-holding themes in the latest news digest.</div>'}</div>`;
  }
  if(PART==='main'||PART==='full'){
@@ -69,7 +77,9 @@ export default function(component){
  if($('#dg'))$('#dg').onclick=()=>setTriggerValue('digest',Date.now());
  $$('tr.click').forEach(r=>r.onclick=()=>setTriggerValue('open',{t:r.dataset.t,n:Date.now()}));
 
- $$('.tf').forEach(e=>e.onclick=()=>setTriggerValue('open',{t:e.dataset.t,n:Date.now()}));
+ $$('.tf').forEach(e=>e.onclick=ev=>{ev.stopPropagation();setTriggerValue('open',{t:e.dataset.t,n:Date.now()})});
+ $$('.ttile').forEach(e=>e.onclick=()=>e.classList.toggle('open'));
+ $$('.ttile a').forEach(a=>a.onclick=ev=>ev.stopPropagation());
  if(!$('#fl'))return;
  const SIDE=PART==='side';
  let ft='All', fd='all', noise=false, q='', lim=SIDE?15:25;

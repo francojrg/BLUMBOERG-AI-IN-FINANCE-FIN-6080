@@ -105,6 +105,56 @@ STYLE
 [[STYLE_RULES]]"""
 
 
+# Kennzahlen (Margen, Wachstumsraten, Bilanzrelationen) rechnet Python vorab (lib/ratios.py): Die Analyse-Tools bekommen
+# sie als fertige Tabelle, der Faktencheck als Quelle [2]. Das Modell soll sie abschreiben statt selbst zu rechnen.
+RATIO_TOOLS = {"analyze_income_stmt": "income", "analyze_segment_stmt": "income", "analyze_balance_sheet": "balance",
+               "analyze_cash_flow": "cash"}
+try:
+    from finrobot.functional import reportlab as _rl
+    from . import ratios as _ratios
+    if _ratios.source_values not in _rl.EXTRA_SOURCES:
+        _rl.EXTRA_SOURCES.append(_ratios.source_values)
+except Exception as _e:                          # ohne Kennzahlen laeuft der Report wie bisher
+    print(f"Key ratios not available: {_e}")
+    _ratios = None
+# Platzhalter fuer Abschlusszahlen (Versuch, Schalter "annual.placeholders" auf der Agents-Seite, Standard aus): Das
+# Modell schreibt {{revenue.FY2025}}, Python setzt beim Bau den Wert ein (lib/placeholders.py).
+try:
+    from . import placeholders as _ph
+    if _ph.apply not in _rl.TEXT_FILTERS:
+        _rl.TEXT_FILTERS.append(_ph.apply)
+except Exception as _e:
+    print(f"Figure placeholders not available: {_e}")
+    _ph = None
+
+
+def _placeholders_on():
+    try:
+        return bool(_ph and _ph.enabled())
+    except Exception:
+        return False
+
+
+def _ratio_block(func, args, kwargs):
+    kind = RATIO_TOOLS.get(getattr(func, "__name__", ""))
+    if not kind or _ratios is None:
+        return ""
+    try:
+        t = kwargs.get("ticker_symbol") or (args[0] if args else None)
+        if t and _placeholders_on():
+            try:
+                blk = _ph.id_block(kind, t)
+            except Exception as e:
+                print(f"Figure ids for the analysis tool not available, key ratios used instead: {e}")
+                blk = ""
+            if blk:
+                return blk
+        return _ratios.block(kind, t) if t else ""
+    except Exception as e:
+        print(f"Key ratios for the analysis tool skipped: {e}")
+        return ""
+
+
 # Alle LLM-Clients der Analyse-Tools (fuer Token-Zaehlung in der Evaluation)
 ANALYSIS_CLIENTS = []
 
@@ -126,12 +176,19 @@ def _wrap_analysis_tool(func, llm_config):
         path = result[len(PREFIX):].strip()
         with open(path, encoding="utf-8") as f:
             instruction = f.read()
+        ratio_block = _ratio_block(func, args, kwargs)
+        if ratio_block and "KEY RATIOS for" not in instruction and "FIGURE IDS for" not in instruction:
+            instruction += "\n\n" + ratio_block
+            with open(path, "a", encoding="utf-8") as f:      # der Ordner zeigt, was das Modell bekam
+                f.write("\n\n" + ratio_block)
         response = client.create(messages=[{"role": "system", "content": _AS.get("annual.analyst", ANALYST_SYSTEM)},
                                            {"role": "user", "content": instruction}], cache=None)
         text = (client.extract_text_or_completion_object(response) or [""])[0] or ""
         analysis_path = path[:-4] + "_analysis.txt" if path.endswith(".txt") else path + "_analysis.txt"
         with open(analysis_path, "w", encoding="utf-8") as f:
             f.write(text)
+        if ratio_block.startswith("FIGURE IDS for") and "{{" in text:      # der Agent braucht die Werte hinter den Kennungen
+            text += _ph.RESULT_NOTE + ratio_block.split("\n", 2)[-1]
         return (f"ANALYSIS RESULT (tool output, written from the 10-K text and financial tables in {path}; "
                 f"also saved to {analysis_path}):\n\n{text}")
 
@@ -155,6 +212,8 @@ def _ignore_unknown_kwargs(func):
 def make_agent_config(llm_config):
     ANALYSIS_CLIENTS.clear()
     reset_build_rounds()
+    if _ph:
+        _ph.reset()
     cfg = copy.deepcopy(library["Expert_Investor"])
     tools = []
     for t in cfg["toolkits"]:
@@ -253,6 +312,7 @@ def default_message(company, fyear, work_dir, peers=None):
     form = m.group(1) if m else "10-K"
     w = int(_AS.param("annual.section_words", 400))
     s = int(_AS.param("annual.summary_words", 150))
-    return _AS.get("annual.task", ANNUAL_TASK).format(
+    msg = _AS.get("annual.task", ANNUAL_TASK).format(
         company=company, fyear=fyear, form=form, work_dir=work_dir, peer_instruction=peer_instruction,
         foreign_issuer_note=note, section_words=f"{max(w - 50, 100)}-{w + 50}", summary_words=f"{max(s - 20, 60)}-{s + 30}")
+    return msg + (_ph.TASK_NOTE if _placeholders_on() else "")
