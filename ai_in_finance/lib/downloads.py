@@ -144,7 +144,7 @@ def company_items(t):
     try:
         from . import company_data as cd
         site = AIF / "reports" / "site"
-        es = sorted([e for e in cd.load_index() if e["ticker"] == t], key=lambda e: e["date"], reverse=True)
+        es = cd.newest_first([e for e in cd.load_index() if e["ticker"] == t])
         seen = set()
         for e in es:
             if e["title"] in seen:                           # aeltere Fassungen desselben Reports: nur in der Report-Liste

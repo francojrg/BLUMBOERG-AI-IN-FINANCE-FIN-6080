@@ -1,0 +1,77 @@
+{
+  "ticker_symbol": "MA",
+  "fyear": "2025",
+  "save_dir": "../reports/MA_earnings_multi_claude-haiku-5.5",
+  "headline": "Q1-Q3 FY2026: margins and EPS grew, but VAS growth missed 20% in Q3 and free cash flow lagged payouts; T1 and T3 weakened.",
+  "summary": "Through Q3 FY2026, Mastercard's margins and earnings held up, but two of four theses are weakened. Net revenue rose 16% in Q1, 14% in Q2 and 14% in Q3 year on year [1]. GAAP operating margin was 58.4%, 60.2% and 59.8% [1][2]. Value-added services grew 22%, 20% and 19% [1]; Q3 is the first quarter below the 20% signpost, so T1 is weakened. Free cash flow margin was 31.7%, 35.5% and 48.5% [3]. Total debt rose to $23,938 million at Q3, up 26.0% from year-end (derived: 23,938 / 19,000 - 1) [2], and net cash moved to (13,474) [2][3]; T3 is weakened. Consensus FY2026E EPS stayed at $20.06, with 27 raises and 5 cuts in the last 30 days [3], so T4 is intact. T2 is strengthened. Consensus and latest-quarter liquidity data are dated after the 10-K [3].",
+  "results_commentary": "Free cash flow is the weakest line. Free cash flow margin was 31.7% in Q1, 35.5% in Q2 and 48.5% in Q3, against 61.7% in Q3 a year earlier [3]. In Q1, operating cash flow of $3.0 billion was below the $4.0 billion of buybacks and $777 million of dividends paid in the quarter [1]. Over nine months the company generated $11.9 billion of net operating cash flow and bought back $11.9 billion of shares, plus paid $2.3 billion of dividends [2]. Net cash moved from (8,335) a year earlier to (13,474) at Q3, after a $5.0 billion debt offering in June [2][3]. Buybacks kept running at a pace that 2026 operating cash flow did not cover in the first half.\n\nCosts and litigation came next. G&A grew faster than revenue in Q1, about 20% against 16% revenue growth, and the quarter included a $202 million restructuring charge that management says is meant to fund reinvestment [1]. In Q2 and Q3 operating expenses grew 10% and 11% against 14% revenue growth, so the cost gap closed [1]. Litigation charges recurred: $82 million in Q2 on ATM surcharge complaints and merchant class litigation [1], and $74 million in Q3 on merchants opting out of U.S. class litigation [2]. Payment network rebates and incentives rose 22% in Q2 and 18% in Q3 [1], which held payment network net revenue growth to 10% and 11% after 12% in Q1 [1]. Value-added services growth slowed from 22% to 20% to 19% [1]. The release gives no split by service line, so the cause of the Q3 slowdown is not in the data.\n\nMargin and per-share results improved. GAAP operating margin rose year on year in every quarter: 58.4% against 57.2%, 60.2% against 58.7% and 59.8% against 58.8% [1]. Diluted EPS was $4.35, $4.97 and $5.28 against $3.59, $4.07 and $4.34 a year earlier [3]. Part of the Q3 gain came from tax: the effective rate was 19.4% against 21.5%, which the release attributes to higher net discrete tax benefits [1], so it is not a run-rate. The share count fell 3.0% year on year to 873.0 million [3]. Quarterly EPS beat consensus in Q1, Q2 and Q3 by 4.2%, 5.5% and 2.7% [3].",
+  "thesis_check": [
+    {
+      "thesis": "T1: Revenue growth stays in the mid-teens because value-added services keep growing faster than the payment network.",
+      "signpost": "Quarterly VAS growth of at least 20% in each 2026 quarterly filing (Q1 to Q3 2026).",
+      "statuses": {
+        "Q1 FY2026": "intact",
+        "Q2 FY2026": "intact",
+        "Q3 FY2026": "weakened"
+      },
+      "current_status": "weakened",
+      "evidence": "Q1 FY2026 VAS growth of 22% and revenue growth of 16% met the signposts; Q2 FY2026 VAS growth of 20% and revenue growth of 14% sat at the thresholds, with currency-neutral VAS growth at 18% [1]. Q3 FY2026 revenue growth of 14.0% (derived: 9,807 / 8,602 - 1) met the 14% floor, but VAS growth of 19% missed the 20% signpost for the first time [1]. The invalidation condition (VAS below 15% for two quarters, or revenue below 12%) is not met, so the thesis can still recover within one or two quarters.",
+      "from_records": [
+        "Q1 FY2026",
+        "Q2 FY2026",
+        "Q3 FY2026"
+      ]
+    },
+    {
+      "thesis": "T2: Operating margin holds above 55% even with higher G&A costs and a higher tax rate.",
+      "signpost": "Operating margin at or above the 2024 level in each 2026 quarterly report [4].",
+      "statuses": {
+        "Q1 FY2026": "intact",
+        "Q2 FY2026": "strengthened",
+        "Q3 FY2026": "strengthened"
+      },
+      "current_status": "strengthened",
+      "evidence": "Q1 FY2026 GAAP operating margin of 58.4% cleared the signpost, though G&A grew about 20% against 16% revenue growth [1]. Q2 FY2026 margin of 60.2% [1] had clear headroom above the signpost, with tax at 20.0%. Q3 FY2026 margin of 59.8% rose from 58.8% a year earlier, and opex grew 11% against 14% revenue [1]. The G&A invalidation test (G&A above revenue growth for two quarters) is not met, since only Q1 breached it; the Q3 tax rate of 19.4% was helped by discrete benefits, so the higher-tax stress was not tested.",
+      "from_records": [
+        "Q1 FY2026",
+        "Q2 FY2026",
+        "Q3 FY2026"
+      ]
+    },
+    {
+      "thesis": "T3: Free cash flow keeps covering shareholder payouts while debt stays manageable.",
+      "signpost": "Trailing-twelve-month free cash flow above shareholder payouts in each 2026 quarterly report, and total debt growth below free cash flow growth.",
+      "statuses": {
+        "Q1 FY2026": "weakened",
+        "Q2 FY2026": "weakened",
+        "Q3 FY2026": "weakened"
+      },
+      "current_status": "weakened",
+      "evidence": "Free cash flow margin was 31.7% in Q1 and 35.5% in Q2, both below the 40% milestone in the thesis tracker, and 48.5% in Q3 [3]. Q1 operating cash flow of $3.0 billion was below the $4.0 billion of buybacks and $777 million of dividends [1]. At Q3, TTM free cash flow was $15,430 million [3] and total debt was $23,938 million, up 26.0% from year-end (derived: 23,938 / 19,000 - 1) [2]. Sources do not give TTM payouts for each quarter, so the coverage test cannot be confirmed; the invalidation rule needs a second quarter of TTM free cash flow below payouts with debt still rising, so the status stays weakened.",
+      "from_records": [
+        "Q1 FY2026",
+        "Q2 FY2026",
+        "Q3 FY2026"
+      ]
+    },
+    {
+      "thesis": "T4: Consensus earnings estimates keep rising, which supports the valuation.",
+      "signpost": "FY2026E consensus EPS at or above $20.06 at each quarterly report during 2026.",
+      "statuses": {
+        "Q1 FY2026": "intact",
+        "Q2 FY2026": "intact",
+        "Q3 FY2026": "intact"
+      },
+      "current_status": "intact",
+      "evidence": "Consensus FY2026E EPS of $20.06 was unchanged over 30 days and up 0.6% over 90 days, with 27 raises and 5 cuts in the last 30 days [3], retrieved 8 December 2026, after the 10-K. Quarterly EPS beat estimates in each quarter, by 4.2%, 5.5% and 2.7% for Q1 to Q3 [3]. Consensus snapshots at each 2026 report are not in the data, so the signpost cannot be checked quarter by quarter.",
+      "from_records": [
+        "Q1 FY2026",
+        "Q2 FY2026",
+        "Q3 FY2026"
+      ]
+    }
+  ],
+  "risk_update": "Materialised: litigation charges of $82 million in Q2 and $74 million in Q3 [1][2], with nine-month litigation provisions of $156 million [2]; payment network rebates and incentives rose 22% in Q2 and 18% in Q3 [1], which pressures network revenue. Free cash flow lagged payouts in the first half [1] and net cash moved to (13,474) [2][3]. Eased: the $202 million restructuring charge is a 2026 one-off [2], and the Q3 tax rate of 19.4% (against 21.5%) came from discrete benefits that may not recur [1]. New: the planned BVNK acquisition adds integration risk, per the Q1 record. Regulation of interchange and surcharging remains a named risk in the release [1]. The 10-Q refers to the 10-K for risk factors and reports no update [2]. Customer concentration (five customers at 21% of net revenue) is unchanged from the 10-K [4].",
+  "outlook": "No guidance changed in any of the three quarters, and the releases give no new financial guidance [1]. Consensus FY2026E revenue is $37,376.1 million, up 14.0%, and EPS is $20.06; FY2027E EPS is $23.20 [3]. Both estimates rose slightly over 90 days, by 0.6% and 0.8% [3]. The consensus data is dated after the 10-K. Next to watch: Q4 value-added services growth against 20%, trailing free cash flow against payouts in the FY2026 10-K, and whether litigation charges recur. The BVNK integration is not in guidance [1].",
+  "company_kpis": []
+}

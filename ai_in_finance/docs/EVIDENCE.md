@@ -185,11 +185,11 @@ Two changes to the annual report, both without a model call. Neither has run wit
 | | |
 |---|---|
 | Stored annual reports checked | 26 |
-| Amounts and percentages in them | 3,854 |
-| Checkable by these rules | 416 (11%) |
-| In the fiscal year the sentence refers to | 416 |
+| Amounts and percentages in them | 3,850 |
+| Checkable by these rules | 410 (11%) |
+| In the fiscal year the sentence refers to | 410 |
 | Flagged | 0 |
-| Swap test: figure replaced by the neighbouring year's value | 264 of 278 detected (95%) |
+| Swap test: figure replaced by the neighbouring year's value | 261 of 274 detected (95%) |
 
 Limits. The rules were set on these same 26 reports: a first version raised 14 flags, all of them false alarms (thresholds in theses, a GAAP margin against Yahoo's operating income, whole percentages that matched another year by chance), and the rules were tightened until none remained. Zero flags is therefore partly by construction, and the false-alarm rate on new reports is unknown. The check covers one figure in nine and only the annual report. It shows that the prior-year mix-up is rare where a sentence is unambiguous; it says nothing about the other 89%.
 
@@ -203,10 +203,30 @@ The checks above look for errors after the model has typed a number. This change
 
 | | |
 |---|---|
-| Ids in seven demo companies with stored statements | 1,173 |
-| Formatted values found again by the fact check | 1,173 |
-| Figures in the seven stored annual reports that have an id | 288 of 1,428 (20%) |
+| Ids in seven demo companies with stored statements | 1,162 |
+| Formatted values found again by the fact check | 1,162 |
+| Figures in the seven stored annual reports that have an id (item named in the same clause) | 229 of 1,434 (16%) |
 | Switch off: texts and prompts unchanged | yes |
 | Unknown id: build refused with a list; inserted text reaches the saved report arguments | yes |
 
-Limits. The mode covers about one figure in five of an annual report; segment figures, company KPIs and everything else from the filing text are typed and checked as before. Whether the model keeps to the placeholders is unknown until a run; the formula rule of section 10 was followed for about two figures in three. A wrong id for the right item (the prior year) inserts a correct number in the wrong sentence; the period check of section 13 flags such a case after insertion (tested with one constructed sentence). Annual report only.
+Limits. The mode covers about one figure in six of an annual report; segment figures, company KPIs and everything else from the filing text are typed and checked as before. Whether the model keeps to the placeholders is unknown until a run; the formula rule of section 10 was followed for about two figures in three. A wrong id for the right item (the prior year) inserts a correct number in the wrong sentence; the period check of section 13 flags such a case after insertion (tested with one constructed sentence). Annual report only.
+
+Update after the first live run (8 December, afternoon). The rebuilt Mastercard report raised one period flag, a false alarm: a margin in a ten-year projection ("easing from 50.1% to 45.0%" by 2035) was read as a prior-year figure. Sentences that name a year after the report year are now skipped, and a year followed by a comma ("In 2025, ...") is now recognised. The table above is recounted with these rules and with the new Mastercard report in place of the old one.
+
+**First run with the model (8 December).** Mastercard, annual report rebuilt with the switch on (USD 0.07 for the report, USD 0.12 with quarter records and earnings review).
+
+| | |
+|---|---|
+| Analysis tools that wrote placeholders | 4 of 4 with an id table (income, balance, cash flow, segments) |
+| Placeholders in the final texts, all inserted | 31 |
+| Unknown ids, rejections | 0, 0 |
+| Statement figures still typed although an id existed | 13 (all 13 match the table) |
+| Share of statement figures inserted by Python | 31 of 44 (70%) |
+| Fact check after the revision round | 202 of 202 figures found (round 1: 202 of 206) |
+| Calculated figures without a correct formula | 0 (10 formulas, all correct) |
+| Period check | 20 of 20 in the right fiscal year |
+
+Where the model kept the placeholders: investment summary 4, business overview 2, operating results 24, competitors 1. Where it typed instead: theses (5) and key takeaways (1) did not use a single placeholder, nor did the market-position and risk sections, which carry few statement figures. A first count of typed figures (28) matched values without looking at the words around them and counted, for example, a consensus growth rate of 14.3% as the equity ratio; the count now requires the item to be named in the same clause. One run, one company: whether the share holds, and whether it holds for 20-F filers in other currencies, is open.
+
+A data change surfaced on the same day: Yahoo no longer returns the line "Total Revenue" for some companies (Mastercard, Spotify), only "Operating Revenue". The valuation chart, reverse DCF and forecast model read "Total Revenue" and failed, so the first two attempts built no report. `lib/yf_compat.py` copies "Operating Revenue" into "Total Revenue" where the latter is missing; nothing changes where it exists.
+

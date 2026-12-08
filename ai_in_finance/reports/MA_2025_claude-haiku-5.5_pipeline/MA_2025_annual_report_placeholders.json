@@ -1,0 +1,115 @@
+{
+  "mode": "placeholders v1",
+  "ticker": "MA",
+  "stamp": "2026-12-08 12:03",
+  "facts": 152,
+  "filled": [
+    "revenue.growth.FY2025",
+    "revenue.FY2025",
+    "fcf.growth.FY2025",
+    "fcf.FY2025",
+    "revenue.growth.FY2025",
+    "revenue.FY2025",
+    "revenue.growth.FY2025",
+    "revenue.FY2025",
+    "revenue.growth.FY2024",
+    "cost_of_revenue.growth.FY2025",
+    "gross_margin.FY2025",
+    "operating_margin.FY2025",
+    "tax_rate.FY2025",
+    "net_margin.FY2025",
+    "ocf.growth.FY2025",
+    "ocf.FY2025",
+    "capex.FY2025",
+    "capex.growth.FY2025",
+    "capex_to_revenue.FY2025",
+    "fcf.FY2025",
+    "fcf_margin.FY2025",
+    "buybacks.FY2025",
+    "dividends.FY2025",
+    "equity.FY2025",
+    "equity_ratio.FY2025",
+    "total_debt.FY2025",
+    "total_debt.growth.FY2025",
+    "current_assets.FY2025",
+    "current_liabilities.FY2025",
+    "current_ratio.FY2025",
+    "gross_margin.FY2025"
+  ],
+  "alias": [],
+  "unknown": [],
+  "typed_with_id": [
+    {
+      "text": "$8.1 billion",
+      "id": "net_debt.FY2025",
+      "field": "business_overview"
+    },
+    {
+      "text": "76.3%",
+      "id": "gross_margin.FY2024",
+      "field": "operating_results"
+    },
+    {
+      "text": "21.3%",
+      "id": "operating_income.growth.FY2025",
+      "field": "operating_results"
+    },
+    {
+      "text": "16.3%",
+      "id": "net_income.growth.FY2025",
+      "field": "operating_results"
+    },
+    {
+      "text": "15.6%",
+      "id": "tax_rate.FY2024",
+      "field": "operating_results"
+    },
+    {
+      "text": "16.4%",
+      "id": "revenue.growth.FY2025",
+      "field": "competitors_analysis"
+    },
+    {
+      "text": "50.1%",
+      "id": "fcf_margin.FY2025",
+      "field": "competitors_analysis"
+    },
+    {
+      "text": "77.9%",
+      "id": "gross_margin.FY2025",
+      "field": "key_takeaways"
+    },
+    {
+      "text": "57.6%",
+      "id": "operating_margin.FY2025",
+      "field": "investment_theses"
+    },
+    {
+      "text": "55.3%",
+      "id": "operating_margin.FY2024",
+      "field": "investment_theses"
+    },
+    {
+      "text": "16.4%",
+      "id": "revenue.growth.FY2025",
+      "field": "investment_theses"
+    },
+    {
+      "text": "55.3%",
+      "id": "operating_margin.FY2024",
+      "field": "investment_theses"
+    },
+    {
+      "text": "55.3%",
+      "id": "operating_margin.FY2024",
+      "field": "investment_theses"
+    }
+  ],
+  "year_notes": [],
+  "filled_n": 31,
+  "typed_with_id_n": 13,
+  "unknown_n": 0,
+  "rejections": 0,
+  "share_by_placeholder": 0.705,
+  "unknown_filled_as_na": false
+}

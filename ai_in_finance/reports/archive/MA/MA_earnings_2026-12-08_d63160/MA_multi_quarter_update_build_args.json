@@ -1,0 +1,123 @@
+{
+  "ticker_symbol": "MA",
+  "fyear": "2025",
+  "save_dir": "../reports/MA_earnings_multi_claude-haiku-5.5",
+  "headline": "Mastercard: three quarters of 14-16% revenue growth and margins above 57.6%; shareholder returns ran ahead of free cash flow and net debt rose.",
+  "summary": "Mastercard's first three quarters of FY2026 kept the operating thesis intact and the capital-return thesis weak. Net revenue grew 16.0% in Q1, 14.0% in Q2 and 14.0% in Q3 [1]. Value-added services grew faster than the payment network in every quarter (Q3: 19% against 11%) [1][2], so T1 is strengthened. GAAP operating margin was 58.4%, 60.2% and 59.8% [1], above the 57.6% floor. Nine-month buybacks of $11.9 billion and dividends of $2.3 billion [2] compared with nine-month operating cash flow of $11.9 billion [2][4]. Net debt widened to $13,474 million from $8,335 million a year earlier, after a $5.0 billion debt offering in June [2]. T4 stays weakened. The FY2026 revenue signpost of $37.05 billion needs a Q4 revenue of at least $9,568 million (derived: 37,050 - 27,482), which is 8.7% growth on the Q4 FY2025 revenue of $8,806 million [4]. Consensus FY2026 revenue is $37,376 million [3]. Consensus figures are dated after the 10-K. No guidance was given in the quarters reviewed.",
+  "results_commentary": "Revenue growth was the first thing to watch. Net revenue grew 16.0% in Q1 FY2026, 14.0% in Q2 and 14.0% in Q3 [1]. Yahoo-based growth for the same quarters is 15.8%, 14.1% and 14.0% [3]; the release figures are used here. The slowdown came mostly from the payment network, not from services. Value-added services grew 22%, 20% and 19% [1], and the payment network grew 12%, 10% and 11% [1][2]. Services outgrew the network in each quarter, so the T1 signpost was met. The Q2 currency-neutral growth was 12% against 14% reported, so part of the quarter's growth came from currency [1].\n\nMargins moved the other way. Reported operating margin was 58.4% in Q1 (57.2% a year earlier), 60.2% in Q2 (58.7%) and 59.8% in Q3 (58.8%) [1]. Adjusted operating margin was 60.8%, 61.1% and 60.5% [1]. Nine-month operating margin was 59.5% against 58.3% [2]. Two items needed care. The Q1 restructuring charge of $202 million is a special item that the adjusted figure excludes [2]. The Q3 effective tax rate of 19.4% (21.5% a year earlier) helped margin, and the nine-month rate of 19.6% is below the prior year's 20.4% [2]. Tax was therefore not a drag in these quarters, which is the opposite of the baseline concern. Rebates and incentives in the payment network rose 23%, 22% and 18% [1], and rose 21% over nine months against net revenue growth of 15% [2], which is the pattern the T3 invalidation condition watches.\n\nCapital returns were the weak point. In Q1, buybacks of $4.0 billion and dividends of $0.8 billion exceeded operating cash flow of $3.0 billion [1]. In Q2, first-half buybacks of $8.9 billion and dividends of $1.5 billion were set against first-half operating cash flow of $6.8 billion [1]. In Q3, buybacks of $3.0 billion and dividends of $763 million [1] totalled $3.8 billion (derived: 3,000 + 763 in $ million, rounded to $3.8 billion), against a Q3 free cash flow margin of 48.5% on net revenue of $9,807 million [3]. Over nine months, buybacks of $11.9 billion and dividends of $2.3 billion [2] compared with operating cash flow of $11.9 billion [2]. Net debt rose to $13,474 million from $8,335 million [2]. Consensus EPS was beaten in each of the last four quarters, by 4.2%, 5.5% and 2.7% for Q1 to Q3 and 12.3% for Q4 FY2025 [3].",
+  "thesis_check": [
+    {
+      "thesis": "T1: Services keep outgrowing the payment network, so services' share of net revenue keeps rising above its 2025 level.",
+      "signpost": "FY2026 10-K shows services share above 40.6% and services growth above network growth.",
+      "statuses": {
+        "Q1 FY2026": "strengthened",
+        "Q2 FY2026": "strengthened",
+        "Q3 FY2026": "strengthened"
+      },
+      "current_status": "strengthened",
+      "evidence": "Value-added services grew 22%, 20% and 19% in Q1 to Q3 FY2026 against 12%, 10% and 11% for the payment network [1][2]. Services outgrew the network in each quarter, so the status stays strengthened. Growth of services slowed by about 3 points over the period, which the status does not offset; the FY2026 10-K share test is still pending [4].",
+      "from_records": [
+        "Q1 FY2026",
+        "Q2 FY2026",
+        "Q3 FY2026"
+      ]
+    },
+    {
+      "thesis": "T2: Revenue growth of about 14% holds through 2027, so the current price is supported by delivery and not by a higher multiple.",
+      "signpost": "FY2026 net revenue of at least $37.05 billion, the low end of consensus, in the FY2026 10-K.",
+      "statuses": {
+        "Q1 FY2026": "strengthened",
+        "Q2 FY2026": "intact",
+        "Q3 FY2026": "intact"
+      },
+      "current_status": "intact",
+      "evidence": "Reported growth was 16.0% in Q1 (strengthened, above the 14% bar), then 14.0% in Q2 and 14.0% in Q3 [1]. Q2 and Q3 sit on the 14% bar, so the status moved to intact. Nine-month revenue of $27,482 million [2] needs a Q4 of at least $9,568 million (derived: 37,050 - 27,482) for the $37.05 billion signpost, which is 8.7% growth on Q4 FY2025 revenue of $8,806 million (derived: 9,568 / 8,806 - 1) [4]. Consensus FY2026 revenue of $37,376 million implies 12.4% Q4 growth (derived: (37,376.1 - 27,482) / 8,806 - 1) [3].",
+      "from_records": [
+        "Q2 FY2026",
+        "Q3 FY2026"
+      ]
+    },
+    {
+      "thesis": "T3: Operating margin holds at or above the 2025 level of 57.6% despite the higher tax rate and rising incentives.",
+      "signpost": "FY2026 operating margin stays at or above 57.6% in the FY2026 10-K.",
+      "statuses": {
+        "Q1 FY2026": "intact",
+        "Q2 FY2026": "strengthened",
+        "Q3 FY2026": "intact"
+      },
+      "current_status": "intact",
+      "evidence": "GAAP operating margin was 58.4%, 60.2% and 59.8% [1], and nine-month margin was 59.5% [2], all above 57.6%. Q2 was the strongest quarter, so its status is strengthened; Q3 is intact because the lower 19.4% tax rate (21.5% a year earlier) helped margin and the test of higher tax is not clean [1]. Rebates and incentives rose 23%, 22% and 18%, and nine-month rebates rose 21% against net revenue growth of 15% [1][2]. That is the pattern the invalidation condition watches, but it applies to fiscal years, not quarters.",
+      "from_records": [
+        "Q2 FY2026",
+        "Q3 FY2026"
+      ]
+    },
+    {
+      "thesis": "T4: Buybacks stay within free cash flow, so the rising debt does not fund shareholder returns.",
+      "signpost": "Trailing-twelve-month dividends and buybacks at or below free cash flow in the Q1 2027 report.",
+      "statuses": {
+        "Q1 FY2026": "weakened",
+        "Q2 FY2026": "weakened",
+        "Q3 FY2026": "weakened"
+      },
+      "current_status": "weakened",
+      "evidence": "Q1 returns of $4.8 billion (derived: 4.0 + 0.8) exceeded operating cash flow of $3.0 billion [1]. Nine-month buybacks of $11.9 billion and dividends of $2.3 billion [2] compared with nine-month operating cash flow of $11.9 billion [2], and trailing free cash flow was $15,430 million [3]. Net debt rose to $13,474 million after the $5.0 billion June debt issue [2]. The invalidation test needs two consecutive quarters of excess funded by new debt; Q2 free cash flow is not disclosed, so the quarter-by-quarter test cannot be completed from the data.",
+      "from_records": [
+        "Q2 FY2026",
+        "Q3 FY2026"
+      ]
+    }
+  ],
+  "risk_update": "Materialised: shareholder returns exceeded operating cash flow in the nine months and net debt rose from $8,335 million to $13,474 million, following a $5.0 billion debt offering in June [2][3]. Rebates and incentives grew faster than net revenue: 23%, 22% and 18% by quarter and 21% over nine months against 15% net revenue growth [1][2]. Litigation charges recurred: $74 million in Q3 from merchants that opted out of the U.S. class action, and $156 million over nine months [2]. Eased: the effective tax rate fell to 19.6% for nine months from 20.4% [2], which helped margin but reflects discrete items, not structure. New: the planned BVNK acquisition extends the company into stablecoin and cross-border payments [1]; Q2 currency-neutral growth of 12% against 14% reported shows currency can move reported figures [1]. The Q3 10-Q refers back to the 10-K for risk factors, so the interchange, competition and five-customer risks were not updated [2].",
+  "outlook": "No guidance change in any of the three quarters [1]. Consensus FY2026 revenue is $37,376 million, range $37,054 million to $37,552 million, growth 14.0% [3]. The low end sits just above the $37.05 billion signpost. Consensus FY2026 EPS is $20.06, +0.6% against 90 days ago, with 27 upward and 5 downward revisions in the last 30 days [3]. Forward P/E is 33.6x at $674.55 [3]. Consensus figures are dated after the 10-K. What to watch: Q4 FY2026 revenue against the $9,568 million needed for the signpost; trailing-twelve-month returns against free cash flow in the Q4 release; rebate growth against net revenue growth; and the debt level after the BVNK deal [1][2][4]. The reverse DCF was not available in this data set.",
+  "company_kpis": [
+    {
+      "name": "Net revenue",
+      "unit": "USD mn",
+      "good_direction": "up",
+      "values": {
+        "Q1 FY2026": 8398,
+        "Q2 FY2026": 9277,
+        "Q3 FY2026": 9807
+      },
+      "prior_values": {
+        "Q1 FY2026": 7250,
+        "Q2 FY2026": 8133,
+        "Q3 FY2026": 8602
+      },
+      "source": "[1][2]; Q2 derived: 27,482 - 8,398 - 9,807 (9M less Q1 and Q3); prior-year Q2 derived: 23,985 - 7,250 - 8,602"
+    },
+    {
+      "name": "GAAP operating margin",
+      "unit": "%",
+      "good_direction": "up",
+      "values": {
+        "Q1 FY2026": 58.4,
+        "Q2 FY2026": 60.2,
+        "Q3 FY2026": 59.8
+      },
+      "prior_values": {
+        "Q1 FY2026": 57.2,
+        "Q2 FY2026": 58.7,
+        "Q3 FY2026": 58.8
+      },
+      "source": "[1]"
+    },
+    {
+      "name": "Adjusted operating margin",
+      "unit": "%",
+      "good_direction": "up",
+      "values": {
+        "Q1 FY2026": 60.8,
+        "Q2 FY2026": 61.1,
+        "Q3 FY2026": 60.5
+      },
+      "prior_values": {
+        "Q1 FY2026": 59.3,
+        "Q2 FY2026": 59.9,
+        "Q3 FY2026": 59.8
+      },
+      "source": "[1]"
+    }
+  ]
+}

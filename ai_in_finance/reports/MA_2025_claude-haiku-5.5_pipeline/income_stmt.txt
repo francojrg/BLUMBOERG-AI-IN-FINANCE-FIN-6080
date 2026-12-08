@@ -1,5 +1,6 @@
 Income statement:
 2025-12-31    2024-12-31    2023-12-31    2022-12-31
+Total Revenue                                               3.279100e+10  2.816700e+10  2.509800e+10  2.223700e+10
 Tax Effect Of Unusual Items                                -7.384003e+07 -6.974302e+07 -7.321100e+07 -8.346800e+07
 Tax Rate For Calcs                                          1.943160e-01  1.560250e-01  1.790000e-01  1.540000e-01
 Normalized EBITDA                                           2.082300e+10  1.724400e+10  1.542200e+10  1.349500e+10
@@ -8,7 +9,6 @@ Total Unusual Items Excluding Goodwill                     -3.800000e+08 -4.4700
 Net Income From Continuing Operation Net Minority Interest  1.496800e+10  1.287400e+10  1.119500e+10  9.930000e+09
 Reconciled Depreciation                                     1.143000e+09  8.970000e+08  7.990000e+08  7.500000e+08
 Reconciled Cost Of Revenue                                  7.251000e+09  6.673000e+09  6.022000e+09  5.263000e+09
-EBITDA                                                      2.044300e+10  1.679700e+10  1.501300e+10  1.295300e+10
 EBIT                                                        1.930000e+10  1.590000e+10  1.421400e+10  1.220300e+10
 Net Interest Income                                        -7.220000e+08 -6.460000e+08 -5.750000e+08 -4.710000e+08
 Interest Expense                                            7.220000e+08  6.460000e+08  5.750000e+08  4.710000e+08
@@ -40,7 +40,6 @@ General And Administrative Expense                          3.954000e+09  3.4550
 Other Gand A                                                3.954000e+09  3.455000e+09  2.822000e+09  2.713000e+09
 Gross Profit                                                2.554000e+10  2.149400e+10  1.907600e+10  1.697400e+10
 Cost Of Revenue                                             7.251000e+09  6.673000e+09  6.022000e+09  5.263000e+09
-Total Revenue                                               3.279100e+10  2.816700e+10  2.509800e+10  2.223700e+10
 Operating Revenue                                           3.279100e+10  2.816700e+10  2.509800e+10  2.223700e+10
 
 Resource:  
@@ -692,3 +691,24 @@ data and industry or competitor benchmarks to identify growth patterns, profitab
 operational challenges. The output should be a strategic overview of the company’s financial health 
 in a single paragraph, less than 130 words, summarizing the previous analysis into 4-5 key points under 
 respective subheadings with specific discussion and strong data support.
+
+
+FIGURE IDS for MA (from the Yahoo Finance statements, source [2]; amounts in $ millions, fiscal years ended 2025-12-31, 2024-12-31, 2023-12-31, 2022-12-31).
+For every figure in this table, do NOT write the number. Write its id and fiscal year in double curly brackets, for example {{revenue.FY2025}} or {{revenue.growth.FY2025}}, and cite it as [2]. Python inserts the figure with currency and unit (for example "$32.8 billion", "16.4%"), so put no currency symbol, unit or % sign next to a placeholder. Growth ids insert the size of the change without a sign: choose the verb (rose, fell) from the sign shown here. Use only the ids listed here. Figures that are not in this table are written as digits as before, and inside a "(derived: ...)" note you write digits.
+id                             FY2025      FY2024      FY2023      FY2022   meaning
+revenue                        32,791      28,167      25,098      22,237   Revenue (millions)
+revenue.growth                 +16.4%      +12.2%      +12.9%         n/a   Revenue, change vs prior year
+cost_of_revenue                 7,251       6,673       6,022       5,263   Cost of revenue (millions)
+cost_of_revenue.growth          +8.7%      +10.8%      +14.4%         n/a   Cost of revenue, change vs prior year
+gross_profit                   25,540      21,494      19,076      16,974   Gross profit (millions)
+gross_profit.growth            +18.8%      +12.7%      +12.4%         n/a   Gross profit, change vs prior year
+operating_income               18,897      15,582      14,008      12,264   Operating income (millions)
+operating_income.growth        +21.3%      +11.2%      +14.2%         n/a   Operating income, change vs prior year
+net_income                     14,968      12,874      11,195       9,930   Net income (millions)
+net_income.growth              +16.3%      +15.0%      +12.7%         n/a   Net income, change vs prior year
+pretax_income                  18,578      15,254      13,639      11,732   Pretax income (millions)
+tax                             3,610       2,380       2,444       1,802   Tax provision (millions)
+gross_margin                    77.9%       76.3%       76.0%       76.3%   Gross margin
+operating_margin                57.6%       55.3%       55.8%       55.2%   Operating margin
+net_margin                      45.6%       45.7%       44.6%       44.7%   Net margin
+tax_rate                        19.4%       15.6%       17.9%       15.4%   Effective tax rate

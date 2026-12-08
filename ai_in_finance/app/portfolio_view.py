@@ -12,6 +12,13 @@ CSS = HOME_CSS + r"""
 .beta{display:inline-block;font-size:calc(13.5px*var(--bfs,1));font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:#B9770E;background:rgba(239,159,39,.15);border:1px solid rgba(239,159,39,.35);border-radius:6px;padding:0 6px;margin-left:8px;vertical-align:3px;cursor:help;line-height:17px}
 .seg .beta{margin-left:5px;vertical-align:1px;font-size:calc(12.5px*var(--bfs,1));padding:0 4px;line-height:15px}
 .nav{position:sticky;top:0;z-index:4;background:var(--bg);padding:8px 0;margin:0 0 6px;border-bottom:1px solid var(--line)}
+.nav.navt{position:static;border-bottom:0;padding:4px 0 8px}
+.tl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.tl button{display:flex;gap:8px;align-items:flex-start;text-align:left;padding:10px 12px;min-height:64px;border:1px solid var(--line2);border-radius:12px;background:transparent;color:var(--tx);cursor:pointer;font:inherit;transition:border-color .12s}
+.tl button:hover{border-color:#B89A5A}.tl button.on{border:2px solid #B89A5A;padding:9px 11px;background:var(--accbg)}
+.tl svg{flex:0 0 auto;width:20px;height:20px;margin-top:1px;stroke:#B89A5A;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.tl .t{display:block;font-weight:600;font-size:calc(15.5px*var(--bfs,1))}.tl .s{display:block;font-size:calc(12.5px*var(--bfs,1));color:var(--mut);margin-top:2px;line-height:1.3}
+.tl .beta{vertical-align:2px;font-size:calc(11.5px*var(--bfs,1));padding:0 4px;line-height:15px}
 .tbl{width:100%;border-collapse:collapse;font-size:calc(16px*var(--bfs,1))}
 .tbl th{font-weight:500;color:var(--mut);text-align:right;padding:8px 7px;border-bottom:1px solid var(--line2);cursor:pointer;white-space:nowrap;user-select:none}
 .tbl th:first-child,.tbl td:first-child{text-align:left}.tbl th:hover{color:var(--tx)}
@@ -86,8 +93,8 @@ export default function(component){
  const per=Object.fromEntries((D.periods||[]).map(p=>[p.p,p]));
  const V=D.view||'full', DEP=V!=='analysis', ANA=V!=='depot';
  let h=`<div class="top"><div><h1>${esc(D.title)}</h1><div class="sub">As of ${esc(D.date||'–')} · ${tx?'from your transaction history':'from weights (no transactions, so no portfolio value in EUR)'}${ANA?` · position limit ${pct(D.cap,0,false)}, sector limit ${pct(D.sector_cap,0,false)}`:''}</div></div></div>
- <div class="nav"><div class="seg" id="nv">${(DEP&&!ANA?[['perf','Performance'],['alloc','Positions'],['pos','Table'],['txl','Transactions']]
-    :!DEP?[['tp','Performance and decisions'],['tr','Risk and optimisation<span class="beta">Beta</span>']]
+ <div class="nav${DEP?'':' navt'}"><div class="${DEP?'seg':'tl'}" id="nv">${(DEP&&!ANA?[['perf','Performance'],['alloc','Positions'],['pos','Table'],['txl','Transactions']]
+    :!DEP?[['tp','<svg viewBox="0 0 24 24"><path d="M4 19h16M5 15l4-4 3 3 6-7"/></svg><span><span class="t">Performance and decisions</span><span class="s">Return vs benchmark, contributions, decisions</span></span>'],['tr','<svg viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4-3 7.5-7 9-4-1.5-7-5-7-9V6z"/></svg><span><span class="t">Risk and optimisation<span class="beta">Beta</span></span><span class="s">Volatility, drawdown, alternative weights</span></span>']]
     :[['perf','Performance'],['alloc','Allocation'],['pos','Table'],['attr','Contributions'],['risk','Risk'],['opt','Optimisation<span class="beta">Beta</span>'],['dec','Decisions'],['txl','Transactions']]).filter(([k])=>(k!=='attr'&&k!=='dec'&&k!=='txl')||(tx&&(k!=='txl'||(D.tx||[]).length))).map(([k,l],i)=>`<button data-s="${k}" class="${i?'':'on'}">${l}</button>`).join('')}</div></div>`;
  h+=`<div class="grid">`;
  const k=(l,v,s,c='')=>`<div class="kpi c2 sm"><div class="l">${l}</div><div class="v ${c}">${v}</div><div class="s">${s}</div></div>`;

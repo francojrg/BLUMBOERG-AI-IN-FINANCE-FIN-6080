@@ -1,0 +1,3108 @@
+{
+  "context_kinds": [
+    "pct",
+    "plain",
+    "multiple"
+  ],
+  "context_matched": 121,
+  "context_match_rate": 0.896,
+  "number_only": [
+    {
+      "kind": "pct",
+      "text": "20%",
+      "value": 20.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...and litigation came next. G&A grew faster than revenue in Q1, about 20% against 16% revenue growth, and the quarter...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "20%",
+        "snippet": "Adjusted net income $4.1 $3.4 20% 15%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "60.2%",
+      "value": 60.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...margin rose year on year in every quarter: 58.4% against 57.2%, 60.2% against 58.7% and 59.8% against 58.8%  . Diluted...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "60.2%",
+        "snippet": "Operating margin 60.2% 58.7% 1.5 ppt 1.1 ppt"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "58.7%",
+      "value": 58.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...year on year in every quarter: 58.4% against 57.2%, 60.2% against 58.7% and 59.8% against 58.8%  . Diluted EPS was...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "58.7%",
+        "snippet": "Operating margin 60.2% 58.7% 1.5 ppt 1.1 ppt"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "59.8%",
+      "value": 59.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...year in every quarter: 58.4% against 57.2%, 60.2% against 58.7% and 59.8% against 58.8%  . Diluted EPS was $4.35, $4.97...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "59.8%",
+        "snippet": "Operating margin 59.8% 58.8% 0.9 ppt 0.9 ppt"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "58.8%",
+      "value": 58.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...quarter: 58.4% against 57.2%, 60.2% against 58.7% and 59.8% against 58.8%  . Diluted EPS was $4.35, $4.97 and $5.28...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "58.8%",
+        "snippet": "Operating margin 59.8% 58.8% 0.9 ppt 0.9 ppt"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "8,335",
+      "value": 8335.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...shares, plus paid $2.3 billion of dividends  . Net cash moved from (8,335) a year earlier to (13,474) at Q3, after a $5.0...",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "8,335.0)",
+        "snippet": "...(10,741.0) (year-ago n/a, n/a); Q2 FY2026 (13,034.0) (year-ago n/a, n/a); Q3 FY2026 (13,474.0) (year-ago (8,335.0), worse); trend deteriorating"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "22%",
+      "value": 22.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...growing faster than the payment network. Q1 FY2026 VAS growth of 22% and revenue growth of 16% met the signposts; Q2...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "22%",
+        "snippet": "...future-ready, and delivering. In Q1, net revenue increased 16%, and value-added services and solutions grew 22% year over year — or 12% and 18% respectively on a currency-neutral basis. Building on our strong foundation,..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "19%",
+      "value": 19.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...(derived: 9,807 / 8,602 - 1) met the 14% floor, but VAS growth of 19% missed the 20% signpost for the first time  ....",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "19%",
+        "snippet": "...rebates and incentives provided to customers. Payment network rebates and incentives increased 23%, or 19% on a currency-neutral basis, primarily due to an increase in our key drivers, as well as new and renewed..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "12%",
+      "value": 12.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...condition (VAS below 15% for two quarters, or revenue below 12%) is not met, so the thesis can still recover...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "12%",
+        "snippet": "• First quarter net reven ue of $8.4 billion, an increase of 16%, or 12% on a currency-neutral basis"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "60.2%",
+      "value": 60.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...grew about 20% against 16% revenue growth  . Q2 FY2026 margin of 60.2%   had clear headroom above the signpost, with...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "60.2%",
+        "snippet": "Operating margin 60.2% 58.7% 1.5 ppt 1.1 ppt"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "48.5%",
+      "value": 48.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...in Q2, both below the 40% milestone in the thesis tracker, and 48.5% in Q3  . Q1 operating cash flow of $3.0 billion...",
+      "section": "Thesis check",
+      "source": "[3] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "48.5%",
+        "snippet": "...margin: FY2025 50.1%; Q1 FY2026 31.7% (year-ago n/a, n/a); Q2 FY2026 35.5% (year-ago n/a, n/a); Q3 FY2026 48.5% (year-ago 61.7%, worse); trend improving"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "9,807",
+      "value": 9807.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...VAS growth at 18%  . Q3 FY2026 revenue growth of 14.0% (derived: 9,807 / 8,602 - 1) met the 14% floor, but VAS growth...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "9.8 billion",
+        "snippet": "• Third quarter net revenue of $9.8 billion, an increase of 14%, as reported and on a currency-neutral basis"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "8,602",
+      "value": 8602.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...at 18%  . Q3 FY2026 revenue growth of 14.0% (derived: 9,807 / 8,602 - 1) met the 14% floor, but VAS growth of 19%...",
+      "section": "Thesis check",
+      "source": "[2] Forms 10-Q",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2] Forms 10-Q",
+        "origin": null,
+        "hl": "8,602",
+        "snippet": "Net revenue $ 9,807 $ 8,602 14% $ 27,482 $ 23,985 15% Operating expenses $ 3,945 $ 3,541 11% $ 11,126 $ 9,998 11% Operating income $..."
+      }
+    }
+  ],
+  "total_claims": 135,
+  "matched": 134,
+  "match_rate": 0.993,
+  "by_kind": {
+    "pct": {
+      "total": 84,
+      "matched": 83,
+      "context_matched": 73
+    },
+    "money": {
+      "total": 31,
+      "matched": 31,
+      "context_matched": 31
+    },
+    "plain": {
+      "total": 20,
+      "matched": 20,
+      "context_matched": 17
+    }
+  },
+  "by_source": {
+    "[1] Earnings releases": 81,
+    "[2] Forms 10-Q": 18,
+    "[3] Yahoo Finance": 32,
+    "[4] Annual report and thesis log": 3
+  },
+  "derivations": [
+    {
+      "claim": "26.0%",
+      "formula": "23,938 / 19,000 - 1",
+      "computed": 25.99,
+      "ok": true,
+      "note": "",
+      "section": "Summary",
+      "inputs_found": true
+    },
+    {
+      "claim": "14.0%",
+      "formula": "9,807 / 8,602 - 1",
+      "computed": 14.01,
+      "ok": true,
+      "note": "",
+      "section": "Thesis check",
+      "inputs_found": true
+    },
+    {
+      "claim": "26.0%",
+      "formula": "23,938 / 19,000 - 1",
+      "computed": 25.99,
+      "ok": true,
+      "note": "",
+      "section": "Thesis check",
+      "inputs_found": true
+    }
+  ],
+  "derived_summary": {
+    "formulas": 3,
+    "correct": 3,
+    "wrong": 0,
+    "unreadable": 0,
+    "inputs_missing": 0,
+    "accepted_by_formula": 0,
+    "unsourced_without_formula": 1
+  },
+  "unmatched": [
+    {
+      "kind": "pct",
+      "text": "40%",
+      "value": 40.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...cash flow margin was 31.7% in Q1 and 35.5% in Q2, both below the 40% milestone in the thesis tracker, and 48.5% in Q3...",
+      "section": "Thesis check",
+      "source": null,
+      "context_ok": null
+    }
+  ],
+  "name_issues": [],
+  "claims": [
+    {
+      "kind": "pct",
+      "text": "20%",
+      "value": 20.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "Q1-Q3 FY2026: margins and EPS grew, but VAS growth missed 20% in Q3 and free cash flow lagged payouts; T1 and...",
+      "section": "Headline",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[4] Annual report and thesis log",
+        "origin": null,
+        "context_words": [
+          "vas"
+        ],
+        "hl": "20%",
+        "snippet": "...so blended revenue growth stays at or above 13% in FY2026.\", \"signpost\": \"VAS net revenue growth at or above 20% in each 2026 quarterly filing; invalidated by VAS growth below 15% in two consecutive quarters or FY2026..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$23,938 million",
+      "value": 23938.0,
+      "unit": "million",
+      "money_mn": 23938.0,
+      "decimals": 0,
+      "context": "...cash flow margin was 31.7%, 35.5% and 48.5%  . Total debt rose to $23,938 million at Q3, up 26.0% from year-end (derived: 23,938 /...",
+      "section": "Summary",
+      "source": "[2] Forms 10-Q",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Forms 10-Q",
+        "origin": null,
+        "hl": "23,985",
+        "snippet": "Net revenue $ 9,807 $ 8,602 14% $ 27,482 $ 23,985 15% Operating expenses $ 3,945 $ 3,541 11% $ 11,126 $ 9,998 11% Operating income $ 5,862 $ 5,061 16% $ 16,356..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$20.06",
+      "value": 20.06,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...to (13,474)  ; T3 is weakened. Consensus FY2026E EPS stayed at $20.06, with 27 raises and 5 cuts in the last 30 days...",
+      "section": "Summary",
+      "source": "[3] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "20.06",
+        "snippet": "...revenue $37,376.1 million (range $37,054.0 million to $37,552.0 million, 40 analysts), growth +14.0%; EPS $20.06 (range $19.91 to $20.40); forward P/E 33.6x; EV/Sales 16.1x"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "16%",
+      "value": 16.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...held up, but two of four theses are weakened. Net revenue rose 16% in Q1, 14% in Q2 and 14% in Q3 year on year  ....",
+      "section": "Summary",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": "16.4%",
+        "snippet": "- Revenue growth y/y: FY2025 16.4%; Q1 FY2026 15.8% (year-ago 14.2%, stable); Q2 FY2026 14.1% (year-ago 16.8%, worse); Q3 FY2026 14.0%..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "14%",
+      "value": 14.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...but two of four theses are weakened. Net revenue rose 16% in Q1, 14% in Q2 and 14% in Q3 year on year  . GAAP...",
+      "section": "Summary",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": "14.2%",
+        "snippet": "- Revenue growth y/y: FY2025 16.4%; Q1 FY2026 15.8% (year-ago 14.2%, stable); Q2 FY2026 14.1% (year-ago 16.8%, worse); Q3 FY2026 14.0% (year-ago 16.7%, worse); YTD 14.6%; trend..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "14%",
+      "value": 14.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...four theses are weakened. Net revenue rose 16% in Q1, 14% in Q2 and 14% in Q3 year on year  . GAAP operating margin was...",
+      "section": "Summary",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": "14.2%",
+        "snippet": "- Revenue growth y/y: FY2025 16.4%; Q1 FY2026 15.8% (year-ago 14.2%, stable); Q2 FY2026 14.1% (year-ago 16.8%, worse); Q3 FY2026 14.0% (year-ago 16.7%, worse); YTD 14.6%; trend..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "58.4%",
+      "value": 58.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...14% in Q2 and 14% in Q3 year on year  . GAAP operating margin was 58.4%, 60.2% and 59.8%  . Value-added services grew...",
+      "section": "Summary",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "operating"
+        ],
+        "hl": "58.4%",
+        "snippet": "Operating margin 58.4% 57.2% 1.2 ppt 0.6 ppt"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "60.2%",
+      "value": 60.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...Q2 and 14% in Q3 year on year  . GAAP operating margin was 58.4%, 60.2% and 59.8%  . Value-added services grew 22%, 20%...",
+      "section": "Summary",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "operating"
+        ],
+        "hl": "60.2%",
+        "snippet": "Operating margin 60.2% 58.7% 1.5 ppt 1.1 ppt"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "59.8%",
+      "value": 59.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...in Q3 year on year  . GAAP operating margin was 58.4%, 60.2% and 59.8%  . Value-added services grew 22%, 20% and 19%  ;...",
+      "section": "Summary",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "operating"
+        ],
+        "hl": "59.9%",
+        "snippet": "Adjusted operating margin 61.1% 59.9% 1.2 ppt 0.8 ppt"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "22%",
+      "value": 22.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...margin was 58.4%, 60.2% and 59.8%  . Value-added services grew 22%, 20% and 19%  ; Q3 is the first quarter below...",
+      "section": "Summary",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "value-added",
+          "servic"
+        ],
+        "hl": "22%",
+        "snippet": "...future-ready, and delivering. In Q1, net revenue increased 16%, and value-added services and solutions grew 22% year over year — or 12% and 18% respectively on a currency-neutral basis. Building on our strong foundation,..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "20%",
+      "value": 20.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...margin was 58.4%, 60.2% and 59.8%  . Value-added services grew 22%, 20% and 19%  ; Q3 is the first quarter below the 20%...",
+      "section": "Summary",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "value-added",
+          "servic"
+        ],
+        "hl": "20%",
+        "snippet": "▪ Value-added services and solutions net revenue increased 20%, or 18% on a currency-neutral basis. The growth was driven primarily by our underlying key drivers, security..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "19%",
+      "value": 19.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...58.4%, 60.2% and 59.8%  . Value-added services grew 22%, 20% and 19%  ; Q3 is the first quarter below the 20%...",
+      "section": "Summary",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "value-added",
+          "servic"
+        ],
+        "hl": "19%",
+        "snippet": "▪ Value-added services and solutions net revenue increased 19%, as reported and on a currency-neutral basis. The growth was driven primarily by our underlying key drivers,..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "20%",
+      "value": 20.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...services grew 22%, 20% and 19%  ; Q3 is the first quarter below the 20% signpost, so T1 is weakened. Free cash flow...",
+      "section": "Summary",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "servic"
+        ],
+        "hl": "20%",
+        "snippet": "▪ Value-added services and solutions net revenue increased 20%, or 18% on a currency-neutral basis. The growth was driven primarily by our underlying key drivers, security..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "31.7%",
+      "value": 31.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...the 20% signpost, so T1 is weakened. Free cash flow margin was 31.7%, 35.5% and 48.5%  . Total debt rose to $23,938...",
+      "section": "Summary",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "free",
+          "cashflow",
+          "margin"
+        ],
+        "hl": "31.7%",
+        "snippet": "- Free cash flow margin: FY2025 50.1%; Q1 FY2026 31.7% (year-ago n/a, n/a); Q2 FY2026 35.5% (year-ago n/a, n/a); Q3 FY2026 48.5% (year-ago 61.7%, worse); trend..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "35.5%",
+      "value": 35.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...20% signpost, so T1 is weakened. Free cash flow margin was 31.7%, 35.5% and 48.5%  . Total debt rose to $23,938 million...",
+      "section": "Summary",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "free",
+          "cashflow",
+          "margin"
+        ],
+        "hl": "35.5%",
+        "snippet": "- Free cash flow margin: FY2025 50.1%; Q1 FY2026 31.7% (year-ago n/a, n/a); Q2 FY2026 35.5% (year-ago n/a, n/a); Q3 FY2026 48.5% (year-ago 61.7%, worse); trend improving"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "48.5%",
+      "value": 48.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...so T1 is weakened. Free cash flow margin was 31.7%, 35.5% and 48.5%  . Total debt rose to $23,938 million at Q3, up...",
+      "section": "Summary",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "cashflow",
+          "margin"
+        ],
+        "hl": "48.5%",
+        "snippet": "...margin: FY2025 50.1%; Q1 FY2026 31.7% (year-ago n/a, n/a); Q2 FY2026 35.5% (year-ago n/a, n/a); Q3 FY2026 48.5% (year-ago 61.7%, worse); trend improving"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "26.0%",
+      "value": 26.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...35.5% and 48.5%  . Total debt rose to $23,938 million at Q3, up 26.0% from year-end (derived: 23,938 / 19,000 - 1)  ,...",
+      "section": "Summary",
+      "source": "[4] Annual report and thesis log",
+      "context_ok": true,
+      "evidence": {
+        "source": "[4] Annual report and thesis log",
+        "origin": null,
+        "context_words": [
+          "year-end"
+        ],
+        "hl": "26.0%",
+        "snippet": "...separate from these three. Total debt rose to $23,938 million in the latest quarter (30 September 2026), up 26.0% from the year-end figure (derived: 23,938 / 19,000 - 1), and net cash was -$13,474 million [2]. These..."
+      },
+      "has_formula": true
+    },
+    {
+      "kind": "plain",
+      "text": "23,938",
+      "value": 23938.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...rose to $23,938 million at Q3, up 26.0% from year-end (derived: 23,938 / 19,000 - 1)  , and net cash moved to (13,474)...",
+      "section": "Summary",
+      "source": "[2] Forms 10-Q",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "net",
+          "cashflow"
+        ],
+        "hl": "23,938.0 million",
+        "snippet": "- Latest quarter (2026-09-30): cash and short-term investments $10,464.0 million, total debt $23,938.0 million, net cash -$13,474.0 million, TTM free cash flow $15,430.0 million, cash runway at that burn self-funded,..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "19,000",
+      "value": 19000.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...to $23,938 million at Q3, up 26.0% from year-end (derived: 23,938 / 19,000 - 1)  , and net cash moved to (13,474)  ; T3 is...",
+      "section": "Summary",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "net",
+          "cashflow"
+        ],
+        "hl": "19,000.0 million",
+        "snippet": "- FY2025 (10-K): cash and short-term investments $10,898.0 million, total debt $19,000.0 million, net cash -$8,102.0 million, free cash flow $16,433.0 million, cash runway at that burn self-funded, current..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "13,474",
+      "value": 13474.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...year-end (derived: 23,938 / 19,000 - 1)  , and net cash moved to (13,474)  ; T3 is weakened. Consensus FY2026E EPS stayed...",
+      "section": "Summary",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "net",
+          "cashflow"
+        ],
+        "hl": "13,474.0 million",
+        "snippet": "...(2026-09-30): cash and short-term investments $10,464.0 million, total debt $23,938.0 million, net cash -$13,474.0 million, TTM free cash flow $15,430.0 million, cash runway at that burn self-funded, current ratio 1.0x, shares..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "27",
+      "value": 27.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...; T3 is weakened. Consensus FY2026E EPS stayed at $20.06, with 27 raises and 5 cuts in the last 30 days  , so T4...",
+      "section": "Summary",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "consensu",
+          "days",
+          "pershare"
+        ],
+        "hl": "27",
+        "snippet": "...30 days ago, $19.93 90 days ago, change vs 90 days ago +0.6%; analysts raising/cutting in last 30 days: 27/5"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "5",
+      "value": 5.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...Consensus FY2026E EPS stayed at $20.06, with 27 raises and 5 cuts in the last 30 days  , so T4 is intact. T2...",
+      "section": "Summary",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "consensu",
+          "days",
+          "pershare"
+        ],
+        "hl": "5",
+        "snippet": "...30 days ago, $19.93 90 days ago, change vs 90 days ago +0.6%; analysts raising/cutting in last 30 days: 27/5 - EPS consensus next fiscal year: $23.20 today, $23.16 30 days ago, $23.02 90 days ago, change vs 90 days ago..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "30",
+      "value": 30.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...FY2026E EPS stayed at $20.06, with 27 raises and 5 cuts in the last 30 days  , so T4 is intact. T2 is strengthened....",
+      "section": "Summary",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "days"
+        ],
+        "hl": "30",
+        "snippet": "...and 1-240-789-2735 (Toll dial-in), using passcode 6451878. A replay of the call will be available for 30 days and can be accessed by dialing 1-800-770-2030 (Toll-free) and 1-647-362-9199 (Toll dial-in), using..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$3.0 billion",
+      "value": 3.0,
+      "unit": "billion",
+      "money_mn": 3000.0,
+      "decimals": 1,
+      "context": "...against 61.7% in Q3 a year earlier  . In Q1, operating cash flow of $3.0 billion was below the $4.0 billion of buybacks and $777...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "3.0 billion",
+        "snippet": "During the third quarter of 2026, Mastercard repurchased 5.3 million shares at a cost of $3.0 billion and paid $763 million in dividends."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$4.0 billion",
+      "value": 4.0,
+      "unit": "billion",
+      "money_mn": 4000.0,
+      "decimals": 1,
+      "context": "...earlier  . In Q1, operating cash flow of $3.0 billion was below the $4.0 billion of buybacks and $777 million of dividends paid...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "4.0 billion",
+        "snippet": "During the first quarter of 2026, Mastercard re purchased 7.8 million shares at a cost of $4.0 billion and paid $777 million in dividends."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$777 million",
+      "value": 777.0,
+      "unit": "million",
+      "money_mn": 777.0,
+      "decimals": 0,
+      "context": "...flow of $3.0 billion was below the $4.0 billion of buybacks and $777 million of dividends paid in the quarter  . Over nine...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "777 million",
+        "snippet": "...the first quarter of 2026, Mastercard re purchased 7.8 million shares at a cost of $4.0 billion and paid $777 million in dividends."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$11.9 billion",
+      "value": 11.9,
+      "unit": "billion",
+      "money_mn": 11900.0,
+      "decimals": 1,
+      "context": "...paid in the quarter  . Over nine months the company generated $11.9 billion of net operating cash flow and bought back $11.9...",
+      "section": "Results and drivers",
+      "source": "[2] Forms 10-Q",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Forms 10-Q",
+        "origin": null,
+        "hl": "11.9 billion",
+        "snippet": "• We generated net cash flows from operations of $11.9 billion."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$11.9 billion",
+      "value": 11.9,
+      "unit": "billion",
+      "money_mn": 11900.0,
+      "decimals": 1,
+      "context": "...generated $11.9 billion of net operating cash flow and bought back $11.9 billion of shares, plus paid $2.3 billion of dividends...",
+      "section": "Results and drivers",
+      "source": "[2] Forms 10-Q",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Forms 10-Q",
+        "origin": null,
+        "hl": "11.9 billion",
+        "snippet": "• We generated net cash flows from operations of $11.9 billion."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$2.3 billion",
+      "value": 2.3,
+      "unit": "billion",
+      "money_mn": 2300.0,
+      "decimals": 1,
+      "context": "...cash flow and bought back $11.9 billion of shares, plus paid $2.3 billion of dividends  . Net cash moved from (8,335) a...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "2,303",
+        "snippet": "2,349 2,303 Deferred income taxes 1,396 1,567"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$5.0 billion",
+      "value": 5.0,
+      "unit": "billion",
+      "money_mn": 5000.0,
+      "decimals": 1,
+      "context": "...cash moved from (8,335) a year earlier to (13,474) at Q3, after a $5.0 billion debt offering in June  . Buybacks kept running...",
+      "section": "Results and drivers",
+      "source": "[2] Forms 10-Q",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Forms 10-Q",
+        "origin": null,
+        "hl": "5.0 billion",
+        "snippet": "• We completed a debt offering in June 2026 for an aggregate principal amount of $5.0 billion."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$202 million",
+      "value": 202.0,
+      "unit": "million",
+      "money_mn": 202.0,
+      "decimals": 0,
+      "context": "...about 20% against 16% revenue growth, and the quarter included a $202 million restructuring charge that management says is...",
+      "section": "Results and drivers",
+      "source": "[2] Forms 10-Q",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Forms 10-Q",
+        "origin": null,
+        "hl": "202 million",
+        "snippet": "• In the three months ended March 31, 2026, we recorded a restructuring charge of $202 million ($158 million after tax, or $0.18 per diluted share). The savings from the restructuring action are..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$82 million",
+      "value": 82.0,
+      "unit": "million",
+      "money_mn": 82.0,
+      "decimals": 0,
+      "context": "...growth, so the cost gap closed  . Litigation charges recurred: $82 million in Q2 on ATM surcharge complaints and merchant...",
+      "section": "Results and drivers",
+      "source": "[2] Forms 10-Q",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Forms 10-Q",
+        "origin": null,
+        "hl": "82 million",
+        "snippet": "• In the three and six months ended June 30, 2026, we recorded charges of $82 million ($59 million after tax, or $0.07 per diluted share), which includes a legal provision associated with the..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$74 million",
+      "value": 74.0,
+      "unit": "million",
+      "money_mn": 74.0,
+      "decimals": 0,
+      "context": "...Q2 on ATM surcharge complaints and merchant class litigation  , and $74 million in Q3 on merchants opting out of U.S. class...",
+      "section": "Results and drivers",
+      "source": "[2] Forms 10-Q",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Forms 10-Q",
+        "origin": null,
+        "hl": "74 million",
+        "snippet": "• In the three months ended September 30, 2026, we recorded charges of $74 million ($49 million after tax, or $0.06 per diluted share), primarily due to settlements with merchants who opted..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$4.35",
+      "value": 4.35,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...60.2% against 58.7% and 59.8% against 58.8%  . Diluted EPS was $4.35, $4.97 and $5.28 against $3.59, $4.07 and $4.34...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "4.35",
+        "snippet": "• First qu arter net inc ome of $3.9 billion, and diluted earnings per share (EPS) of $4.35 • First quarter adjusted net income of $4.1 billion, and adjusted diluted EPS of $4.60"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$4.97",
+      "value": 4.97,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...against 58.7% and 59.8% against 58.8%  . Diluted EPS was $4.35, $4.97 and $5.28 against $3.59, $4.07 and $4.34 a year...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "4.97",
+        "snippet": "• Second qu arter net inc ome of $4.4 billion, and diluted earnings per share (EPS) of $4.97 • Second quarter adjusted net income of $4.5 billion, and adjusted diluted EPS of $5.04"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$5.28",
+      "value": 5.28,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...58.7% and 59.8% against 58.8%  . Diluted EPS was $4.35, $4.97 and $5.28 against $3.59, $4.07 and $4.34 a year earlier  ....",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "5.28",
+        "snippet": "• Third qu arter net inc ome of $4.6 billion, and diluted earnings per share (EPS) of $5.28 • Third quarter adjusted net income of $4.7 billion, and adjusted diluted EPS of $5.31"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$3.59",
+      "value": 3.59,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...against 58.8%  . Diluted EPS was $4.35, $4.97 and $5.28 against $3.59, $4.07 and $4.34 a year earlier  . Part of the...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "3.59",
+        "snippet": "Diluted EPS $4.35 $3.59 21% 16%"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$4.07",
+      "value": 4.07,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...58.8%  . Diluted EPS was $4.35, $4.97 and $5.28 against $3.59, $4.07 and $4.34 a year earlier  . Part of the Q3 gain...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "4.07",
+        "snippet": "Diluted EPS $4.97 $4.07 22% 19%"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$4.34",
+      "value": 4.34,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": ".... Diluted EPS was $4.35, $4.97 and $5.28 against $3.59, $4.07 and $4.34 a year earlier  . Part of the Q3 gain came from...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "4.34",
+        "snippet": "Diluted EPS $5.28 $4.34 22% 22%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "31.7%",
+      "value": 31.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "Free cash flow is the weakest line. Free cash flow margin was 31.7% in Q1, 35.5% in Q2 and 48.5% in Q3, against...",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "free",
+          "cashflow",
+          "margin"
+        ],
+        "hl": "31.7%",
+        "snippet": "- Free cash flow margin: FY2025 50.1%; Q1 FY2026 31.7% (year-ago n/a, n/a); Q2 FY2026 35.5% (year-ago n/a, n/a); Q3 FY2026 48.5% (year-ago 61.7%, worse); trend..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "35.5%",
+      "value": 35.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...flow is the weakest line. Free cash flow margin was 31.7% in Q1, 35.5% in Q2 and 48.5% in Q3, against 61.7% in Q3 a...",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "free",
+          "cashflow",
+          "margin"
+        ],
+        "hl": "35.5%",
+        "snippet": "- Free cash flow margin: FY2025 50.1%; Q1 FY2026 31.7% (year-ago n/a, n/a); Q2 FY2026 35.5% (year-ago n/a, n/a); Q3 FY2026 48.5% (year-ago 61.7%, worse); trend improving"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "48.5%",
+      "value": 48.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...line. Free cash flow margin was 31.7% in Q1, 35.5% in Q2 and 48.5% in Q3, against 61.7% in Q3 a year earlier  . In...",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "cashflow",
+          "margin"
+        ],
+        "hl": "48.5%",
+        "snippet": "...margin: FY2025 50.1%; Q1 FY2026 31.7% (year-ago n/a, n/a); Q2 FY2026 35.5% (year-ago n/a, n/a); Q3 FY2026 48.5% (year-ago 61.7%, worse); trend improving"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "61.7%",
+      "value": 61.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...flow margin was 31.7% in Q1, 35.5% in Q2 and 48.5% in Q3, against 61.7% in Q3 a year earlier  . In Q1, operating cash...",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "margin"
+        ],
+        "hl": "61.7%",
+        "snippet": "- Operating margin: FY2025 59.5%; Q1 FY2026 59.1% (year-ago 57.2%, better); Q2 FY2026 61.7% (year-ago 58.7%, better); Q3 FY2026 61.0% (year-ago 60.1%, stable); YTD 60.7% vs 58.8% (better); trend..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "20%",
+      "value": 20.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...and litigation came next. G&A grew faster than revenue in Q1, about 20% against 16% revenue growth, and the quarter...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "20%",
+        "snippet": "Adjusted net income $4.1 $3.4 20% 15%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "16%",
+      "value": 16.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...came next. G&A grew faster than revenue in Q1, about 20% against 16% revenue growth, and the quarter included a $202...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": "16.4%",
+        "snippet": "- Revenue growth y/y: FY2025 16.4%; Q1 FY2026 15.8% (year-ago 14.2%, stable); Q2 FY2026 14.1% (year-ago 16.8%, worse); Q3 FY2026 14.0%..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "10%",
+      "value": 10.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...meant to fund reinvestment  . In Q2 and Q3 operating expenses grew 10% and 11% against 14% revenue growth, so the cost...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "operating",
+          "revenue"
+        ],
+        "hl": "10%",
+        "snippet": "Operating expenses $3.5 $3.1 13% 10%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "11%",
+      "value": 11.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...fund reinvestment  . In Q2 and Q3 operating expenses grew 10% and 11% against 14% revenue growth, so the cost gap...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "operating",
+          "revenue"
+        ],
+        "hl": "11%",
+        "snippet": "Adjusted operating expenses $3.3 $3.0 11% 9%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "14%",
+      "value": 14.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": ".... In Q2 and Q3 operating expenses grew 10% and 11% against 14% revenue growth, so the cost gap closed  ....",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "operating",
+          "revenue"
+        ],
+        "hl": "14%",
+        "snippet": "Net revenue $9.3 $8.1 14% 12%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "22%",
+      "value": 22.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...class litigation  . Payment network rebates and incentives rose 22% in Q2 and 18% in Q3  , which held payment...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "incentiv",
+          "rebat",
+          "network",
+          "payment"
+        ],
+        "hl": "22%",
+        "snippet": "...network rebates and incentives provided to customers. Payment network rebates and incentives increased 22%, or 20% on a currency-neutral basis, primarily due to an increase in our key drivers, as well as new and..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "18%",
+      "value": 18.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": ".... Payment network rebates and incentives rose 22% in Q2 and 18% in Q3  , which held payment network net revenue...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "incentiv",
+          "rebat",
+          "network",
+          "payment"
+        ],
+        "hl": "18%",
+        "snippet": "...network rebates and incentives provided to customers. Payment network rebates and incentives increased 18%, as reported and on a currency-neutral basis, primarily due to an increase in our key drivers, as well as..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "10%",
+      "value": 10.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...and 18% in Q3  , which held payment network net revenue growth to 10% and 11% after 12% in Q1  . Value-added services...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "network",
+          "payment",
+          "revenue"
+        ],
+        "hl": "10%",
+        "snippet": "▪ Payment network net revenue increased 10%, or 8% on a currency-neutral basis. Primary drivers of the increase were as follows:"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "11%",
+      "value": 11.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...in Q3  , which held payment network net revenue growth to 10% and 11% after 12% in Q1  . Value-added services growth...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "network",
+          "payment",
+          "revenue"
+        ],
+        "hl": "11%",
+        "snippet": "▪ Payment network net revenue increased 11%, as reported and 8% on a currency-neutral basis. Primary drivers of the increase were as follows:"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "12%",
+      "value": 12.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "..., which held payment network net revenue growth to 10% and 11% after 12% in Q1  . Value-added services growth slowed from...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "network",
+          "payment",
+          "revenue"
+        ],
+        "hl": "12%",
+        "snippet": "▪ Payment network net revenue increased 12%, or 8% on a currency-neutral basis. Primary drivers of the increase were as follows:"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "22%",
+      "value": 22.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...and 11% after 12% in Q1  . Value-added services growth slowed from 22% to 20% to 19%  . The release gives no split by...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "value-added",
+          "servic"
+        ],
+        "hl": "22%",
+        "snippet": "...future-ready, and delivering. In Q1, net revenue increased 16%, and value-added services and solutions grew 22% year over year — or 12% and 18% respectively on a currency-neutral basis. Building on our strong foundation,..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "20%",
+      "value": 20.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...after 12% in Q1  . Value-added services growth slowed from 22% to 20% to 19%  . The release gives no split by service...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "value-added",
+          "servic"
+        ],
+        "hl": "20%",
+        "snippet": "▪ Value-added services and solutions net revenue increased 20%, or 18% on a currency-neutral basis. The growth was driven primarily by our underlying key drivers, security..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "19%",
+      "value": 19.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...12% in Q1  . Value-added services growth slowed from 22% to 20% to 19%  . The release gives no split by service line,...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "value-added",
+          "servic"
+        ],
+        "hl": "19%",
+        "snippet": "▪ Value-added services and solutions net revenue increased 19%, as reported and on a currency-neutral basis. The growth was driven primarily by our underlying key drivers,..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "58.4%",
+      "value": 58.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...improved. GAAP operating margin rose year on year in every quarter: 58.4% against 57.2%, 60.2% against 58.7% and 59.8%...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "operating"
+        ],
+        "hl": "58.4%",
+        "snippet": "Operating margin 58.4% 57.2% 1.2 ppt 0.6 ppt"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "57.2%",
+      "value": 57.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...operating margin rose year on year in every quarter: 58.4% against 57.2%, 60.2% against 58.7% and 59.8% against 58.8%  ....",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "operating"
+        ],
+        "hl": "57.2%",
+        "snippet": "Operating margin 58.4% 57.2% 1.2 ppt 0.6 ppt"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "60.2%",
+      "value": 60.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...margin rose year on year in every quarter: 58.4% against 57.2%, 60.2% against 58.7% and 59.8% against 58.8%  . Diluted...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "60.2%",
+        "snippet": "Operating margin 60.2% 58.7% 1.5 ppt 1.1 ppt"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "58.7%",
+      "value": 58.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...year on year in every quarter: 58.4% against 57.2%, 60.2% against 58.7% and 59.8% against 58.8%  . Diluted EPS was...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "58.7%",
+        "snippet": "Operating margin 60.2% 58.7% 1.5 ppt 1.1 ppt"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "59.8%",
+      "value": 59.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...year in every quarter: 58.4% against 57.2%, 60.2% against 58.7% and 59.8% against 58.8%  . Diluted EPS was $4.35, $4.97...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "59.8%",
+        "snippet": "Operating margin 59.8% 58.8% 0.9 ppt 0.9 ppt"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "58.8%",
+      "value": 58.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...quarter: 58.4% against 57.2%, 60.2% against 58.7% and 59.8% against 58.8%  . Diluted EPS was $4.35, $4.97 and $5.28...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "58.8%",
+        "snippet": "Operating margin 59.8% 58.8% 0.9 ppt 0.9 ppt"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "19.4%",
+      "value": 19.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": ".... Part of the Q3 gain came from tax: the effective rate was 19.4% against 21.5%, which the release attributes to...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "effective",
+          "rate",
+          "tax"
+        ],
+        "hl": "19.3%",
+        "snippet": "Effective income tax rate 19.3% 18.6% 0.7 ppt 0.6 ppt"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "21.5%",
+      "value": 21.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...of the Q3 gain came from tax: the effective rate was 19.4% against 21.5%, which the release attributes to higher net...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "effective",
+          "rate",
+          "tax"
+        ],
+        "hl": "21.5%",
+        "snippet": "Effective income tax rate 19.4% 21.5% (2.1) ppt (2.1) ppt"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "3.0%",
+      "value": 3.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...tax benefits  , so it is not a run-rate. The share count fell 3.0% year on year to 873.0 million  . Quarterly EPS...",
+      "section": "Results and drivers",
+      "source": "[2] Forms 10-Q",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "count",
+          "pershare"
+        ],
+        "hl": "3.0%",
+        "snippet": "...at that burn self-funded, current ratio 1.0x, shares outstanding 873.0 million, change in share count y/y -3.0%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "4.2%",
+      "value": 4.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...873.0 million  . Quarterly EPS beat consensus in Q1, Q2 and Q3 by 4.2%, 5.5% and 2.7%  .",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "pershare"
+        ],
+        "hl": "4.2%",
+        "snippet": "- Quarter ending 2026-03-31: EPS $4.60 vs estimate $4.41 (surprise +4.2%)"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "5.5%",
+      "value": 5.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...million  . Quarterly EPS beat consensus in Q1, Q2 and Q3 by 4.2%, 5.5% and 2.7%  .",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "pershare"
+        ],
+        "hl": "5.5%",
+        "snippet": "- Quarter ending 2026-06-30: EPS $5.04 vs estimate $4.78 (surprise +5.5%)"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "2.7%",
+      "value": 2.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": ".... Quarterly EPS beat consensus in Q1, Q2 and Q3 by 4.2%, 5.5% and 2.7%  .",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "pershare"
+        ],
+        "hl": "2.7%",
+        "snippet": "- Quarter ending 2026-09-30: EPS $5.31 vs estimate $5.17 (surprise +2.7%)"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "8,335",
+      "value": 8335.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...shares, plus paid $2.3 billion of dividends  . Net cash moved from (8,335) a year earlier to (13,474) at Q3, after a $5.0...",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "8,335.0)",
+        "snippet": "...(10,741.0) (year-ago n/a, n/a); Q2 FY2026 (13,034.0) (year-ago n/a, n/a); Q3 FY2026 (13,474.0) (year-ago (8,335.0), worse); trend deteriorating"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "13,474",
+      "value": 13474.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...of dividends  . Net cash moved from (8,335) a year earlier to (13,474) at Q3, after a $5.0 billion debt offering in...",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "debt",
+          "net",
+          "cashflow"
+        ],
+        "hl": "13,474.0 million",
+        "snippet": "...(2026-09-30): cash and short-term investments $10,464.0 million, total debt $23,938.0 million, net cash -$13,474.0 million, TTM free cash flow $15,430.0 million, cash runway at that burn self-funded, current ratio 1.0x, shares..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "873.0",
+      "value": 873.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "..., so it is not a run-rate. The share count fell 3.0% year on year to 873.0 million  . Quarterly EPS beat consensus in Q1,...",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "count",
+          "pershare"
+        ],
+        "hl": "873.0",
+        "snippet": "...count: FY2025 894.0; Q1 FY2026 886.9 (year-ago n/a, n/a); Q2 FY2026 878.0 (year-ago n/a, n/a); Q3 FY2026 873.0 (year-ago 900.1, better); trend improving"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$3.0 billion",
+      "value": 3.0,
+      "unit": "billion",
+      "money_mn": 3000.0,
+      "decimals": 1,
+      "context": "...in the thesis tracker, and 48.5% in Q3  . Q1 operating cash flow of $3.0 billion was below the $4.0 billion of buybacks and $777...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "3.0 billion",
+        "snippet": "During the third quarter of 2026, Mastercard repurchased 5.3 million shares at a cost of $3.0 billion and paid $763 million in dividends."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$4.0 billion",
+      "value": 4.0,
+      "unit": "billion",
+      "money_mn": 4000.0,
+      "decimals": 1,
+      "context": "...48.5% in Q3  . Q1 operating cash flow of $3.0 billion was below the $4.0 billion of buybacks and $777 million of dividends  . At...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "4.0 billion",
+        "snippet": "During the first quarter of 2026, Mastercard re purchased 7.8 million shares at a cost of $4.0 billion and paid $777 million in dividends."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$777 million",
+      "value": 777.0,
+      "unit": "million",
+      "money_mn": 777.0,
+      "decimals": 0,
+      "context": "...flow of $3.0 billion was below the $4.0 billion of buybacks and $777 million of dividends  . At Q3, TTM free cash flow was...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "777 million",
+        "snippet": "...the first quarter of 2026, Mastercard re purchased 7.8 million shares at a cost of $4.0 billion and paid $777 million in dividends."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$15,430 million",
+      "value": 15430.0,
+      "unit": "million",
+      "money_mn": 15430.0,
+      "decimals": 0,
+      "context": "...and $777 million of dividends  . At Q3, TTM free cash flow was $15,430 million   and total debt was $23,938 million, up 26.0%...",
+      "section": "Thesis check",
+      "source": "[3] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "15,430.0 million",
+        "snippet": "...$10,464.0 million, total debt $23,938.0 million, net cash -$13,474.0 million, TTM free cash flow $15,430.0 million, cash runway at that burn self-funded, current ratio 1.0x, shares outstanding 873.0 million, change in share..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$23,938 million",
+      "value": 23938.0,
+      "unit": "million",
+      "money_mn": 23938.0,
+      "decimals": 0,
+      "context": ".... At Q3, TTM free cash flow was $15,430 million   and total debt was $23,938 million, up 26.0% from year-end (derived: 23,938 /...",
+      "section": "Thesis check",
+      "source": "[2] Forms 10-Q",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Forms 10-Q",
+        "origin": null,
+        "hl": "23,985",
+        "snippet": "Net revenue $ 9,807 $ 8,602 14% $ 27,482 $ 23,985 15% Operating expenses $ 3,945 $ 3,541 11% $ 11,126 $ 9,998 11% Operating income $ 5,862 $ 5,061 16% $ 16,356..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$20.06",
+      "value": 20.06,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...keep rising, which supports the valuation. Consensus FY2026E EPS of $20.06 was unchanged over 30 days and up 0.6% over 90...",
+      "section": "Thesis check",
+      "source": "[3] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "20.06",
+        "snippet": "...revenue $37,376.1 million (range $37,054.0 million to $37,552.0 million, 40 analysts), growth +14.0%; EPS $20.06 (range $19.91 to $20.40); forward P/E 33.6x; EV/Sales 16.1x"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "22%",
+      "value": 22.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...growing faster than the payment network. Q1 FY2026 VAS growth of 22% and revenue growth of 16% met the signposts; Q2...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "22%",
+        "snippet": "...future-ready, and delivering. In Q1, net revenue increased 16%, and value-added services and solutions grew 22% year over year — or 12% and 18% respectively on a currency-neutral basis. Building on our strong foundation,..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "16%",
+      "value": 16.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...payment network. Q1 FY2026 VAS growth of 22% and revenue growth of 16% met the signposts; Q2 FY2026 VAS growth of 20%...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": "16.4%",
+        "snippet": "- Revenue growth y/y: FY2025 16.4%; Q1 FY2026 15.8% (year-ago 14.2%, stable); Q2 FY2026 14.1% (year-ago 16.8%, worse); Q3 FY2026 14.0%..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "20%",
+      "value": 20.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...revenue growth of 16% met the signposts; Q2 FY2026 VAS growth of 20% and revenue growth of 14% sat at the thresholds,...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[4] Annual report and thesis log",
+        "origin": null,
+        "context_words": [
+          "vas"
+        ],
+        "hl": "20%",
+        "snippet": "...so blended revenue growth stays at or above 13% in FY2026.\", \"signpost\": \"VAS net revenue growth at or above 20% in each 2026 quarterly filing; invalidated by VAS growth below 15% in two consecutive quarters or FY2026..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "14%",
+      "value": 14.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...the signposts; Q2 FY2026 VAS growth of 20% and revenue growth of 14% sat at the thresholds, with currency-neutral VAS...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "revenue",
+          "currency-neutral"
+        ],
+        "hl": "14%",
+        "snippet": "“We delivered above expectations with net revenue growth at 14% year-over-year, or 12% on a currency-neutral basis in the second quarter. These results reflect our role in..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "18%",
+      "value": 18.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...of 14% sat at the thresholds, with currency-neutral VAS growth at 18%  . Q3 FY2026 revenue growth of 14.0% (derived:...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Forms 10-Q",
+        "origin": null,
+        "context_words": [
+          "currency-neutral"
+        ],
+        "hl": "18%",
+        "snippet": "(3)% (0.5) ppt (0.1) ppt (6)% (6)% Adjusted - Non-GAAP - currency-neutral 9% 1.0 ppt 0.1 ppt 15% 18%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "14.0%",
+      "value": 14.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...currency-neutral VAS growth at 18%  . Q3 FY2026 revenue growth of 14.0% (derived: 9,807 / 8,602 - 1) met the 14% floor,...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": "14.1%",
+        "snippet": "- Revenue growth y/y: FY2025 16.4%; Q1 FY2026 15.8% (year-ago 14.2%, stable); Q2 FY2026 14.1% (year-ago 16.8%, worse); Q3 FY2026 14.0% (year-ago 16.7%, worse); YTD 14.6%; trend stable"
+      },
+      "has_formula": true
+    },
+    {
+      "kind": "pct",
+      "text": "14%",
+      "value": 14.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...FY2026 revenue growth of 14.0% (derived: 9,807 / 8,602 - 1) met the 14% floor, but VAS growth of 19% missed the 20%...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": "14.2%",
+        "snippet": "- Revenue growth y/y: FY2025 16.4%; Q1 FY2026 15.8% (year-ago 14.2%, stable); Q2 FY2026 14.1% (year-ago 16.8%, worse); Q3 FY2026 14.0% (year-ago 16.7%, worse); YTD 14.6%; trend..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "19%",
+      "value": 19.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...(derived: 9,807 / 8,602 - 1) met the 14% floor, but VAS growth of 19% missed the 20% signpost for the first time  ....",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "19%",
+        "snippet": "...rebates and incentives provided to customers. Payment network rebates and incentives increased 23%, or 19% on a currency-neutral basis, primarily due to an increase in our key drivers, as well as new and renewed..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "20%",
+      "value": 20.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": ".../ 8,602 - 1) met the 14% floor, but VAS growth of 19% missed the 20% signpost for the first time  . The invalidation...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[4] Annual report and thesis log",
+        "origin": null,
+        "context_words": [
+          "vas",
+          "signpost"
+        ],
+        "hl": "20%",
+        "snippet": "...so blended revenue growth stays at or above 13% in FY2026.\", \"signpost\": \"VAS net revenue growth at or above 20% in each 2026 quarterly filing; invalidated by VAS growth below 15% in two consecutive quarters or FY2026..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "15%",
+      "value": 15.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...for the first time  . The invalidation condition (VAS below 15% for two quarters, or revenue below 12%) is not...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[4] Annual report and thesis log",
+        "origin": null,
+        "context_words": [
+          "two",
+          "vas",
+          "below"
+        ],
+        "hl": "15%",
+        "snippet": "...\"VAS net revenue growth at or above 20% in each 2026 quarterly filing; invalidated by VAS growth below 15% in two consecutive quarters or FY2026 reported revenue growth below 12%.\", \"statuses\": {\"Q1 FY2026\":..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "12%",
+      "value": 12.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...condition (VAS below 15% for two quarters, or revenue below 12%) is not met, so the thesis can still recover...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "12%",
+        "snippet": "• First quarter net reven ue of $8.4 billion, an increase of 16%, or 12% on a currency-neutral basis"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "55%",
+      "value": 55.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...within one or two quarters. T2: Operating margin holds above 55% even with higher G&A costs and a higher tax...",
+      "section": "Thesis check",
+      "source": "[4] Annual report and thesis log",
+      "context_ok": true,
+      "evidence": {
+        "source": "[4] Annual report and thesis log",
+        "origin": null,
+        "context_words": [
+          "operating",
+          "margin"
+        ],
+        "hl": "55%",
+        "snippet": "...adjusted opex growth below revenue growth in each 2026 10-Q; invalidated by FY2026 operating margin below 55% or adjusted opex growth above revenue growth in two consecutive quarters.\", \"statuses\": {\"Q1 FY2026\":..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "58.4%",
+      "value": 58.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...G&A costs and a higher tax rate. Q1 FY2026 GAAP operating margin of 58.4% cleared the signpost, though G&A grew about 20%...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "operating"
+        ],
+        "hl": "58.4%",
+        "snippet": "Operating margin 58.4% 57.2% 1.2 ppt 0.6 ppt"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "20%",
+      "value": 20.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...margin of 58.4% cleared the signpost, though G&A grew about 20% against 16% revenue growth  . Q2 FY2026 margin...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[4] Annual report and thesis log",
+        "origin": null,
+        "context_words": [
+          "signpost"
+        ],
+        "hl": "20%",
+        "snippet": "...so blended revenue growth stays at or above 13% in FY2026.\", \"signpost\": \"VAS net revenue growth at or above 20% in each 2026 quarterly filing; invalidated by VAS growth below 15% in two consecutive quarters or FY2026..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "16%",
+      "value": 16.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...of 58.4% cleared the signpost, though G&A grew about 20% against 16% revenue growth  . Q2 FY2026 margin of 60.2%...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": "16.4%",
+        "snippet": "- Revenue growth y/y: FY2025 16.4%; Q1 FY2026 15.8% (year-ago 14.2%, stable); Q2 FY2026 14.1% (year-ago 16.8%, worse); Q3 FY2026 14.0%..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "60.2%",
+      "value": 60.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...grew about 20% against 16% revenue growth  . Q2 FY2026 margin of 60.2%   had clear headroom above the signpost, with...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "60.2%",
+        "snippet": "Operating margin 60.2% 58.7% 1.5 ppt 1.1 ppt"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "20.0%",
+      "value": 20.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...of 60.2%   had clear headroom above the signpost, with tax at 20.0%. Q3 FY2026 margin of 59.8% rose from 58.8% a...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[4] Annual report and thesis log",
+        "origin": null,
+        "context_words": [
+          "signpost"
+        ],
+        "hl": "20%",
+        "snippet": "...so blended revenue growth stays at or above 13% in FY2026.\", \"signpost\": \"VAS net revenue growth at or above 20% in each 2026 quarterly filing; invalidated by VAS growth below 15% in two consecutive quarters or FY2026..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "59.8%",
+      "value": 59.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...headroom above the signpost, with tax at 20.0%. Q3 FY2026 margin of 59.8% rose from 58.8% a year earlier, and opex grew...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "operating"
+        ],
+        "hl": "59.9%",
+        "snippet": "Adjusted operating margin 61.1% 59.9% 1.2 ppt 0.8 ppt"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "58.8%",
+      "value": 58.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...signpost, with tax at 20.0%. Q3 FY2026 margin of 59.8% rose from 58.8% a year earlier, and opex grew 11% against 14%...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "operating"
+        ],
+        "hl": "58.7%",
+        "snippet": "Operating margin 60.2% 58.7% 1.5 ppt 1.1 ppt"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "11%",
+      "value": 11.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...margin of 59.8% rose from 58.8% a year earlier, and opex grew 11% against 14% revenue  . The G&A invalidation test...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "operating",
+          "revenue"
+        ],
+        "hl": "11%",
+        "snippet": "Adjusted operating expenses $3.3 $3.0 11% 9%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "14%",
+      "value": 14.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...of 59.8% rose from 58.8% a year earlier, and opex grew 11% against 14% revenue  . The G&A invalidation test (G&A above...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "operating",
+          "revenue"
+        ],
+        "hl": "14%",
+        "snippet": "Net revenue $9.3 $8.1 14% 12%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "19.4%",
+      "value": 19.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...quarters) is not met, since only Q1 breached it; the Q3 tax rate of 19.4% was helped by discrete benefits, so the...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "rate",
+          "tax"
+        ],
+        "hl": "19.3%",
+        "snippet": "Effective income tax rate 19.3% 18.6% 0.7 ppt 0.6 ppt"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "31.7%",
+      "value": 31.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...payouts while debt stays manageable. Free cash flow margin was 31.7% in Q1 and 35.5% in Q2, both below the 40%...",
+      "section": "Thesis check",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "free",
+          "cashflow",
+          "margin"
+        ],
+        "hl": "31.7%",
+        "snippet": "- Free cash flow margin: FY2025 50.1%; Q1 FY2026 31.7% (year-ago n/a, n/a); Q2 FY2026 35.5% (year-ago n/a, n/a); Q3 FY2026 48.5% (year-ago 61.7%, worse); trend..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "35.5%",
+      "value": 35.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...debt stays manageable. Free cash flow margin was 31.7% in Q1 and 35.5% in Q2, both below the 40% milestone in the...",
+      "section": "Thesis check",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "free",
+          "cashflow",
+          "margin"
+        ],
+        "hl": "35.5%",
+        "snippet": "- Free cash flow margin: FY2025 50.1%; Q1 FY2026 31.7% (year-ago n/a, n/a); Q2 FY2026 35.5% (year-ago n/a, n/a); Q3 FY2026 48.5% (year-ago 61.7%, worse); trend improving"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "40%",
+      "value": 40.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...cash flow margin was 31.7% in Q1 and 35.5% in Q2, both below the 40% milestone in the thesis tracker, and 48.5% in Q3...",
+      "section": "Thesis check",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "pct",
+      "text": "48.5%",
+      "value": 48.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...in Q2, both below the 40% milestone in the thesis tracker, and 48.5% in Q3  . Q1 operating cash flow of $3.0 billion...",
+      "section": "Thesis check",
+      "source": "[3] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "48.5%",
+        "snippet": "...margin: FY2025 50.1%; Q1 FY2026 31.7% (year-ago n/a, n/a); Q2 FY2026 35.5% (year-ago n/a, n/a); Q3 FY2026 48.5% (year-ago 61.7%, worse); trend improving"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "26.0%",
+      "value": 26.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...flow was $15,430 million   and total debt was $23,938 million, up 26.0% from year-end (derived: 23,938 / 19,000 - 1)  ....",
+      "section": "Thesis check",
+      "source": "[4] Annual report and thesis log",
+      "context_ok": true,
+      "evidence": {
+        "source": "[4] Annual report and thesis log",
+        "origin": null,
+        "context_words": [
+          "year-end"
+        ],
+        "hl": "26.0%",
+        "snippet": "...separate from these three. Total debt rose to $23,938 million in the latest quarter (30 September 2026), up 26.0% from the year-end figure (derived: 23,938 / 19,000 - 1), and net cash was -$13,474 million [2]. These..."
+      },
+      "has_formula": true
+    },
+    {
+      "kind": "pct",
+      "text": "0.6%",
+      "value": 0.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...Consensus FY2026E EPS of $20.06 was unchanged over 30 days and up 0.6% over 90 days, with 27 raises and 5 cuts in the...",
+      "section": "Thesis check",
+      "source": "[2] Forms 10-Q",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "days"
+        ],
+        "hl": "0.6%",
+        "snippet": "...consensus current fiscal year: $20.06 today, $20.06 30 days ago, $19.93 90 days ago, change vs 90 days ago +0.6%; analysts raising/cutting in last 30 days: 27/5"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "4.2%",
+      "value": 4.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...after the     . Quarterly EPS beat estimates in each quarter, by 4.2%, 5.5% and 2.7% for Q1 to Q3  . Consensus...",
+      "section": "Thesis check",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "pershare"
+        ],
+        "hl": "4.2%",
+        "snippet": "- Quarter ending 2026-03-31: EPS $4.60 vs estimate $4.41 (surprise +4.2%)"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "5.5%",
+      "value": 5.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...the     . Quarterly EPS beat estimates in each quarter, by 4.2%, 5.5% and 2.7% for Q1 to Q3  . Consensus snapshots at...",
+      "section": "Thesis check",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "pershare"
+        ],
+        "hl": "5.5%",
+        "snippet": "- Quarter ending 2026-06-30: EPS $5.04 vs estimate $4.78 (surprise +5.5%)"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "2.7%",
+      "value": 2.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": ".... Quarterly EPS beat estimates in each quarter, by 4.2%, 5.5% and 2.7% for Q1 to Q3  . Consensus snapshots at each 2026...",
+      "section": "Thesis check",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "pershare"
+        ],
+        "hl": "2.7%",
+        "snippet": "- Quarter ending 2026-09-30: EPS $5.31 vs estimate $5.17 (surprise +2.7%)"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "9,807",
+      "value": 9807.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...VAS growth at 18%  . Q3 FY2026 revenue growth of 14.0% (derived: 9,807 / 8,602 - 1) met the 14% floor, but VAS growth...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "9.8 billion",
+        "snippet": "• Third quarter net revenue of $9.8 billion, an increase of 14%, as reported and on a currency-neutral basis"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "8,602",
+      "value": 8602.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...at 18%  . Q3 FY2026 revenue growth of 14.0% (derived: 9,807 / 8,602 - 1) met the 14% floor, but VAS growth of 19%...",
+      "section": "Thesis check",
+      "source": "[2] Forms 10-Q",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2] Forms 10-Q",
+        "origin": null,
+        "hl": "8,602",
+        "snippet": "Net revenue $ 9,807 $ 8,602 14% $ 27,482 $ 23,985 15% Operating expenses $ 3,945 $ 3,541 11% $ 11,126 $ 9,998 11% Operating income $..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "23,938",
+      "value": 23938.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...and total debt was $23,938 million, up 26.0% from year-end (derived: 23,938 / 19,000 - 1)  . Sources do not give TTM payouts...",
+      "section": "Thesis check",
+      "source": "[2] Forms 10-Q",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "debt"
+        ],
+        "hl": "23,938.0 million",
+        "snippet": "- Latest quarter (2026-09-30): cash and short-term investments $10,464.0 million, total debt $23,938.0 million, net cash -$13,474.0 million, TTM free cash flow $15,430.0 million, cash runway at that burn self-funded,..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "19,000",
+      "value": 19000.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...debt was $23,938 million, up 26.0% from year-end (derived: 23,938 / 19,000 - 1)  . Sources do not give TTM payouts for each...",
+      "section": "Thesis check",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "debt"
+        ],
+        "hl": "19,000.0 million",
+        "snippet": "- FY2025 (10-K): cash and short-term investments $10,898.0 million, total debt $19,000.0 million, net cash -$8,102.0 million, free cash flow $16,433.0 million, cash runway at that burn self-funded, current..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "30",
+      "value": 30.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...the valuation. Consensus FY2026E EPS of $20.06 was unchanged over 30 days and up 0.6% over 90 days, with 27 raises...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "days"
+        ],
+        "hl": "30",
+        "snippet": "...and 1-240-789-2735 (Toll dial-in), using passcode 6451878. A replay of the call will be available for 30 days and can be accessed by dialing 1-800-770-2030 (Toll-free) and 1-647-362-9199 (Toll dial-in), using..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "90",
+      "value": 90.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...FY2026E EPS of $20.06 was unchanged over 30 days and up 0.6% over 90 days, with 27 raises and 5 cuts in the last 30...",
+      "section": "Thesis check",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "days",
+          "pershare"
+        ],
+        "hl": "90",
+        "snippet": "- EPS consensus current fiscal year: $20.06 today, $20.06 30 days ago, $19.93 90 days ago, change vs 90 days ago +0.6%; analysts raising/cutting in last 30 days: 27/5"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "27",
+      "value": 27.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...of $20.06 was unchanged over 30 days and up 0.6% over 90 days, with 27 raises and 5 cuts in the last 30 days  ,...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "days"
+        ],
+        "hl": "27",
+        "snippet": "...30 days ago, $19.93 90 days ago, change vs 90 days ago +0.6%; analysts raising/cutting in last 30 days: 27/5"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "5",
+      "value": 5.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...unchanged over 30 days and up 0.6% over 90 days, with 27 raises and 5 cuts in the last 30 days  , retrieved 8 December...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "days"
+        ],
+        "hl": "5",
+        "snippet": "...30 days ago, $19.93 90 days ago, change vs 90 days ago +0.6%; analysts raising/cutting in last 30 days: 27/5 - EPS consensus next fiscal year: $23.20 today, $23.16 30 days ago, $23.02 90 days ago, change vs 90 days ago..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "30",
+      "value": 30.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...and up 0.6% over 90 days, with 27 raises and 5 cuts in the last 30 days  , retrieved 8 December 2026, after the...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "days"
+        ],
+        "hl": "30",
+        "snippet": "...and 1-240-789-2735 (Toll dial-in), using passcode 6451878. A replay of the call will be available for 30 days and can be accessed by dialing 1-800-770-2030 (Toll-free) and 1-647-362-9199 (Toll dial-in), using..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$82 million",
+      "value": 82.0,
+      "unit": "million",
+      "money_mn": 82.0,
+      "decimals": 0,
+      "context": "Materialised: litigation charges of $82 million in Q2 and $74 million in Q3  , with nine-month...",
+      "section": "Risk update",
+      "source": "[2] Forms 10-Q",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Forms 10-Q",
+        "origin": null,
+        "hl": "82 million",
+        "snippet": "• In the three and six months ended June 30, 2026, we recorded charges of $82 million ($59 million after tax, or $0.07 per diluted share), which includes a legal provision associated with the..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$74 million",
+      "value": 74.0,
+      "unit": "million",
+      "money_mn": 74.0,
+      "decimals": 0,
+      "context": "Materialised: litigation charges of $82 million in Q2 and $74 million in Q3  , with nine-month litigation provisions...",
+      "section": "Risk update",
+      "source": "[2] Forms 10-Q",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Forms 10-Q",
+        "origin": null,
+        "hl": "74 million",
+        "snippet": "• In the three months ended September 30, 2026, we recorded charges of $74 million ($49 million after tax, or $0.06 per diluted share), primarily due to settlements with merchants who opted..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$156 million",
+      "value": 156.0,
+      "unit": "million",
+      "money_mn": 156.0,
+      "decimals": 0,
+      "context": "...and $74 million in Q3  , with nine-month litigation provisions of $156 million  ; payment network rebates and incentives rose...",
+      "section": "Risk update",
+      "source": "[2] Forms 10-Q",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Forms 10-Q",
+        "origin": null,
+        "hl": "156 million",
+        "snippet": "...of the U.S. merchant class litigation. In the nine months ended September 30, 2026, we recorded charges of $156 million ($108 million after tax, or $0.12 per diluted share), primarily due to settlements with merchants who opted..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$202 million",
+      "value": 202.0,
+      "unit": "million",
+      "money_mn": 202.0,
+      "decimals": 0,
+      "context": "...in the first half   and net cash moved to (13,474)  . Eased: the $202 million restructuring charge is a 2026 one-off  , and...",
+      "section": "Risk update",
+      "source": "[2] Forms 10-Q",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Forms 10-Q",
+        "origin": null,
+        "hl": "202 million",
+        "snippet": "• In the three months ended March 31, 2026, we recorded a restructuring charge of $202 million ($158 million after tax, or $0.18 per diluted share). The savings from the restructuring action are..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "22%",
+      "value": 22.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...of $156 million  ; payment network rebates and incentives rose 22% in Q2 and 18% in Q3  , which pressures network...",
+      "section": "Risk update",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "incentiv",
+          "rebat",
+          "network",
+          "payment"
+        ],
+        "hl": "22%",
+        "snippet": "...network rebates and incentives provided to customers. Payment network rebates and incentives increased 22%, or 20% on a currency-neutral basis, primarily due to an increase in our key drivers, as well as new and..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "18%",
+      "value": 18.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...; payment network rebates and incentives rose 22% in Q2 and 18% in Q3  , which pressures network revenue. Free...",
+      "section": "Risk update",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "incentiv",
+          "rebat",
+          "network",
+          "payment"
+        ],
+        "hl": "18%",
+        "snippet": "...network rebates and incentives provided to customers. Payment network rebates and incentives increased 18%, as reported and on a currency-neutral basis, primarily due to an increase in our key drivers, as well as..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "19.4%",
+      "value": 19.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...restructuring charge is a 2026 one-off  , and the Q3 tax rate of 19.4% (against 21.5%) came from discrete benefits that...",
+      "section": "Risk update",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "rate",
+          "tax"
+        ],
+        "hl": "19.3%",
+        "snippet": "Effective income tax rate 19.3% 18.6% 0.7 ppt 0.6 ppt"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "21.5%",
+      "value": 21.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...charge is a 2026 one-off  , and the Q3 tax rate of 19.4% (against 21.5%) came from discrete benefits that may not recur...",
+      "section": "Risk update",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "rate",
+          "tax"
+        ],
+        "hl": "21.5%",
+        "snippet": "Effective income tax rate 19.4% 21.5% (2.1) ppt (2.1) ppt"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "21%",
+      "value": 21.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...and reports no update  . Customer concentration (five customers at 21% of net revenue) is unchanged from the       .",
+      "section": "Risk update",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "customer"
+        ],
+        "hl": "21%",
+        "snippet": "...network rebates and incentives provided to customers. Payment network rebates and incentives increased 21%, or 19% on a currency-neutral basis, primarily due to an increase in our key drivers, as well as new and..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "13,474",
+      "value": 13474.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...cash flow lagged payouts in the first half   and net cash moved to (13,474)  . Eased: the $202 million restructuring charge...",
+      "section": "Risk update",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "net",
+          "cashflow"
+        ],
+        "hl": "13,474.0 million",
+        "snippet": "...(2026-09-30): cash and short-term investments $10,464.0 million, total debt $23,938.0 million, net cash -$13,474.0 million, TTM free cash flow $15,430.0 million, cash runway at that burn self-funded, current ratio 1.0x, shares..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$37,376.1 million",
+      "value": 37376.1,
+      "unit": "million",
+      "money_mn": 37376.1,
+      "decimals": 1,
+      "context": "...give no new financial guidance  . Consensus FY2026E revenue is $37,376.1 million, up 14.0%, and EPS is $20.06; FY2027E EPS is...",
+      "section": "Outlook",
+      "source": "[3] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "37,376.1 million",
+        "snippet": "- FY2026E: revenue $37,376.1 million (range $37,054.0 million to $37,552.0 million, 40 analysts), growth +14.0%; EPS $20.06 (range $19.91 to..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$20.06",
+      "value": 20.06,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...FY2026E revenue is $37,376.1 million, up 14.0%, and EPS is $20.06; FY2027E EPS is $23.20  . Both estimates rose...",
+      "section": "Outlook",
+      "source": "[3] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "20.06",
+        "snippet": "...revenue $37,376.1 million (range $37,054.0 million to $37,552.0 million, 40 analysts), growth +14.0%; EPS $20.06 (range $19.91 to $20.40); forward P/E 33.6x; EV/Sales 16.1x"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$23.20",
+      "value": 23.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...is $37,376.1 million, up 14.0%, and EPS is $20.06; FY2027E EPS is $23.20  . Both estimates rose slightly over 90 days, by...",
+      "section": "Outlook",
+      "source": "[3] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "23.20",
+        "snippet": "...revenue $42,097.5 million (range $41,390.4 million to $42,830.1 million, 39 analysts), growth +12.6%; EPS $23.20 (range $22.56 to $23.84); forward P/E 29.1x; EV/Sales 14.3x"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "14.0%",
+      "value": 14.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...guidance  . Consensus FY2026E revenue is $37,376.1 million, up 14.0%, and EPS is $20.06; FY2027E EPS is $23.20  ....",
+      "section": "Outlook",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "revenue",
+          "pershare"
+        ],
+        "hl": "14.0%",
+        "snippet": "- FY2026E: revenue $37,376.1 million (range $37,054.0 million to $37,552.0 million, 40 analysts), growth +14.0%; EPS $20.06 (range $19.91 to $20.40); forward P/E 33.6x; EV/Sales 16.1x"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "0.6%",
+      "value": 0.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...EPS is $23.20  . Both estimates rose slightly over 90 days, by 0.6% and 0.8%  . The consensus data is dated after...",
+      "section": "Outlook",
+      "source": "[2] Forms 10-Q",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "days"
+        ],
+        "hl": "0.6%",
+        "snippet": "...consensus current fiscal year: $20.06 today, $20.06 30 days ago, $19.93 90 days ago, change vs 90 days ago +0.6%; analysts raising/cutting in last 30 days: 27/5"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "0.8%",
+      "value": 0.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...is $23.20  . Both estimates rose slightly over 90 days, by 0.6% and 0.8%  . The consensus data is dated after the     ....",
+      "section": "Outlook",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "days"
+        ],
+        "hl": "0.8%",
+        "snippet": "...EPS consensus next fiscal year: $23.20 today, $23.16 30 days ago, $23.02 90 days ago, change vs 90 days ago +0.8%; analysts raising/cutting in last 30 days: 26/6"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "20%",
+      "value": 20.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...the     . Next to watch: Q4 value-added services growth against 20%, trailing free cash flow against payouts in the...",
+      "section": "Outlook",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "value-added",
+          "servic"
+        ],
+        "hl": "20%",
+        "snippet": "▪ Value-added services and solutions net revenue increased 20%, or 18% on a currency-neutral basis. The growth was driven primarily by our underlying key drivers, security..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "90",
+      "value": 90.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...$20.06; FY2027E EPS is $23.20  . Both estimates rose slightly over 90 days, by 0.6% and 0.8%  . The consensus data is...",
+      "section": "Outlook",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "days"
+        ],
+        "hl": "90",
+        "snippet": "- EPS consensus current fiscal year: $20.06 today, $20.06 30 days ago, $19.93 90 days ago, change vs 90 days ago +0.6%; analysts raising/cutting in last 30 days: 27/5"
+      }
+    }
+  ],
+  "build_round": 2,
+  "round1": {
+    "total_claims": 163,
+    "matched": 152,
+    "match_rate": 0.933
+  }
+}

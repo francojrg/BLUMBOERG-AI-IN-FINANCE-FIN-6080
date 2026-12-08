@@ -1,0 +1,10 @@
+I can't write this analysis yet because the financial metrics for MA, V, AXP, and PYPL did not come through with your request. The message names the resource but contains no tables, fiscal-year values, or 10-K text. Writing the comparison without them would mean inventing figures, which the rules don't allow.
+
+The instruction also still contains template placeholders ({company}, {ticker_symbol}, {competitors}). I have read them as MA as the subject company, with V, AXP, and PYPL as competitors, based on the company list at the top.
+
+To proceed, please paste one of the following:
+
+1. The metrics table for each company, covering EBITDA Margin, EV/EBITDA, FCF Conversion, Gross Margin, ROIC, Revenue, and Revenue Growth, with the fiscal year label for each value. Please include the fiscal year-end for each company, since the instruction notes that these can differ.
+2. Any relevant excerpts from the 10-K filings, such as the MD&A discussion of revenue drivers, margins, and cash flow, so that I can name specific causes for shortfalls rather than only describing the numbers.
+
+Once the data is in, I will work through each metric year by year, compare MA with V, AXP, and PYPL, and close with a conclusion on whether the results support MA's EV/EBITDA multiple. Every derived figure will show its formula, and any rough estimate will be labeled as illustrative.

@@ -5,46 +5,51 @@
  "release_date": "2026-04-30",
  "fyear": "2025",
  "book_fy": "2025",
- "created": "2026-12-07T17:32",
+ "created": "2026-12-08T12:55",
  "model": "anthropic/claude-haiku-5.5",
- "cost": 0.0031464,
- "headline": "Q1 2026: revenue +16% and adjusted operating margin 60.8%, but buybacks exceeded operating cash flow, weakening the capital-return thesis.",
- "summary": "Net revenue rose 16% to 8,398 from 7,250 (12% currency-neutral). Value-added services grew 22% versus 12% for the payment network. GAAP operating margin was 58.4% (57.2% a year earlier); adjusted was 60.8% (59.3%), after a 202 restructuring charge. Operating cash flow was 3.0 billion, while buybacks of 4.0 billion plus dividends of 0.8 billion exceeded it. Cash and equivalents fell from 10,566 to 7,906. Rebates and incentives rose 23%. Gross and free cash flow margins are not company-disclosed, so they are not reported.",
- "guidance": "No guidance change. The release gave no new full-year outlook; it noted $11.7 billion remaining under buyback authorizations and $1.7 billion repurchased quarter-to-date through April 27.",
+ "cost": 0.0031167,
+ "headline": "Q1 2026: revenue up 16% and operating margin 58.4% keep T1 and T2 intact; FCF margin of 31.7% misses the 40% milestone, weakening T3.",
+ "summary": "Q1 2026 net revenue rose 16% to $8,398 million (12% currency-neutral), with value-added services up 22% and payment network net revenue up 12%. GAAP operating margin was 58.4% versus 57.2% a year earlier, above the 55.3% threshold, though G&A rose about 20% (derived: 3,039/2,523) and included a $202 million restructuring charge. Free cash flow margin was 31.7% (computed metric), below the 40% milestone. Operating cash flow was $3.0 billion against $4.0 billion of buybacks and $777 million of dividends. Total debt was $18,960 million (derived), versus $19,000 million at year-end 2025.",
+ "guidance": "No guidance change. The release mentions the planned BVNK acquisition but gives no new financial guidance.",
  "narrative": [
   "Management says the company is diversified and future-ready, with net revenue up 16% in the quarter.",
-  "Value-added services and solutions are the growth engine, up 22% (18% currency-neutral), led by security, digital authentication and consumer engagement.",
-  "The 202 restructuring charge is intended to free savings for reinvestment in long-term growth.",
-  "Management is advancing agentic commerce (Agent Pay) and stablecoin capabilities, including the planned acquisition of BVNK."
+  "Value-added services and solutions grew 22% (18% currency-neutral), driven by security, digital authentication and consumer engagement services.",
+  "The restructuring action is intended to free savings for reinvestment in long-term growth opportunities.",
+  "Management is advancing agentic commerce through Agent Pay and expanding stablecoin solutions through the planned BVNK acquisition.",
+  "Capital returns continued: 7.8 million shares were repurchased for $4.0 billion and $777 million of dividends were paid."
  ],
- "risks": [],
+ "risks": [
+  "FCF margin of 31.7% is well below the 40% milestone, and TTM free cash flow coverage of payouts is unverified.",
+  "G&A growth of about 20% (derived: 3,039 vs 2,523) outpaces revenue growth of 16%, pressuring the margin thesis.",
+  "Currency-neutral revenue growth of 12% is below the 14% milestone, and the planned BVNK acquisition adds integration risk."
+ ],
  "theses": [
   {
    "id": "T1",
-   "status": "strengthened",
-   "evidence": "Value-added services grew 22% against 12% for the payment network,"
+   "status": "intact",
+   "evidence": "Reported revenue growth of 16% meets the 14% milestone and VAS growth of 22% meets the 20% signpost. Currency-neutral revenue growth was only 12%, below 14%, so the margin of safety is narrower than the headline suggests."
+  },
+  {
+   "id": "T2",
+   "status": "intact",
+   "evidence": "GAAP operating margin of 58.4% (adjusted 60.8%) clears the 55.3% signpost. Tax rate rose to 19.3% from 18.6% and G&A grew about 20% (derived), but margin still has room."
+  },
+  {
+   "id": "T3",
+   "status": "weakened",
+   "evidence": "FCF margin of 31.7% misses the 40% milestone. Quarterly operating cash flow of $3.0 billion fell short of $4.78 billion in buybacks and dividends (derived), and TTM FCF is not in the inputs, so coverage cannot be confirmed. Total debt was broadly flat (derived: 18,960 vs 19,000)."
+  },
+  {
+   "id": "T4",
+   "status": "intact",
+   "evidence": "No FY2026E consensus EPS data was provided, so this signpost cannot be checked directly. Q1 adjusted diluted EPS of $4.60 rose 23% year over year, which is supportive but not conclusive."
   }
  ],
  "thesis_texts": [
   {
    "id": "T1",
-   "thesis": "Services keep outgrowing the payment network, so services' share of net revenue keeps rising above its 2025 level.",
-   "short": "Services outgrow network, lifting services share",
-   "milestones": [
-    {
-     "kpi": "Gross margin",
-     "measure": "level",
-     "op": ">=",
-     "threshold": 77.0,
-     "unit": "%",
-     "text": "Gross margin >= 77% as services mix rises; FY2026 10-K services share above 40.6% and serv"
-    }
-   ]
-  },
-  {
-   "id": "T2",
-   "thesis": "Revenue growth of about 14% holds through 2027, so the current price is supported by delivery and not by a higher multiple.",
-   "short": "About 14% revenue growth through 2027",
+   "thesis": "Revenue growth stays in the mid-teens because value-added services keep growing faster than the payment network.",
+   "short": "Revenue growth in mid-teens on services outgrowth",
    "milestones": [
     {
      "kpi": "Revenue growth y/y",
@@ -52,37 +57,29 @@
      "op": ">=",
      "threshold": 14.0,
      "unit": "%",
-     "text": "Revenue growth y/y >= 14% each quarter; FY2026 net revenue at least $37.05 billion, the lo"
+     "text": "Revenue growth y/y at or above 14% each quarter in 2026; VAS growth >= 20% in each quarter"
     }
    ]
   },
   {
-   "id": "T3",
-   "thesis": "Operating margin holds at or above the 2025 level of 57.6% despite the higher tax rate and rising incentives.",
-   "short": "Operating margin holds at or above 57.6%",
+   "id": "T2",
+   "thesis": "Operating margin holds above 55% even with higher G&A costs and a higher tax rate.",
+   "short": "Operating margin stays above 55% despite cost pressure",
    "milestones": [
     {
      "kpi": "Operating margin",
      "measure": "level",
      "op": ">=",
-     "threshold": 57.6,
+     "threshold": 55.3,
      "unit": "%",
-     "text": "Operating margin >= 57.6% despite higher tax rate and incentives; FY2026 10-K operating ma"
-    },
-    {
-     "kpi": "Adjusted operating margin",
-     "measure": "level",
-     "op": ">=",
-     "threshold": 57.6,
-     "unit": "%",
-     "text": "Adjusted operating margin >= 57.6% on a like-for-like basis excluding one-offs"
+     "text": "Operating margin at or above 55.3% (2024 level) in each 2026 quarterly report"
     }
    ]
   },
   {
-   "id": "T4",
-   "thesis": "Buybacks stay within free cash flow, so the rising debt does not fund shareholder returns.",
-   "short": "Buybacks funded within free cash flow",
+   "id": "T3",
+   "thesis": "Free cash flow keeps covering shareholder payouts while debt stays manageable.",
+   "short": "Free cash flow keeps covering payouts and debt",
    "milestones": [
     {
      "kpi": "Free cash flow margin",
@@ -90,9 +87,15 @@
      "op": ">=",
      "threshold": 40.0,
      "unit": "%",
-     "text": "Free cash flow margin >= 40% so cash generation covers shareholder returns; TTM dividends "
+     "text": "Free cash flow margin at or above 40% each quarter, keeping TTM free cash flow above share"
     }
    ]
+  },
+  {
+   "id": "T4",
+   "thesis": "Consensus earnings estimates keep rising, which supports the valuation.",
+   "short": "Rising consensus earnings support the valuation",
+   "milestones": []
   }
  ],
  "kpis": [
@@ -112,16 +115,16 @@
    "prior": 57.2,
    "good_direction": "up",
    "verified": "yes",
-   "source": "release"
+   "source": "10-Q"
   },
   {
-   "name": "Adjusted operating margin",
+   "name": "Free cash flow margin",
    "unit": "%",
-   "value": 60.8,
-   "prior": 59.3,
+   "value": 31.7,
+   "prior": null,
    "good_direction": "up",
    "verified": "yes",
-   "source": "release"
+   "source": "10-Q"
   }
  ],
  "metrics": {
@@ -193,9 +196,42 @@
  },
  "metrics_source": "Yahoo Finance",
  "fc": {
-  "matched": 25,
-  "total": 25,
-  "unmatched": []
+  "matched": 37,
+  "total": 45,
+  "unmatched": [
+   {
+    "section": "Summary",
+    "text": "55.3%"
+   },
+   {
+    "section": "Summary",
+    "text": "20%"
+   },
+   {
+    "section": "Summary",
+    "text": "40%"
+   },
+   {
+    "section": "Theses",
+    "text": "$4.78 billion"
+   },
+   {
+    "section": "Theses",
+    "text": "14%"
+   },
+   {
+    "section": "Theses",
+    "text": "14%"
+   },
+   {
+    "section": "Theses",
+    "text": "55.3%"
+   },
+   {
+    "section": "Theses",
+    "text": "40%"
+   }
+  ]
  },
  "sources": {
   "release": "https://www.sec.gov/Archives/edgar/data/1141391/000114139126000029/ma03312026-exx991xearnings.htm",

@@ -582,9 +582,9 @@ def _visit_since(bpos, q, tickers, news, brief_date=None):
     thesis.sort(key=lambda x: rank.get(x["to"], 9))
     reports = []
     try:
-        from .company_data import load_index
+        from .company_data import load_index, newest_first
         seen = set()
-        for e in sorted(load_index(), key=lambda e: e.get("date", ""), reverse=True):
+        for e in newest_first(load_index()):
             k = (e.get("ticker"), e.get("kind"))
             if e.get("date", "") > since and e.get("ticker") in tickers and k not in seen:
                 seen.add(k)

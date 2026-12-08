@@ -113,7 +113,17 @@ def _qkey(q):
 
 # =============================================================== Archiv
 def load_index():
-    return _load(INDEX) or []
+    """Archiv-Eintraege in der Reihenfolge, in der sie abgelegt wurden. "_seq" ist die Position: Bei zwei Reports
+    desselben Tages (z. B. zwei Laeufe am 8.12.) entscheidet sie, welcher der neuere ist."""
+    idx = _load(INDEX) or []
+    for i, e in enumerate(idx):
+        e["_seq"] = i
+    return idx
+
+
+def newest_first(es):
+    """Neuester Eintrag zuerst: nach Datum, bei gleichem Datum nach Ablage-Reihenfolge."""
+    return sorted(es, key=lambda e: (e.get("date") or "", e.get("_seq", 0)), reverse=True)
 
 
 def archive_reports(build_pages=True):
@@ -154,7 +164,8 @@ def archive_reports(build_pages=True):
         added.append(e)
     if added:
         ARCH.mkdir(parents=True, exist_ok=True)
-        json.dump(idx, open(INDEX, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
+        json.dump([{k: v for k, v in e.items() if k != "_seq"} for e in idx], open(INDEX, "w", encoding="utf-8"),
+                  indent=1, ensure_ascii=False)
     if build_pages:
         archive_pages(idx)
     return added
@@ -200,7 +211,7 @@ def companies():
     tick = list(dict.fromkeys(list(bpos) + sorted({e["ticker"] for e in idx})))
     out = []
     for t in tick:
-        es = sorted([e for e in idx if e["ticker"] == t], key=lambda e: e["date"], reverse=True)
+        es = newest_first([e for e in idx if e["ticker"] == t])
         last_e = next((e for e in es if e["kind"] == "earnings"), None)
         last_a = next((e for e in es if e["kind"] == "annual"), None)
         th = [x.get("status") for x in (last_e or {}).get("theses") or [] if x.get("status")]
@@ -257,7 +268,7 @@ def _tracker(t, news):
 def company_payload(t):
     t = t.upper()
     idx = load_index()
-    es = sorted([e for e in idx if e["ticker"] == t], key=lambda e: (e["date"], e["kind"]), reverse=True)
+    es = newest_first([e for e in idx if e["ticker"] == t])
     last_e = next((e for e in es if e["kind"] == "earnings"), None)
     last_a = next((e for e in es if e["kind"] == "annual"), None)
     ea = _load(AIF / last_e["args"]) if last_e else {}

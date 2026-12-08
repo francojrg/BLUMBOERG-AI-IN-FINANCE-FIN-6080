@@ -63,7 +63,7 @@ RESULT_NOTE = ("\n\nPLACEHOLDERS: the text above contains placeholders such as {
 
 _PH = re.compile(r"\{\{\s*([^{}]{1,60}?)\s*\}\}")
 _FYTAIL = re.compile(r"[._\s-]*(?:fy)?[._\s-]*(20[0-3]\d)$", re.I)
-_YEAR = re.compile(r"(?<![\d.,$])(?:FY\s?)?(20[0-3]\d)(?![\d,]|\.\d)")
+_YEAR = re.compile(r"(?<![\d.,$])(?:FY\s?)?(20[0-3]\d)(?!\d|,\d|\.\d)")
 _PRIOR = re.compile(r"(?:from|against|versus|vs\.?|compared (?:with|to)|prior|previous|year[- ]ago|a year earlier|"
                     r"earlier|up from|down from)", re.I)
 _DERIVED = re.compile(r"\(\s*derived\s*:(?:[^()]|\([^()]*\))*\)", re.I)
@@ -276,47 +276,73 @@ def resolve(text, F, sym="$", fill_unknown=None):
     return "".join(out), info
 
 
+def _item_pattern(item):
+    """Umschreibung einer Kennung im Fliesstext (aus lib/ratios.py), z. B. revenue -> "net sales|revenues?..."."""
+    base = item.split(".")[0]
+    if base in R.ROWS:
+        return R.ROWS[base][3]
+    for rid, label, _, _, pat, _ in R.RATIOS:
+        if rid == base:
+            return pat or re.escape(label.lower())
+    return {"net_debt": r"net debt"}.get(base)
+
+
 def typed_with_id(text, F):
-    """Zahlen, die als Ziffern im Text stehen, obwohl es fuer denselben Wert eine Kennung gibt (Naeherung: Betrag mit
-    Einheit oder Prozentzahl mit Nachkommastelle, die auf einen Wert der Tabelle rundet). Rechnungen in
-    "(derived: ...)" zaehlen nicht."""
+    """Zahlen, die als Ziffern im Text stehen, obwohl es fuer denselben Wert eine Kennung gibt. Gezaehlt wird nur,
+    wenn der Wert auf einen Tabellenwert rundet UND die Groesse im selben Satzteil davor genannt ist (sonst waere
+    z. B. eine Konsens-Wachstumsrate von 14.3% als Eigenkapitalquote gezaehlt). Rechnungen in "(derived: ...)"
+    zaehlen nicht."""
     bare = _DERIVED.sub(" ", _PH.sub(" ", str(text or "")))
     hits = []
     money = [(k, f["value"]) for k, f in F.items() if f["unit"] == "money"]
     pcts = [(k, f["value"]) for k, f in F.items() if f["unit"] in ("pct", "growth")]
+
+    def named(k, start):
+        left = bare[max(0, start - 90):start]
+        left = re.split(r"[.;!?]\s+|\(|,\s+(?:and|while|but)\s+", left)[-1]
+        pat = _item_pattern(k)
+        return bool(pat and re.search(r"(?<![a-z])(?:" + pat + r")(?![a-z])", left, re.I))
+
     for m in _MONEY.finditer(bare):
         num = m.group(1).replace(",", "")
         dec = len(num.split(".")[1]) if "." in num else 0
         v = float(num) * _SCALE[m.group(2).lower()]
         tol = 0.5 * 10 ** (-dec) * _SCALE[m.group(2).lower()] * 1.02
-        k = next((k for k, fv in money if abs(abs(fv) - v) <= tol), None)
+        k = next((k for k, fv in money if abs(abs(fv) - v) <= tol and named(k, m.start())), None)
         if k:
             hits.append({"text": m.group(0).strip(), "id": k})
     for m in _PCT.finditer(bare):
         num = m.group(1).replace(",", "")
         dec = len(num.split(".")[1])
         v = float(num)
-        k = next((k for k, fv in pcts if abs(abs(fv) - v) <= 0.5 * 10 ** (-dec) * 1.02), None)
+        k = next((k for k, fv in pcts if abs(abs(fv) - v) <= 0.5 * 10 ** (-dec) * 1.02 and named(k, m.start())), None)
         if k:
             hits.append({"text": m.group(0).strip(), "id": k})
     return hits
 
 
+_YEAR_RIGHT = re.compile(r"^\s*(?:in|for|during|\()\s*(?:FY\s?|fiscal(?: year)? )?(20[0-3]\d)\b", re.I)
+_YEAR_LEFT = re.compile(r"^\s*(?:In|During|For)\s+(?:FY\s?|fiscal(?: year)? )?(20[0-3]\d)\b,?")
+
+
 def year_notes(text, F):
-    """Kennung eines Geschaeftsjahrs in einem Satz, der nur ein anderes Jahr nennt (und kein Vergleichswort davor)."""
+    """Kennung eines Geschaeftsjahrs, wenn der Satz direkt daneben ein anderes Jahr nennt: "{{x.FY2024}} in 2025" oder
+    "In 2025, ... {{x.FY2024}}" (ohne Vergleichswort wie "from" davor). Nur eindeutige Faelle."""
     notes = []
     for s in re.split(r"(?<=[.!?])\s+", str(text or "")):
-        years = set(_YEAR.findall(_PH.sub(" ", s)))
-        if not years:
-            continue
+        lead = _YEAR_LEFT.match(s)
         for m in _PH.finditer(s):
             k, _ = _norm(m.group(1), F)
             if not k:
                 continue
-            y = k[-4:]
-            if y in years or _PRIOR.search(s[max(0, m.start() - 45):m.start()]):
-                continue
-            notes.append({"id": k, "sentence_years": sorted(years), "sentence": s.strip()[:220]})
+            y, named = k[-4:], None
+            r = _YEAR_RIGHT.match(s[m.end():m.end() + 30])
+            if r:
+                named = r.group(1)
+            elif lead and not _PRIOR.search(s[lead.end():m.start()]) and not _PH.search(s[lead.end():m.start()]):
+                named = lead.group(1)
+            if named and named != y:
+                notes.append({"id": k, "sentence_years": [named], "sentence": s.strip()[:220]})
     return notes
 
 

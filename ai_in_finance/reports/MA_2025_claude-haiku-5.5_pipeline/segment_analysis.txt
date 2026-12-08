@@ -1,7 +1,17 @@
-## Segment 1: Payment Network
+# Segment Analysis: Mastercard, Fiscal 2025 vs. 2024
 
-Net revenue was $19,476 million in 2025, up 12% from $17,335 million in 2024, an increase of $2,141 million (derived: 19,476 - 17,335). The growth came from domestic and cross-border volume and more switched transactions; cross-border assessments rose 18% to $12,021 million. Segment share of net revenue was 59.4% (derived: 19,476 / 32,791). Segment profit is not disclosed.
+**Segment basis.** The 10-K reports net revenue in two components, the payment network and value-added services and solutions (VAS). It does not report operating income or net income by component, so profit is analyzed at company level in the third section. Market share figures are not in the provided resources, so market position is described qualitatively.
 
-## Segment 2: Value-Added Services and Solutions
+## Payment Network
 
-Net revenue was $13,315 million in 2025, up 23% from $10,832 million, an increase of $2,483 million (derived: 13,315 - 10,832). Acquisitions added 3 percentage points, and currency-neutral growth was 21%. Drivers included security, digital and authentication, and consumer acquisition services, plus pricing. Segment share rose to 40.6% (derived: 13,315 / 32,791) from 38.5% (derived: 10,832 / 28,167).
+Payment network revenue was $19,476 million in 2025, up 12.4% (derived: 19,476 / 17,335 - 1) from $17,335 million in 2024, and it made up 59.4% of net revenue (derived: 19,476 / 32,791) [1]. Growth came from domestic and cross-border dollar volume and a 10% rise in switched transactions [1]. Rebates and incentives netted in this revenue reached $20,522 million, up 16%, faster than the segment's own growth. The five largest customers generated about $6.9 billion, or 21% of total net revenue, so loss of any of them could hurt revenue [1].
+
+## Value-Added Services and Solutions
+
+VAS revenue was $13,315 million in 2025, up 22.9% (derived: 13,315 / 10,832 - 1) from $10,832 million, and it made up 40.6% of net revenue, up from 38.5% (derived: 10,832 / 28,167) [1]. Acquisitions added 3 percentage points to reported growth, leaving 21% on a currency-neutral basis [1]. Organic drivers named by management were security, digital and authentication, consumer acquisition and engagement, business and market insights, and pricing [1]. The 10-K does not disclose costs by component.
+
+## Profit and Cost Base (Company Level)
+
+Operating income was $18,897 million, up 21.3% from $15,582 million, and net income was $14,968 million, up 16.3% from $12,874 million [2]. Operating margin rose to 57.6% from 55.3% [2]. Operating expenses rose 10% to $13,894 million, led by general and administrative expenses of $11,318 million (up 11%), where personnel costs were $7,251 million (up 9%) [1]. Depreciation and amortization rose 27% to $1,143 million, mainly from higher capitalized software amortization [1]. Litigation provisions fell 26% to $504 million from $680 million [1]. The effective tax rate rose to 19.4% from 15.6%, mainly due to the Singapore tax change and the Pillar 2 minimum tax that took effect in 2025 [1]. Other income included about $135 million of government grants, which helped the other income line [1]. The margin view would be wrong if general and administrative costs keep growing faster than revenue.
+
+*Sources: [1] Mastercard 2025 Form 10-K, Item 7 MD&A. [2] Yahoo Finance income statement data.*

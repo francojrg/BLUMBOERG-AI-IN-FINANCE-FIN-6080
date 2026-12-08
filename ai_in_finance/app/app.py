@@ -1489,11 +1489,8 @@ def page_research():
     n_open = sum(1 for c in wb_cards if c["open"])
     if st.session_state.get(tab_key) not in CO_TABS:
         st.session_state[tab_key] = "overview"
-    st.markdown(CO_TAB_CSS, unsafe_allow_html=True)
     lab = {**CO_TAB_LABEL, "theses": CO_TAB_LABEL["theses"] + (f" · {n_open} open" if n_open else "")}
-    with st.container(key="co_tabs"):
-        tab = st.segmented_control("Section", CO_TABS, key=tab_key, label_visibility="collapsed",
-                                   format_func=lambda x: lab[x]) or "overview"
+    tab = tile_tabs("co_tabs", CO_TABS, lab, CO_TAB_SUB, key=tab_key) or "overview"
     if tab == "overview":
         rid = st.session_state.get("report_id")
         if rid:
@@ -1545,6 +1542,61 @@ CO_TAB_LABEL = {"overview": ":material/dashboard: Overview", "theses": ":materia
                 "kpis": ":material/monitoring: KPIs", "news": ":material/newspaper: News", "ratings": ":material/query_stats: Ratings & Forecast",
                 "valuation": ":material/balance: Valuation & Peers",
                 "downloads": ":material/download: Downloads"}
+CO_TAB_SUB = {"overview": "Report, key data, summary", "theses": "Status per quarter, workbench",
+              "earnings": "EPS and revenue vs estimates", "kpis": "Scorecard and company KPIs",
+              "news": "Stories on this company", "ratings": "Consensus, funds, model, next week",
+              "valuation": "Reverse DCF and peers", "downloads": "PDF, Excel, rebuild"}
+
+
+def tile_css(box, subs, cols):
+    """Tab-Kacheln (Karten mit Icon, Name und Untertitel) fuer ein st.segmented_control im Container `box`.
+    Der Untertitel kommt per CSS (::after) an die Schaltflaeche; die Auswahl bleibt ein normales segmented_control."""
+    k = f".st-key-{box}"
+    esc = lambda s: str(s).replace("\\", "").replace('"', "'")
+    rules = [
+        f"{k}{{margin:8px 0 14px;container-type:inline-size}}",
+        f'{k} [data-testid="stElementContainer"],{k} [data-testid="stButtonGroup"]{{width:100%!important}}',
+        f'{k} [role="radiogroup"]{{width:100%!important;max-width:none!important;display:grid;'
+        f"grid-template-columns:repeat({cols},minmax(0,1fr));gap:8px}}",
+        f"{k} button{{min-height:64px;height:auto!important;padding:10px 12px;max-width:none;width:100%;justify-content:flex-start;"
+        f"text-align:left;border:1px solid rgba(128,128,128,.35)!important;border-radius:12px!important;"
+        f"background:light-dark(#FFFFFF,rgba(255,255,255,.03))!important;box-shadow:none!important;transition:border-color .12s}}",
+        f"{k} button:hover{{border-color:#B89A5A!important}}",
+        f'{k} button[aria-checked="true"]{{border:2px solid #B89A5A!important;padding:9px 11px;'
+        f"background:rgba(184,154,90,.13)!important}}",
+        f"{k} button>div{{align-items:flex-start!important;justify-content:flex-start!important;width:100%}}",
+        f"{k} button *{{max-width:none!important;overflow:visible!important;text-overflow:clip!important;"
+        f"color:light-dark(#2B2620,#EDE4D3)!important}}",
+        f"{k} button p{{font-size:calc(15.5px*var(--bfs,1));font-weight:600;text-align:left;white-space:nowrap;margin:0;"
+        f"line-height:1.25}}",
+        f"{k} button p::after{{display:block;font-size:calc(12.5px*var(--bfs,1));font-weight:400;opacity:.7;"
+        f"white-space:normal;margin-top:2px;line-height:1.3}}",
+        f'{k} button [data-testid="stIconMaterial"]{{font-size:calc(20px*var(--bfs,1));color:#B89A5A!important;'
+        f"margin:1px 6px 0 0}}",
+        f"@container (max-width:{190 * cols}px){{{k} button p::after{{display:none}}{k} button{{min-height:50px}}"
+        f"{k} button p{{font-size:calc(14.5px*var(--bfs,1))}}}}",
+        f'@container (max-width:{110 * cols}px){{{k} [role="radiogroup"]{{grid-template-columns:repeat({min(cols, 2)},minmax(0,1fr))!important}}}}',
+    ]
+    rules += [f'{k} button:nth-child({i + 1}) p::after{{content:"{esc(s)}"}}' for i, s in enumerate(subs)]
+    return "<style>" + "\n".join(rules) + "</style>"
+
+
+def tile_tabs(box, options, labels, subs, key, default=None):
+    """Tabs als Kacheln (Variante B): Icon, Name, Untertitel; hoechstens vier je Reihe."""
+    st.markdown(tile_css(box, [subs.get(o, "") for o in options], min(len(options), 4)), unsafe_allow_html=True)
+    with st.container(key=box):
+        kw = {"default": default} if default is not None and key not in st.session_state else {}
+        return st.segmented_control("Section", options, key=key, label_visibility="collapsed",
+                                    format_func=lambda x: labels.get(x, x), **kw)
+
+
+FD_TABS = ["Ideas", "Holdings", "Letters", "Manage"]
+FD_TAB_LABEL = {"Ideas": ":material/lightbulb: Ideas", "Holdings": ":material/list_alt: Holdings",
+                "Letters": ":material/mail: Letters", "Manage": ":material/settings: Manage"}
+FD_TAB_SUB = {"Ideas": "New and closed positions from 13F", "Holdings": "13F holdings per fund",
+              "Letters": "Investor letters, summarised", "Manage": "Add or remove funds"}
+
+
 CO_TAB_CSS = """<style>
 .st-key-co_tabs{margin:8px 0 14px}
 .st-key-co_tabs [data-testid="stElementContainer"],.st-key-co_tabs [data-testid="stButtonGroup"]{width:100%!important}
@@ -3121,8 +3173,7 @@ def page_funds():
             st.rerun()
     ov = fd.overview(my, watch)
     have = [f for f in ov["funds"] if f["snap"] and f["snap"].get("period")]
-    tab = st.segmented_control("Section", ["Ideas", "Holdings", "Letters", "Manage"], key="fd_tab", default="Ideas",
-                               label_visibility="collapsed") or "Ideas"
+    tab = tile_tabs("fd_tabs", FD_TABS, FD_TAB_LABEL, FD_TAB_SUB, key="fd_tab", default="Ideas") or "Ideas"
     if tab == "Ideas":
         _fd_ideas(fd, ov, have, my)
     elif tab == "Holdings":

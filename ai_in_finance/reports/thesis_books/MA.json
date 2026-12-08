@@ -1,32 +1,16 @@
 {
  "ticker": "MA",
  "fyear": "2025",
- "created": "2026-12-07T14:42",
+ "created": "2026-12-08T12:54",
  "model": "anthropic/claude-haiku-5.5",
- "cost": 0.0012958,
+ "cost": 0.0012605,
  "annual_report": "../reports/MA_2025_claude-haiku-5.5_pipeline/MA_2025_annual_report.pdf",
  "theses": [
   {
    "id": "T1",
-   "thesis": "Services keep outgrowing the payment network, so services' share of net revenue keeps rising above its 2025 level.",
-   "signpost": "FY2026 10-K shows services share above 40.6% and services growth above network growth [1].",
-   "short": "Services outgrow network, lifting services share",
-   "milestones": [
-    {
-     "kpi": "Gross margin",
-     "measure": "level",
-     "op": ">=",
-     "threshold": 77.0,
-     "unit": "%",
-     "text": "Gross margin >= 77% as services mix rises; FY2026 10-K services share above 40.6% and serv"
-    }
-   ]
-  },
-  {
-   "id": "T2",
-   "thesis": "Revenue growth of about 14% holds through 2027, so the current price is supported by delivery and not by a higher multiple.",
-   "signpost": "FY2026 net revenue of at least $37.05 billion, the low end of consensus, in the FY2026 10-K [3].",
-   "short": "About 14% revenue growth through 2027",
+   "thesis": "Revenue growth stays in the mid-teens because value-added services keep growing faster than the payment network.",
+   "signpost": "Quarterly VAS growth of at least 20% in each 2026 quarterly filing (Q1 to Q3 2026).",
+   "short": "Revenue growth in mid-teens on services outgrowth",
    "milestones": [
     {
      "kpi": "Revenue growth y/y",
@@ -34,39 +18,31 @@
      "op": ">=",
      "threshold": 14.0,
      "unit": "%",
-     "text": "Revenue growth y/y >= 14% each quarter; FY2026 net revenue at least $37.05 billion, the lo"
+     "text": "Revenue growth y/y at or above 14% each quarter in 2026; VAS growth >= 20% in each quarter"
     }
    ]
   },
   {
-   "id": "T3",
-   "thesis": "Operating margin holds at or above the 2025 level of 57.6% despite the higher tax rate and rising incentives.",
-   "signpost": "FY2026 operating margin stays at or above 57.6% in the FY2026 10-K [1].",
-   "short": "Operating margin holds at or above 57.6%",
+   "id": "T2",
+   "thesis": "Operating margin holds above 55% even with higher G&A costs and a higher tax rate.",
+   "signpost": "Operating margin at or above the 2024 level of 55.3% in each 2026 quarterly report.",
+   "short": "Operating margin stays above 55% despite cost pressure",
    "milestones": [
     {
      "kpi": "Operating margin",
      "measure": "level",
      "op": ">=",
-     "threshold": 57.6,
+     "threshold": 55.3,
      "unit": "%",
-     "text": "Operating margin >= 57.6% despite higher tax rate and incentives; FY2026 10-K operating ma"
-    },
-    {
-     "kpi": "Adjusted operating margin",
-     "measure": "level",
-     "op": ">=",
-     "threshold": 57.6,
-     "unit": "%",
-     "text": "Adjusted operating margin >= 57.6% on a like-for-like basis excluding one-offs"
+     "text": "Operating margin at or above 55.3% (2024 level) in each 2026 quarterly report"
     }
    ]
   },
   {
-   "id": "T4",
-   "thesis": "Buybacks stay within free cash flow, so the rising debt does not fund shareholder returns.",
-   "signpost": "Trailing-twelve-month dividends and buybacks at or below free cash flow in the Q1 2027 report [2].",
-   "short": "Buybacks funded within free cash flow",
+   "id": "T3",
+   "thesis": "Free cash flow keeps covering shareholder payouts while debt stays manageable.",
+   "signpost": "Trailing-twelve-month free cash flow above shareholder payouts in each 2026 quarterly report, and total debt growth below free cash flow growth.",
+   "short": "Free cash flow keeps covering payouts and debt",
    "milestones": [
     {
      "kpi": "Free cash flow margin",
@@ -74,9 +50,16 @@
      "op": ">=",
      "threshold": 40.0,
      "unit": "%",
-     "text": "Free cash flow margin >= 40% so cash generation covers shareholder returns; TTM dividends "
+     "text": "Free cash flow margin at or above 40% each quarter, keeping TTM free cash flow above share"
     }
    ]
+  },
+  {
+   "id": "T4",
+   "thesis": "Consensus earnings estimates keep rising, which supports the valuation.",
+   "signpost": "FY2026E consensus EPS at or above $20.06 at each quarterly report during 2026.",
+   "short": "Rising consensus earnings support the valuation",
+   "milestones": []
   }
  ],
  "kpis": [
@@ -86,24 +69,14 @@
    "definition": "Net revenue growth versus the same quarter a year earlier, in percent."
   },
   {
-   "name": "Gross margin",
-   "unit": "%",
-   "definition": "Gross profit as a percentage of net revenue."
-  },
-  {
    "name": "Operating margin",
    "unit": "%",
-   "definition": "GAAP operating income as a percentage of net revenue."
+   "definition": "Operating income as a percentage of net revenue, GAAP basis."
   },
   {
    "name": "Free cash flow margin",
    "unit": "%",
-   "definition": "Operating cash flow less capital expenditures, as a percentage of net revenue."
-  },
-  {
-   "name": "Adjusted operating margin",
-   "unit": "%",
-   "definition": "Operating income excluding non-recurring items, as a percentage of net revenue."
+   "definition": "Free cash flow as a percentage of net revenue, trailing twelve months."
   }
  ]
 }

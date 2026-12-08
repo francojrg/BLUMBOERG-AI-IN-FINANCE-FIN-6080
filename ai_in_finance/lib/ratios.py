@@ -205,7 +205,7 @@ def source_values(ticker, fr=None):
 
 # =============================================================== Periodenpruefung
 _NUMTOK = re.compile(r"\d[\d,]*(?:\.\d+)?")
-_YEAR = re.compile(r"(?<![\d.,$])(?:FY\s?|fiscal(?: year)? )?(20[0-3]\d)(?![\d,]|\.\d)")
+_YEAR = re.compile(r"(?<![\d.,$])(?:FY\s?|fiscal(?: year)? )?(20[0-3]\d)(?!\d|,\d|\.\d)")
 _PRIOR_L = re.compile(r"(?:\bfrom|\bagainst|\bversus|\bvs\.?|\bcompared (?:with|to)|\bprior[- ]year(?: (?:figure|level|period))?"
                       r"(?: of)?|\bprevious(?:ly)?|\byear[- ]ago(?: level)?(?: of)?)\s*(?:about |around |roughly |approximately "
                       r"|nearly |just |only )?(?:USD |US\$|NT\$|\$|EUR |€)?$", re.I)
@@ -281,6 +281,8 @@ def period_check(claims, tb, fyear=None):
         sent = left + txt + right
         if _SKIP.search(sent) or "derived:" in sent or _THRESH.search(left):
             continue
+        if any(int(m.group(1)) > years[cur] for m in _YEAR.finditer(sent)):
+            continue                                  # Satz nennt ein Jahr nach dem Berichtsjahr: Prognose, kein Ist-Wert
         if pct and not int(c.get("decimals") or 0):
             continue                                  # ganze Prozentzahlen treffen zu leicht zufaellig ein anderes Jahr
         found = _find_metric(left, right, pct)

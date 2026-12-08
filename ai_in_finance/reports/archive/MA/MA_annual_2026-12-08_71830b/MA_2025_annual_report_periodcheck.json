@@ -1,0 +1,25 @@
+{
+ "checked": 21,
+ "ok": 20,
+ "issues": [
+  {
+   "text": "50.1%",
+   "section": "Competitors Analysis",
+   "metric": "Free cash flow margin",
+   "found": "FY2025",
+   "expected": "FY2024",
+   "note": "Free cash flow margin: 50.1% is the FY2025 figure in the statements, but the sentence refers to the prior year (FY2024: 48.2%). Check the period.",
+   "context": "to about $124.7 billion by 2035, with the FCF margin easing from 50.1% to 45.0%  . This is slightly above the 13.8%",
+   "claim_context": "...to about $124.7 billion by 2035, with the FCF margin easing from 50.1% to 45.0%  . This is slightly above the 13.8%..."
+  }
+ ],
+ "ticker": "MA",
+ "fyear": "2025",
+ "labels": [
+  "FY2025",
+  "FY2024",
+  "FY2023",
+  "FY2022"
+ ],
+ "created": "2026-12-08T12:55:06"
+}
