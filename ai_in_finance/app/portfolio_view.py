@@ -143,11 +143,12 @@ export default function(component){
 }
  // Heatmap-Zeitraeume: dieselben Stufen wie die Charts
  var APO=['1 month','YTD','1 year','3 years','5 years','Since start'], APL={'1 month':'1M','YTD':'YTD','1 year':'1Y','3 years':'3Y','5 years':'5Y','Since start':'Max'};
- var TMODES=['chg','1M','YTD','1Y','3Y','5Y','Max'], TFULL={chg:.03,'1M':.10,'YTD':.25,'1Y':.5,'3Y':1,'5Y':1.5,'Max':2};
+ var TMODES=['chg','1M','YTD','1Y'];   // Heatmap = Depot von heute; Zeitraeume nur fuer die Farbe (wie Finviz, TradingView)
+ var TFULL={chg:.03,'1M':.10,'YTD':.25,'1Y':.5,'3Y':1,'5Y':1.5,'Max':2};
  var TVAL=(q,m)=>m==='chg'?q.chg:((q.rets||{})[m]??(m==='1Y'?q.ret1y:null));
  var TAVAIL=m=>(D.positions||[]).some(p=>TVAL(p,m)!=null);
  // Positionskarte + Allokation
- if(DEP){ h+=`<div class="card c6 sect" id="s-alloc"><div class="ch"><div><h3>Positions${ii('Treemap of your holdings: area = weight. Colour by today’s move or by 1-year return (green up, red down). Positions below 1% are grouped as Other.')}</h3><div class="meta">area = weight · click opens the company</div></div>
+ if(DEP){ h+=`<div class="card c6 sect" id="s-alloc"><div class="ch"><div><h3>Positions${ii('Treemap of your holdings today: area = today’s weight. Colour = share price change over the chosen period: today, 1 month, year to date or 1 year (green up, red down). Positions below 1% are grouped as Other.')}</h3><div class="meta">area = weight · click opens the company</div></div>
    <div class="seg" id="tmode">${TMODES.map(m=>`<button data-m="${m}" ${TAVAIL(m)?'':'disabled title="No data for this period yet – press Recalculate" style="opacity:.35;cursor:default"'}>${m==="chg"?"Today":m}</button>`).join("")}</div></div>
    <div class="tm" id="tm"></div><div class="legend" id="tml"></div><div class="tip" id="ttip"></div></div>
   <div class="card c6"><div class="ch"><h3>Allocation</h3><span class="meta">${(D.positions||[]).length} positions</span></div><div id="dn"></div></div>`;
@@ -328,7 +329,7 @@ export default function(component){
    const rh=s/rc.w;let xx=rc.x;rw.forEach(q=>{const ww=q.a/rh;out.push({...q,rx:xx,ry:rc.y,rw:ww,rh:rh});xx+=ww});return{x:rc.x,y:rc.y+rh,w:rc.w,h:rc.h-rh}};
   let i=0;while(i<items.length){const len=Math.min(rect.w,rect.h),it=items[i];if(!row.length||worst([...row,it],len)<=worst(row,len)){row.push(it);i++}else{rect=place(row,rect);row=[]}}
   if(row.length)place(row,rect);return out}
- const tm=$('#tm'), ttip=$('#ttip'); let tmode=TAVAIL('chg')?'chg':(TAVAIL('1Y')?'1Y':'Max'); let tsize='start',HW=false;
+ const tm=$('#tm'), ttip=$('#ttip'); let tmode=TAVAIL('chg')?'chg':'1Y'; let HW=false;   // Kachelgroesse immer heutiges Gewicht
  $$('#tmode button').forEach(x=>x.classList.toggle('on',x.dataset.m===tmode));
  const divColor=(v,s)=>{if(v==null)return['var(--soft)','var(--mut)'];const k=Math.min(1,Math.abs(v)/s);const a=(.12+.5*k).toFixed(2);return v>=0?[`rgba(29,158,117,${a})`,k>.6?'#04342C':'var(--ok)']:[`rgba(226,75,74,${a})`,k>.6?'#501313':'var(--dec)']};
  // kleine Positionen (< 1 %) zu einer Kachel zusammenfassen, groesste zuerst (sonst entstehen beim Squarify schmale Streifen)
@@ -336,7 +337,6 @@ export default function(component){
   const big=P.filter(p=>p.w/tot>=.01),sm=P.filter(p=>p.w/tot<.01);
   if(sm.length<2)return P;return[...big,{t:'Other',others:sm,w:sm.reduce((s,p)=>s+p.w,0)}]}
  function drawTree(){
-  HW=tmode!=='chg'&&tmode!=='level'&&tsize==='start'&&(D.positions||[]).some(p=>p.ws&&p.ws[tmode]!=null);
   const P=treeItems((D.positions||[]).map(p=>({...p,w_now:p.w,w:HW?((p.ws||{})[tmode]||0):p.w}))); if(!P.length){tm.innerHTML='<div class="empty">No positions.</div>';return}
   const card=tm.parentElement,free=card.getBoundingClientRect().bottom-tm.getBoundingClientRect().top-($('#tml').offsetHeight||0)-26;
   const H=free>300?Math.min(Math.round(free),560):300; tm.style.height=H+'px';   // Kachelflaeche fuellt die Karte neben der Allokation
@@ -349,8 +349,7 @@ export default function(component){
    return `<div class="tile" data-i="${i}" style="left:${q.rx}px;top:${q.ry}px;width:${q.rw}px;height:${q.rh}px;background:${bg};color:${fg};${small?'padding:5px 6px':''}">
     ${tiny?'':`<div class="n tk" style="${small?'font-size:calc(14px*var(--bfs,1))':''}">${esc(q.others?'Other':q.t)}</div>`}${small?'':`<div class="x">${pct(q.w,1,false)}</div><div class="x">${esc(sub)}</div>`}</div>`}).join('');
   $('#tml').innerHTML=tmode==='level'?'<span><span class="pill p-decide">Decide</span></span><span><span class="pill p-read">Read up</span></span><span><span class="pill p-none">Calm</span></span>':
-   `<span>${tmode==='chg'?'Size = today’s weight':HW?'Size = weight at the start of the period (positions bought later not shown) · <a href="#" id="tsw">use today’s weights</a>':(D.positions||[]).some(p=>p.ws&&p.ws[tmode]!=null)?'Size = today’s weight · <a href="#" id="tsw">use weights at period start</a>':'Size = today’s weight (press Recalculate for weights at period start)'} · Green = up, red = down · full intensity at ±${Math.round(TFULL[tmode]*100)}% · price return in EUR</span>`;
-  if($('#tsw'))$('#tsw').onclick=e=>{e.preventDefault();tsize=tsize==='start'?'now':'start';drawTree()};
+   `<span>Size = today’s weight · Green = up, red = down · full intensity at ±${Math.round(TFULL[tmode]*100)}% · price return in EUR</span>`;
   tm.querySelectorAll('.tile').forEach(el=>{const q=rects[+el.dataset.i];
    if(q.others){el.style.cursor='default';el.onmousemove=e=>{const card=tm.parentElement.getBoundingClientRect();
      ttip.innerHTML=`<div><b>${q.others.length} small positions</b> · together ${pct(q.w,1,false)}</div>`+q.others.map(o=>`<div><span class="tk">${esc(o.t)}</span> <span class="mut">${pct(o.w,1,false)}</span></div>`).join('');

@@ -23,7 +23,7 @@
 | 4 | The assistant claimed the revised prompts were 35% shorter | I asked for a measurement | The figure was 12% |
 | 5 | Grouping of the action list built into a part of the page that is never shown, and reported as done | Opening the page | Rebuilt in the right component |
 | 6 | Taxes were computed but never reached the dashboard | The performance card showed none | Missing field added |
-| 7 | "The heat map changes its tile sizes": it did not | I insisted after looking at it | Sizes now use the weight at the start of the period |
+| 7 | "The heat map changes its tile sizes": it did not. The fix that followed sized today's holdings by their weight at the start of the period and left out positions bought since; neither of us had asked what a heat map of a past period should show | I insisted after looking at it; later I compared it with other tools | Tiles show today's portfolio (size = today's weight); the period only sets the colour, as in Finviz and TradingView |
 | 8 | 20 of 23 errors in the earnings review looked like logic errors | Reading the log | They were API budget limits |
 | 9 | Three of four quarter records for ASML failed on a missing package | Run with real data | Repair of malformed answers rewritten without the dependency |
 | 10 | 6 of 27 quarter records of one run saved without a thesis status | Counting the records after the run | Answers without required fields are rejected |
@@ -50,6 +50,7 @@
 ## 3. Working rules
 
 - Every change passes an automated test that opens the pages before it reaches the laptop.
+- Each request states what a correct result must show; a change counts only after exactly that has been checked in the app.
 - Interface changes are shown as a picture before they are installed.
 - A fix counts only after a run with real data.
 - Demos, screenshots and the repository use the demo portfolio only; the assistant never reads the broker exports.
