@@ -1,5 +1,6 @@
 Income statement:
 2025-12-31    2024-12-31    2023-12-31    2022-12-31   2021-12-31
+Total Revenue                                               3.809054e+12  2.894308e+12  2.161736e+12  2.263891e+12          NaN
 Tax Effect Of Unusual Items                                 9.131467e+08  1.978453e+08  4.427088e+08  4.577337e+08          NaN
 Tax Rate For Calcs                                          1.697300e-01  1.766320e-01  1.309980e-01  1.317900e-01          NaN
 Normalized EBITDA                                           2.736742e+12  2.078012e+12  1.520127e+12  1.589603e+12          NaN
@@ -8,7 +9,6 @@ Total Unusual Items Excluding Goodwill                      5.380000e+09  1.1201
 Net Income From Continuing Operation Net Minority Interest  1.697604e+12  1.158380e+12  8.517400e+11  9.929234e+11          NaN
 Reconciled Depreciation                                     6.880964e+11  6.627966e+11  5.321909e+11  4.372543e+11          NaN
 Reconciled Cost Of Revenue                                  8.397204e+11  6.071872e+11  4.544418e+11  4.782911e+11          NaN
-EBITDA                                                      2.742122e+12  2.079132e+12  1.523507e+12  1.593076e+12          NaN
 EBIT                                                        2.054025e+12  1.416335e+12  9.913159e+11  1.155822e+12          NaN
 Net Interest Income                                         9.336870e+10  7.671800e+10  4.829450e+10  1.067220e+10          NaN
 Interest Expense                                            1.237040e+10  1.049540e+10  1.199940e+10  1.175000e+10          NaN
@@ -49,7 +49,6 @@ General And Administrative Expense                          8.230430e+10  8.3745
 Other Gand A                                                8.230430e+10  8.374500e+10  6.087280e+10  5.352480e+10          NaN
 Gross Profit                                                2.281294e+12  1.624354e+12  1.175111e+12  1.348355e+12          NaN
 Cost Of Revenue                                             1.527760e+12  1.269954e+12  9.866252e+11  9.155365e+11          NaN
-Total Revenue                                               3.809054e+12  2.894308e+12  2.161736e+12  2.263891e+12          NaN
 Operating Revenue                                           3.809054e+12  2.894308e+12  2.161736e+12  2.263891e+12          NaN
 
 Resource: [Item 5 Operating and Financial Review and Prospects (20-F); located by item heading]
@@ -1470,3 +1469,26 @@ data and industry or competitor benchmarks to identify growth patterns, profitab
 operational challenges. The output should be a strategic overview of the company’s financial health 
 in a single paragraph, less than 130 words, summarizing the previous analysis into 4-5 key points under 
 respective subheadings with specific discussion and strong data support.
+
+
+FIGURE IDS for TSM (from the Yahoo Finance statements, source [2]; amounts in NT$ millions, fiscal years ended 2025-12-31, 2024-12-31, 2023-12-31, 2022-12-31).
+For every figure in this table, do NOT write the number. Write its id and fiscal year in double curly brackets, for example {{revenue.FY2025}} or {{revenue.growth.FY2025}}, and cite it as [2]. Python inserts the figure with currency and unit (for example "NT$32.8 billion", "16.4%"), so put no currency symbol, unit or % sign next to a placeholder. Growth ids insert the size of the change without a sign: choose the verb (rose, fell) from the sign shown here. Use only the ids listed here. Figures that are not in this table are written as digits as before, and inside a "(derived: ...)" note you write digits.
+id                             FY2025      FY2024      FY2023      FY2022   meaning
+revenue                     3,809,054   2,894,308   2,161,736   2,263,891   Revenue (millions)
+revenue.growth                 +31.6%      +33.9%       -4.5%         n/a   Revenue, change vs prior year
+cost_of_revenue             1,527,760   1,269,954     986,625     915,536   Cost of revenue (millions)
+cost_of_revenue.growth         +20.3%      +28.7%       +7.8%         n/a   Cost of revenue, change vs prior year
+gross_profit                2,281,294   1,624,354   1,175,111   1,348,355   Gross profit (millions)
+gross_profit.growth            +40.4%      +38.2%      -12.8%         n/a   Gross profit, change vs prior year
+operating_income            1,936,092   1,322,053     921,466   1,121,279   Operating income (millions)
+operating_income.growth        +46.4%      +43.5%      -17.8%         n/a   Operating income, change vs prior year
+net_income                  1,697,604   1,158,380     851,740     992,923   Net income (millions)
+net_income.growth              +46.5%      +36.0%      -14.2%         n/a   Net income, change vs prior year
+pretax_income               2,041,655   1,405,840     979,316   1,144,072   Pretax income (millions)
+tax                           346,530     248,316     128,289     150,778   Tax provision (millions)
+rd                            246,427     204,182     182,370     163,262   R&D expense (millions)
+gross_margin                    59.9%       56.1%       54.4%       59.6%   Gross margin
+operating_margin                50.8%       45.7%       42.6%       49.5%   Operating margin
+net_margin                      44.6%       40.0%       39.4%       43.9%   Net margin
+rd_to_revenue                    6.5%        7.1%        8.4%        7.2%   R&D to revenue
+tax_rate                        17.0%       17.7%       13.1%       13.2%   Effective tax rate

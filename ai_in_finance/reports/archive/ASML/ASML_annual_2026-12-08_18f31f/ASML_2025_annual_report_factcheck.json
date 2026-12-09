@@ -1,0 +1,4667 @@
+{
+  "context_kinds": [
+    "pct",
+    "plain",
+    "multiple"
+  ],
+  "context_matched": 190,
+  "context_match_rate": 0.918,
+  "number_only": [
+    {
+      "kind": "plain",
+      "text": "51",
+      "value": 51.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...guides 2026 net sales of €34–39 billion and a gross margin of 51–53%  . In September 2025 ASML invested €1.3...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "51.3",
+        "snippet": "51.3 17,258.0"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "28.5%",
+      "value": 28.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...29.4%, against 26.8%  . Basic EPS was €24.73 against €19.25, up 28.5% (derived: 24.73 / 19.25 - 1), as weighted...",
+      "section": "Operating Results",
+      "source": "[2] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Net margin FY2023 (computed from the statements): 28.4%"
+      },
+      "has_formula": true
+    },
+    {
+      "kind": "plain",
+      "text": "19.25",
+      "value": 19.25,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": ".... Basic EPS was €24.73 against €19.25, up 28.5% (derived: 24.73 / 19.25 - 1), as weighted average shares fell to 388.5...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "19.25",
+        "snippet": "2024 : €19.25 EUV systems recognized (in units)"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "11,384.0",
+      "value": 11384.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...million, with a system gross margin of 53.5% (derived: (24,474.3 - 11,384.0) / 24,474.3)  . Service and field option sales...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "11,384.0)",
+        "snippet": "(11,384.0)"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "4,025.3",
+      "value": 4025.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...option sales gave a gross margin of 50.9% (derived: (8,193.0 - 4,025.3) / 8,193.0), below the system margin  .  The...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "4,025.3)",
+        "snippet": "(4,025.3)"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "51",
+      "value": 51.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...unit count. The 2026 guidance of €34–39 billion of net sales and a 51–53% gross margin is the first test of whether...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "51.3",
+        "snippet": "51.3 17,258.0"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "41.37",
+      "value": 41.37,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...expects revenue of €44.4 billion, up 36.1%, and FY2026 EPS of 41.37  . That consensus is above the company's...",
+      "section": "Operating Results",
+      "source": "[2][3] Liquidity and consensus",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "hl": "41.37",
+        "snippet": "...revenue €44,448.1 million (range €43,048.0 million to €45,246.2 million, 36 analysts), growth +36.1%; EPS 41.37 (range 37.12 to 43.77); forward P/E n/m; EV/Sales 10.4x"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "21.8%",
+      "value": 21.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": ".... Lithography system units fell from 418 to 327, a decline of 21.8% (derived: 327 / 418 - 1)  . The three largest...",
+      "section": "Risk Assessment",
+      "source": "[2] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Inserted by Python from Own calculation (reverse DCF) from Yahoo Finance data [2][3]: rdcf.implied_growth = 21.8%"
+      },
+      "has_formula": true
+    },
+    {
+      "kind": "pct",
+      "text": "35.4%",
+      "value": 35.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...- 1)  . The three largest customers' share of receivables fell to 35.4% from 54.1%, which lowers credit exposure but not...",
+      "section": "Risk Assessment",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "35.4 %",
+        "snippet": "€ 1.3 billion , or 35.4 % , of accounts receivable and finance receivables at December 31, 2025 , compared with € 2.6"
+      }
+    },
+    {
+      "kind": "multiple",
+      "text": "0.9x",
+      "value": 0.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...FY2025 results  . AMAT and LRCX are the closest in size (revenue 0.9x and 0.7x of ASML's) and in wafer-equipment...",
+      "section": "Competitors Analysis",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "0.9",
+        "snippet": "0.9 0.9"
+      }
+    },
+    {
+      "kind": "multiple",
+      "text": "0.4x",
+      "value": 0.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...process control, metrology and inspection, although it is smaller (0.4x)  . ASM International and BE Semiconductor are...",
+      "section": "Competitors Analysis",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "0.4 )",
+        "snippet": "( 0.4 )"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "30%",
+      "value": 30.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "Operating margin stays above 30% through 2026 because EUV and service mix offset...",
+      "section": "Investment Thesis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Revenue growth FY2023 vs FY2022 (computed from the statements): +30.2%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "30%",
+      "value": 30.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...margin below 51% in any 2026 quarter, or operating margin below 30% for FY2026. Consensus FY2026 revenue of €44.4...",
+      "section": "Investment Thesis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Revenue growth FY2023 vs FY2022 (computed from the statements): +30.2%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "38.0%",
+      "value": 38.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...unit shipments in 2026 against 327 in 2025  . Top-two share below 38.0% while system units hold or rise, which would...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "38.0%",
+        "snippet": "38.0% of total net sales were made to our two largest customers."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "39",
+      "value": 39.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...of €44.4 billion is too high, so the company's own guidance of €34–39 billion is the better guide. Consensus sits...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "39",
+        "snippet": "39 Deliver on ESG sustainability"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "5,950",
+      "value": 5950.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...absorbed 77.1% of free cash flow of €11.0 billion (derived: (5,950 + 2,550) / 11,027)  . Free cash flow at or above...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "5,950.0 )",
+        "snippet": "( 5,950.0 )"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "2,550",
+      "value": 2550.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...77.1% of free cash flow of €11.0 billion (derived: (5,950 + 2,550) / 11,027)  . Free cash flow at or above...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "2,550.3 )",
+        "snippet": "( 2,550.3 )"
+      }
+    }
+  ],
+  "total_claims": 207,
+  "matched": 207,
+  "match_rate": 1.0,
+  "by_kind": {
+    "pct": {
+      "total": 96,
+      "matched": 96,
+      "context_matched": 90
+    },
+    "money": {
+      "total": 59,
+      "matched": 59,
+      "context_matched": 59
+    },
+    "plain": {
+      "total": 43,
+      "matched": 43,
+      "context_matched": 34
+    },
+    "multiple": {
+      "total": 9,
+      "matched": 9,
+      "context_matched": 7
+    }
+  },
+  "by_source": {
+    "[1] 10-K": 150,
+    "[2] Yahoo Finance": 51,
+    "[2][3] Liquidity and consensus": 4,
+    "[4] Peer data": 0,
+    "Calculated from sourced figures (formula checked)": 2
+  },
+  "derivations": [
+    {
+      "claim": "29.1%",
+      "formula": "China net sales 9,519.7 / total net sales 32,667.3",
+      "computed": 29.14,
+      "ok": true,
+      "note": "",
+      "section": "Market Position",
+      "inputs_found": true
+    },
+    {
+      "claim": "28.5%",
+      "formula": "24.73 / 19.25 - 1",
+      "computed": 28.47,
+      "ok": true,
+      "note": "",
+      "section": "Operating Results",
+      "inputs_found": true
+    },
+    {
+      "claim": "53.5%",
+      "formula": "(24,474.3 - 11,384.0) / 24,474.3",
+      "computed": 53.49,
+      "ok": true,
+      "note": "",
+      "section": "Operating Results",
+      "inputs_found": true
+    },
+    {
+      "claim": "50.9%",
+      "formula": "(8,193.0 - 4,025.3) / 8,193.0",
+      "computed": 50.87,
+      "ok": true,
+      "note": "",
+      "section": "Operating Results",
+      "inputs_found": true
+    },
+    {
+      "claim": "21.8%",
+      "formula": "327 / 418 - 1",
+      "computed": 21.77,
+      "ok": true,
+      "note": "",
+      "section": "Risk Assessment",
+      "inputs_found": true
+    },
+    {
+      "claim": "77.1%",
+      "formula": "(5,950 + 2,550) / 11,027",
+      "computed": 77.08,
+      "ok": true,
+      "note": "",
+      "section": "Investment Thesis",
+      "inputs_found": true
+    }
+  ],
+  "derived_summary": {
+    "formulas": 6,
+    "correct": 6,
+    "wrong": 0,
+    "unreadable": 0,
+    "inputs_missing": 0,
+    "accepted_by_formula": 2,
+    "unsourced_without_formula": 0
+  },
+  "unmatched": [],
+  "name_issues": [],
+  "claims": [
+    {
+      "kind": "pct",
+      "text": "34.6%",
+      "value": 34.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "Margin recovery looks durable: operating margin rose to 34.6% on EUV and service mix  . Valuation requires...",
+      "section": "Key Takeaways",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "operating"
+        ],
+        "hl": null,
+        "snippet": "Operating margin FY2025 (computed from the statements): 34.6%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "21.8%",
+      "value": 21.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": ".... Valuation requires more than consensus: the reverse DCF needs 21.8% annual growth for ten years, against 15.6%...",
+      "section": "Key Takeaways",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "reverse",
+          "dcf"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from Own calculation (reverse DCF) from Yahoo Finance data [2][3]: rdcf.implied_growth = 21.8%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "15.6%",
+      "value": 15.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...the reverse DCF needs 21.8% annual growth for ten years, against 15.6% historically  . Consensus IRR of 10.5% sits...",
+      "section": "Key Takeaways",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "reverse",
+          "dcf"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from Own calculation (reverse DCF) from Yahoo Finance data [2][3]: rdcf.hist_cagr3 = 15.6%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "10.5%",
+      "value": 10.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...for ten years, against 15.6% historically  . Consensus IRR of 10.5% sits below the 11.8% WACC, leaving little margin...",
+      "section": "Key Takeaways",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "irr"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from Own calculation (reverse DCF) from Yahoo Finance data [2][3]: irr.irr = 10.5%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "11.8%",
+      "value": 11.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...against 15.6% historically  . Consensus IRR of 10.5% sits below the 11.8% WACC, leaving little margin for error at the...",
+      "section": "Key Takeaways",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "wacc"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from Own calculation (reverse DCF) from Yahoo Finance data [2][3]: rdcf.wacc = 11.8%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "61.2%",
+      "value": 61.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...the current price  . Key risk is concentration: four customers made 61.2% of 2025 net sales, and the top two made 38.0%  .",
+      "section": "Key Takeaways",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "revenue",
+          "net"
+        ],
+        "hl": "61.2 %",
+        "snippet": "In 2025 , four cu stomers each individually exceeded 10% of total net sales , totaling € 20.0 billion , or 61.2 % , of total net"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "38.0%",
+      "value": 38.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...four customers made 61.2% of 2025 net sales, and the top two made 38.0%  .",
+      "section": "Key Takeaways",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "revenue",
+          "net"
+        ],
+        "hl": "38.0%",
+        "snippet": "38.0% of total net sales were made to our two largest customers."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "€32.7 billion",
+      "value": 32.7,
+      "unit": "billion",
+      "money_mn": 32700.000000000004,
+      "decimals": 1,
+      "context": "...2025 results show the business recovering. Revenue rose 15.6% to €32.7 billion, operating margin reached 34.6% and free cash...",
+      "section": "Investment Summary",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "32.7bn",
+        "snippet": "€32.7bn"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "€11.0 billion",
+      "value": 11.0,
+      "unit": "billion",
+      "money_mn": 11000.0,
+      "decimals": 1,
+      "context": "...billion, operating margin reached 34.6% and free cash flow rose to €11.0 billion  . Unit volumes fell to 327 systems from 418, so...",
+      "section": "Investment Summary",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "11.0bn",
+        "snippet": "€11.0bn"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "€34",
+      "value": 34.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...from 418, so the margin depends on mix, and 2026 guidance of €34–39 billion tests that  .  Valuation is the main...",
+      "section": "Investment Summary",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "34 billion",
+        "snippet": "€34 billion and €39 billion and gross margin between"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$1,335.57",
+      "value": 1335.57,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...of €34–39 billion tests that  .  Valuation is the main issue. At $1,335.57, the reverse DCF implies revenue growth of 21.8%...",
+      "section": "Investment Summary",
+      "source": "[2] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Inserted by Python from [3] Yahoo Finance quote, retrieved 2026-12-08: market.price = $1,335.57"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "15.6%",
+      "value": 15.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "ASML's 2025 results show the business recovering. Revenue rose 15.6% to €32.7 billion, operating margin reached 34.6%...",
+      "section": "Investment Summary",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": "15.6%",
+        "snippet": "representing a 15.6% year-over-year increase. This"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "34.6%",
+      "value": 34.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...Revenue rose 15.6% to €32.7 billion, operating margin reached 34.6% and free cash flow rose to €11.0 billion  . Unit...",
+      "section": "Investment Summary",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "operating"
+        ],
+        "hl": null,
+        "snippet": "Operating margin FY2025 (computed from the statements): 34.6%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "21.8%",
+      "value": 21.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...main issue. At $1,335.57, the reverse DCF implies revenue growth of 21.8% a year for ten years, against a historical...",
+      "section": "Investment Summary",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "reverse",
+          "dcf"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from Own calculation (reverse DCF) from Yahoo Finance data [2][3]: rdcf.implied_growth = 21.8%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "15.6%",
+      "value": 15.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...21.8% a year for ten years, against a historical three-year CAGR of 15.6%  . Consensus expects 36.1% growth in FY2026 and...",
+      "section": "Investment Summary",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "cagr"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from Own calculation (reverse DCF) from Yahoo Finance data [2][3]: rdcf.hist_cagr3 = 15.6%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "36.1%",
+      "value": 36.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...against a historical three-year CAGR of 15.6%  . Consensus expects 36.1% growth in FY2026 and 29.7% in FY2027, but the...",
+      "section": "Investment Summary",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "consensu"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from [3] Yahoo Finance consensus, retrieved 2026-12-08: cons.revenue_growth.FY2026 = 36.1%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "29.7%",
+      "value": 29.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...CAGR of 15.6%  . Consensus expects 36.1% growth in FY2026 and 29.7% in FY2027, but the consensus path gives an...",
+      "section": "Investment Summary",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "consensu"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from [3] Yahoo Finance consensus, retrieved 2026-12-08: cons.revenue_growth.FY2027 = 29.7%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "10.5%",
+      "value": 10.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...29.7% in FY2027, but the consensus path gives an implied return of 10.5%, below the 11.8% WACC  . In plain terms, the...",
+      "section": "Investment Summary",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "context_words": [
+          "path"
+        ],
+        "hl": "10.5%",
+        "snippet": "...assuming consensus revenue for two years, growth fading to 2.5% by year 10 and the same margin path yields 10.5% per year (-1.3 percentage points vs the WACC)."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "11.8%",
+      "value": 11.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...but the consensus path gives an implied return of 10.5%, below the 11.8% WACC  . In plain terms, the price requires...",
+      "section": "Investment Summary",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "wacc"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from Own calculation (reverse DCF) from Yahoo Finance data [2][3]: rdcf.wacc = 11.8%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "61.2%",
+      "value": 61.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "....  Main risks are customer concentration, with four customers at 61.2% of net sales, export controls and single-source...",
+      "section": "Investment Summary",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "revenue",
+          "net"
+        ],
+        "hl": "61.2 %",
+        "snippet": "In 2025 , four cu stomers each individually exceeded 10% of total net sales , totaling € 20.0 billion , or 61.2 % , of total net"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "51%",
+      "value": 51.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": ".... Trimming is an option to consider if 2026 margins fall below the 51% guidance floor. This is not investment advice.",
+      "section": "Investment Summary",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "margin"
+        ],
+        "hl": "51%",
+        "snippet": "51% and 53% ."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "327",
+      "value": 327.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...and free cash flow rose to €11.0 billion  . Unit volumes fell to 327 systems from 418, so the margin depends on mix,...",
+      "section": "Investment Summary",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "unit",
+          "system"
+        ],
+        "hl": "327",
+        "snippet": "number of lithography systems ( 327 units in 2025 , 418 units in"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "418",
+      "value": 418.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...flow rose to €11.0 billion  . Unit volumes fell to 327 systems from 418, so the margin depends on mix, and 2026 guidance...",
+      "section": "Investment Summary",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "unit",
+          "system"
+        ],
+        "hl": "418",
+        "snippet": "number of lithography systems ( 327 units in 2025 , 418 units in"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "39",
+      "value": 39.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...from 418, so the margin depends on mix, and 2026 guidance of €34–39 billion tests that  .  Valuation is the main...",
+      "section": "Investment Summary",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "margin"
+        ],
+        "hl": "39 billion",
+        "snippet": "€34 billion and €39 billion and gross margin between"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "€32.7 billion",
+      "value": 32.7,
+      "unit": "billion",
+      "money_mn": 32700.000000000004,
+      "decimals": 1,
+      "context": "...chip manufacturers, and it reports one segment  . Revenue reached €32.7 billion in 2025, up 15.6%, after growth of 2.6% in 2024...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "32.7bn",
+        "snippet": "€32.7bn"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "€24,474.3 million",
+      "value": 24474.3,
+      "unit": "million",
+      "money_mn": 24474.3,
+      "decimals": 1,
+      "context": "...after growth of 2.6% in 2024  . Net system sales rose 12.4% to €24,474.3 million and net service and field option sales rose...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "24,474.3",
+        "snippet": "24,474.3 Net system sales per end-use were as follows:"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "€8,193.0 million",
+      "value": 8193.0,
+      "unit": "million",
+      "money_mn": 8193.0,
+      "decimals": 1,
+      "context": "...million and net service and field option sales rose 26.2% to €8,193.0 million  . The service line grew to 25.1% of net sales,...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "8,193.0",
+        "snippet": "8,193.0 25.1"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "€10,445.8 million",
+      "value": 10445.8,
+      "unit": "million",
+      "money_mn": 10445.8,
+      "decimals": 1,
+      "context": "....  Within systems, EUV growth offset weaker DUV. NXE sales rose to €10,445.8 million from €7,856.4 million and EXE sales rose to...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "10,445.8",
+        "snippet": "10,445.8 ArF immersion"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "€7,856.4 million",
+      "value": 7856.4,
+      "unit": "million",
+      "money_mn": 7856.4,
+      "decimals": 1,
+      "context": "...growth offset weaker DUV. NXE sales rose to €10,445.8 million from €7,856.4 million and EXE sales rose to €1,156.9 million from...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "7,856.4",
+        "snippet": "7,856.4 44"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "€1,156.9 million",
+      "value": 1156.9,
+      "unit": "million",
+      "money_mn": 1156.9,
+      "decimals": 1,
+      "context": "...to €10,445.8 million from €7,856.4 million and EXE sales rose to €1,156.9 million from €465.0 million, while KrF sales fell to...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "1,156.9",
+        "snippet": "1,156.9 NXE"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "€465.0 million",
+      "value": 465.0,
+      "unit": "million",
+      "money_mn": 465.0,
+      "decimals": 1,
+      "context": "...from €7,856.4 million and EXE sales rose to €1,156.9 million from €465.0 million, while KrF sales fell to €1,001.3 million from...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "465.0",
+        "snippet": "465.0 4"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "€1,001.3 million",
+      "value": 1001.3,
+      "unit": "million",
+      "money_mn": 1001.3,
+      "decimals": 1,
+      "context": "...to €1,156.9 million from €465.0 million, while KrF sales fell to €1,001.3 million from €1,991.2 million  . Logic system sales rose...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "1,001.3",
+        "snippet": "1,001.3 I-line"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "€1,991.2 million",
+      "value": 1991.2,
+      "unit": "million",
+      "money_mn": 1991.2,
+      "decimals": 1,
+      "context": "...from €465.0 million, while KrF sales fell to €1,001.3 million from €1,991.2 million  . Logic system sales rose to €16,054.1 million...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "1,991.2",
+        "snippet": "1,991.2 78"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "€16,054.1 million",
+      "value": 16054.1,
+      "unit": "million",
+      "money_mn": 16054.1,
+      "decimals": 1,
+      "context": "...million from €1,991.2 million  . Logic system sales rose to €16,054.1 million from €13,195.1 million, while Memory system...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "16,054.1",
+        "snippet": "16,054.1 Memory"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "€13,195.1 million",
+      "value": 13195.1,
+      "unit": "million",
+      "money_mn": 13195.1,
+      "decimals": 1,
+      "context": "...million  . Logic system sales rose to €16,054.1 million from €13,195.1 million, while Memory system sales were roughly flat at...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "13,195.1",
+        "snippet": "13,195.1 364"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "€8,420.2 million",
+      "value": 8420.2,
+      "unit": "million",
+      "money_mn": 8420.2,
+      "decimals": 1,
+      "context": "...€13,195.1 million, while Memory system sales were roughly flat at €8,420.2 million against €8,573.6 million  . The company...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "8,420.2",
+        "snippet": "8,420.2 Total"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "€8,573.6 million",
+      "value": 8573.6,
+      "unit": "million",
+      "money_mn": 8573.6,
+      "decimals": 1,
+      "context": "...Memory system sales were roughly flat at €8,420.2 million against €8,573.6 million  . The company recognized 48 EUV systems in...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "8,573.6",
+        "snippet": "8,573.6 171"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "€4.70 billion",
+      "value": 4.7,
+      "unit": "billion",
+      "money_mn": 4700.0,
+      "decimals": 2,
+      "context": "...recognized 48 EUV systems in 2025, up from 44  . R&D expense was €4.70 billion, or 14.4% of revenue  .  Management guides 2026...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "4.7bn",
+        "snippet": "€4.7bn"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "€34",
+      "value": 34.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...or 14.4% of revenue  .  Management guides 2026 net sales of €34–39 billion and a gross margin of 51–53%  . In...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "34 billion",
+        "snippet": "€34 billion and €39 billion and gross margin between"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "€1.3 billion",
+      "value": 1.3,
+      "unit": "billion",
+      "money_mn": 1300.0,
+      "decimals": 1,
+      "context": "...and a gross margin of 51–53%  . In September 2025 ASML invested €1.3 billion in Mistral AI for an 11.1% stake  . It returned...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "1.3 billion",
+        "snippet": "€ 1.3 billion , or 35.4 % , of accounts receivable and finance receivables at December 31, 2025 , compared with € 2.6"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "€8.5 billion",
+      "value": 8.5,
+      "unit": "billion",
+      "money_mn": 8500.0,
+      "decimals": 1,
+      "context": "...€1.3 billion in Mistral AI for an 11.1% stake  . It returned €8.5 billion to shareholders in 2025, including €5.95 billion...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "8.5bn",
+        "snippet": "€8.5bn"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "€5.95 billion",
+      "value": 5.95,
+      "unit": "billion",
+      "money_mn": 5950.0,
+      "decimals": 2,
+      "context": ".... It returned €8.5 billion to shareholders in 2025, including €5.95 billion of buybacks, and announced buybacks of up to €12...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "5,950.0 )",
+        "snippet": "( 5,950.0 )"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "€12 billion",
+      "value": 12.0,
+      "unit": "billion",
+      "money_mn": 12000.0,
+      "decimals": 0,
+      "context": "...€5.95 billion of buybacks, and announced buybacks of up to €12 billion through 2028  . The guidance range is the...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "12 billion",
+        "snippet": "intends to repurchase shares of an amount up to €12 billion , of which we expect a total of up to 2.0 million shares will"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "€44.4 billion",
+      "value": 44.4,
+      "unit": "billion",
+      "money_mn": 44400.0,
+      "decimals": 1,
+      "context": "...the company's own figure. The consensus FY2026 revenue estimate of €44.4 billion sits above the top of that range  .",
+      "section": "Business Overview",
+      "source": "[2] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Inserted by Python from [3] Yahoo Finance consensus, retrieved 2026-12-08: cons.revenue.FY2026 = €44.4 billion"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "15.6%",
+      "value": 15.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...it reports one segment  . Revenue reached €32.7 billion in 2025, up 15.6%, after growth of 2.6% in 2024  . Net system...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": "15.6%",
+        "snippet": "representing a 15.6% year-over-year increase. This"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "2.6%",
+      "value": 2.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": ".... Revenue reached €32.7 billion in 2025, up 15.6%, after growth of 2.6% in 2024  . Net system sales rose 12.4% to...",
+      "section": "Business Overview",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": null,
+        "snippet": "Revenue Growth 2024: 2.6%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "12.4%",
+      "value": 12.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...up 15.6%, after growth of 2.6% in 2024  . Net system sales rose 12.4% to €24,474.3 million and net service and field...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "system",
+          "net"
+        ],
+        "hl": "12.4%",
+        "snippet": "growth was driven by a 12.4% increase in net system"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "26.2%",
+      "value": 26.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...to €24,474.3 million and net service and field option sales rose 26.2% to €8,193.0 million  . The service line grew to...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "service",
+          "revenue",
+          "net"
+        ],
+        "hl": "26.2%",
+        "snippet": "sales and a 26.2% increase in net service and field"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "25.1%",
+      "value": 25.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...sales rose 26.2% to €8,193.0 million  . The service line grew to 25.1% of net sales, which ASML ties to a larger...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "net"
+        ],
+        "hl": "25.0%",
+        "snippet": "in South Korea represented 25.0% of our 2025 total net sales"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "14.4%",
+      "value": 14.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...systems in 2025, up from 44  . R&D expense was €4.70 billion, or 14.4% of revenue  .  Management guides 2026 net sales...",
+      "section": "Business Overview",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "r&d",
+          "revenue"
+        ],
+        "hl": null,
+        "snippet": "R&D to revenue FY2025 (computed from the statements): 14.4%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "53%",
+      "value": 53.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...guides 2026 net sales of €34–39 billion and a gross margin of 51–53%  . In September 2025 ASML invested €1.3 billion...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "gross",
+          "revenue",
+          "net"
+        ],
+        "hl": "52.8%",
+        "snippet": "52.8%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "11.1%",
+      "value": 11.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": ".... In September 2025 ASML invested €1.3 billion in Mistral AI for an 11.1% stake  . It returned €8.5 billion to...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "asml"
+        ],
+        "hl": "11.1 %",
+        "snippet": "...€ 1.3 billion in Mistral AI’s Series C funding round as lead investor. This resulted in ASML holding an 11.1 %"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "48",
+      "value": 48.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...€8,420.2 million against €8,573.6 million  . The company recognized 48 EUV systems in 2025, up from 44  . R&D expense...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "recognized",
+          "euv",
+          "system"
+        ],
+        "hl": "48",
+        "snippet": "48 2024 : 44"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "44",
+      "value": 44.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...million  . The company recognized 48 EUV systems in 2025, up from 44  . R&D expense was €4.70 billion, or 14.4% of...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "system"
+        ],
+        "hl": "44,000",
+        "snippet": "> 44,000 Total employees (FTEs)"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "39",
+      "value": 39.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...or 14.4% of revenue  .  Management guides 2026 net sales of €34–39 billion and a gross margin of 51–53%  . In...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "gross",
+          "revenue"
+        ],
+        "hl": "39 billion",
+        "snippet": "€34 billion and €39 billion and gross margin between"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "51",
+      "value": 51.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...guides 2026 net sales of €34–39 billion and a gross margin of 51–53%  . In September 2025 ASML invested €1.3...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "51.3",
+        "snippet": "51.3 17,258.0"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "€9.5 billion",
+      "value": 9.5,
+      "unit": "billion",
+      "money_mn": 9500.0,
+      "decimals": 1,
+      "context": "...a few countries and a few buyers. China was its largest region at €9.5 billion, or 29.1% of 2025 net sales (derived: China net...",
+      "section": "Market Position",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "9,519.7",
+        "snippet": "9,519.7 70.9"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "€20.0 billion",
+      "value": 20.0,
+      "unit": "billion",
+      "money_mn": 20000.0,
+      "decimals": 1,
+      "context": "...customers each accounted for more than 10% of net sales, totalling €20.0 billion or 61.2%  . The largest customer bought 23.9% of...",
+      "section": "Market Position",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "20.0 billion",
+        "snippet": "In 2025 , four cu stomers each individually exceeded 10% of total net sales , totaling € 20.0 billion , or 61.2 % , of total net"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "€16.1 billion",
+      "value": 16.1,
+      "unit": "billion",
+      "money_mn": 16100.000000000002,
+      "decimals": 1,
+      "context": ".... The filing does not name these customers. Logic accounted for €16.1 billion of system sales and Memory for €8.4 billion  ....",
+      "section": "Market Position",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "16,054.1",
+        "snippet": "16,054.1 Memory"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "€8.4 billion",
+      "value": 8.4,
+      "unit": "billion",
+      "money_mn": 8400.0,
+      "decimals": 1,
+      "context": "...Logic accounted for €16.1 billion of system sales and Memory for €8.4 billion  . ASML does not disclose its market share in...",
+      "section": "Market Position",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "8,420.2",
+        "snippet": "8,420.2 Total"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "US$1 trillion",
+      "value": 1.0,
+      "unit": "trillion",
+      "money_mn": 1000000.0,
+      "decimals": 0,
+      "context": "...and DRAM  . ASML expects a 9% CAGR for 2025–2030 and a market above US$1 trillion by 2030  . Those figures are company forecasts....",
+      "section": "Market Position",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "1 trillion",
+        "snippet": "to surpass $1 trillion by 2030 . We currently"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$1,335.57",
+      "value": 1335.57,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...by 2030  . Those figures are company forecasts. The share price was $1,335.57 at the consensus date, and the 52-week range in...",
+      "section": "Market Position",
+      "source": "[2] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Inserted by Python from [3] Yahoo Finance quote, retrieved 2026-12-08: market.price = $1,335.57"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "US$570.75",
+      "value": 570.75,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...at the consensus date, and the 52-week range in the key data was US$570.75 to US$1,500.14  . Export licence requirements...",
+      "section": "Market Position",
+      "source": "[2] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": "570.75",
+        "snippet": "570.75 - 1500.14"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "US$1,500.14",
+      "value": 1500.14,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...date, and the 52-week range in the key data was US$570.75 to US$1,500.14  . Export licence requirements apply to EUV...",
+      "section": "Market Position",
+      "source": "[2] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": "1500.14",
+        "snippet": "570.75 - 1500.14"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "29.1%",
+      "value": 29.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...and a few buyers. China was its largest region at €9.5 billion, or 29.1% of 2025 net sales (derived: China net sales...",
+      "section": "Market Position",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "china",
+          "net"
+        ],
+        "hl": "29.1%",
+        "snippet": "represented 29.1% of our 2025 total net sales and 36.1% of our"
+      },
+      "has_formula": true
+    },
+    {
+      "kind": "pct",
+      "text": "25.5%",
+      "value": 25.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...net sales 9,519.7 / total net sales 32,667.3)  . Taiwan rose to 25.5% of net sales from 15.4% in 2024, and South Korea...",
+      "section": "Market Position",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "taiwan",
+          "net"
+        ],
+        "hl": "25.5%",
+        "snippet": "customers in Taiwan – who represented 25.5% of our 2025 total"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "15.4%",
+      "value": 15.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...total net sales 32,667.3)  . Taiwan rose to 25.5% of net sales from 15.4% in 2024, and South Korea was 25.0% against 22.7%...",
+      "section": "Market Position",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "revenue",
+          "net"
+        ],
+        "hl": "15.4%",
+        "snippet": "net sales and 15.4% of our 2024 total net sales."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "25.0%",
+      "value": 25.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...rose to 25.5% of net sales from 15.4% in 2024, and South Korea was 25.0% against 22.7%  . The shift away from China...",
+      "section": "Market Position",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "korea",
+          "south",
+          "net"
+        ],
+        "hl": "25.0%",
+        "snippet": "in South Korea represented 25.0% of our 2025 total net sales"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "22.7%",
+      "value": 22.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...of net sales from 15.4% in 2024, and South Korea was 25.0% against 22.7%  . The shift away from China toward Taiwan and...",
+      "section": "Market Position",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "korea",
+          "revenue",
+          "net"
+        ],
+        "hl": "22.7%",
+        "snippet": "and 22.7% of our 2024 total net sales."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "10%",
+      "value": 10.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...than removing it.  Four customers each accounted for more than 10% of net sales, totalling €20.0 billion or 61.2%...",
+      "section": "Market Position",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "four",
+          "customer",
+          "revenue",
+          "net"
+        ],
+        "hl": "10%",
+        "snippet": "sales. In 2024 four customers and in 2023 , two customers exceeded 10% of total net sales, in 2024 totaling € 15.2"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "61.2%",
+      "value": 61.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...for more than 10% of net sales, totalling €20.0 billion or 61.2%  . The largest customer bought 23.9% of 2025 net...",
+      "section": "Market Position",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "revenue",
+          "net"
+        ],
+        "hl": "61.2 %",
+        "snippet": "In 2025 , four cu stomers each individually exceeded 10% of total net sales , totaling € 20.0 billion , or 61.2 % , of total net"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "23.9%",
+      "value": 23.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...totalling €20.0 billion or 61.2%  . The largest customer bought 23.9% of 2025 net sales, up from 16.6% in 2024  . The...",
+      "section": "Market Position",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "largest",
+          "customer",
+          "revenue",
+          "net"
+        ],
+        "hl": "23.9%",
+        "snippet": "€7,796.7 million , or 23.9% of total net sales in 2025 , compared"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "16.6%",
+      "value": 16.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": ".... The largest customer bought 23.9% of 2025 net sales, up from 16.6% in 2024  . The filing does not name these...",
+      "section": "Market Position",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "revenue",
+          "net"
+        ],
+        "hl": "16.6%",
+        "snippet": "with €4,682.4 million , or 16.6% of total net sales in 2024 . In 2025 ,"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "20%",
+      "value": 20.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...scope and customer data  .  The semiconductor market grew more than 20% in 2025, driven by AI demand for advanced Logic...",
+      "section": "Market Position",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "semiconductor",
+          "market"
+        ],
+        "hl": "20%",
+        "snippet": "20% in 2025 and created a supply-demand"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "9%",
+      "value": 9.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...driven by AI demand for advanced Logic and DRAM  . ASML expects a 9% CAGR for 2025–2030 and a market above US$1...",
+      "section": "Market Position",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "expect",
+          "cagr"
+        ],
+        "hl": "9%",
+        "snippet": "expect global semi sales to grow at 9% CAGR"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "9,519.7",
+      "value": 9519.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...€9.5 billion, or 29.1% of 2025 net sales (derived: China net sales 9,519.7 / total net sales 32,667.3)  . Taiwan rose to...",
+      "section": "Market Position",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "net"
+        ],
+        "hl": null,
+        "snippet": "Total Non Current Liabilities Net Minority Interest 2022-12-31: 9,506,000,000 USD"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "32,667.3",
+      "value": 32667.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...2025 net sales (derived: China net sales 9,519.7 / total net sales 32,667.3)  . Taiwan rose to 25.5% of net sales from 15.4%...",
+      "section": "Market Position",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "revenue",
+          "net"
+        ],
+        "hl": "32.7bn",
+        "snippet": "€32.7bn"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "€9.61 billion",
+      "value": 9.61,
+      "unit": "billion",
+      "money_mn": 9610.0,
+      "decimals": 2,
+      "context": "...below operating income also improved. Net income rose 26.9% to €9.61 billion and net margin reached 29.4%, against 26.8%  ....",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "9,609.4",
+        "snippet": "9,609.4 29.4"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "€24.73",
+      "value": 24.73,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...and net margin reached 29.4%, against 26.8%  . Basic EPS was €24.73 against €19.25, up 28.5% (derived: 24.73 / 19.25...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "24.73",
+        "snippet": "€24.73 2024 : 418"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "€19.25",
+      "value": 19.25,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...margin reached 29.4%, against 26.8%  . Basic EPS was €24.73 against €19.25, up 28.5% (derived: 24.73 / 19.25 - 1), as...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "19.25",
+        "snippet": "2024 : €19.25 EUV systems recognized (in units)"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "€24,474.3 million",
+      "value": 24474.3,
+      "unit": "million",
+      "money_mn": 24474.3,
+      "decimals": 1,
+      "context": "...tax rate fell to 17.7% from 18.6%  . Net system sales rose 12.4% to €24,474.3 million, with a system gross margin of 53.5% (derived:...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "24,474.3",
+        "snippet": "24,474.3 Net system sales per end-use were as follows:"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "€34",
+      "value": 34.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...is therefore based on a lower unit count. The 2026 guidance of €34–39 billion of net sales and a 51–53% gross...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "34 billion",
+        "snippet": "€34 billion and €39 billion and gross margin between"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "€44.4 billion",
+      "value": 44.4,
+      "unit": "billion",
+      "money_mn": 44400.0,
+      "decimals": 1,
+      "context": "...on mix or pricing that did not repeat. Consensus expects revenue of €44.4 billion, up 36.1%, and FY2026 EPS of 41.37  . That...",
+      "section": "Operating Results",
+      "source": "[2] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Inserted by Python from [3] Yahoo Finance consensus, retrieved 2026-12-08: cons.revenue.FY2026 = €44.4 billion"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "15.6%",
+      "value": 15.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...327 in 2025 from 418 in 2024 and 449 in 2023  . Revenue still rose 15.6%, because system prices and the service base...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": "15.6%",
+        "snippet": "representing a 15.6% year-over-year increase. This"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "11.9%",
+      "value": 11.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...system prices and the service base rose. Cost of revenue grew 11.9%, slower than revenue, and gross margin reached...",
+      "section": "Operating Results",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "cost",
+          "revenue"
+        ],
+        "hl": null,
+        "snippet": "Cost of revenue growth FY2025 vs FY2024 (computed from the statements): +11.9%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "52.8%",
+      "value": 52.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...revenue grew 11.9%, slower than revenue, and gross margin reached 52.8% from 51.3%  . Operating income rose 25.3% and...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "gross",
+          "revenue"
+        ],
+        "hl": "52.8%",
+        "snippet": "52.8%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "51.3%",
+      "value": 51.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...11.9%, slower than revenue, and gross margin reached 52.8% from 51.3%  . Operating income rose 25.3% and operating...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "gross"
+        ],
+        "hl": null,
+        "snippet": "Gross Margin 2023: 51.3%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "25.3%",
+      "value": 25.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...and gross margin reached 52.8% from 51.3%  . Operating income rose 25.3% and operating margin reached 34.6%, against...",
+      "section": "Operating Results",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "operating",
+          "income"
+        ],
+        "hl": null,
+        "snippet": "Operating income growth FY2025 vs FY2024 (computed from the statements): +25.3%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "34.6%",
+      "value": 34.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...51.3%  . Operating income rose 25.3% and operating margin reached 34.6%, against 31.9% in 2024  . In 2024 operating...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "operating"
+        ],
+        "hl": null,
+        "snippet": "Operating margin FY2025 (computed from the statements): 34.6%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "31.9%",
+      "value": 31.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...income rose 25.3% and operating margin reached 34.6%, against 31.9% in 2024  . In 2024 operating income fell 0.2%,...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "operating"
+        ],
+        "hl": null,
+        "snippet": "Operating margin FY2024 (computed from the statements): 31.9%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "0.2%",
+      "value": 0.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...34.6%, against 31.9% in 2024  . In 2024 operating income fell 0.2%, so 2025 is the first year of recovery in this...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "operating",
+          "income"
+        ],
+        "hl": null,
+        "snippet": "Operating income growth FY2024 vs FY2023 (computed from the statements): -0.2%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "26.9%",
+      "value": 26.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "....  Profit below operating income also improved. Net income rose 26.9% to €9.61 billion and net margin reached 29.4%,...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "net",
+          "income"
+        ],
+        "hl": null,
+        "snippet": "Net income growth FY2025 vs FY2024 (computed from the statements): +26.9%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "29.4%",
+      "value": 29.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...Net income rose 26.9% to €9.61 billion and net margin reached 29.4%, against 26.8%  . Basic EPS was €24.73 against...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "net"
+        ],
+        "hl": null,
+        "snippet": "Net margin FY2025 (computed from the statements): 29.4%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "26.8%",
+      "value": 26.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...rose 26.9% to €9.61 billion and net margin reached 29.4%, against 26.8%  . Basic EPS was €24.73 against €19.25, up 28.5%...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "net"
+        ],
+        "hl": null,
+        "snippet": "Net margin FY2024 (computed from the statements): 26.8%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "28.5%",
+      "value": 28.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...29.4%, against 26.8%  . Basic EPS was €24.73 against €19.25, up 28.5% (derived: 24.73 / 19.25 - 1), as weighted...",
+      "section": "Operating Results",
+      "source": "[2] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Net margin FY2023 (computed from the statements): 28.4%"
+      },
+      "has_formula": true
+    },
+    {
+      "kind": "pct",
+      "text": "17.7%",
+      "value": 17.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...388.5 million from 393.3 million  . The effective tax rate fell to 17.7% from 18.6%  . Net system sales rose 12.4% to...",
+      "section": "Operating Results",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "effective",
+          "rate",
+          "tax"
+        ],
+        "hl": null,
+        "snippet": "Effective tax rate FY2025 (computed from the statements): 17.7%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "18.6%",
+      "value": 18.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...from 393.3 million  . The effective tax rate fell to 17.7% from 18.6%  . Net system sales rose 12.4% to €24,474.3...",
+      "section": "Operating Results",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "effective",
+          "rate",
+          "tax"
+        ],
+        "hl": null,
+        "snippet": "Effective tax rate FY2024 (computed from the statements): 18.6%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "12.4%",
+      "value": 12.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...tax rate fell to 17.7% from 18.6%  . Net system sales rose 12.4% to €24,474.3 million, with a system gross margin...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "system",
+          "net"
+        ],
+        "hl": "12.4%",
+        "snippet": "growth was driven by a 12.4% increase in net system"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "53.5%",
+      "value": 53.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...rose 12.4% to €24,474.3 million, with a system gross margin of 53.5% (derived: (24,474.3 - 11,384.0) / 24,474.3)  ....",
+      "section": "Operating Results",
+      "source": "Calculated from sourced figures (formula checked)",
+      "context_ok": null,
+      "has_formula": true,
+      "derived": true
+    },
+    {
+      "kind": "pct",
+      "text": "50.9%",
+      "value": 50.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...24,474.3)  . Service and field option sales gave a gross margin of 50.9% (derived: (8,193.0 - 4,025.3) / 8,193.0), below...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "gross",
+          "revenue"
+        ],
+        "hl": "51%",
+        "snippet": "• Gross margin between 51% and 53%"
+      },
+      "has_formula": true
+    },
+    {
+      "kind": "pct",
+      "text": "53%",
+      "value": 53.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...count. The 2026 guidance of €34–39 billion of net sales and a 51–53% gross margin is the first test of whether the...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "gross",
+          "revenue",
+          "net"
+        ],
+        "hl": "52.8%",
+        "snippet": "52.8%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "51%",
+      "value": 51.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...the margin holds with fewer units  . A 2026 gross margin below 51% would show that the 2025 margin depended on mix...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "gross"
+        ],
+        "hl": "51%",
+        "snippet": "51% and 53% ."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "36.1%",
+      "value": 36.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...that did not repeat. Consensus expects revenue of €44.4 billion, up 36.1%, and FY2026 EPS of 41.37  . That consensus is...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": "36.1%",
+        "snippet": "represented 29.1% of our 2025 total net sales and 36.1% of our"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "327",
+      "value": 327.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...volumes fell before revenue rose. Lithography system units fell to 327 in 2025 from 418 in 2024 and 449 in 2023  ....",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "unit",
+          "lithography",
+          "system"
+        ],
+        "hl": "327",
+        "snippet": "number of lithography systems ( 327 units in 2025 , 418 units in"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "418",
+      "value": 418.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...revenue rose. Lithography system units fell to 327 in 2025 from 418 in 2024 and 449 in 2023  . Revenue still rose...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "unit",
+          "lithography",
+          "system"
+        ],
+        "hl": "418",
+        "snippet": "number of lithography systems ( 327 units in 2025 , 418 units in"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "449",
+      "value": 449.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...Lithography system units fell to 327 in 2025 from 418 in 2024 and 449 in 2023  . Revenue still rose 15.6%, because...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "unit",
+          "lithography",
+          "system"
+        ],
+        "hl": "449",
+        "snippet": "2024 and 449 units in 2023 ). As a result, the timing of shipments"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "24.73",
+      "value": 24.73,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...26.8%  . Basic EPS was €24.73 against €19.25, up 28.5% (derived: 24.73 / 19.25 - 1), as weighted average shares fell to...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "average",
+          "weighted"
+        ],
+        "hl": "24.73",
+        "snippet": "24.73 Weighted average number of shares outstanding"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "19.25",
+      "value": 19.25,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": ".... Basic EPS was €24.73 against €19.25, up 28.5% (derived: 24.73 / 19.25 - 1), as weighted average shares fell to 388.5...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "19.25",
+        "snippet": "2024 : €19.25 EUV systems recognized (in units)"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "388.5",
+      "value": 388.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...(derived: 24.73 / 19.25 - 1), as weighted average shares fell to 388.5 million from 393.3 million  . The effective tax...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "pershare"
+        ],
+        "hl": "388.5",
+        "snippet": "388.5 Plus shares applicable to options and conditional shares"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "393.3",
+      "value": 393.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": ".../ 19.25 - 1), as weighted average shares fell to 388.5 million from 393.3 million  . The effective tax rate fell to 17.7%...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "average",
+          "weighted",
+          "pershare"
+        ],
+        "hl": "393.8",
+        "snippet": "393.8 393.3"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "24,474.3",
+      "value": 24474.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...€24,474.3 million, with a system gross margin of 53.5% (derived: (24,474.3 - 11,384.0) / 24,474.3)  . Service and field...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "system"
+        ],
+        "hl": "24,474.3",
+        "snippet": "24,474.3 Net system sales per end-use were as follows:"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "11,384.0",
+      "value": 11384.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...million, with a system gross margin of 53.5% (derived: (24,474.3 - 11,384.0) / 24,474.3)  . Service and field option sales...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "11,384.0)",
+        "snippet": "(11,384.0)"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "24,474.3",
+      "value": 24474.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...a system gross margin of 53.5% (derived: (24,474.3 - 11,384.0) / 24,474.3)  . Service and field option sales gave a gross...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "system"
+        ],
+        "hl": "24,474.3",
+        "snippet": "24,474.3 Net system sales per end-use were as follows:"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "8,193.0",
+      "value": 8193.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...and field option sales gave a gross margin of 50.9% (derived: (8,193.0 - 4,025.3) / 8,193.0), below the system margin...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "gross",
+          "revenue"
+        ],
+        "hl": "8.2 billion",
+        "snippet": "• Total net sales between €8.2 billion and €8.9 billion"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "4,025.3",
+      "value": 4025.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...option sales gave a gross margin of 50.9% (derived: (8,193.0 - 4,025.3) / 8,193.0), below the system margin  .  The...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "4,025.3)",
+        "snippet": "(4,025.3)"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "8,193.0",
+      "value": 8193.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...sales gave a gross margin of 50.9% (derived: (8,193.0 - 4,025.3) / 8,193.0), below the system margin  .  The result depends...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "gross",
+          "revenue"
+        ],
+        "hl": "8.2 billion",
+        "snippet": "• Total net sales between €8.2 billion and €8.9 billion"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "39",
+      "value": 39.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...is therefore based on a lower unit count. The 2026 guidance of €34–39 billion of net sales and a 51–53% gross margin...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "gross",
+          "revenue"
+        ],
+        "hl": "39 billion",
+        "snippet": "€34 billion and €39 billion and gross margin between"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "51",
+      "value": 51.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...unit count. The 2026 guidance of €34–39 billion of net sales and a 51–53% gross margin is the first test of whether...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "51.3",
+        "snippet": "51.3 17,258.0"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "41.37",
+      "value": 41.37,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...expects revenue of €44.4 billion, up 36.1%, and FY2026 EPS of 41.37  . That consensus is above the company's...",
+      "section": "Operating Results",
+      "source": "[2][3] Liquidity and consensus",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "hl": "41.37",
+        "snippet": "...revenue €44,448.1 million (range €43,048.0 million to €45,246.2 million, 36 analysts), growth +36.1%; EPS 41.37 (range 37.12 to 43.77); forward P/E n/m; EV/Sales 10.4x"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "€16,006.3 million",
+      "value": 16006.3,
+      "unit": "million",
+      "money_mn": 16006.3,
+      "decimals": 1,
+      "context": "...ratio fell to 1.26x from 1.53x as current deferred revenue rose to €16,006.3 million from €12,570.8 million  . The Altman Z-Score of...",
+      "section": "Risk Assessment",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "15,984.7",
+        "snippet": "15,984.7 399"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "€12,570.8 million",
+      "value": 12570.8,
+      "unit": "million",
+      "money_mn": 12570.8,
+      "decimals": 1,
+      "context": "...1.53x as current deferred revenue rose to €16,006.3 million from €12,570.8 million  . The Altman Z-Score of 11.21 is in the safe...",
+      "section": "Risk Assessment",
+      "source": "[2] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Current Deferred Liabilities 2024-12-31: 12,570,800,000 USD"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "€8.93 billion",
+      "value": 8.93,
+      "unit": "billion",
+      "money_mn": 8930.0,
+      "decimals": 2,
+      "context": "...and its failed criterion is the current ratio  . Net cash stood at €8.93 billion at the 2025 year-end and €10.8 billion at the...",
+      "section": "Risk Assessment",
+      "source": "[2] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Net debt FY2025 (computed from the statements): -8,931 million"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "€10.8 billion",
+      "value": 10.8,
+      "unit": "billion",
+      "money_mn": 10800.0,
+      "decimals": 1,
+      "context": "...ratio  . Net cash stood at €8.93 billion at the 2025 year-end and €10.8 billion at the latest quarter  .  The valuation is the...",
+      "section": "Risk Assessment",
+      "source": "[2] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Inserted by Python from [2] Yahoo Finance balance sheet and cash flow, Latest quarter (2026-09-30): liq.net_cash.LQ = €10.8 billion"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "16.6%",
+      "value": 16.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...concentration. The largest customer's share of net sales rose from 16.6% to 23.9%, and the two largest customers together...",
+      "section": "Risk Assessment",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "revenue",
+          "net"
+        ],
+        "hl": "16.6%",
+        "snippet": "with €4,682.4 million , or 16.6% of total net sales in 2024 . In 2025 ,"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "23.9%",
+      "value": 23.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...The largest customer's share of net sales rose from 16.6% to 23.9%, and the two largest customers together...",
+      "section": "Risk Assessment",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "largest",
+          "customer",
+          "revenue",
+          "net"
+        ],
+        "hl": "23.9%",
+        "snippet": "€7,796.7 million , or 23.9% of total net sales in 2025 , compared"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "38.0%",
+      "value": 38.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...to 23.9%, and the two largest customers together accounted for 38.0% of 2025 net sales  . The      states that the...",
+      "section": "Risk Assessment",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "revenue",
+          "net"
+        ],
+        "hl": "38.0%",
+        "snippet": "38.0% of total net sales were made to our two largest customers."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "21.8%",
+      "value": 21.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": ".... Lithography system units fell from 418 to 327, a decline of 21.8% (derived: 327 / 418 - 1)  . The three largest...",
+      "section": "Risk Assessment",
+      "source": "[2] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Inserted by Python from Own calculation (reverse DCF) from Yahoo Finance data [2][3]: rdcf.implied_growth = 21.8%"
+      },
+      "has_formula": true
+    },
+    {
+      "kind": "pct",
+      "text": "35.4%",
+      "value": 35.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...- 1)  . The three largest customers' share of receivables fell to 35.4% from 54.1%, which lowers credit exposure but not...",
+      "section": "Risk Assessment",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "35.4 %",
+        "snippet": "€ 1.3 billion , or 35.4 % , of accounts receivable and finance receivables at December 31, 2025 , compared with € 2.6"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "54.1%",
+      "value": 54.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...three largest customers' share of receivables fell to 35.4% from 54.1%, which lowers credit exposure but not the...",
+      "section": "Risk Assessment",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "receivabl"
+        ],
+        "hl": "54.1 %",
+        "snippet": "billion , or 54.1 % , at December 31, 2024 and € 3.7 billion , or 64.4 % , at December 31, 2023 ."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "21.8%",
+      "value": 21.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...filing does not address. The reverse DCF implies revenue growth of 21.8% a year for ten years, against a historical...",
+      "section": "Risk Assessment",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "reverse",
+          "dcf"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from Own calculation (reverse DCF) from Yahoo Finance data [2][3]: rdcf.implied_growth = 21.8%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "15.6%",
+      "value": 15.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...21.8% a year for ten years, against a historical three-year CAGR of 15.6%  . The consensus path gives an implied return of...",
+      "section": "Risk Assessment",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "cagr"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from Own calculation (reverse DCF) from Yahoo Finance data [2][3]: rdcf.hist_cagr3 = 15.6%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "10.5%",
+      "value": 10.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...CAGR of 15.6%  . The consensus path gives an implied return of 10.5%, against a WACC of 11.8%  . If growth converges...",
+      "section": "Risk Assessment",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "context_words": [
+          "path"
+        ],
+        "hl": "10.5%",
+        "snippet": "...assuming consensus revenue for two years, growth fading to 2.5% by year 10 and the same margin path yields 10.5% per year (-1.3 percentage points vs the WACC)."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "11.8%",
+      "value": 11.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...consensus path gives an implied return of 10.5%, against a WACC of 11.8%  . If growth converges to the historical rate or...",
+      "section": "Risk Assessment",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "wacc"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from Own calculation (reverse DCF) from Yahoo Finance data [2][3]: rdcf.wacc = 11.8%"
+      }
+    },
+    {
+      "kind": "multiple",
+      "text": "1.26x",
+      "value": 1.26,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...for optics  . On the balance sheet, the current ratio fell to 1.26x from 1.53x as current deferred revenue rose to...",
+      "section": "Risk Assessment",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "balance",
+          "sheet",
+          "ratio"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from [2] Yahoo Finance balance sheet and cash flow, FY2025 (10-K): liq.current_ratio.FY2025 = 1.26x"
+      }
+    },
+    {
+      "kind": "multiple",
+      "text": "1.53x",
+      "value": 1.53,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": ".... On the balance sheet, the current ratio fell to 1.26x from 1.53x as current deferred revenue rose to €16,006.3...",
+      "section": "Risk Assessment",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "ratio"
+        ],
+        "hl": null,
+        "snippet": "Current ratio FY2024 (computed from the statements): 1.53x"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "418",
+      "value": 418.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...results in a given period  . Lithography system units fell from 418 to 327, a decline of 21.8% (derived: 327 / 418 -...",
+      "section": "Risk Assessment",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "unit",
+          "lithography",
+          "system"
+        ],
+        "hl": "418",
+        "snippet": "number of lithography systems ( 327 units in 2025 , 418 units in"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "327",
+      "value": 327.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...in a given period  . Lithography system units fell from 418 to 327, a decline of 21.8% (derived: 327 / 418 - 1)  ....",
+      "section": "Risk Assessment",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "unit",
+          "lithography",
+          "system"
+        ],
+        "hl": "327",
+        "snippet": "number of lithography systems ( 327 units in 2025 , 418 units in"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "327",
+      "value": 327.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...system units fell from 418 to 327, a decline of 21.8% (derived: 327 / 418 - 1)  . The three largest customers' share...",
+      "section": "Risk Assessment",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "unit",
+          "system"
+        ],
+        "hl": "327",
+        "snippet": "number of lithography systems ( 327 units in 2025 , 418 units in"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "418",
+      "value": 418.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...units fell from 418 to 327, a decline of 21.8% (derived: 327 / 418 - 1)  . The three largest customers' share of...",
+      "section": "Risk Assessment",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "unit"
+        ],
+        "hl": "418",
+        "snippet": "number of lithography systems ( 327 units in 2025 , 418 units in"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "11.21",
+      "value": 11.21,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...€16,006.3 million from €12,570.8 million  . The Altman Z-Score of 11.21 is in the safe zone, but it is a manufacturers'...",
+      "section": "Risk Assessment",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "altman"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from Own calculation from Yahoo Finance statements [2]: quality.altman_z = 11.21"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "8",
+      "value": 8.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...a company with growing advance payments  . The Piotroski F-Score is 8 of 9, and its failed criterion is the current...",
+      "section": "Risk Assessment",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "piotroski"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from Own calculation from Yahoo Finance statements [2]: quality.piotroski = 8"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "9",
+      "value": 9.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...with growing advance payments  . The Piotroski F-Score is 8 of 9, and its failed criterion is the current ratio...",
+      "section": "Risk Assessment",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "context_words": [
+          "piotroski",
+          "f-score",
+          "failed"
+        ],
+        "hl": "9",
+        "snippet": "- Piotroski F-Score: 8 of 9 available criteria; failed: Current ratio improved"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "€11.0 billion",
+      "value": 11.0,
+      "unit": "billion",
+      "money_mn": 11000.0,
+      "decimals": 1,
+      "context": "...continuing, not on margin alone  . ASML's FY2025 free cash flow was €11.0 billion, against $5.70 billion for AMAT and $3.75...",
+      "section": "Competitors Analysis",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "11.0bn",
+        "snippet": "€11.0bn"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$5.70 billion",
+      "value": 5.7,
+      "unit": "billion",
+      "money_mn": 5700.0,
+      "decimals": 2,
+      "context": "...alone  . ASML's FY2025 free cash flow was €11.0 billion, against $5.70 billion for AMAT and $3.75 billion for KLAC  . The peer...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.AMAT.fcf.FY2025 = $5.70 billion"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$3.75 billion",
+      "value": 3.75,
+      "unit": "billion",
+      "money_mn": 3750.0,
+      "decimals": 2,
+      "context": "...cash flow was €11.0 billion, against $5.70 billion for AMAT and $3.75 billion for KLAC  . The peer data show ASML's own FY2024...",
+      "section": "Competitors Analysis",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "3,750.0",
+        "snippet": "3,750.0 Carrying amount"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "15.6%",
+      "value": 15.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...calendar periods from this data  .  ASML's FY2025 revenue growth of 15.6% was above AMAT's 4.4% but below LRCX's 23.7% and...",
+      "section": "Competitors Analysis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": "15.6%",
+        "snippet": "representing a 15.6% year-over-year increase. This"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "4.4%",
+      "value": 4.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...data  .  ASML's FY2025 revenue growth of 15.6% was above AMAT's 4.4% but below LRCX's 23.7% and KLAC's 23.9%  . Its...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "amat",
+          "revenue"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.AMAT.revenue_growth.FY2025 = 4.4%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "23.7%",
+      "value": 23.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...revenue growth of 15.6% was above AMAT's 4.4% but below LRCX's 23.7% and KLAC's 23.9%  . Its gross margin of 52.8%...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "lrcx",
+          "revenue"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.LRCX.revenue_growth.FY2025 = 23.7%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "23.9%",
+      "value": 23.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...of 15.6% was above AMAT's 4.4% but below LRCX's 23.7% and KLAC's 23.9%  . Its gross margin of 52.8% was above AMAT's...",
+      "section": "Competitors Analysis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "klac"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.KLAC.revenue_growth.FY2025 = 23.9%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "52.8%",
+      "value": 52.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...4.4% but below LRCX's 23.7% and KLAC's 23.9%  . Its gross margin of 52.8% was above AMAT's 48.7% and LRCX's 48.7%, but...",
+      "section": "Competitors Analysis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "gross"
+        ],
+        "hl": "52.8%",
+        "snippet": "52.8%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "48.7%",
+      "value": 48.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...and KLAC's 23.9%  . Its gross margin of 52.8% was above AMAT's 48.7% and LRCX's 48.7%, but well below KLAC's 60.9%  ....",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "amat",
+          "gross"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.AMAT.gross_margin.FY2025 = 48.7%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "48.7%",
+      "value": 48.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": ".... Its gross margin of 52.8% was above AMAT's 48.7% and LRCX's 48.7%, but well below KLAC's 60.9%  . The EBITDA...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "amat",
+          "gross"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.AMAT.gross_margin.FY2025 = 48.7%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "60.9%",
+      "value": 60.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...was above AMAT's 48.7% and LRCX's 48.7%, but well below KLAC's 60.9%  . The EBITDA margin of 38.4% was above AMAT's...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "klac"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.KLAC.gross_margin.FY2025 = 60.9%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "38.4%",
+      "value": 38.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...LRCX's 48.7%, but well below KLAC's 60.9%  . The EBITDA margin of 38.4% was above AMAT's 35.8% and LRCX's 35.5%, but...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "lrcx",
+          "ebitda"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.LRCX.ebitda_margin.FY2026 = 38.3%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "35.8%",
+      "value": 35.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...below KLAC's 60.9%  . The EBITDA margin of 38.4% was above AMAT's 35.8% and LRCX's 35.5%, but below KLAC's 45.9%  ....",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "amat",
+          "ebitda"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.AMAT.ebitda_margin.FY2025 = 35.8%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "35.5%",
+      "value": 35.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": ".... The EBITDA margin of 38.4% was above AMAT's 35.8% and LRCX's 35.5%, but below KLAC's 45.9%  . ASML's ROIC of 39.5%...",
+      "section": "Competitors Analysis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "lrcx",
+          "ebitda"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.LRCX.ebitda_margin.FY2025 = 35.5%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "45.9%",
+      "value": 45.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...of 38.4% was above AMAT's 35.8% and LRCX's 35.5%, but below KLAC's 45.9%  . ASML's ROIC of 39.5% was close to KLAC's...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "klac"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.KLAC.ebitda_margin.FY2025 = 45.9%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "39.5%",
+      "value": 39.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...35.8% and LRCX's 35.5%, but below KLAC's 45.9%  . ASML's ROIC of 39.5% was close to KLAC's 40.9% and LRCX's 38.5%, and...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "roic",
+          "asml"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.ASML.roic.FY2025 = 39.5%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "40.9%",
+      "value": 40.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...but below KLAC's 45.9%  . ASML's ROIC of 39.5% was close to KLAC's 40.9% and LRCX's 38.5%, and above AMAT's 26.7%  .  The...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "roic",
+          "klac"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.KLAC.roic.FY2025 = 40.9%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "38.5%",
+      "value": 38.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...45.9%  . ASML's ROIC of 39.5% was close to KLAC's 40.9% and LRCX's 38.5%, and above AMAT's 26.7%  .  The valuation gap is...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "roic",
+          "lrcx"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.LRCX.roic.FY2025 = 38.5%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "26.7%",
+      "value": 26.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...39.5% was close to KLAC's 40.9% and LRCX's 38.5%, and above AMAT's 26.7%  .  The valuation gap is larger than the profit...",
+      "section": "Competitors Analysis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "amat"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.AMAT.roic.FY2025 = 26.7%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "2.6%",
+      "value": 2.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...billion for KLAC  . The peer data show ASML's own FY2024 growth at 2.6%, so the slowdown in its own series is the...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "asml",
+          "peer"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.ASML.revenue_growth.FY2024 = 2.6%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "8.3%",
+      "value": 8.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": ".... Estimate revisions are upward: FY2026 EPS consensus rose 8.3% over 90 days to 41.37, and the last four...",
+      "section": "Competitors Analysis",
+      "source": "[2][3] Liquidity and consensus",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "context_words": [
+          "days"
+        ],
+        "hl": "8.3%",
+        "snippet": "...EPS consensus current fiscal year: 41.37 today, 41.38 30 days ago, 38.19 90 days ago, change vs 90 days ago +8.3%; analysts raising/cutting in last 30 days: 20/0"
+      }
+    },
+    {
+      "kind": "multiple",
+      "text": "0.9x",
+      "value": 0.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...FY2025 results  . AMAT and LRCX are the closest in size (revenue 0.9x and 0.7x of ASML's) and in wafer-equipment...",
+      "section": "Competitors Analysis",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "0.9",
+        "snippet": "0.9 0.9"
+      }
+    },
+    {
+      "kind": "multiple",
+      "text": "0.7x",
+      "value": 0.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...results  . AMAT and LRCX are the closest in size (revenue 0.9x and 0.7x of ASML's) and in wafer-equipment exposure. KLAC...",
+      "section": "Competitors Analysis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "amat"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.AMAT.fcf_conversion.FY2022 = 0.71x"
+      }
+    },
+    {
+      "kind": "multiple",
+      "text": "0.4x",
+      "value": 0.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...process control, metrology and inspection, although it is smaller (0.4x)  . ASM International and BE Semiconductor are...",
+      "section": "Competitors Analysis",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "0.4 )",
+        "snippet": "( 0.4 )"
+      }
+    },
+    {
+      "kind": "multiple",
+      "text": "27.29x",
+      "value": 27.29,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...gap is larger than the profit gap. ASML's EV/EBITDA for FY2025 was 27.29x, against AMAT's 18.18x, LRCX's 18.57x and KLAC's...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "asml",
+          "ebitda"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.ASML.ev_ebitda.FY2025 = 27.29x"
+      }
+    },
+    {
+      "kind": "multiple",
+      "text": "18.18x",
+      "value": 18.18,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...profit gap. ASML's EV/EBITDA for FY2025 was 27.29x, against AMAT's 18.18x, LRCX's 18.57x and KLAC's 21.90x  . The ASML...",
+      "section": "Competitors Analysis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "asml"
+        ],
+        "hl": "18.2",
+        "snippet": "18.2 16.4"
+      }
+    },
+    {
+      "kind": "multiple",
+      "text": "18.57x",
+      "value": 18.57,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...EV/EBITDA for FY2025 was 27.29x, against AMAT's 18.18x, LRCX's 18.57x and KLAC's 21.90x  . The ASML multiple is higher...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "lrcx",
+          "ebitda"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.LRCX.ev_ebitda.FY2025 = 18.57x"
+      }
+    },
+    {
+      "kind": "multiple",
+      "text": "21.90x",
+      "value": 21.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...FY2025 was 27.29x, against AMAT's 18.18x, LRCX's 18.57x and KLAC's 21.90x  . The ASML multiple is higher than all three...",
+      "section": "Competitors Analysis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "klac"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.KLAC.ev_ebitda.FY2025 = 21.90x"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "2079.51",
+      "value": 2079.51,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...analysts rate the stock as a buy. The consensus target price is 2079.51 USD, with a range of 840.91 to 2858.07 USD,...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "range",
+          "consensu"
+        ],
+        "hl": "2079.51",
+        "snippet": "2079.51 (range 840.91 - 2858.07), current consensus as of 2026-12-08, not as of 2026-02-25"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "840.91",
+      "value": 840.91,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...a buy. The consensus target price is 2079.51 USD, with a range of 840.91 to 2858.07 USD, dated           , which is after...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "range",
+          "consensu"
+        ],
+        "hl": "840.91",
+        "snippet": "2079.51 (range 840.91 - 2858.07), current consensus as of 2026-12-08, not as of 2026-02-25"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "2858.07",
+      "value": 2858.07,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...consensus target price is 2079.51 USD, with a range of 840.91 to 2858.07 USD, dated           , which is after the...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "range",
+          "consensu"
+        ],
+        "hl": "2858.07)",
+        "snippet": "2079.51 (range 840.91 - 2858.07), current consensus as of 2026-12-08, not as of 2026-02-25"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "90",
+      "value": 90.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": ".... Estimate revisions are upward: FY2026 EPS consensus rose 8.3% over 90 days to 41.37, and the last four quarters beat...",
+      "section": "Competitors Analysis",
+      "source": "[2][3] Liquidity and consensus",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "context_words": [
+          "consensu",
+          "days"
+        ],
+        "hl": "90",
+        "snippet": "- EPS consensus current fiscal year: 41.37 today, 41.38 30 days ago, 38.19 90 days ago, change vs 90 days ago +8.3%; analysts raising/cutting in last 30 days: 20/0"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "41.37",
+      "value": 41.37,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...are upward: FY2026 EPS consensus rose 8.3% over 90 days to 41.37, and the last four quarters beat estimates in...",
+      "section": "Competitors Analysis",
+      "source": "[2][3] Liquidity and consensus",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "context_words": [
+          "consensu",
+          "days"
+        ],
+        "hl": "41.37",
+        "snippet": "- EPS consensus current fiscal year: 41.37 today, 41.38 30 days ago, 38.19 90 days ago, change vs 90 days ago +8.3%; analysts raising/cutting in last 30..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "€8,193.0 million",
+      "value": 8193.0,
+      "unit": "million",
+      "money_mn": 8193.0,
+      "decimals": 1,
+      "context": "...margin rose to 34.6% from 31.9%, and service sales rose 26.2% to €8,193.0 million  . Reported gross margin at or above the 51%...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "8,193.0",
+        "snippet": "8,193.0 25.1"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "€44.4 billion",
+      "value": 44.4,
+      "unit": "billion",
+      "money_mn": 44400.0,
+      "decimals": 1,
+      "context": "...operating margin below 30% for FY2026. Consensus FY2026 revenue of €44.4 billion is too high, so the company's own guidance of...",
+      "section": "Investment Thesis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Inserted by Python from [3] Yahoo Finance consensus, retrieved 2026-12-08: cons.revenue.FY2026 = €44.4 billion"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "€34",
+      "value": 34.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...of €44.4 billion is too high, so the company's own guidance of €34–39 billion is the better guide. Consensus sits...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "34 billion",
+        "snippet": "€34 billion and €39 billion and gross margin between"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "€34",
+      "value": 34.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...guidance range  . FY2026 reported net sales within or below the €34–39 billion range, confirmed in the FY2026 annual...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "34 billion",
+        "snippet": "€34 billion and €39 billion and gross margin between"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "€39 billion",
+      "value": 39.0,
+      "unit": "billion",
+      "money_mn": 39000.0,
+      "decimals": 0,
+      "context": "...confirmed in the FY2026 annual report  . FY2026 net sales above €39 billion, which would match consensus. Customer...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "39 billion",
+        "snippet": "€34 billion and €39 billion and gross margin between"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "€5.95 billion",
+      "value": 5.95,
+      "unit": "billion",
+      "money_mn": 5950.0,
+      "decimals": 2,
+      "context": "...flow, so the buyback programme does not need new debt. Buybacks of €5.95 billion and dividends of €2.55 billion absorbed 77.1% of...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "5,950.0 )",
+        "snippet": "( 5,950.0 )"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "€2.55 billion",
+      "value": 2.55,
+      "unit": "billion",
+      "money_mn": 2550.0,
+      "decimals": 2,
+      "context": "...does not need new debt. Buybacks of €5.95 billion and dividends of €2.55 billion absorbed 77.1% of free cash flow of €11.0...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "2,550.3 )",
+        "snippet": "( 2,550.3 )"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "€11.0 billion",
+      "value": 11.0,
+      "unit": "billion",
+      "money_mn": 11000.0,
+      "decimals": 1,
+      "context": "...and dividends of €2.55 billion absorbed 77.1% of free cash flow of €11.0 billion (derived: (5,950 + 2,550) / 11,027)  . Free cash...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "11.0bn",
+        "snippet": "€11.0bn"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "€12 billion",
+      "value": 12.0,
+      "unit": "billion",
+      "money_mn": 12000.0,
+      "decimals": 0,
+      "context": "...cash flow at or above buybacks plus dividends in FY2026, with the €12 billion buyback programme through 2028  . Free cash flow...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "12 billion",
+        "snippet": "intends to repurchase shares of an amount up to €12 billion , of which we expect a total of up to 2.0 million shares will"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "€4.39 billion",
+      "value": 4.39,
+      "unit": "billion",
+      "money_mn": 4390.0,
+      "decimals": 2,
+      "context": "...plus dividends for a full year, or a rise in total debt from €4.39 billion.",
+      "section": "Investment Thesis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Total Debt 2025-12-31: 4,390,900,000 USD"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "30%",
+      "value": 30.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "Operating margin stays above 30% through 2026 because EUV and service mix offset...",
+      "section": "Investment Thesis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Revenue growth FY2023 vs FY2022 (computed from the statements): +30.2%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "34.6%",
+      "value": 34.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...and service mix offset lower unit volumes. Operating margin rose to 34.6% from 31.9%, and service sales rose 26.2% to...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "operating"
+        ],
+        "hl": null,
+        "snippet": "Operating margin FY2025 (computed from the statements): 34.6%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "31.9%",
+      "value": 31.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...mix offset lower unit volumes. Operating margin rose to 34.6% from 31.9%, and service sales rose 26.2% to €8,193.0...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "operating"
+        ],
+        "hl": null,
+        "snippet": "Operating margin FY2024 (computed from the statements): 31.9%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "26.2%",
+      "value": 26.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...Operating margin rose to 34.6% from 31.9%, and service sales rose 26.2% to €8,193.0 million  . Reported gross margin at...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "service",
+          "revenue"
+        ],
+        "hl": "26.2%",
+        "snippet": "sales and a 26.2% increase in net service and field"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "51%",
+      "value": 51.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...26.2% to €8,193.0 million  . Reported gross margin at or above the 51% floor of the 2026 guidance range in each quarter...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "gross"
+        ],
+        "hl": "51%",
+        "snippet": "51% and 53% ."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "51%",
+      "value": 51.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...2026 guidance range in each quarter of 2026  . Gross margin below 51% in any 2026 quarter, or operating margin below...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "gross"
+        ],
+        "hl": "51%",
+        "snippet": "51% and 53% ."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "30%",
+      "value": 30.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...margin below 51% in any 2026 quarter, or operating margin below 30% for FY2026. Consensus FY2026 revenue of €44.4...",
+      "section": "Investment Thesis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Revenue growth FY2023 vs FY2022 (computed from the statements): +30.2%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "23.9%",
+      "value": 23.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...and tied to a few buyers. The largest customer's share rose to 23.9% from 16.6%, and the top two made 38.0% of 2025...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "largest",
+          "customer"
+        ],
+        "hl": "23.9%",
+        "snippet": "€7,796.7 million , or 23.9% of total net sales in 2025 , compared"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "16.6%",
+      "value": 16.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...to a few buyers. The largest customer's share rose to 23.9% from 16.6%, and the top two made 38.0% of 2025 net sales  ....",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "revenue",
+          "net"
+        ],
+        "hl": "16.6%",
+        "snippet": "with €4,682.4 million , or 16.6% of total net sales in 2024 . In 2025 ,"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "38.0%",
+      "value": 38.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...customer's share rose to 23.9% from 16.6%, and the top two made 38.0% of 2025 net sales  . Top-two customer share in...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "revenue",
+          "net"
+        ],
+        "hl": "38.0%",
+        "snippet": "38.0% of total net sales were made to our two largest customers."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "38.0%",
+      "value": 38.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...unit shipments in 2026 against 327 in 2025  . Top-two share below 38.0% while system units hold or rise, which would...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "38.0%",
+        "snippet": "38.0% of total net sales were made to our two largest customers."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "77.1%",
+      "value": 77.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...Buybacks of €5.95 billion and dividends of €2.55 billion absorbed 77.1% of free cash flow of €11.0 billion (derived:...",
+      "section": "Investment Thesis",
+      "source": "Calculated from sourced figures (formula checked)",
+      "context_ok": null,
+      "has_formula": true,
+      "derived": true
+    },
+    {
+      "kind": "plain",
+      "text": "39",
+      "value": 39.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...of €44.4 billion is too high, so the company's own guidance of €34–39 billion is the better guide. Consensus sits...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "39",
+        "snippet": "39 Deliver on ESG sustainability"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "39",
+      "value": 39.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...guidance range  . FY2026 reported net sales within or below the €34–39 billion range, confirmed in the FY2026 annual...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": "39 billion",
+        "snippet": "€34 billion and €39 billion and gross margin between"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "327",
+      "value": 327.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...the FY2026 annual report, and system unit shipments in 2026 against 327 in 2025  . Top-two share below 38.0% while...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "unit",
+          "system"
+        ],
+        "hl": "327",
+        "snippet": "number of lithography systems ( 327 units in 2025 , 418 units in"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "5,950",
+      "value": 5950.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...absorbed 77.1% of free cash flow of €11.0 billion (derived: (5,950 + 2,550) / 11,027)  . Free cash flow at or above...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "5,950.0 )",
+        "snippet": "( 5,950.0 )"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "2,550",
+      "value": 2550.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...77.1% of free cash flow of €11.0 billion (derived: (5,950 + 2,550) / 11,027)  . Free cash flow at or above...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "2,550.3 )",
+        "snippet": "( 2,550.3 )"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "11,027",
+      "value": 11027.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...of free cash flow of €11.0 billion (derived: (5,950 + 2,550) / 11,027)  . Free cash flow at or above buybacks plus...",
+      "section": "Investment Thesis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "free",
+          "cashflow"
+        ],
+        "hl": null,
+        "snippet": "Free Cash Flow 2025-12-31: 11,027,300,000 USD"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$24474.3 million",
+      "value": 24474.3,
+      "unit": "million",
+      "money_mn": 24474.3,
+      "decimals": 1,
+      "context": "Net system sales: $24474.3 million, prior $21768.7 million; Net service and field...",
+      "section": "Segment table",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "24,474.3",
+        "snippet": "24,474.3 Net system sales per end-use were as follows:"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$21768.7 million",
+      "value": 21768.7,
+      "unit": "million",
+      "money_mn": 21768.7,
+      "decimals": 1,
+      "context": "Net system sales: $24474.3 million, prior $21768.7 million; Net service and field option sales: $8193.0...",
+      "section": "Segment table",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "21,768.7",
+        "snippet": "21,768.7 535"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$8193.0 million",
+      "value": 8193.0,
+      "unit": "million",
+      "money_mn": 8193.0,
+      "decimals": 1,
+      "context": "...prior $21768.7 million; Net service and field option sales: $8193.0 million, prior $6494.2 million",
+      "section": "Segment table",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "8,193.0",
+        "snippet": "8,193.0 25.1"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$6494.2 million",
+      "value": 6494.2,
+      "unit": "million",
+      "money_mn": 6494.2,
+      "decimals": 1,
+      "context": "...million; Net service and field option sales: $8193.0 million, prior $6494.2 million",
+      "section": "Segment table",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "6,494.2",
+        "snippet": "6,494.2 23.0"
+      }
+    }
+  ],
+  "peer_tickers": [
+    "AMAT",
+    "LRCX",
+    "KLAC"
+  ],
+  "build_round": 2,
+  "self_correct": true,
+  "round1": {
+    "total_claims": 221,
+    "matched": 216,
+    "match_rate": 0.977,
+    "name_issues": 0
+  }
+}

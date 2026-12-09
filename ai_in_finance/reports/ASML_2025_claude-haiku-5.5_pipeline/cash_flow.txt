@@ -4281,3 +4281,18 @@ and review financing activities to understand debt, equity movements, and divide
 to prior periods to discern trends, sustainability, and liquidity risks. Conclude with an informed analysis of the company's 
 cash management effectiveness, liquidity position, and potential for future growth or financial challenges in a single paragraph. 
 Less than 130 words.
+
+
+FIGURE IDS for ASML (from the Yahoo Finance statements, source [2]; amounts in € millions, fiscal years ended 2025-12-31, 2024-12-31, 2023-12-31, 2022-12-31).
+For every figure in this table, do NOT write the number. Write its id and fiscal year in double curly brackets, for example {{revenue.FY2025}} or {{revenue.growth.FY2025}}, and cite it as [2]. Python inserts the figure with currency and unit (for example "€32.8 billion", "16.4%"), so put no currency symbol, unit or % sign next to a placeholder. Growth ids insert the size of the change without a sign: choose the verb (rose, fell) from the sign shown here. Use only the ids listed here. Figures that are not in this table are written as digits as before, and inside a "(derived: ...)" note you write digits.
+id                      FY2025      FY2024      FY2023      FY2022   meaning
+ocf                     12,658      11,166       5,443       8,487   Operating cash flow (millions)
+ocf.growth              +13.4%     +105.1%      -35.9%         n/a   Operating cash flow, change vs prior year
+capex                    1,631       2,083       2,196       1,319   Capital expenditure (millions)
+capex.growth            -21.7%       -5.1%      +66.5%         n/a   Capital expenditure, change vs prior year
+fcf                     11,027       9,083       3,247       7,168   Free cash flow (millions)
+fcf.growth              +21.4%     +179.7%      -54.7%         n/a   Free cash flow, change vs prior year
+buybacks                 5,950         500       1,000       4,640   Share repurchases (millions)
+dividends                2,550       2,453       2,348       2,560   Dividends paid (millions)
+fcf_margin               33.8%       32.1%       11.8%       33.9%   Free cash flow margin
+capex_to_revenue          5.0%        7.4%        8.0%        6.2%   Capital expenditure to revenue

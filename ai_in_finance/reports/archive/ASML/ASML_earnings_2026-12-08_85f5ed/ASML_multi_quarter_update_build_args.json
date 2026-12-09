@@ -1,0 +1,141 @@
+{
+  "ticker_symbol": "ASML",
+  "fyear": "2025",
+  "save_dir": "../reports/ASML_earnings_multi_claude-haiku-5.5",
+  "headline": "Q1–Q3 FY2026: margins rose and FY2026 guidance moved to €44–45bn, breaking the thesis that guidance sits below €39bn; H1 cash flow was negative.",
+  "summary": "ASML's three quarters since the FY2025 annual report show stronger margins and demand than the thesis book assumed. Q3 FY2026 net sales were €11,662m, up 55.2% year on year (derived: 11,662 / 7,516 - 1), and gross margin was 57.5% against 51.6% a year earlier [1][3]. The company now guides FY2026 net sales to €44–45 billion, above the €34–39 billion range that thesis T2 relies on, so T2 is broken on guidance; the FY2026 annual report must confirm it [1][4]. Operating cash flow was −€481.5m in H1 2026 against +€1,287.4m a year earlier, which weakened T4 in Q1 and Q2; in Q3 net cash rose to €10,772.1m and T4 is intact again [2][3]. T1 (operating margin above 30%) is strengthened after Q3, but reported H1 gross margin of 50.9% sits below the 51% floor and does not reconcile with the quarterly margins of 53.0% and 54.0%; this must be checked against the H1 interim report [2][3]. Consensus FY2026 revenue of €44,448.1m now sits inside the company's new range [3]. The consensus IRR of 10.5%, below the 11.8% WACC, remains the open question for the price [3][4].",
+  "results_commentary": "Q1 FY2026 net sales were €8,767m with a gross margin of 53.0% and an operating margin of 36.0% (Yahoo-derived, not company-disclosed) [1][3]. New lithography systems fell to 67 from 94 in Q4 FY2025, so the quarter's margin came from service and mix rather than volume. Installed Base Management sales were €2,488m [1]. Yahoo shows a free cash flow margin of −29.7% for the quarter, and cash and short-term investments fell to €8,376.3m from €13,321.9m at the FY2025 year-end while about €1.1bn was spent on buybacks [1][3]. Management raised FY2026 net sales guidance to €36–40bn from €34–39bn [1].\n\nQ2 FY2026 net sales were €9,326m, and H1 net sales rose 17.2% to €18,093.4m against €15,433.2m [1][2]. The problem in the period is the H1 margin: reported H1 gross margin was 50.9%, below the 51% floor, and H1 operating margin fell to 33.8% from 38.1% [2]. The company names two causes: higher amortisation of capitalised development expenditure, and R&D up 40.0% to €2,475.9m on the product roadmap and Technology transformation costs [2]. The quarterly Yahoo-derived margins (gross 54.0%, operating 37.1%) are higher than the H1 aggregate, so the H1 figure does not reconcile with the quarters and must be checked. H1 operating cash flow was −€481.5m against +€1,287.4m a year earlier [2]. Q2 EPS beat consensus by 9.1% [3].\n\nQ3 FY2026 is the strongest quarter in the set. Net sales were €11,662m, up 55.2% year on year (derived: 11,662 / 7,516 - 1), with gross margin of 57.5% and Installed Base Management sales of €3,289m, above guidance [1][3]. Operating margin was 44.4% against 32.8% a year earlier (Yahoo-derived) [3]. Yahoo shows a free cash flow margin of 97.3% for the quarter, against buybacks of €4.1bn, and net cash rose to €10,772.1m from €2,423.5m a year earlier [1][3]. Two warnings remain. Q4 guidance of €14.2–15.2bn is a steep step-up from Q3, so quarterly revenue stays lumpy and exposed to timing and export-control shifts [1]. Days sales outstanding rose to 72 from 65 a year earlier [3].",
+  "thesis_check": [
+    {
+      "thesis": "T1: Operating margin stays above 30% through 2026 because EUV and service mix offset lower unit volumes.",
+      "signpost": "Reported gross margin at or above the 51% floor of the 2026 guidance range in each quarter of 2026 [1].",
+      "statuses": {
+        "Q1 FY2026": "strengthened",
+        "Q2 FY2026": "intact",
+        "Q3 FY2026": "strengthened"
+      },
+      "current_status": "strengthened",
+      "evidence": "Q1 gross margin of 53.0% and Q3 gross margin of 57.5% (against 51.6% a year earlier) are above the 51% floor, and Q3 operating margin of 44.4% (Yahoo-derived) is well above 30% [1][3]. Q2 was downgraded to intact on the H1 record: reported H1 gross margin of 50.9% and H1 operating margin of 33.8% (vs 38.1%) sit below the floor on an aggregate basis, with R&D up 40.0% [2]. The quarterly Yahoo figures for Q1 and Q2 (53.0% and 54.0%) do not reconcile with a 50.9% H1 gross margin, so the invalidation test stays open until the H1 interim report is checked.",
+      "from_records": [
+        "Q1 FY2026",
+        "Q2 FY2026",
+        "Q3 FY2026"
+      ]
+    },
+    {
+      "thesis": "T2: Consensus FY2026 revenue of €44.4 billion is too high, so the company's own guidance of €34–39 billion is the better guide.",
+      "signpost": "FY2026 reported net sales within or below the €34–39 billion range, confirmed in the FY2026 annual report [1].",
+      "statuses": {
+        "Q1 FY2026": "weakened",
+        "Q2 FY2026": "intact",
+        "Q3 FY2026": "broken"
+      },
+      "current_status": "broken",
+      "evidence": "Q1 raised FY2026 guidance to €36–40bn [1]; the top end sits above €39bn, the level at which the invalidation condition applies, so I judged Q1 weakened (no Q1 record status for this thesis was given). The Q2 record status of intact refers to the €34–39bn range and H1 growth of 17.2% and does not reflect the Q1 raise. The Q3 release guides FY2026 net sales to €44–45bn [1], and consensus of €44,448.1m [3] now matches that guidance, so T2 is broken on guidance until the FY2026 annual report confirms it [4].",
+      "from_records": [
+        "Q2 FY2026",
+        "Q3 FY2026"
+      ]
+    },
+    {
+      "thesis": "T3: Customer concentration rises rather than falls, so revenue stays lumpy and tied to a few buyers.",
+      "signpost": "Top-two customer share in the FY2026 annual report, and system unit shipments in 2026 against 327 in 2025 [1].",
+      "statuses": {
+        "Q1 FY2026": "intact",
+        "Q2 FY2026": "intact",
+        "Q3 FY2026": "intact"
+      },
+      "current_status": "intact",
+      "evidence": "No top-two customer share was disclosed in any 2026 quarterly release, so the 38.0% figure from FY2025 [4] remains the reference. New lithography system units were 67 in Q1, 86 in Q2 and 113 in Q3 [1][2]. The Q2 record reports H1 units of 170 against 153, but 67 plus 86 equals 153, so the H1 figure is inconsistent and must be checked. The FY2025 base also conflicts: the thesis book uses 327 units, while the Q4 release reports 300 new systems [1][4]. Lumpiness persisted, with two High NA systems recognised in Q4 FY2025 [1]; the signpost cannot be assessed until the FY2026 annual report.",
+      "from_records": [
+        "Q2 FY2026",
+        "Q3 FY2026"
+      ]
+    },
+    {
+      "thesis": "T4: Shareholder returns stay covered by free cash flow, so the buyback programme does not need new debt.",
+      "signpost": "Free cash flow at or above buybacks plus dividends in FY2026, with the €12 billion buyback programme through 2028 [1].",
+      "statuses": {
+        "Q1 FY2026": "weakened",
+        "Q2 FY2026": "weakened",
+        "Q3 FY2026": "intact"
+      },
+      "current_status": "intact",
+      "evidence": "In Q1 Yahoo shows a free cash flow margin of −29.7%, cash fell to €8,376.3m from €13,321.9m at FY2025 year-end, and about €1.1bn of buybacks was made [1][3]. I judged this weakened because one negative quarter does not meet the invalidation test of a full year. In H1 operating cash flow was −€481.5m against +€1,287.4m a year earlier, and dividend and buyback totals are not in the provided data, so Q2 stays weakened [2]. In Q3 buybacks of €4.1bn were made, Yahoo shows a free cash flow margin of 97.3%, net cash rose to €10,772.1m from €2,423.5m a year earlier, and total debt fell to €1,963.0m from €4,390.9m at FY2025 [1][2][3], so Q3 is intact. Full-year FY2026 coverage is not yet confirmed.",
+      "from_records": [
+        "Q2 FY2026",
+        "Q3 FY2026"
+      ]
+    }
+  ],
+  "risk_update": "Concentration (T3) is unchanged in the data: no top-two share was disclosed in 2026 and the risk factor was carried forward in Q2 [2]. Export controls moved into the guidance itself: management says the wide €36–40bn range set in Q1 was meant to absorb outcomes of export-control discussions [1]. New risks since the annual report: supply planned for 2027 and 2028 will not fully meet customer demand, so orders could be pushed back if capacity is not added [1]; demand rests on AI investment sentiment, and customers' 2029–2030 order interest could reverse [1]. Quarterly lumpiness is rising with the Q4 guidance of €14.2–15.2bn against Q3 net sales of €11,662m [1]. Cash conversion is a new concern: H1 operating cash flow was negative and days sales outstanding rose to 72 from 65 a year earlier [2][3]. Higher R&D (up 40.0% in H1) and Technology transformation costs add cost pressure on margins [2]. The demand risk has eased, but the capacity-execution and receivables risks are new.",
+  "outlook": "Company guidance: FY2026 net sales €44–45bn with gross margin around 56%; Q4 2026 net sales €14.2–15.2bn with gross margin around 57% [1]. Consensus FY2026 revenue is €44,448.1m and FY2027 €57,653.6m, up 29.7% [3]; FY2026 EPS consensus rose 8.3% over 90 days with no cuts in the last 30 days [3]. The reverse DCF at the current enterprise value needs 21.8% annual revenue growth for ten years, and the consensus path implies a 10.5% return against an 11.8% WACC, illustrative only and dated after the 10-K [2][3]. The price was $1,334.57 at retrieval, against $1,335.57 in the baseline [3][4]. To watch: Q4 net sales against €14.2–15.2bn; the H1 gross margin reconciliation; the FY2026 annual report for top-two share and unit count; and whether 2028 capacity beyond the 30% increase is announced [1][4]. Trimming is an option to consider if the Q4 gross margin falls below 51% or if FY2026 free cash flow falls below buybacks plus dividends. This is not investment advice.",
+  "company_kpis": [
+    {
+      "name": "Net sales",
+      "unit": "EUR mn",
+      "good_direction": "up",
+      "values": {
+        "Q1 FY2026": 8767,
+        "Q2 FY2026": 9326,
+        "Q3 FY2026": 11662
+      },
+      "prior_values": {
+        "Q3 FY2026": 7516
+      },
+      "source": "[1] releases; Q3 year-ago per [3]"
+    },
+    {
+      "name": "Gross margin",
+      "unit": "%",
+      "good_direction": "up",
+      "values": {
+        "Q1 FY2026": 53.0,
+        "Q2 FY2026": 54.0,
+        "Q3 FY2026": 57.5
+      },
+      "prior_values": {
+        "Q3 FY2026": 51.6
+      },
+      "source": "[1] releases and quarter records; Q3 year-ago per [3]"
+    },
+    {
+      "name": "Operating margin (Yahoo-derived)",
+      "unit": "%",
+      "good_direction": "up",
+      "values": {
+        "Q1 FY2026": 36.0,
+        "Q2 FY2026": 37.1,
+        "Q3 FY2026": 44.4
+      },
+      "prior_values": {
+        "Q3 FY2026": 32.8
+      },
+      "source": "[3] Yahoo Finance statements, not company-reported"
+    },
+    {
+      "name": "Installed Base Management sales",
+      "unit": "EUR mn",
+      "good_direction": "up",
+      "values": {
+        "Q1 FY2026": 2488,
+        "Q2 FY2026": 2762,
+        "Q3 FY2026": 3289
+      },
+      "prior_values": {},
+      "source": "[1] releases and Q1 record; year-ago quarter not in provided data"
+    },
+    {
+      "name": "New lithography systems sold",
+      "unit": "count",
+      "good_direction": "up",
+      "values": {
+        "Q1 FY2026": 67,
+        "Q2 FY2026": 86,
+        "Q3 FY2026": 113
+      },
+      "prior_values": {},
+      "source": "[1] releases and Q1 record; year-ago quarter not in provided data"
+    }
+  ]
+}

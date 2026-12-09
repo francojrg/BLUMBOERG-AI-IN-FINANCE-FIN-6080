@@ -19,7 +19,7 @@ AIF = Path(__file__).resolve().parents[1]
 REPORTS = AIF / "reports"
 KINDS = {"annual": "Annual report", "earnings": "Earnings review", "brief": "Weekly brief", "news": "News digest",
          "portfolio": "Portfolio review", "committee": "Committee",
-         "letter": "Investor letter"}
+         "letter": "Investor letter", "quarter": "Quarter record"}
 
 
 def _load(p):
@@ -57,6 +57,17 @@ def library():
                           "input": kind != "brief",        # News digest und Portfolio review sind Vorarbeit des Briefs
                           "pdf": p, "args": args if os.path.exists(args) else None,
                           "fc": f"{fcj['matched']}/{fcj['total_claims']}" if fcj.get("total_claims") else None})
+    for js in sorted(glob.glob(str(REPORTS / "quarter_records" / "*" / "*_*.json"))):   # Quarter Records (je Quartal eine Seite)
+        rec = _load(js) or {}
+        pdf = js[:-5] + ".pdf"
+        if not rec.get("label") or not os.path.exists(pdf):
+            continue                                # PDF fehlt: wird auf der Firmenseite gebaut, hier nur vorhandene
+        fc = rec.get("fc") or {}
+        t = str(rec.get("ticker") or Path(js).parent.name).upper()
+        items.append({"id": f"quarter:{t}/{Path(js).stem}", "group": t, "kind": "quarter",
+                      "title": f"Quarter record {rec['label']}", "date": rec.get("release_date") or rec.get("end") or "",
+                      "pdf": pdf, "args": js,
+                      "fc": f"{fc['matched']}/{fc['total']}" if fc.get("total") else None})
     for p in sorted(glob.glob(str(REPORTS / "committee" / "*_committee.md")), reverse=True):
         n = Path(p).stem.split("_")
         items.append({"id": f"committee:{Path(p).stem}", "group": n[0], "kind": "committee", "title": "Investment committee",

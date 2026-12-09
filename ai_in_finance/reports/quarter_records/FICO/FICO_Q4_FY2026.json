@@ -5,43 +5,113 @@
  "release_date": "2026-11-04",
  "fyear": "2026",
  "book_fy": "2026",
- "created": "2026-12-04T15:48",
+ "created": "2026-12-09T13:24",
  "model": "anthropic/claude-haiku-5.5",
- "cost": 0.006863899999999999,
- "headline": "Scores pricing drove 27% revenue growth, but debt rose to 4.2x operating income as FY26 buybacks ran about 2.9x free cash flow.",
- "summary": "Revenue rose 27.4% to 657.0 (year-ago 515.8; derived). Scores revenue grew 32.8% to 413.8 (derived) on B2B unit pricing while mortgage volume fell. Software revenue grew 19% to 243.2 and ARR grew 14%, with platform ARR up 72% and non-platform ARR down 18%. Free cash flow was 284.3, a 43.3% margin. The 44.7% operating margin excludes the 27.3 restructuring charge; the GAAP margin is 40.6% (derived). Total debt was 5,259.1 (derived), 4.2x FY26 GAAP operating income (derived). FY26 buybacks were 3,046.0 against FY26 free cash flow of 1,034.4.",
- "guidance": "No FY2027 guidance was given. Management withheld it because the bespoke mortgage pricing transition and originations outlook are unresolved.",
+ "cost": 0.0055763,
+ "headline": "Q4 FY26 revenue grew 27.4%, but FY26 buybacks far exceeded free cash flow and FICO gave no FY27 guidance.",
+ "summary": "Q4 FY2026 revenue rose 27.4% y/y to 657.0 million, with Scores up 33% to 413.8 million and Software up 19% to 243.2 million. Gross margin was 86.9% versus 82.3%. Operating margin of 44.7% excludes a 27.3 million restructuring charge (GAAP operating margin 40.6%, derived). GAAP EPS was 8.12 after a 65.0 million litigation accrual and a 48.0 million gain; non-GAAP EPS was 11.10. FY2026 buybacks of 3,046.0 million exceeded free cash flow of 1,034.4 million, and net debt rose to 5,060.3 million.",
+ "guidance": "No FY2027 guidance was given; management withheld it because of the transition to bespoke mortgage pricing and uncertain mortgage originations.",
  "narrative": [
-  "The company is moving to bespoke mortgage originations pricing, with the FICO Preferred Program already having several announced deals.",
-  "Programs covering calendar 2027 are still being negotiated, so outcomes remain uncertain.",
-  "Elevated interest rates and affordability challenges keep mortgage originations below historical norms.",
-  "A committed workforce reduction drove a 27 million restructuring charge, and a 65 million accrual was taken for a proposed Scores antitrust class-action settlement."
+  "Mortgage pricing is moving to bespoke, customer-specific programs, with the FICO Preferred Program already having announced deals.",
+  "Programs covering calendar 2027 are still being negotiated, so the outcome of the pricing transition is uncertain.",
+  "Elevated interest rates and affordability problems keep mortgage originations below historical norms.",
+  "Platform ARR grew 72% and platform net retention reached 156%, while non-platform ARR fell 18%.",
+  "Q4 results include one-off items: a 65 million antitrust settlement accrual, a 48 million equity-sale gain and a 27 million restructuring charge."
  ],
- "risks": [
-  "Debt-funded buybacks: total debt rose to about 5.26bn and FY26 buybacks were about 2.9x free cash flow, which could keep leverage above the 4.0x signpost.",
-  "Mortgage pricing transition and below-normal originations: no FY2027 guidance, and Scores growth relies on unit pricing while B2C grew only 3%.",
-  "Non-platform software ARR fell 18%, and the 65 million Scores antitrust settlement accrual adds legal and reputational exposure."
- ],
+ "risks": [],
  "theses": [
   {
    "id": "T1",
    "status": "strengthened",
-   "evidence": "Scores revenue grew 32.8% y/y (derived; 413.8 vs 311.6), well above the 5% signpost, driven by B2B unit price up 39% even as mortgage volume declined. B2C grew only 3%, so the growth is concentrated in mortgage pricing."
+   "evidence": "Revenue growth of 27.4% and gross margin of 86.9% are well above the 10% and 75% milestones, and Software ARR grew 14% with platform ARR up 72% and platform net retention at 156%. The milestone test quarters are December 2026 and March 2027, so this is early evidence."
   },
   {
    "id": "T2",
-   "status": "weakened",
-   "evidence": "Free cash flow margin (43.3%) and operating margin (44.7%) cleared their milestones, but total debt rose to 5,259.1 (derived), about 4.2x FY26 GAAP operating income of 1,265.7, above the 4.0x signpost. FY26 buybacks of 3,046.0 were about 2.9x free cash flow of 1,034.4 (derived), so buybacks did not slow."
+   "status": "intact",
+   "evidence": "Scores revenue rose 33% to 413.8 million, but B2B growth came from higher unit prices while mortgage originations volume declined. No quarter after January 1, 2027 has been reported, and Scores segment operating margin is not disclosed."
   },
   {
    "id": "T3",
-   "status": "intact",
-   "evidence": "Revenue growth of 27.4% is well above the 10% milestone. The FY2027 consensus test cannot be checked because no consensus figure or FY2027 guidance is in the data, and growth depends on a pricing transition that is still unresolved."
+   "status": "weakened",
+   "evidence": "FY2026 free cash flow of 1,034.4 million covered only about 34 percent of 3,046.0 million in buybacks (derived). Total debt rose from about 3,055.7 million to 5,259.1 million (derived), and the 337.5 million current maturity matches the term loan in the thesis. Quarter"
+  }
+ ],
+ "thesis_texts": [
+  {
+   "id": "T1",
+   "thesis": "Platform ARR keeps compounding fast enough to offset the Software margin decline and the slowing Scores growth.",
+   "short": "Platform ARR compounding offsets margin and Scores slowdown",
+   "milestones": [
+    {
+     "kpi": "Revenue growth y/y",
+     "measure": "yoy",
+     "op": ">=",
+     "threshold": 10.0,
+     "unit": "%",
+     "text": "Revenue growth >= 10% YoY in the quarters ending December 2026 and March 2027, as a proxy "
+    },
+    {
+     "kpi": "Gross margin",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 75.0,
+     "unit": "%",
+     "text": "Gross margin >= 75% despite the Software margin decline"
+    }
+   ]
+  },
+  {
+   "id": "T2",
+   "thesis": "Scores profitability holds through the mortgage policy shift, including FHA acceptance of VantageScore from January 1, 2027.",
+   "short": "Scores profitability holds through FHA VantageScore acceptance",
+   "milestones": [
+    {
+     "kpi": "Revenue growth y/y",
+     "measure": "yoy",
+     "op": ">=",
+     "threshold": 5.0,
+     "unit": "%",
+     "text": "Revenue growth >= 5% YoY in quarters after January 1, 2027, showing Scores segment revenue"
+    },
+    {
+     "kpi": "Operating margin",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 35.0,
+     "unit": "%",
+     "text": "Operating margin >= 35% in quarters after January 1, 2027, showing Scores profitability is"
+    }
+   ]
+  },
+  {
+   "id": "T3",
+   "thesis": "Free cash flow covers buybacks and debt service, so the leverage added in fiscal 2026 does not constrain the business.",
+   "short": "Free cash flow covers buybacks and term loan debt service",
+   "milestones": [
+    {
+     "kpi": "Free cash flow margin",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 25.0,
+     "unit": "%",
+     "text": "Free cash flow margin >= 25% in fiscal 2027 quarters, covering buybacks and the $337.5M te"
+    }
+   ]
   },
   {
    "id": "T4",
-   "status": "intact",
-   "evidence": "Software ARR grew 14%, matching the FY2026 rate the signpost cites, and platform ARR grew 72% against non-platform ARR down 18%, with dollar-based net retention at 112%. The gross margin of 86.9% clears the 60% proxy, but the Software segment margin is not disclosed, so the 30% test remains open."
+   "thesis": "The current price is justified only if growth stays well above consensus, so estimate cuts are the main risk to the case.",
+   "short": "Growth must beat consensus; estimate cuts are the risk",
+   "milestones": [
+    {
+     "kpi": "Revenue growth y/y",
+     "measure": "yoy",
+     "op": ">=",
+     "threshold": 10.0,
+     "unit": "%",
+     "text": "Revenue growth >= 10% YoY, keeping FY2027 revenue on track for $2.59B consensus"
+    }
+   ]
   }
  ],
  "kpis": [
@@ -55,10 +125,10 @@
    "source": "release"
   },
   {
-   "name": "Free cash flow margin",
+   "name": "Gross margin",
    "unit": "%",
-   "value": 43.3,
-   "prior": 40.9,
+   "value": 86.9,
+   "prior": 82.3,
    "good_direction": "up",
    "verified": "yes",
    "source": "release"
@@ -73,10 +143,19 @@
    "source": "release"
   },
   {
-   "name": "Gross margin",
+   "name": "Free cash flow margin",
    "unit": "%",
-   "value": 86.9,
-   "prior": 82.3,
+   "value": 43.3,
+   "prior": 40.9,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "release"
+  },
+  {
+   "name": "Net margin",
+   "unit": "%",
+   "value": 26.6,
+   "prior": 30.1,
    "good_direction": "up",
    "verified": "yes",
    "source": "release"
@@ -149,29 +228,14 @@
    "unit": "mn"
   }
  },
+ "metrics_source": "Yahoo Finance",
  "fc": {
-  "matched": 36,
-  "total": 44,
+  "matched": 33,
+  "total": 38,
   "unmatched": [
    {
     "section": "Summary",
-    "text": "32.8%"
-   },
-   {
-    "section": "Summary",
     "text": "40.6%"
-   },
-   {
-    "section": "Summary",
-    "text": "5,259.1"
-   },
-   {
-    "section": "Theses",
-    "text": "32.8%"
-   },
-   {
-    "section": "Theses",
-    "text": "5%"
    },
    {
     "section": "Theses",
@@ -179,7 +243,11 @@
    },
    {
     "section": "Theses",
-    "text": "60%"
+    "text": "75%"
+   },
+   {
+    "section": "Theses",
+    "text": "3,055.7"
    },
    {
     "section": "Theses",

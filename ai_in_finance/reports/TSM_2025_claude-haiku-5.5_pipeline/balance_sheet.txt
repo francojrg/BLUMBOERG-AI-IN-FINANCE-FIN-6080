@@ -1510,3 +1510,23 @@ the solvency via long-term debt ratios, and the equity position to gauge long-te
 Contrast these metrics with previous years' data to highlight financial trends, improvements, or deteriorations. 
 Finalize with a strategic assessment of the company's financial leverage, asset management, and capital structure, 
 providing insights into its fiscal health and future prospects in a single paragraph. Less than 130 words.
+
+
+FIGURE IDS for TSM (from the Yahoo Finance statements, source [2]; amounts in NT$ millions, fiscal years ended 2025-12-31, 2024-12-31, 2023-12-31, 2022-12-31).
+For every figure in this table, do NOT write the number. Write its id and fiscal year in double curly brackets, for example {{revenue.FY2025}} or {{revenue.growth.FY2025}}, and cite it as [2]. Python inserts the figure with currency and unit (for example "NT$32.8 billion", "16.4%"), so put no currency symbol, unit or % sign next to a placeholder. Growth ids insert the size of the change without a sign: choose the verb (rose, fell) from the sign shown here. Use only the ids listed here. Figures that are not in this table are written as digits as before, and inside a "(derived: ...)" note you write digits.
+id                         FY2025      FY2024      FY2023      FY2022   meaning
+total_assets            7,932,842   6,691,765   5,532,197   4,964,459   Total assets (millions)
+total_assets.growth        +18.5%      +21.0%      +11.4%         n/a   Total assets, change vs prior year
+equity                  5,355,039   4,244,266   3,429,522   2,903,020   Shareholders' equity (millions)
+equity.growth              +26.2%      +23.8%      +18.1%         n/a   Shareholders' equity, change vs prior year
+total_debt              1,064,583   1,047,042     956,258     888,174   Total debt (millions)
+total_debt.growth           +1.7%       +9.5%       +7.7%         n/a   Total debt, change vs prior year
+cash                    3,128,068   2,484,807   1,713,978   1,586,371   Cash and short-term investments (millions)
+current_assets          3,817,131   3,088,352   2,194,033   2,052,897   Current assets (millions)
+current_liabilities     1,522,414   1,308,656     942,805     986,564   Current liabilities (millions)
+net_ppe                 3,735,760   3,275,108   3,104,900   2,735,751   Net PP&E (millions)
+net_ppe.growth             +14.1%       +5.5%      +13.5%         n/a   Net PP&E, change vs prior year
+net_debt               -2,063,485  -1,437,765    -757,720    -698,197   Net debt = total debt less cash and short-term investments (millions)
+equity_ratio                67.5%       63.4%       62.0%       58.5%   Equity ratio (equity / total assets)
+current_ratio               2.51x       2.36x       2.33x       2.08x   Current ratio
+debt_to_equity              0.20x       0.25x       0.28x       0.31x   Debt to equity

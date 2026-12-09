@@ -5,35 +5,77 @@
  "release_date": "2026-04-15",
  "fyear": "2025",
  "book_fy": "2025",
- "created": "2026-12-04T15:45",
+ "created": "2026-12-08T21:24",
  "model": "anthropic/claude-haiku-5.5",
- "cost": 0.0025963,
- "headline": "Q1 2026: gross margin held at 53.0%, sales fell sequentially, and cash and free cash flow weakened.",
- "summary": "Q1 2026 net sales were €8,766.9m (€8.8bn) and gross margin was 53.0%, at the high end of guidance. Net income was €2,757m and basic EPS €7.15. Sales fell 9.8% q/q from €9,718m (derived: (8,766.9 − 9,718) / 9,718). New lithography system units dropped to 67 from 94, while Installed Base Management sales rose to €2,488m from €2,134m. Cash and short-term investments fell to €8,376m from €13,322m, and Yahoo Finance computes a free cash flow margin of -29.7%. Year-ago figures were unavailable, so y/y revenue growth could not be verified and is not reported.",
- "guidance": "Q2 2026 net sales are guided to €8.4–9.0bn with gross margin of 51–52%; FY2026 net sales are now expected at €36–40bn with gross margin of 51–53% (the release says 'now expect', but the prior range is not in the data). The thesis book's signpost cites a €34–39bn guidance range, which does not match the release.",
+ "cost": 0.0025967,
+ "headline": "ASML Q1 2026: 53.0% gross margin, FY2026 sales guidance raised to €36–40bn, but negative free cash flow weakens the buyback-coverage thesis.",
+ "summary": "ASML reported Q1 2026 net sales of €8,767m (Yahoo: 8,766.9) and gross margin of 53.0%, with net income of €2,757m. Operating margin was 36.0% (Yahoo-derived, not company-disclosed). Installed Base Management sales rose to €2,488m from €2,134m in Q4, while new system units fell to 67 from 94. Free cash flow margin was -29.7% (derived FCF of about -€2,604m), and cash and short-term investments fell to €8,376m from €13,322m while about €1.1bn was spent on buybacks.",
+ "guidance": "FY2026 net sales guidance raised to €36–40bn (from €34–39bn in the thesis book), with gross margin of 51–53%. Q2 2026 guidance: net sales €8.4–9.0bn, gross margin 51–52%, R&D about €1.2bn, SG&A about €0.3bn.",
  "narrative": [
-  "Management says AI-driven infrastructure spending is accelerating customers' capacity plans for 2026 and beyond.",
-  "Order intake is described as very strong, and customers have raised their short- and medium-term demand expectations.",
-  "Management expects 2026 to be another growth year for all businesses, with guidance now at €36–40bn.",
-  "The FY2026 guidance range is meant to accommodate potential outcomes of ongoing export-control discussions.",
-  "Share buybacks continued, with about €1.1bn repurchased in Q1 under the 2026–2028 program."
+  "Management sees AI-related infrastructure investment solidifying the semiconductor growth outlook, with demand outpacing supply.",
+  "Customers have raised their short- and medium-term demand expectations, and order intake remains very strong.",
+  "2026 is expected to be another growth year across all businesses, and FY2026 sales guidance was raised to €36–40bn.",
+  "The guidance bandwidth is meant to accommodate potential outcomes of ongoing export-control discussions.",
+  "Capital returns continue: about €1.1bn of buybacks in Q1 under the 2026–2028 programme and a proposed final 2025 dividend of €2.70."
  ],
  "risks": [],
  "theses": [
   {
    "id": "T1",
-   "status": "intact",
-   "evidence": "Q1 net sales were €8,766.9m, down 9.8% q/q (derived), and y/y growth could not be verified from the data. Management raised FY2026 guidance to €36–40bn and cited strong order intake, but the Q4 2026 signpost is not yet testable."
+   "status": "strengthened",
+   "evidence": "Gross margin of 53.0% is above the 51"
+  }
+ ],
+ "thesis_texts": [
+  {
+   "id": "T1",
+   "thesis": "Operating margin stays above 30% through 2026 because EUV and service mix offset lower unit volumes.",
+   "short": "Operating margin stays above 30% through 2026",
+   "milestones": [
+    {
+     "kpi": "Gross margin",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 51.0,
+     "unit": "%",
+     "text": "Gross margin >= 51% in each quarter of 2026"
+    },
+    {
+     "kpi": "Operating margin",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 30.0,
+     "unit": "%",
+     "text": "Operating margin >= 30% in each quarter of 2026"
+    }
+   ]
   },
   {
    "id": "T2",
-   "status": "intact",
-   "evidence": "Gross margin was 53.0%, above the 50% signpost and at the high end of guidance; FY2026 gross margin guidance is 51–53%. EPS-versus-consensus could not be checked because no consensus data was provided."
+   "thesis": "Consensus FY2026 revenue of €44.4 billion is too high, so the company's own guidance of €34–39 billion is the better guide.",
+   "short": "Consensus €44.4bn too high; guidance €34–39bn",
+   "milestones": [
+    {
+     "kpi": "Revenue growth y/y",
+     "measure": "yoy",
+     "op": "<=",
+     "threshold": 19.0,
+     "unit": "%",
+     "text": "Revenue growth <= 19% y/y, the top of the guided range, not consensus of ~36%"
+    }
+   ]
   },
   {
    "id": "T3",
-   "status": "intact",
-   "evidence": "The largest-customer share is disclosed only in the ann"
+   "thesis": "Customer concentration rises rather than falls, so revenue stays lumpy and tied to a few buyers.",
+   "short": "Customer concentration rises; revenue stays lumpy",
+   "milestones": []
+  },
+  {
+   "id": "T4",
+   "thesis": "Shareholder returns stay covered by free cash flow, so the buyback programme does not need new debt.",
+   "short": "Free cash flow covers buybacks without new debt",
+   "milestones": []
   }
  ],
  "kpis": [
@@ -114,14 +156,11 @@
    "unit": "mn"
   }
  },
+ "metrics_source": "Yahoo Finance",
  "fc": {
-  "matched": 26,
-  "total": 33,
+  "matched": 23,
+  "total": 27,
   "unmatched": [
-   {
-    "section": "Summary",
-    "text": "9.8%"
-   },
    {
     "section": "Guidance",
     "text": "€34"
@@ -133,14 +172,6 @@
    {
     "section": "Guidance",
     "text": "51"
-   },
-   {
-    "section": "Theses",
-    "text": "9.8%"
-   },
-   {
-    "section": "Theses",
-    "text": "50%"
    },
    {
     "section": "Theses",

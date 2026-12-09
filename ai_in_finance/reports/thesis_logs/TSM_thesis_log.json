@@ -92,5 +92,57 @@
         "current_status": "strengthened"
       }
     ]
+  },
+  {
+    "date": "2026-12-08",
+    "fyear": "2025",
+    "quarters": [
+      "Q1 FY2026",
+      "Q2 FY2026",
+      "Q3 FY2026"
+    ],
+    "report": "../reports/TSM_earnings_multi_claude-haiku-5.5\\TSM_multi_quarter_update.pdf",
+    "theses": [
+      {
+        "thesis": "T1: HPC demand keeps lifting TSMC's gross margin above its FY2024 level.",
+        "signpost": "FY2026 20-F (filed 2027) shows HPC above 58% of net revenue and gross margin at or above 59.9%.",
+        "statuses": {
+          "Q1 FY2026": "strengthened",
+          "Q2 FY2026": "strengthened",
+          "Q3 FY2026": "strengthened"
+        },
+        "current_status": "strengthened"
+      },
+      {
+        "thesis": "T2: Revenue growth stays near consensus, so the current price is supported by earnings growth rather than a re-rating.",
+        "signpost": "FY2026 20-F (filed 2027) reports revenue at or above the consensus of NT$5.59 trillion.",
+        "statuses": {
+          "Q1 FY2026": "intact",
+          "Q2 FY2026": "strengthened",
+          "Q3 FY2026": "strengthened"
+        },
+        "current_status": "strengthened"
+      },
+      {
+        "thesis": "T3: Customer concentration stays high, so the cycle of a few large customers remains the main earnings swing factor.",
+        "signpost": "The top-ten customer share in the FY2026 20-F (filed 2027) stays above 70%.",
+        "statuses": {
+          "Q1 FY2026": "intact",
+          "Q2 FY2026": "intact",
+          "Q3 FY2026": "intact"
+        },
+        "current_status": "intact"
+      },
+      {
+        "thesis": "T4: Operating cash flow funds the 2026 capex plan without taking on net debt.",
+        "signpost": "The FY2026 20-F (filed 2027) shows net cash still positive after the capex plan of US$52 to 56 billion and the dividend.",
+        "statuses": {
+          "Q1 FY2026": "intact",
+          "Q2 FY2026": "intact",
+          "Q3 FY2026": "intact"
+        },
+        "current_status": "intact"
+      }
+    ]
   }
 ]

@@ -5851,5 +5851,571 @@
   "id": "MA_earnings_2026-12-08_ee72d3",
   "pdf": "reports/archive/MA/MA_earnings_2026-12-08_ee72d3/MA_multi_quarter_update.pdf",
   "args": "reports/archive/MA/MA_earnings_2026-12-08_ee72d3/MA_multi_quarter_update_build_args.json"
+ },
+ {
+  "ticker": "SPGI",
+  "kind": "earnings",
+  "fy": "2025",
+  "date": "2026-12-08",
+  "fc_matched": 149,
+  "fc_total": 149,
+  "title": "Earnings Review bis Q3 FY2026",
+  "quarters": [
+   "Q1 FY2026",
+   "Q2 FY2026",
+   "Q3 FY2026"
+  ],
+  "headline": "Margins and Indices held up through Q3 FY2026, but buybacks above free cash flow keep the capital-return thesis weakened.",
+  "theses": [
+   {
+    "thesis": "T1: Indices asset-linked fees keep growing at mid-teens rates as ETF assets compound, so Indices remains the main earnings driver.",
+    "status": "intact",
+    "statuses": {
+     "Q1 FY2026": "strengthened",
+     "Q2 FY2026": "intact",
+     "Q3 FY2026": "intact"
+    },
+    "evidence": "Q1: asset-linked fees rose 18% to $339 million from $288 million, above the 10% signpost, so the status moved up. Q2 and Q3: the 10-Qs cite higher ETF and mutual fund AUM, but no fee growth rate was disclosed, so the status returns to intact until the FY2026 10-K confirms the full-year figure. No quarter shows ETF AUM falling."
+   },
+   {
+    "thesis": "T2: Shareholder payouts above free cash flow are not sustainable without disposal proceeds, so leverage keeps rising.",
+    "status": "weakened",
+    "statuses": {
+     "Q1 FY2026": "weakened",
+     "Q2 FY2026": "weakened",
+     "Q3 FY2026": "weakened"
+    },
+    "evidence": "Q1 buybacks were $1 billion with a 24.2% free cash flow margin, and management now targets 100% or more of adjusted free cash flow returned. In Q3 buybacks were $2.6 billion, more than $4 billion year to date, against a 2026 plan above $7 billion; net debt widened 8.1% year on year (derived: 11,024 / 10,194 - 1). Total debt of $13,465 million is 0.9% below the FY2025 $13,582 million (derived: 13,465 / 13,582 - 1), so the debt test is not yet breached, but payouts above free cash flow continue; the earlier thesis log showed intact, and this binding tracker status is weakened."
+   },
+   {
+    "thesis": "T3: The current valuation requires revenue growth to return to historical rates, which consensus does not yet forecast.",
+    "status": "weakened",
+    "statuses": {
+     "Q1 FY2026": "strengthened",
+     "Q2 FY2026": "weakened",
+     "Q3 FY2026": "weakened"
+    },
+    "evidence": "Q1 revenue growth of 10% cleared the 7% milestone. In Q2 FY2026 adjusted EPS guidance of $17.50 to $17.75 sat below the $17.94 signpost after the Mobility spin, so the status fell. In Q3 revenue growth of 6.8% was just below the 7% milestone, though raised full-year guidance of 7.4% to 8.4% and FY2026 consensus EPS of $17.94 (15 raises, 2 cuts over 30 days) support the case; the tracker keeps the status at weakened, while the earlier thesis log showed intact in Q1 and Q2 and strengthened in Q3. FY2027 consensus EPS is $20.12 against the $19.60 low end, but 12 analysts cut it in the last 30 days."
+   },
+   {
+    "thesis": "T4: Regulatory and legal costs will not erode the 42% operating margin, so the margin story holds despite supervision in Ratings, Indices and Energy.",
+    "status": "strengthened",
+    "statuses": {
+     "Q1 FY2026": "intact",
+     "Q2 FY2026": "strengthened",
+     "Q3 FY2026": "strengthened"
+    },
+    "evidence": "Q1 reported margin was 48.0% including a $175 million disposal gain, and 43.8% excluding it. Q2 margin excluding disposal gains was 43.4% (derived: (operating profit 1,812 - 11) / revenue 4,146), above the 40% signpost, with $79 million of disposition costs and $44 million of severance. Q3 margin excluding the $200 million gain was 47.7% (derived: (operating profit 1,956 - gain 200) / revenue 3,678), against 45.0% a year earlier. The filings do not separate supervision-related legal costs, so the test rests on the reported margin."
+   }
+  ],
+  "kpis": [],
+  "md5": "276883d606bc17fd77c5117e5ea83f24",
+  "id": "SPGI_earnings_2026-12-08_276883",
+  "pdf": "reports/archive/SPGI/SPGI_earnings_2026-12-08_276883/SPGI_multi_quarter_update.pdf",
+  "args": "reports/archive/SPGI/SPGI_earnings_2026-12-08_276883/SPGI_multi_quarter_update_build_args.json"
+ },
+ {
+  "ticker": "MA",
+  "kind": "annual",
+  "fy": "2025",
+  "date": "2026-12-08",
+  "fc_matched": 158,
+  "fc_total": 158,
+  "title": "Annual Report FY2025",
+  "headline": "Valuation is the main risk: the price needs about 14.3% revenue growth for ten years, close to recent history.",
+  "theses": [
+   {
+    "thesis": "Value-added services keep total growth near the rate the current price requires.",
+    "status": "baseline",
+    "evidence": "VAS revenue rose 22.9% (derived: 13,315 / 10,832 - 1) to $13,315 million; consensus revenue growth is 14.0% for FY2026."
+   },
+   {
+    "thesis": "Operating leverage persists: operating margin stays at or above the FY2025 level.",
+    "status": "baseline",
+    "evidence": "Operating margin reached 57.6% against 55.3% in 2024; general and administrative expenses rose 11% against revenue growth of 16.4%."
+   },
+   {
+    "thesis": "At the current price, consensus growth gives a return below the cost of capital, so the stock needs growth above consensus to earn its cost of capital.",
+    "status": "baseline",
+    "evidence": "Reverse DCF implied growth is 14.3%; the illustrative implied return on consensus is 6.7% against a 8.8% WACC."
+   },
+   {
+    "thesis": "Payment network growth stays near 10% despite rebates and regulatory pressure.",
+    "status": "baseline",
+    "evidence": "Payment network revenue rose 12.4% (derived: 19,476 / 17,335 - 1); rebates and incentives rose 16% to $20,522 million; the five largest customers supply 21% of net revenue."
+   }
+  ],
+  "filing_date": "2026-02-11",
+  "md5": "0d8006396b18f4b05322bb8d3f25f8af",
+  "id": "MA_annual_2026-12-08_0d8006",
+  "pdf": "reports/archive/MA/MA_annual_2026-12-08_0d8006/MA_2025_annual_report.pdf",
+  "args": "reports/archive/MA/MA_annual_2026-12-08_0d8006/MA_2025_annual_report_build_args.json"
+ },
+ {
+  "ticker": "TSM",
+  "kind": "annual",
+  "fy": "2025",
+  "date": "2026-12-08",
+  "fc_matched": 221,
+  "fc_total": 222,
+  "title": "Annual Report FY2025",
+  "headline": "The business case holds because margins are rising with HPC volume: gross margin reached 59.9%.",
+  "theses": [
+   {
+    "thesis": "HPC demand keeps lifting TSMC's gross margin above its FY2024 level.",
+    "status": "baseline",
+    "evidence": "HPC rose to 58% of 2025 net revenue from 51%; gross margin rose to 59.9% from 56.1%."
+   },
+   {
+    "thesis": "Revenue growth stays near consensus, so the current price is supported by earnings growth rather than a re-rating.",
+    "status": "baseline",
+    "evidence": "Reverse DCF implies 24.5% a year for ten years vs historical 18.9%; consensus growth is 46.7% for FY2026 and 38.1% for FY2027; implied return 10.9% vs WACC 11.2%."
+   },
+   {
+    "thesis": "Customer concentration stays high, so the cycle of a few large customers remains the main earnings swing factor.",
+    "status": "baseline",
+    "evidence": "The ten largest customers were approximately 78% of 2025 net revenue, up from 70% in 2023; the two largest were 36% in 2025 (derived: 19 + 17)."
+   },
+   {
+    "thesis": "Operating cash flow funds the 2026 capex plan without taking on net debt.",
+    "status": "baseline",
+    "evidence": "Operating cash flow was NT$2.27 trillion and free cash flow NT$992.4 billion in 2025; net cash was NT$2.06 trillion at year-end and NT$3.03 trillion at 2026-09-30, a date after the 20-F."
+   }
+  ],
+  "filing_date": "2026-04-16",
+  "md5": "468d021312788785934946d2b3a52f0d",
+  "id": "TSM_annual_2026-12-08_468d02",
+  "pdf": "reports/archive/TSM/TSM_annual_2026-12-08_468d02/TSM_2025_annual_report.pdf",
+  "args": "reports/archive/TSM/TSM_annual_2026-12-08_468d02/TSM_2025_annual_report_build_args.json"
+ },
+ {
+  "ticker": "TSM",
+  "kind": "earnings",
+  "fy": "2025",
+  "date": "2026-12-08",
+  "fc_matched": 167,
+  "fc_total": 181,
+  "title": "Earnings Review bis Q3 FY2026",
+  "quarters": [
+   "Q1 FY2026",
+   "Q2 FY2026",
+   "Q3 FY2026"
+  ],
+  "headline": "TSMC's Q1-Q3 FY2026 revenue growth accelerated and margins stayed above milestones, but margins eased in Q3; customer concentration stays untestable until the FY2026 20-F.",
+  "theses": [
+   {
+    "thesis": "T1: HPC demand keeps lifting TSMC's gross margin above its FY2024 level.",
+    "status": "strengthened",
+    "statuses": {
+     "Q1 FY2026": "strengthened",
+     "Q2 FY2026": "strengthened",
+     "Q3 FY2026": "strengthened"
+    },
+    "evidence": "Gross margin was 66.2% in Q1, 67.7% in Q2 and 66.4% in Q3 FY2026, all above the 59.9% milestone and above the year-ago 58.8%, 58.6% and 59.5%. Q3 is 6.5 points above the milestone (derived: 66.4 - 59.9), but the step-down from Q2 and the Q4 guide of 65-67% show margin is now flat rather than rising. The HPC share above 58% is not disclosed in the quarterly releases and remains open until the FY2026 20-F."
+   },
+   {
+    "thesis": "T2: Revenue growth stays near consensus, so the current price is supported by earnings growth rather than a re-rating.",
+    "status": "strengthened",
+    "statuses": {
+     "Q1 FY2026": "intact",
+     "Q2 FY2026": "strengthened",
+     "Q3 FY2026": "strengthened"
+    },
+    "evidence": "Revenue growth was 35.1% in Q1, 36.0% in Q2 and 50.9% in Q3, with net income growing faster than revenue each quarter. Nine-month revenue of NT$3,898,727 million (derived: 1,134,103 + 1,270,381 + 1,494,243) implies a Q4 of about NT$1,687,983 million to reach the FY2026 consensus of NT$5,586,709.9 million (derived: 5,586,709.9 - 3,898,727). That is close to the Q4 guide midpoint of NT$1,694,940 million (derived: (52.3 + 54.3) / 2 * 31.8 * 1000). FY2026 EPS consensus rose 3.6% over 90 days, so the invalidation condition is not met."
+   },
+   {
+    "thesis": "T3: Customer concentration stays high, so the cycle of a few large customers remains the main earnings swing factor.",
+    "status": "intact",
+    "statuses": {
+     "Q1 FY2026": "intact",
+     "Q2 FY2026": "intact",
+     "Q3 FY2026": "intact"
+    },
+    "evidence": "No quarterly release disclosed the top-ten customer share, so the 70% test cannot be run this year; the record keeps the status intact on operating margins of 58.1%, 60.3% and 58.7%, which are a proxy for large-customer volume rather than a concentration measure. The 2025 top-ten share of about 78% stands until the FY2026 20-F. I treat this thesis as unverified for FY2026 rather than confirmed."
+   },
+   {
+    "thesis": "T4: Operating cash flow funds the 2026 capex plan without taking on net debt.",
+    "status": "intact",
+    "statuses": {
+     "Q1 FY2026": "intact",
+     "Q2 FY2026": "intact",
+     "Q3 FY2026": "intact"
+    },
+    "evidence": "Net cash was NT$2,361,828 million in Q1, NT$2,532,487.9 million in Q2 and NT$3,028,664.4 million in Q3, against NT$2,063,485.4 million at year-end; Q3 is 46.8% above year-end (derived: 3,028,664.4 / 2,063,485.4 - 1) with trailing free cash flow of NT$1,457,584.3 million. The US$52-56 billion capex plan was reaffirmed in the Q4 FY2025 release and not updated in the three releases since, so the dividend and capex test waits for the FY2026 20-F."
+   }
+  ],
+  "kpis": [
+   {
+    "name": "Revenue",
+    "unit": "NT$ mn",
+    "values": {
+     "Q1 FY2026": 1134103,
+     "Q2 FY2026": 1270381,
+     "Q3 FY2026": 1494243
+    },
+    "good": "up"
+   },
+   {
+    "name": "Gross margin",
+    "unit": "%",
+    "values": {
+     "Q1 FY2026": 66.2,
+     "Q2 FY2026": 67.7,
+     "Q3 FY2026": 66.4
+    },
+    "good": "up"
+   },
+   {
+    "name": "Operating margin",
+    "unit": "%",
+    "values": {
+     "Q1 FY2026": 58.1,
+     "Q2 FY2026": 60.3,
+     "Q3 FY2026": 58.7
+    },
+    "good": "up"
+   }
+  ],
+  "md5": "2e59b6ee9c67e73319f189efc76a94ab",
+  "id": "TSM_earnings_2026-12-08_2e59b6",
+  "pdf": "reports/archive/TSM/TSM_earnings_2026-12-08_2e59b6/TSM_multi_quarter_update.pdf",
+  "args": "reports/archive/TSM/TSM_earnings_2026-12-08_2e59b6/TSM_multi_quarter_update_build_args.json"
+ },
+ {
+  "ticker": "ASML",
+  "kind": "annual",
+  "fy": "2025",
+  "date": "2026-12-08",
+  "fc_matched": 207,
+  "fc_total": 207,
+  "title": "Annual Report FY2025",
+  "headline": "Margin recovery looks durable: operating margin rose to 34.6% on EUV and service mix.",
+  "theses": [
+   {
+    "thesis": "Operating margin stays above 30% through 2026 because EUV and service mix offset lower unit volumes.",
+    "status": "baseline",
+    "evidence": "Operating margin rose to 34.6% from 31.9%, and service sales rose 26.2% to €8,193.0 million."
+   },
+   {
+    "thesis": "Consensus FY2026 revenue of €44.4 billion is too high, so the company's own guidance of €34–39 billion is the better guide.",
+    "status": "baseline",
+    "evidence": "Consensus sits above the top of the company's guidance range."
+   },
+   {
+    "thesis": "Customer concentration rises rather than falls, so revenue stays lumpy and tied to a few buyers.",
+    "status": "baseline",
+    "evidence": "The largest customer's share rose to 23.9% from 16.6%, and the top two made 38.0% of 2025 net sales."
+   },
+   {
+    "thesis": "Shareholder returns stay covered by free cash flow, so the buyback programme does not need new debt.",
+    "status": "baseline",
+    "evidence": "Buybacks of €5.95 billion and dividends of €2.55 billion absorbed 77.1% of free cash flow of €11.0 billion (derived: (5,950 + 2,550) / 11,027)."
+   }
+  ],
+  "filing_date": "2026-02-25",
+  "md5": "18f31ff13b5a718ffb15ac3c2dc427f3",
+  "id": "ASML_annual_2026-12-08_18f31f",
+  "pdf": "reports/archive/ASML/ASML_annual_2026-12-08_18f31f/ASML_2025_annual_report.pdf",
+  "args": "reports/archive/ASML/ASML_annual_2026-12-08_18f31f/ASML_2025_annual_report_build_args.json"
+ },
+ {
+  "ticker": "ASML",
+  "kind": "earnings",
+  "fy": "2025",
+  "date": "2026-12-08",
+  "fc_matched": 162,
+  "fc_total": 171,
+  "title": "Earnings Review bis Q3 FY2026",
+  "quarters": [
+   "Q1 FY2026",
+   "Q2 FY2026",
+   "Q3 FY2026"
+  ],
+  "headline": "Q1–Q3 FY2026: margins rose and FY2026 guidance moved to €44–45bn, breaking the thesis that guidance sits below €39bn; H1 cash flow was negative.",
+  "theses": [
+   {
+    "thesis": "T1: Operating margin stays above 30% through 2026 because EUV and service mix offset lower unit volumes.",
+    "status": "strengthened",
+    "statuses": {
+     "Q1 FY2026": "strengthened",
+     "Q2 FY2026": "intact",
+     "Q3 FY2026": "strengthened"
+    },
+    "evidence": "Q1 gross margin of 53.0% and Q3 gross margin of 57.5% (against 51.6% a year earlier) are above the 51% floor, and Q3 operating margin of 44.4% (Yahoo-derived) is well above 30%. Q2 was downgraded to intact on the H1 record: reported H1 gross margin of 50.9% and H1 operating margin of 33.8% (vs 38.1%) sit below the floor on an aggregate basis, with R&D up 40.0%. The quarterly Yahoo figures for Q1 and Q2 (53.0% and 54.0%) do not reconcile with a 50.9% H1 gross margin, so the invalidation test is open until the H1 interim report is checked."
+   },
+   {
+    "thesis": "T2: Consensus FY2026 revenue of €44.4 billion is too high, so the company's own guidance of €34–39 billion is the better guide.",
+    "status": "broken",
+    "statuses": {
+     "Q1 FY2026": "weakened",
+     "Q2 FY2026": "intact",
+     "Q3 FY2026": "broken"
+    },
+    "evidence": "Q1 raised FY2026 guidance to €36–40bn; the top end sits above €39bn, the level at which the invalidation condition applies, so I judged Q1 weakened (no Q1 record status was given). The Q2 record status of intact refers to the €34–39bn range and H1 growth of 17.2% and does not reflect the Q1 raise. The Q3 release guides FY2026 net sales to €44–45bn, implying 34.7% to 37.7% growth on FY2025 net sales of €32,667.3m (derived: 44,000 / 32,667.3 − 1 and 45,000 / 32,667.3 − 1), and consensus of €44,448.1m now matches that guidance, so T2 is broken on guidance until the FY2026 annual report."
+   },
+   {
+    "thesis": "T3: Customer concentration rises rather than falls, so revenue stays lumpy and tied to a few buyers.",
+    "status": "intact",
+    "statuses": {
+     "Q1 FY2026": "intact",
+     "Q2 FY2026": "intact",
+     "Q3 FY2026": "intact"
+    },
+    "evidence": "No top-two customer share was disclosed in any 2026 quarterly release, so the 38.0% figure from FY2025 remains the reference. New lithography system units were 67 in Q1, 86 in Q2 and 113 in Q3. The Q2 record reports H1 units of 170 against 153, but 67 plus 86 equals 153, so the H1 figure is inconsistent and must be checked. The FY2025 base also conflicts: the thesis book uses 327 units, while the Q4 release reports 300 new systems. Lumpiness persisted, with two High NA systems recognised in Q4 FY2025; the signpost cannot be assessed until the FY2026 annual report."
+   },
+   {
+    "thesis": "T4: Shareholder returns stay covered by free cash flow, so the buyback programme does not need new debt.",
+    "status": "intact",
+    "statuses": {
+     "Q1 FY2026": "weakened",
+     "Q2 FY2026": "weakened",
+     "Q3 FY2026": "intact"
+    },
+    "evidence": "In Q1 derived free cash flow was about −€2,604m, cash fell 37.1% to €8,376.3m, and buybacks were about €1.1bn; I judged this weakened because one negative quarter does not meet the invalidation test of a full year. In H1 operating cash flow was −€481.5m against +€1,287.4m a year earlier, and the dividend and buyback totals are not in the data, so Q2 stays weakened. In Q3 buybacks of €4.1bn were covered by derived free cash flow of about €11,346m (derived: 0.973 * 11,662), net cash rose to €10,772.1m from €2,423.5m a year earlier, and total debt fell to €1,963.0m from €4,390.9m at FY2025, so Q3 is intact. Full-year FY2026 coverage is not yet confirmed."
+   }
+  ],
+  "kpis": [
+   {
+    "name": "Net sales",
+    "unit": "EUR mn",
+    "values": {
+     "Q1 FY2026": 8767,
+     "Q2 FY2026": 9326,
+     "Q3 FY2026": 11662
+    },
+    "good": "up"
+   },
+   {
+    "name": "Gross margin",
+    "unit": "%",
+    "values": {
+     "Q1 FY2026": 53.0,
+     "Q2 FY2026": 54.0,
+     "Q3 FY2026": 57.5
+    },
+    "good": "up"
+   },
+   {
+    "name": "Operating margin (Yahoo-derived)",
+    "unit": "%",
+    "values": {
+     "Q1 FY2026": 36.0,
+     "Q2 FY2026": 37.1,
+     "Q3 FY2026": 44.4
+    },
+    "good": "up"
+   },
+   {
+    "name": "Installed Base Management sales",
+    "unit": "EUR mn",
+    "values": {
+     "Q1 FY2026": 2488,
+     "Q2 FY2026": 2762,
+     "Q3 FY2026": 3289
+    },
+    "good": "up"
+   },
+   {
+    "name": "New lithography systems sold",
+    "unit": "count",
+    "values": {
+     "Q1 FY2026": 67,
+     "Q2 FY2026": 86,
+     "Q3 FY2026": 113
+    },
+    "good": "up"
+   }
+  ],
+  "md5": "c2b5ac081e19db1b02a2adcd0a26337b",
+  "id": "ASML_earnings_2026-12-08_c2b5ac",
+  "pdf": "reports/archive/ASML/ASML_earnings_2026-12-08_c2b5ac/ASML_multi_quarter_update.pdf",
+  "args": "reports/archive/ASML/ASML_earnings_2026-12-08_c2b5ac/ASML_multi_quarter_update_build_args.json"
+ },
+ {
+  "ticker": "ASML",
+  "kind": "earnings",
+  "fy": "2025",
+  "date": "2026-12-08",
+  "fc_matched": 149,
+  "fc_total": 152,
+  "title": "Earnings Review bis Q3 FY2026",
+  "quarters": [
+   "Q1 FY2026",
+   "Q2 FY2026",
+   "Q3 FY2026"
+  ],
+  "headline": "Q1–Q3 FY2026: margins rose and FY2026 guidance moved to €44–45bn, breaking the thesis that guidance sits below €39bn; H1 cash flow was negative.",
+  "theses": [
+   {
+    "thesis": "T1: Operating margin stays above 30% through 2026 because EUV and service mix offset lower unit volumes.",
+    "status": "strengthened",
+    "statuses": {
+     "Q1 FY2026": "strengthened",
+     "Q2 FY2026": "intact",
+     "Q3 FY2026": "strengthened"
+    },
+    "evidence": "Q1 gross margin of 53.0% and Q3 gross margin of 57.5% (against 51.6% a year earlier) are above the 51% floor, and Q3 operating margin of 44.4% (Yahoo-derived) is well above 30%. Q2 was downgraded to intact on the H1 record: reported H1 gross margin of 50.9% and H1 operating margin of 33.8% (vs 38.1%) sit below the floor on an aggregate basis, with R&D up 40.0%. The quarterly Yahoo figures for Q1 and Q2 (53.0% and 54.0%) do not reconcile with a 50.9% H1 gross margin, so the invalidation test stays open until the H1 interim report is checked."
+   },
+   {
+    "thesis": "T2: Consensus FY2026 revenue of €44.4 billion is too high, so the company's own guidance of €34–39 billion is the better guide.",
+    "status": "broken",
+    "statuses": {
+     "Q1 FY2026": "weakened",
+     "Q2 FY2026": "intact",
+     "Q3 FY2026": "broken"
+    },
+    "evidence": "Q1 raised FY2026 guidance to €36–40bn; the top end sits above €39bn, the level at which the invalidation condition applies, so I judged Q1 weakened (no Q1 record status for this thesis was given). The Q2 record status of intact refers to the €34–39bn range and H1 growth of 17.2% and does not reflect the Q1 raise. The Q3 release guides FY2026 net sales to €44–45bn, and consensus of €44,448.1m now matches that guidance, so T2 is broken on guidance until the FY2026 annual report confirms it."
+   },
+   {
+    "thesis": "T3: Customer concentration rises rather than falls, so revenue stays lumpy and tied to a few buyers.",
+    "status": "intact",
+    "statuses": {
+     "Q1 FY2026": "intact",
+     "Q2 FY2026": "intact",
+     "Q3 FY2026": "intact"
+    },
+    "evidence": "No top-two customer share was disclosed in any 2026 quarterly release, so the 38.0% figure from FY2025 remains the reference. New lithography system units were 67 in Q1, 86 in Q2 and 113 in Q3. The Q2 record reports H1 units of 170 against 153, but 67 plus 86 equals 153, so the H1 figure is inconsistent and must be checked. The FY2025 base also conflicts: the thesis book uses 327 units, while the Q4 release reports 300 new systems. Lumpiness persisted, with two High NA systems recognised in Q4 FY2025; the signpost cannot be assessed until the FY2026 annual report."
+   },
+   {
+    "thesis": "T4: Shareholder returns stay covered by free cash flow, so the buyback programme does not need new debt.",
+    "status": "intact",
+    "statuses": {
+     "Q1 FY2026": "weakened",
+     "Q2 FY2026": "weakened",
+     "Q3 FY2026": "intact"
+    },
+    "evidence": "In Q1 Yahoo shows a free cash flow margin of −29.7%, cash fell to €8,376.3m from €13,321.9m at FY2025 year-end, and about €1.1bn of buybacks was made. I judged this weakened because one negative quarter does not meet the invalidation test of a full year. In H1 operating cash flow was −€481.5m against +€1,287.4m a year earlier, and dividend and buyback totals are not in the provided data, so Q2 stays weakened. In Q3 buybacks of €4.1bn were made, Yahoo shows a free cash flow margin of 97.3%, net cash rose to €10,772.1m from €2,423.5m a year earlier, and total debt fell to €1,963.0m from €4,390.9m at FY2025, so Q3 is intact. Full-year FY2026 coverage is not yet confirmed."
+   }
+  ],
+  "kpis": [
+   {
+    "name": "Net sales",
+    "unit": "EUR mn",
+    "values": {
+     "Q1 FY2026": 8767,
+     "Q2 FY2026": 9326,
+     "Q3 FY2026": 11662
+    },
+    "good": "up"
+   },
+   {
+    "name": "Gross margin",
+    "unit": "%",
+    "values": {
+     "Q1 FY2026": 53.0,
+     "Q2 FY2026": 54.0,
+     "Q3 FY2026": 57.5
+    },
+    "good": "up"
+   },
+   {
+    "name": "Operating margin (Yahoo-derived)",
+    "unit": "%",
+    "values": {
+     "Q1 FY2026": 36.0,
+     "Q2 FY2026": 37.1,
+     "Q3 FY2026": 44.4
+    },
+    "good": "up"
+   },
+   {
+    "name": "Installed Base Management sales",
+    "unit": "EUR mn",
+    "values": {
+     "Q1 FY2026": 2488,
+     "Q2 FY2026": 2762,
+     "Q3 FY2026": 3289
+    },
+    "good": "up"
+   },
+   {
+    "name": "New lithography systems sold",
+    "unit": "count",
+    "values": {
+     "Q1 FY2026": 67,
+     "Q2 FY2026": 86,
+     "Q3 FY2026": 113
+    },
+    "good": "up"
+   }
+  ],
+  "md5": "85f5edf46abe01d7021a2a1051e5e141",
+  "id": "ASML_earnings_2026-12-08_85f5ed",
+  "pdf": "reports/archive/ASML/ASML_earnings_2026-12-08_85f5ed/ASML_multi_quarter_update.pdf",
+  "args": "reports/archive/ASML/ASML_earnings_2026-12-08_85f5ed/ASML_multi_quarter_update_build_args.json"
+ },
+ {
+  "ticker": "FICO",
+  "kind": "annual",
+  "fy": "2026",
+  "date": "2026-12-08",
+  "fc_matched": 191,
+  "fc_total": 191,
+  "title": "Annual Report FY2026",
+  "headline": "Buybacks of $3.05 billion outran free cash flow of $1.03 billion, so borrowing, not operations, funded the share count cut.",
+  "theses": [
+   {
+    "thesis": "Scores keeps its high segment margin as mortgage volume and pricing hold, so group operating income keeps compounding.",
+    "status": "baseline",
+    "evidence": "Scores segment operating income was $1,489.9 million at a 90% margin, up from 88%, on revenue of $1,652.2 million. Group operating income rose 36.9% to $1.27 billion."
+   },
+   {
+    "thesis": "Software shifts to FICO Platform, so the segment's recurring base grows faster than its legacy licences decline.",
+    "status": "baseline",
+    "evidence": "Platform ARR was $452.6 million, 53% of $850.9 million software ARR; platform dollar-based net retention was 156% against 82% for non-platform products. Non-platform ARR fell 18% year over year."
+   },
+   {
+    "thesis": "The current share price needs growth well above consensus, so the case fails unless estimates move up.",
+    "status": "baseline",
+    "evidence": "Reverse DCF implies 9.6% revenue growth a year for ten years, against 18.8% historical three-year CAGR. Consensus growth is 2.2% for FY2027. Implied return 8.9% is below the 11.6% WACC."
+   },
+   {
+    "thesis": "Cash generation can fund the buyback and the debt, so leverage stays manageable.",
+    "status": "baseline",
+    "evidence": "Free cash flow was $1.03 billion against share repurchases of $3.05 billion; total debt rose to $5.28 billion and net debt is $5.06 billion. The current ratio is 0.99x, and $337.5 million of term loan principal falls due within twelve months."
+   }
+  ],
+  "filing_date": "2026-11-06",
+  "md5": "15d9c069e08359e5eb0f0722e29e0407",
+  "id": "FICO_annual_2026-12-08_15d9c0",
+  "pdf": "reports/archive/FICO/FICO_annual_2026-12-08_15d9c0/FICO_2026_annual_report.pdf",
+  "args": "reports/archive/FICO/FICO_annual_2026-12-08_15d9c0/FICO_2026_annual_report_build_args.json"
+ },
+ {
+  "ticker": "FICO",
+  "kind": "annual",
+  "fy": "2026",
+  "date": "2026-12-09",
+  "fc_matched": 147,
+  "fc_total": 147,
+  "title": "Annual Report FY2026",
+  "headline": "Platform growth should carry the valuation: Platform ARR is 53% of software ARR, with 156% net retention.",
+  "theses": [
+   {
+    "thesis": "Platform ARR keeps compounding fast enough to offset the Software margin decline and the slowing Scores growth.",
+    "status": "baseline",
+    "evidence": "Platform ARR was 452.6 million, 53% of software ARR, with 156% dollar-based net retention. Software segment margin fell to 28% from 30%."
+   },
+   {
+    "thesis": "Scores profitability holds through the mortgage policy shift, including FHA acceptance of VantageScore from January 1, 2027.",
+    "status": "baseline",
+    "evidence": "Scores segment margin was 90% and segment revenue rose 41% in fiscal 2026. VantageScore acceptance expanded from lender choice to all lenders in September 2026."
+   },
+   {
+    "thesis": "Free cash flow covers buybacks and debt service, so the leverage added in fiscal 2026 does not constrain the business.",
+    "status": "baseline",
+    "evidence": "Free cash flow was $1.03 billion against $3.05 billion of buybacks, with total debt of $5.28 billion and a current ratio of 0.99x."
+   },
+   {
+    "thesis": "The current price is justified only if growth stays well above consensus, so estimate cuts are the main risk to the case.",
+    "status": "baseline",
+    "evidence": "The reverse DCF implies 9.5% revenue growth a year for ten years, against 2.2% FY2027 consensus, and a 9.0% implied return against an 11.6% WACC. Current-year EPS consensus fell 16.4% over 90 days."
+   }
+  ],
+  "filing_date": "2026-11-06",
+  "md5": "f9bc1418740a977ada91029ea84d4f4b",
+  "id": "FICO_annual_2026-12-09_f9bc14",
+  "pdf": "reports/archive/FICO/FICO_annual_2026-12-09_f9bc14/FICO_2026_annual_report.pdf",
+  "args": "reports/archive/FICO/FICO_annual_2026-12-09_f9bc14/FICO_2026_annual_report_build_args.json"
  }
 ]

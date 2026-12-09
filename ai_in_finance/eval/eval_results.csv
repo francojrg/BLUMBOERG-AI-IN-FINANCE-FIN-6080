@@ -1,0 +1,38 @@
+report,type,company,model,claims,matched,match_rate,name_issues,self_correct,build_round,match_rate_round1,money_rate,pct_rate,success,seconds,cost_usd,tool_calls,tool_errors,build_attempts,prompt_tokens,completion_tokens
+reports/AMZN_2025_claude-haiku-5.5/AMZN_2025_annual_report_factcheck.json,agent (notebook),AMZN,claude-haiku-5.5,194,177,0.912,0,True,2,0.912,1.0,0.835,,,,,,,,
+reports/AMZN_2025_claude-haiku-5.5_eval/AMZN_2025_annual_report_factcheck.json,agent (eval run),AMZN,anthropic/claude-haiku-5.5,153,153,1.0,0,True,2,0.906,1.0,1.0,True,235.3,0.0367,20,4,3,563102,71912
+reports/AMZN_2025_claude-haiku-5.5_eval_nosc/AMZN_2025_annual_report_factcheck.json,agent (eval run),AMZN,anthropic/claude-haiku-5.5,180,164,0.911,0,False,1,,1.0,0.825,True,269.2,0.0502,19,4,2,553212,83707
+reports/AMZN_earnings_multi_claude-haiku-5.5/AMZN_multi_quarter_update_factcheck.json,agent (notebook),AMZN,multi_claude-haiku-5.5,154,154,1.0,0,,2,0.95,1.0,1.0,,,,,,,,
+reports/GOOG_2025_claude-haiku-5.5/GOOG_2025_annual_report_factcheck.json,agent (notebook),GOOG,claude-haiku-5.5,210,202,0.962,0,True,2,0.962,0.977,0.933,,,,,,,,
+reports/GOOG_2025_claude-haiku-5.5_eval/GOOG_2025_annual_report_factcheck.json,agent (eval run),GOOG,anthropic/claude-haiku-5.5,208,207,0.995,0,True,2,0.952,1.0,0.988,True,300.4,0.0531,17,1,3,541619,93098
+reports/GOOG_2025_claude-haiku-5.5_eval_nosc/GOOG_2025_annual_report_factcheck.json,agent (eval run),GOOG,anthropic/claude-haiku-5.5,185,175,0.946,1,False,1,,1.0,0.907,True,257.6,0.0448,16,1,2,505810,84204
+reports/GOOG_earnings_multi_claude-haiku-5.5/GOOG_multi_quarter_update_factcheck.json,agent (notebook),GOOG,multi_claude-haiku-5.5,168,168,1.0,0,,2,0.921,1.0,1.0,,,,,,,,
+reports/MA_2025_claude-haiku-5.5/MA_2025_annual_report_factcheck.json,agent (notebook),MA,claude-haiku-5.5,175,175,1.0,0,True,2,0.965,1.0,1.0,,,,,,,,
+reports/MA_2025_claude-haiku-5.5_eval/MA_2025_annual_report_factcheck.json,agent (eval run),MA,anthropic/claude-haiku-5.5,157,157,1.0,0,True,2,0.981,1.0,1.0,True,260.3,0.0706,17,1,3,580080,81266
+reports/MA_2025_claude-haiku-5.5_eval_nosc/MA_2025_annual_report_factcheck.json,agent (eval run),MA,anthropic/claude-haiku-5.5,151,143,0.947,0,False,1,,1.0,0.931,True,184.9,0.033,16,1,2,551806,65001
+reports/MA_earnings_multi_claude-haiku-5.5/MA_multi_quarter_update_factcheck.json,agent (notebook),MA,multi_claude-haiku-5.5,166,166,1.0,0,,2,0.988,1.0,1.0,,,,,,,,
+reports/MSFT_2026_claude-haiku-5.5_pipeline/MSFT_2026_annual_report_factcheck.json,agent (notebook),MSFT,claude-haiku-5.5_pipeline,208,197,0.947,0,True,2,0.928,0.961,0.946,,,,,,,,
+reports/MSFT_earnings_multi_claude-haiku-5.5/MSFT_multi_quarter_update_factcheck.json,agent (notebook),MSFT,multi_claude-haiku-5.5,123,123,1.0,0,,2,0.984,1.0,1.0,,,,,,,,
+reports/RBRK_2025_claude-haiku-5.5/RBRK_2025_annual_report_factcheck.json,agent (notebook),RBRK,claude-haiku-5.5,151,146,0.967,0,True,2,0.953,1.0,0.944,,,,,,,,
+reports/RBRK_2026_claude-haiku-5.5_eval/RBRK_2026_annual_report_factcheck.json,agent (eval run),RBRK,anthropic/claude-haiku-5.5,163,163,1.0,0,True,2,0.963,1.0,1.0,True,328.6,0.108,17,1,3,579379,66764
+reports/RBRK_2026_claude-haiku-5.5_eval_nosc/RBRK_2026_annual_report_factcheck.json,agent (eval run),RBRK,anthropic/claude-haiku-5.5,165,162,0.982,0,False,2,0.982,1.0,0.959,True,365.6,0.1283,18,2,4,1168462,92283
+reports/RBRK_2026_claude-haiku-5.5_pipeline/RBRK_2026_annual_report_factcheck.json,agent (notebook),RBRK,claude-haiku-5.5_pipeline,199,193,0.97,0,True,2,0.965,1.0,0.938,,,,,,,,
+reports/RBRK_earnings_claude-haiku-5.5/RBRK_earnings_update_factcheck.json,agent (notebook),RBRK,claude-haiku-5.5,124,119,0.96,0,,2,0.951,0.839,1.0,,,,,,,,
+reports/RBRK_earnings_multi_claude-haiku-5.5/RBRK_multi_quarter_update_factcheck.json,agent (notebook),RBRK,multi_claude-haiku-5.5,125,125,1.0,0,,2,0.938,1.0,1.0,,,,,,,,
+reports/RKLB_2025_claude-haiku-5.5/RKLB_2025_annual_report_factcheck.json,agent (notebook),RKLB,claude-haiku-5.5,141,139,0.986,0,,,,0.968,1.0,,,,,,,,
+reports/RKLB_2025_claude-haiku-5.5_eval/RKLB_2025_annual_report_factcheck.json,agent (eval run),RKLB,anthropic/claude-haiku-5.5,141,141,1.0,0,True,2,0.972,1.0,1.0,True,229.5,0.0458,17,1,3,533972,61214
+reports/RKLB_2025_claude-haiku-5.5_eval_nosc/RKLB_2025_annual_report_factcheck.json,agent (eval run),RKLB,anthropic/claude-haiku-5.5,164,161,0.982,0,False,1,,0.956,1.0,True,222.1,0.0665,15,1,2,694815,59906
+reports/RKLB_earnings_multi_claude-haiku-5.5/RKLB_multi_quarter_update_factcheck.json,agent (notebook),RKLB,multi_claude-haiku-5.5,133,131,0.985,0,,2,0.939,0.988,0.973,,,,,,,,
+reports/TMO_2025_claude-haiku-5.5_pipeline/TMO_2025_annual_report_factcheck.json,agent (notebook),TMO,claude-haiku-5.5_pipeline,215,214,0.995,0,True,2,0.977,1.0,1.0,,,,,,,,
+reports/TMO_earnings_multi_claude-haiku-5.5/TMO_multi_quarter_update_factcheck.json,agent (notebook),TMO,multi_claude-haiku-5.5,181,181,1.0,0,,2,0.94,1.0,1.0,,,,,,,,
+reports/baseline/AMZN_2025_claude-haiku-5.5_plain_factcheck.json,baseline,AMZN,-,36,29,0.806,0,,,,0.824,0.786,,,,,,,,
+reports/baseline/GOOG_2025_claude-haiku-5.5_plain_factcheck.json,baseline,GOOG,-,54,35,0.648,0,,,,0.476,0.76,,,,,,,,
+reports/baseline/MA_2025_claude-haiku-5.5_plain_factcheck.json,baseline,MA,-,37,29,0.784,0,,,,0.6,0.875,,,,,,,,
+reports/brief_claude-haiku-5.5/brief_2026-11-24_factcheck.json,agent (notebook),brief,claude-haiku-5.5,86,75,0.872,0,,,,0.5,1.0,,,,,,,,
+reports/news_claude-haiku-5.5/news_2026-11-22_news_digest_factcheck.json,agent (notebook),news,claude-haiku-5.5,56,55,0.982,0,,,,0.923,1.0,,,,,,,,
+reports/news_claude-haiku-5.5/news_2026-11-24_news_digest_factcheck.json,agent (notebook),news,claude-haiku-5.5,70,70,1.0,0,,,,1.0,1.0,,,,,,,,
+reports/portfolio_SC_claude-haiku-5.5/SC_portfolio_review_factcheck.json,agent (notebook),portfolio,claude-haiku-5.5,168,168,1.0,0,,,,,1.0,,,,,,,,
+reports/portfolio_app_claude-haiku-5.5/app_portfolio_review_factcheck.json,agent (notebook),portfolio,claude-haiku-5.5,122,122,1.0,0,,,,,1.0,,,,,,,,
+reports/portfolio_pipeline_sample_claude-haiku-5.5/pipeline_sample_portfolio_review_factcheck.json,agent (notebook),portfolio,sample_claude-haiku-5.5,124,123,0.992,0,,,,,0.99,,,,,,,,
+reports/portfolio_sample_claude-haiku-5.5/sample_portfolio_review_factcheck.json,agent (notebook),portfolio,claude-haiku-5.5,112,112,1.0,0,,,,,1.0,,,,,,,,
+reports/portfolio_tr_claude-haiku-5.5/tr_portfolio_review_factcheck.json,agent (notebook),portfolio,claude-haiku-5.5,143,143,1.0,0,,,,,1.0,,,,,,,,

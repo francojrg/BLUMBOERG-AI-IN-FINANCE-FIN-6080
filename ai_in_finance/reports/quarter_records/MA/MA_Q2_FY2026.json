@@ -5,96 +5,94 @@
  "release_date": "2026-07-30",
  "fyear": "2025",
  "book_fy": "2025",
- "created": "2026-12-08T12:56",
+ "created": "2026-12-08T20:29",
  "model": "anthropic/claude-haiku-5.5",
- "cost": 0.0061997,
- "headline": "Q2 2026 revenue rose 14% and operating margin reached 60.2%, but payouts outran free cash flow and FCF margin missed the 40% milestone.",
- "summary": "Q2 2026 net revenue rose 14% to $9,277M (12% currency-neutral). Value-added services grew 20% and payment network net revenue grew 10%. GAAP operating margin was 60.2% versus 58.7%, though G&A pushed operating expenses up 10%. GAAP diluted EPS was $4.97, up 22%. Q2 buybacks of $4.9B plus $771M in dividends exceeded derived quarterly free cash flow of about $3.3B (35.5% margin x $9,277M, Yahoo-computed). H1 payouts of $10.4B also exceeded H1 operating cash flow of $6.8B.",
- "guidance": "no guidance change",
+ "cost": 0.0031328,
+ "headline": "Q2 2026 beat: revenue +14% reported, margins up; VAS growth below 20% and rebate growth warrant watching.",
+ "summary": "Q2 2026 net revenue rose 14% reported (12% currency-neutral) to 9,277 USD m. Payment network revenue grew 10% (8% currency-neutral) while rebates and incentives rose 22%. VAS grew 20% reported and 18% currency-neutral, below the 20% signpost. GAAP operating margin was 60.2% (58.7% a year earlier) and adjusted 61.1% (59.9%). Adjusted diluted EPS was 5.04 vs 4.15. Gross margin of 79.0% comes from Yahoo Finance computed metrics, not the release. The computed operating margin of 61.7% does not reconcile to the reported 60.2% GAAP figure, so I used the reported figure. No consensus data was supplied, so T3 is unverified.",
+ "guidance": "No guidance change.",
  "narrative": [
-  "Management described Q2 results as above expectations, driven by growth in the payment network and value-added services.",
-  "New partnerships in Mexico and the UAE and the Agentic Payment capability were highlighted as growth drivers.",
-  "Higher general and administrative expenses drove the opex increase, and a restructuring charge was taken in Q1 to fund reinvestment.",
-  "Capital return continued, with 9.8 million shares repurchased for $4.9B and $771M in dividends paid in Q2."
+  "Revenue growth was above expectations, driven by the payment network and value-added services.",
+  "New partnerships in Mexico and the UAE and the market-first Agentic Payment capability are presented as growth opportunities.",
+  "Payment network rebates and incentives rose 22%, driven by key drivers and new and renewed deals.",
+  "The restructuring action is intended to free savings for reinvestment in long-term growth.",
+  "The company repurchased 9.8 million shares for $4.9 billion and paid $771 million in dividends in the quarter."
  ],
- "risks": [
-  "Litigation charges of $82M in Q2 relate to ATM surcharge complaints and merchant class litigation, and regulatory exposure to interchange and surcharging remains.",
-  "Payment network rebates and incentives rose 22%, which could pressure payment network revenue growth over time.",
-  "Shareholder payouts are running ahead of operating cash flow while new debt was issued, which narrows the buffer behind T3."
- ],
+ "risks": [],
  "theses": [
   {
    "id": "T1",
-   "status": "intact",
-   "evidence": "Revenue growth was 14%, exactly at the 14% milestone, and VAS growth was 20% as reported, meeting the 20% threshold. Currency-neutral VAS growth was 18%, so the margin of safety is thin."
-  },
-  {
-   "id": "T2",
-   "status": "strengthened",
-   "evidence": "GAAP operating margin was 60.2% versus the 55.3% signpost, leaving about 4.9 points of headroom. The Yahoo-computed 61.7% does not match the reported 60.2%, so the reported figure is used. Tax rate fell to 20.0%, so the test was not stressed by higher tax."
-  },
-  {
-   "id": "T3",
    "status": "weakened",
-   "evidence": "Yahoo-computed FCF margin of 35.5% is below the 40% milestone, and H1 payouts of $10.4B exceeded H1 operating cash flow of $6.8B. A $5.0B debt offering was completed in June. Total debt growth versus FCF growth cannot be verified from the inputs. If Q1 also missed the 40% margin, this should move to broken."
-  },
-  {
-   "id": "T4",
-   "status": "intact",
-   "evidence": "No FY2026E consensus EPS figure was provided, so the $20.06 signpost cannot be checked. Reported H1 adjusted diluted EPS was $9.64, up 22%, but this does not test the forward consensus."
+   "evidence": ""
   }
  ],
  "thesis_texts": [
   {
    "id": "T1",
-   "thesis": "Revenue growth stays in the mid-teens because value-added services keep growing faster than the payment network.",
-   "short": "Revenue growth in mid-teens on services outgrowth",
+   "thesis": "Value-added services keep total growth near the rate the current price requires.",
+   "short": "VAS keeps total growth near price-implied rate",
    "milestones": [
     {
      "kpi": "Revenue growth y/y",
-     "measure": "level",
+     "measure": "yoy",
      "op": ">=",
-     "threshold": 14.0,
+     "threshold": 10.0,
      "unit": "%",
-     "text": "Revenue growth y/y at or above 14% each quarter in 2026; VAS growth >= 20% in each quarter"
+     "text": "Revenue growth >= 10% YoY, consistent with VAS growth >= 20% currency-neutral in the FY202"
     }
    ]
   },
   {
    "id": "T2",
-   "thesis": "Operating margin holds above 55% even with higher G&A costs and a higher tax rate.",
-   "short": "Operating margin stays above 55% despite cost pressure",
+   "thesis": "Operating leverage persists: operating margin stays at or above the FY2025 level.",
+   "short": "Operating margin holds at or above FY2025 level",
    "milestones": [
     {
-     "kpi": "Operating margin",
+     "kpi": "GAAP operating margin",
      "measure": "level",
      "op": ">=",
-     "threshold": 55.3,
+     "threshold": 57.6,
      "unit": "%",
-     "text": "Operating margin at or above 55.3% (2024 level) in each 2026 quarterly report"
+     "text": "GAAP operating margin >= 57.6%, matching the FY2026 annual report signpost"
+    },
+    {
+     "kpi": "Adjusted operating margin",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 57.6,
+     "unit": "%",
+     "text": "Adjusted operating margin >= 57.6%, confirming operating leverage is not eroded by adjustm"
     }
    ]
   },
   {
    "id": "T3",
-   "thesis": "Free cash flow keeps covering shareholder payouts while debt stays manageable.",
-   "short": "Free cash flow keeps covering payouts and debt",
-   "milestones": [
-    {
-     "kpi": "Free cash flow margin",
-     "measure": "level",
-     "op": ">=",
-     "threshold": 40.0,
-     "unit": "%",
-     "text": "Free cash flow margin at or above 40% each quarter, keeping TTM free cash flow above share"
-    }
-   ]
+   "thesis": "At the current price, consensus growth gives a return below the cost of capital, so the stock needs growth above consensus to earn its cost of capital.",
+   "short": "Growth must beat consensus to earn cost of capital",
+   "milestones": []
   },
   {
    "id": "T4",
-   "thesis": "Consensus earnings estimates keep rising, which supports the valuation.",
-   "short": "Rising consensus earnings support the valuation",
-   "milestones": []
+   "thesis": "Payment network growth stays near 10% despite rebates and regulatory pressure.",
+   "short": "Network growth resists rebates and regulatory pressure",
+   "milestones": [
+    {
+     "kpi": "Revenue growth y/y",
+     "measure": "yoy",
+     "op": ">=",
+     "threshold": 10.0,
+     "unit": "%",
+     "text": "Revenue growth >= 10% YoY, supporting payment network growth >= 10% in the FY2026 annual r"
+    },
+    {
+     "kpi": "Gross margin",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 75.0,
+     "unit": "%",
+     "text": "Gross margin >= 75%, showing rebates are not compressing network economics"
+    }
+   ]
   }
  ],
  "kpis": [
@@ -108,10 +106,37 @@
    "source": "release"
   },
   {
+   "name": "Gross margin",
+   "unit": "%",
+   "value": 79.0,
+   "prior": null,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "release"
+  },
+  {
    "name": "Operating margin",
    "unit": "%",
    "value": 60.2,
    "prior": 58.7,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "release"
+  },
+  {
+   "name": "GAAP operating margin",
+   "unit": "%",
+   "value": 60.2,
+   "prior": 58.7,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "release"
+  },
+  {
+   "name": "Adjusted operating margin",
+   "unit": "%",
+   "value": 61.1,
+   "prior": 59.9,
    "good_direction": "up",
    "verified": "yes",
    "source": "release"
@@ -186,34 +211,9 @@
  },
  "metrics_source": "Yahoo Finance",
  "fc": {
-  "matched": 34,
-  "total": 40,
-  "unmatched": [
-   {
-    "section": "Summary",
-    "text": "$10.4B"
-   },
-   {
-    "section": "Theses",
-    "text": "$10.4B"
-   },
-   {
-    "section": "Theses",
-    "text": "$20.06"
-   },
-   {
-    "section": "Theses",
-    "text": "55.3%"
-   },
-   {
-    "section": "Theses",
-    "text": "40%"
-   },
-   {
-    "section": "Theses",
-    "text": "40%"
-   }
-  ]
+  "matched": 21,
+  "total": 21,
+  "unmatched": []
  },
  "sources": {
   "release": "https://www.sec.gov/Archives/edgar/data/1141391/000114139126000081/ma06302026-exx991xearnings.htm",

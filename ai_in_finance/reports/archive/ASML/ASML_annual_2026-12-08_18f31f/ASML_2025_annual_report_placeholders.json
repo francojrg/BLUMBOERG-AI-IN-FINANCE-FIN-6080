@@ -1,0 +1,531 @@
+{
+  "mode": "placeholders v2",
+  "ticker": "ASML",
+  "stamp": "2026-12-08 21:22",
+  "facts": 383,
+  "filled": [
+    "revenue.growth.FY2025",
+    "revenue.FY2025",
+    "operating_margin.FY2025",
+    "fcf.FY2025",
+    "market.price",
+    "rdcf.implied_growth",
+    "rdcf.hist_cagr3",
+    "cons.revenue_growth.FY2026",
+    "cons.revenue_growth.FY2027",
+    "irr.irr",
+    "rdcf.wacc",
+    "revenue.FY2025",
+    "revenue.growth.FY2025",
+    "revenue.growth.FY2024",
+    "rd.FY2025",
+    "rd_to_revenue.FY2025",
+    "cons.revenue.FY2026",
+    "market.price",
+    "revenue.growth.FY2025",
+    "cost_of_revenue.growth.FY2025",
+    "gross_margin.FY2025",
+    "gross_margin.FY2024",
+    "operating_income.growth.FY2025",
+    "operating_margin.FY2025",
+    "operating_margin.FY2024",
+    "operating_income.growth.FY2024",
+    "net_income.growth.FY2025",
+    "net_income.FY2025",
+    "net_margin.FY2025",
+    "net_margin.FY2024",
+    "tax_rate.FY2025",
+    "tax_rate.FY2024",
+    "cons.revenue.FY2026",
+    "cons.revenue_growth.FY2026",
+    "current_ratio.FY2025",
+    "current_ratio.FY2024",
+    "quality.altman_z",
+    "quality.piotroski",
+    "liq.net_cash.FY2025",
+    "liq.net_cash.LQ",
+    "rdcf.implied_growth",
+    "rdcf.hist_cagr3",
+    "irr.irr",
+    "rdcf.wacc",
+    "peer.ASML.revenue_growth.FY2025",
+    "peer.AMAT.revenue_growth.FY2025",
+    "peer.LRCX.revenue_growth.FY2025",
+    "peer.KLAC.revenue_growth.FY2025",
+    "peer.ASML.gross_margin.FY2025",
+    "peer.AMAT.gross_margin.FY2025",
+    "peer.LRCX.gross_margin.FY2025",
+    "peer.KLAC.gross_margin.FY2025",
+    "peer.ASML.ebitda_margin.FY2025",
+    "peer.AMAT.ebitda_margin.FY2025",
+    "peer.LRCX.ebitda_margin.FY2025",
+    "peer.KLAC.ebitda_margin.FY2025",
+    "peer.ASML.roic.FY2025",
+    "peer.KLAC.roic.FY2025",
+    "peer.LRCX.roic.FY2025",
+    "peer.AMAT.roic.FY2025",
+    "peer.ASML.ev_ebitda.FY2025",
+    "peer.AMAT.ev_ebitda.FY2025",
+    "peer.LRCX.ev_ebitda.FY2025",
+    "peer.KLAC.ev_ebitda.FY2025",
+    "peer.ASML.fcf.FY2025",
+    "peer.AMAT.fcf.FY2025",
+    "peer.KLAC.fcf.FY2025",
+    "peer.ASML.revenue_growth.FY2024",
+    "operating_margin.FY2025",
+    "rdcf.implied_growth",
+    "rdcf.hist_cagr3",
+    "irr.irr",
+    "rdcf.wacc",
+    "operating_margin.FY2025",
+    "operating_margin.FY2024",
+    "cons.revenue.FY2026",
+    "buybacks.FY2025",
+    "dividends.FY2025",
+    "fcf.FY2025",
+    "total_debt.FY2025"
+  ],
+  "alias": [],
+  "unknown": [],
+  "typed_with_id": [],
+  "year_notes": [],
+  "filled_n": 80,
+  "typed_with_id_n": 0,
+  "unknown_n": 0,
+  "rejections": 0,
+  "share_by_placeholder": 1.0,
+  "unknown_filled_as_na": false,
+  "provenance": [
+    {
+      "id": "revenue.growth.FY2025",
+      "inserted": "15.6%",
+      "meaning": "Revenue growth vs prior year, FY2025",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 3
+    },
+    {
+      "id": "revenue.FY2025",
+      "inserted": "€32.7 billion",
+      "meaning": "Revenue, FY2025",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 2
+    },
+    {
+      "id": "operating_margin.FY2025",
+      "inserted": "34.6%",
+      "meaning": "Operating margin, FY2025",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 4
+    },
+    {
+      "id": "fcf.FY2025",
+      "inserted": "€11.0 billion",
+      "meaning": "Free cash flow, FY2025",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 2
+    },
+    {
+      "id": "market.price",
+      "inserted": "$1,335.57",
+      "meaning": "Current share price",
+      "source": "[3] Yahoo Finance quote, retrieved 2026-12-08",
+      "times": 2
+    },
+    {
+      "id": "rdcf.implied_growth",
+      "inserted": "21.8%",
+      "meaning": "Revenue growth per year implied by the current enterprise value (10 years)",
+      "source": "Own calculation (reverse DCF) from Yahoo Finance data [2][3]",
+      "times": 3
+    },
+    {
+      "id": "rdcf.hist_cagr3",
+      "inserted": "15.6%",
+      "meaning": "Historical 3-year revenue CAGR",
+      "source": "Own calculation (reverse DCF) from Yahoo Finance data [2][3]",
+      "times": 3
+    },
+    {
+      "id": "cons.revenue_growth.FY2026",
+      "inserted": "36.1%",
+      "meaning": "Consensus revenue growth FY2026E",
+      "source": "[3] Yahoo Finance consensus, retrieved 2026-12-08",
+      "times": 2
+    },
+    {
+      "id": "cons.revenue_growth.FY2027",
+      "inserted": "29.7%",
+      "meaning": "Consensus revenue growth FY2027E",
+      "source": "[3] Yahoo Finance consensus, retrieved 2026-12-08",
+      "times": 1
+    },
+    {
+      "id": "irr.irr",
+      "inserted": "10.5%",
+      "meaning": "Implied return (IRR) on the consensus path",
+      "source": "Own calculation (reverse DCF) from Yahoo Finance data [2][3]",
+      "times": 3
+    },
+    {
+      "id": "rdcf.wacc",
+      "inserted": "11.8%",
+      "meaning": "WACC used in the reverse DCF",
+      "source": "Own calculation (reverse DCF) from Yahoo Finance data [2][3]",
+      "times": 3
+    },
+    {
+      "id": "revenue.growth.FY2024",
+      "inserted": "2.6%",
+      "meaning": "Revenue growth vs prior year, FY2024",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 1
+    },
+    {
+      "id": "rd.FY2025",
+      "inserted": "€4.70 billion",
+      "meaning": "R&D expense, FY2025",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 1
+    },
+    {
+      "id": "rd_to_revenue.FY2025",
+      "inserted": "14.4%",
+      "meaning": "R&D to revenue, FY2025",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 1
+    },
+    {
+      "id": "cons.revenue.FY2026",
+      "inserted": "€44.4 billion",
+      "meaning": "Consensus revenue FY2026E",
+      "source": "[3] Yahoo Finance consensus, retrieved 2026-12-08",
+      "times": 3
+    },
+    {
+      "id": "cost_of_revenue.growth.FY2025",
+      "inserted": "11.9%",
+      "meaning": "Cost of revenue growth vs prior year, FY2025",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 1
+    },
+    {
+      "id": "gross_margin.FY2025",
+      "inserted": "52.8%",
+      "meaning": "Gross margin, FY2025",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 1
+    },
+    {
+      "id": "gross_margin.FY2024",
+      "inserted": "51.3%",
+      "meaning": "Gross margin, FY2024",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 1
+    },
+    {
+      "id": "operating_income.growth.FY2025",
+      "inserted": "25.3%",
+      "meaning": "Operating income growth vs prior year, FY2025",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 1
+    },
+    {
+      "id": "operating_margin.FY2024",
+      "inserted": "31.9%",
+      "meaning": "Operating margin, FY2024",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 2
+    },
+    {
+      "id": "operating_income.growth.FY2024",
+      "inserted": "0.2%",
+      "meaning": "Operating income growth vs prior year, FY2024",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 1
+    },
+    {
+      "id": "net_income.growth.FY2025",
+      "inserted": "26.9%",
+      "meaning": "Net income growth vs prior year, FY2025",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 1
+    },
+    {
+      "id": "net_income.FY2025",
+      "inserted": "€9.61 billion",
+      "meaning": "Net income, FY2025",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 1
+    },
+    {
+      "id": "net_margin.FY2025",
+      "inserted": "29.4%",
+      "meaning": "Net margin, FY2025",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 1
+    },
+    {
+      "id": "net_margin.FY2024",
+      "inserted": "26.8%",
+      "meaning": "Net margin, FY2024",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 1
+    },
+    {
+      "id": "tax_rate.FY2025",
+      "inserted": "17.7%",
+      "meaning": "Effective tax rate, FY2025",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 1
+    },
+    {
+      "id": "tax_rate.FY2024",
+      "inserted": "18.6%",
+      "meaning": "Effective tax rate, FY2024",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 1
+    },
+    {
+      "id": "current_ratio.FY2025",
+      "inserted": "1.26x",
+      "meaning": "Current ratio, FY2025",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 1
+    },
+    {
+      "id": "current_ratio.FY2024",
+      "inserted": "1.53x",
+      "meaning": "Current ratio, FY2024",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 1
+    },
+    {
+      "id": "quality.altman_z",
+      "inserted": "11.21",
+      "meaning": "Altman Z-Score",
+      "source": "Own calculation from Yahoo Finance statements [2]",
+      "times": 1
+    },
+    {
+      "id": "quality.piotroski",
+      "inserted": "8",
+      "meaning": "Piotroski F-Score (of 9 available criteria)",
+      "source": "Own calculation from Yahoo Finance statements [2]",
+      "times": 1
+    },
+    {
+      "id": "liq.net_cash.FY2025",
+      "inserted": "€8.93 billion",
+      "meaning": "Net cash (cash less total debt), FY2025 (10-K)",
+      "source": "[2] Yahoo Finance balance sheet and cash flow, FY2025 (10-K)",
+      "times": 1
+    },
+    {
+      "id": "liq.net_cash.LQ",
+      "inserted": "€10.8 billion",
+      "meaning": "Net cash (cash less total debt), Latest quarter (2026-09-30), LQ",
+      "source": "[2] Yahoo Finance balance sheet and cash flow, Latest quarter (2026-09-30)",
+      "times": 1
+    },
+    {
+      "id": "peer.ASML.revenue_growth.FY2025",
+      "inserted": "15.6%",
+      "meaning": "ASML Holding N.V.: Revenue Growth, FY2025",
+      "source": "[4] Yahoo Finance, peer metrics",
+      "times": 1
+    },
+    {
+      "id": "peer.AMAT.revenue_growth.FY2025",
+      "inserted": "4.4%",
+      "meaning": "Applied Materials, Inc.: Revenue Growth, FY2025",
+      "source": "[4] Yahoo Finance, peer metrics",
+      "times": 1
+    },
+    {
+      "id": "peer.LRCX.revenue_growth.FY2025",
+      "inserted": "23.7%",
+      "meaning": "Lam Research Corporation: Revenue Growth, FY2025",
+      "source": "[4] Yahoo Finance, peer metrics",
+      "times": 1
+    },
+    {
+      "id": "peer.KLAC.revenue_growth.FY2025",
+      "inserted": "23.9%",
+      "meaning": "KLA Corporation: Revenue Growth, FY2025",
+      "source": "[4] Yahoo Finance, peer metrics",
+      "times": 1
+    },
+    {
+      "id": "peer.ASML.gross_margin.FY2025",
+      "inserted": "52.8%",
+      "meaning": "ASML Holding N.V.: Gross Margin, FY2025",
+      "source": "[4] Yahoo Finance, peer metrics",
+      "times": 1
+    },
+    {
+      "id": "peer.AMAT.gross_margin.FY2025",
+      "inserted": "48.7%",
+      "meaning": "Applied Materials, Inc.: Gross Margin, FY2025",
+      "source": "[4] Yahoo Finance, peer metrics",
+      "times": 1
+    },
+    {
+      "id": "peer.LRCX.gross_margin.FY2025",
+      "inserted": "48.7%",
+      "meaning": "Lam Research Corporation: Gross Margin, FY2025",
+      "source": "[4] Yahoo Finance, peer metrics",
+      "times": 1
+    },
+    {
+      "id": "peer.KLAC.gross_margin.FY2025",
+      "inserted": "60.9%",
+      "meaning": "KLA Corporation: Gross Margin, FY2025",
+      "source": "[4] Yahoo Finance, peer metrics",
+      "times": 1
+    },
+    {
+      "id": "peer.ASML.ebitda_margin.FY2025",
+      "inserted": "38.4%",
+      "meaning": "ASML Holding N.V.: EBITDA Margin, FY2025",
+      "source": "[4] Yahoo Finance, peer metrics",
+      "times": 1
+    },
+    {
+      "id": "peer.AMAT.ebitda_margin.FY2025",
+      "inserted": "35.8%",
+      "meaning": "Applied Materials, Inc.: EBITDA Margin, FY2025",
+      "source": "[4] Yahoo Finance, peer metrics",
+      "times": 1
+    },
+    {
+      "id": "peer.LRCX.ebitda_margin.FY2025",
+      "inserted": "35.5%",
+      "meaning": "Lam Research Corporation: EBITDA Margin, FY2025",
+      "source": "[4] Yahoo Finance, peer metrics",
+      "times": 1
+    },
+    {
+      "id": "peer.KLAC.ebitda_margin.FY2025",
+      "inserted": "45.9%",
+      "meaning": "KLA Corporation: EBITDA Margin, FY2025",
+      "source": "[4] Yahoo Finance, peer metrics",
+      "times": 1
+    },
+    {
+      "id": "peer.ASML.roic.FY2025",
+      "inserted": "39.5%",
+      "meaning": "ASML Holding N.V.: ROIC, FY2025",
+      "source": "[4] Yahoo Finance, peer metrics",
+      "times": 1
+    },
+    {
+      "id": "peer.KLAC.roic.FY2025",
+      "inserted": "40.9%",
+      "meaning": "KLA Corporation: ROIC, FY2025",
+      "source": "[4] Yahoo Finance, peer metrics",
+      "times": 1
+    },
+    {
+      "id": "peer.LRCX.roic.FY2025",
+      "inserted": "38.5%",
+      "meaning": "Lam Research Corporation: ROIC, FY2025",
+      "source": "[4] Yahoo Finance, peer metrics",
+      "times": 1
+    },
+    {
+      "id": "peer.AMAT.roic.FY2025",
+      "inserted": "26.7%",
+      "meaning": "Applied Materials, Inc.: ROIC, FY2025",
+      "source": "[4] Yahoo Finance, peer metrics",
+      "times": 1
+    },
+    {
+      "id": "peer.ASML.ev_ebitda.FY2025",
+      "inserted": "27.29x",
+      "meaning": "ASML Holding N.V.: EV/EBITDA, FY2025",
+      "source": "[4] Yahoo Finance, peer metrics",
+      "times": 1
+    },
+    {
+      "id": "peer.AMAT.ev_ebitda.FY2025",
+      "inserted": "18.18x",
+      "meaning": "Applied Materials, Inc.: EV/EBITDA, FY2025",
+      "source": "[4] Yahoo Finance, peer metrics",
+      "times": 1
+    },
+    {
+      "id": "peer.LRCX.ev_ebitda.FY2025",
+      "inserted": "18.57x",
+      "meaning": "Lam Research Corporation: EV/EBITDA, FY2025",
+      "source": "[4] Yahoo Finance, peer metrics",
+      "times": 1
+    },
+    {
+      "id": "peer.KLAC.ev_ebitda.FY2025",
+      "inserted": "21.90x",
+      "meaning": "KLA Corporation: EV/EBITDA, FY2025",
+      "source": "[4] Yahoo Finance, peer metrics",
+      "times": 1
+    },
+    {
+      "id": "peer.ASML.fcf.FY2025",
+      "inserted": "€11.0 billion",
+      "meaning": "ASML Holding N.V.: FCF, FY2025",
+      "source": "[4] Yahoo Finance, peer metrics",
+      "times": 1
+    },
+    {
+      "id": "peer.AMAT.fcf.FY2025",
+      "inserted": "$5.70 billion",
+      "meaning": "Applied Materials, Inc.: FCF, FY2025",
+      "source": "[4] Yahoo Finance, peer metrics",
+      "times": 1
+    },
+    {
+      "id": "peer.KLAC.fcf.FY2025",
+      "inserted": "$3.75 billion",
+      "meaning": "KLA Corporation: FCF, FY2025",
+      "source": "[4] Yahoo Finance, peer metrics",
+      "times": 1
+    },
+    {
+      "id": "peer.ASML.revenue_growth.FY2024",
+      "inserted": "2.6%",
+      "meaning": "ASML Holding N.V.: Revenue Growth, FY2024",
+      "source": "[4] Yahoo Finance, peer metrics",
+      "times": 1
+    },
+    {
+      "id": "buybacks.FY2025",
+      "inserted": "€5.95 billion",
+      "meaning": "Share repurchases, FY2025",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 1
+    },
+    {
+      "id": "dividends.FY2025",
+      "inserted": "€2.55 billion",
+      "meaning": "Dividends paid, FY2025",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 1
+    },
+    {
+      "id": "total_debt.FY2025",
+      "inserted": "€4.39 billion",
+      "meaning": "Total debt, FY2025",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 1
+    }
+  ],
+  "by_family": {
+    "statements": 32,
+    "market": 2,
+    "rdcf": 9,
+    "cons": 6,
+    "irr": 3,
+    "quality": 2,
+    "liq": 2,
+    "peer": 24
+  },
+  "typed_rejections": 1
+}

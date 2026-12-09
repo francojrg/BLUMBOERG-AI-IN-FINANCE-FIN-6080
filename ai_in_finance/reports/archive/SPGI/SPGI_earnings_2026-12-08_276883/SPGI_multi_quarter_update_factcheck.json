@@ -1,0 +1,3335 @@
+{
+  "context_kinds": [
+    "pct",
+    "plain",
+    "multiple"
+  ],
+  "context_matched": 138,
+  "context_match_rate": 0.926,
+  "number_only": [
+    {
+      "kind": "pct",
+      "text": "31.5%",
+      "value": 31.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...was 24.2% in Q1, below the 30% milestone, then 33.8% in Q2 and 31.5% in Q3, against 25.8% a year earlier  . Q3 free...",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "31.5%",
+        "snippet": "...margin: FY2025 35.6%; Q1 FY2026 24.2% (year-ago n/a, n/a); Q2 FY2026 33.8% (year-ago n/a, n/a); Q3 FY2026 31.5% (year-ago 25.8%, better); trend improving"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "25.8%",
+      "value": 25.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...below the 30% milestone, then 33.8% in Q2 and 31.5% in Q3, against 25.8% a year earlier  . Q3 free cash flow is roughly...",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "25.8%",
+        "snippet": "...35.6%; Q1 FY2026 24.2% (year-ago n/a, n/a); Q2 FY2026 33.8% (year-ago n/a, n/a); Q3 FY2026 31.5% (year-ago 25.8%, better); trend improving"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "8.1%",
+      "value": 8.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...was (11,024) at Q3 against (10,194) a year earlier, a widening of 8.1% (derived: 11,024 / 10,194 - 1)  . The share...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "8.0%",
+        "snippet": "...revenue growth of 6.3% to 8.3% , while still expecting organic constant currency revenue growth of 6.0% to 8.0%, and adjusted diluted EPS in the range of $19.40 to $19.65. Other GAAP guidance to be provided upon..."
+      },
+      "has_formula": true
+    },
+    {
+      "kind": "plain",
+      "text": "1,159",
+      "value": 1159.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...in Q3, against 25.8% a year earlier  . Q3 free cash flow is roughly 1,159 (derived: 31.5% * 3,678), while Q3 buybacks were...",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "1,157,000,000 USD"
+      },
+      "has_formula": true
+    },
+    {
+      "kind": "plain",
+      "text": "3,678",
+      "value": 3678.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...earlier  . Q3 free cash flow is roughly 1,159 (derived: 31.5% * 3,678), while Q3 buybacks were $2.6 billion  . Net...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "3.678 billion",
+        "snippet": "...To exclude the impact of Mobility, the Company reported on a pro forma basis that revenue increased 11% to $3.678 billion, operating profit increased 21% to $1.757 billion, and net income increased 22% to $1.205 billion, with..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "11,024",
+      "value": 11024.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...at Q3 against (10,194) a year earlier, a widening of 8.1% (derived: 11,024 / 10,194 - 1)  . The share count fell to 289.9...",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "11,024.0)",
+        "snippet": "...(11,781.0); Q1 FY2026 (11,966.0) (year-ago n/a, n/a); Q2 FY2026 (11,488.0) (year-ago n/a, n/a); Q3 FY2026 (11,024.0) (year-ago (10,194.0), worse); trend improving"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "10,194",
+      "value": 10194.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...(10,194) a year earlier, a widening of 8.1% (derived: 11,024 / 10,194 - 1)  . The share count fell to 289.9 million...",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "10,194.0)",
+        "snippet": "...(11,966.0) (year-ago n/a, n/a); Q2 FY2026 (11,488.0) (year-ago n/a, n/a); Q3 FY2026 (11,024.0) (year-ago (10,194.0), worse); trend improving"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "8.1%",
+      "value": 8.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...to date, against a 2026 plan above $7 billion  ; net debt widened 8.1% year on year (derived: 11,024 / 10,194 - 1)  ....",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "8.0%",
+        "snippet": "...revenue growth of 6.3% to 8.3% , while still expecting organic constant currency revenue growth of 6.0% to 8.0%, and adjusted diluted EPS in the range of $19.40 to $19.65. Other GAAP guidance to be provided upon..."
+      },
+      "has_formula": true
+    },
+    {
+      "kind": "pct",
+      "text": "0.9%",
+      "value": 0.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...(derived: 11,024 / 10,194 - 1)  . Total debt of $13,465 million is 0.9% below the FY2025 $13,582 million (derived:...",
+      "section": "Thesis check",
+      "source": "[3] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "0.8%",
+        "snippet": "- Quarter ending 2025-12-31: EPS $4.30 vs estimate $4.34 (surprise -0.8%)"
+      },
+      "has_formula": true
+    },
+    {
+      "kind": "plain",
+      "text": "10",
+      "value": 10.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "..., above the 10% signpost, so the status moved up. Q2 and Q3: the 10-Qs cite higher ETF and mutual fund AUM  , but no...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "10",
+        "snippet": "Operating profit margin expansion 10 to 35 bps"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "4,146",
+      "value": 4146.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...gains was 43.4% (derived: (operating profit 1,812 - 11) / revenue 4,146)  , above the 40% signpost, with $79 million of...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "4.146 billion",
+        "snippet": "The Company reported second-quarter 2026 GAAP revenue of $4.146 billion, an increase of 10% compared to the second quarter of 2025. Second quarter GAAP operating profit increased..."
+      }
+    }
+  ],
+  "total_claims": 149,
+  "matched": 149,
+  "match_rate": 1.0,
+  "by_kind": {
+    "money": {
+      "total": 54,
+      "matched": 54,
+      "context_matched": 54
+    },
+    "pct": {
+      "total": 58,
+      "matched": 58,
+      "context_matched": 53
+    },
+    "plain": {
+      "total": 36,
+      "matched": 36,
+      "context_matched": 30
+    },
+    "multiple": {
+      "total": 1,
+      "matched": 1,
+      "context_matched": 1
+    }
+  },
+  "by_source": {
+    "[1] Earnings releases": 80,
+    "[2] Forms 10-Q": 18,
+    "[3] Yahoo Finance": 51,
+    "[4] Annual report and thesis log": 0
+  },
+  "derivations": [
+    {
+      "claim": "1,159",
+      "formula": "31.5% * 3,678",
+      "computed": 1158.57,
+      "ok": true,
+      "note": "",
+      "section": "Results and drivers",
+      "inputs_found": true
+    },
+    {
+      "claim": "8.1%",
+      "formula": "11,024 / 10,194 - 1",
+      "computed": 8.14,
+      "ok": true,
+      "note": "",
+      "section": "Results and drivers",
+      "inputs_found": true
+    },
+    {
+      "claim": "8.1%",
+      "formula": "11,024 / 10,194 - 1",
+      "computed": 8.14,
+      "ok": true,
+      "note": "",
+      "section": "Thesis check",
+      "inputs_found": true
+    },
+    {
+      "claim": "0.9%",
+      "formula": "13,465 / 13,582 - 1",
+      "computed": 0.86,
+      "ok": true,
+      "note": "",
+      "section": "Thesis check",
+      "inputs_found": true
+    },
+    {
+      "claim": "43.4%",
+      "formula": "(operating profit 1,812 - 11) / revenue 4,146",
+      "computed": 43.44,
+      "ok": true,
+      "note": "",
+      "section": "Thesis check",
+      "inputs_found": true
+    },
+    {
+      "claim": "47.7%",
+      "formula": "(operating profit 1,956 - gain 200) / revenue 3,678",
+      "computed": 47.74,
+      "ok": true,
+      "note": "",
+      "section": "Thesis check",
+      "inputs_found": true
+    }
+  ],
+  "derived_summary": {
+    "formulas": 6,
+    "correct": 6,
+    "wrong": 0,
+    "unreadable": 0,
+    "inputs_missing": 0,
+    "accepted_by_formula": 0,
+    "unsourced_without_formula": 0
+  },
+  "unmatched": [],
+  "name_issues": [],
+  "claims": [
+    {
+      "kind": "money",
+      "text": "$3,678 million",
+      "value": 3678.0,
+      "unit": "million",
+      "money_mn": 3678.0,
+      "decimals": 0,
+      "context": "...10.4% in Q1 and 10.4% in Q2, then 6.8% in Q3  . Q3 revenue was $3,678 million, up 7%, and adjusted diluted EPS rose 9% to...",
+      "section": "Summary",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "3.678 billion",
+        "snippet": "...To exclude the impact of Mobility, the Company reported on a pro forma basis that revenue increased 11% to $3.678 billion, operating profit increased 21% to $1.757 billion, and net income increased 22% to $1.205 billion, with..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$4.58",
+      "value": 4.58,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...was $3,678 million, up 7%, and adjusted diluted EPS rose 9% to $4.58  . Full-year revenue growth guidance was raised...",
+      "section": "Summary",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "4.58",
+        "snippet": "...the third quarter increased 4% to $1.337 billion and adjusted diluted earnings per share increased 9% to $4.58. Higher GAAP net income was driven by growth in operating profit, including the benefit from a gain on..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$2.6 billion",
+      "value": 2.6,
+      "unit": "billion",
+      "money_mn": 2600.0,
+      "decimals": 1,
+      "context": ".... Shareholder payouts still exceed free cash flow: Q3 buybacks were $2.6 billion, the 2026 buyback plan is more than $7 billion...",
+      "section": "Summary",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "2.6 billion",
+        "snippet": "• In the third quarter, the Company executed $2.6 billion in share repurchases, and has repurchased more than $4 billion in shares year-to-date. The Company continues..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$7 billion",
+      "value": 7.0,
+      "unit": "billion",
+      "money_mn": 7000.0,
+      "decimals": 0,
+      "context": "...Q3 buybacks were $2.6 billion, the 2026 buyback plan is more than $7 billion  , and trailing free cash flow is $5,270 million...",
+      "section": "Summary",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "7 billion",
+        "snippet": "...and has repurchased $1.5 billion in shares year-to-date. The Company now expects to repurchase more than $7 billion in shares in total in 2026."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$5,270 million",
+      "value": 5270.0,
+      "unit": "million",
+      "money_mn": 5270.0,
+      "decimals": 0,
+      "context": "...plan is more than $7 billion  , and trailing free cash flow is $5,270 million  . Thesis T2 (payouts above free cash flow)...",
+      "section": "Summary",
+      "source": "[3] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "5,270.0 million",
+        "snippet": "...investments $2,441.0 million, total debt $13,465.0 million, net cash -$11,024.0 million, TTM free cash flow $5,270.0 million, cash runway at that burn self-funded, current ratio 0.7x, shares outstanding 289.9 million, change in share..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$17.94",
+      "value": 17.94,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...Q3, after the post-spin EPS guidance reset. FY2026 consensus EPS of $17.94 is unchanged over 30 days, with 15 analysts...",
+      "section": "Summary",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "17.95",
+        "snippet": "$17.70 to $17.95"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "10.4%",
+      "value": 10.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...FY2026 (quarter ended 30 September 2026), S&P Global grew revenue 10.4% in Q1 and 10.4% in Q2, then 6.8% in Q3  . Q3...",
+      "section": "Summary",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": "10.4%",
+        "snippet": "- Revenue growth y/y: FY2025 7.9%; Q1 FY2026 10.4% (year-ago 8.2%, better); Q2 FY2026 10.4% (year-ago 5.8%, better); Q3 FY2026 6.8% (year-ago -3.7%, better);..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "10.4%",
+      "value": 10.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...ended 30 September 2026), S&P Global grew revenue 10.4% in Q1 and 10.4% in Q2, then 6.8% in Q3  . Q3 revenue was $3,678...",
+      "section": "Summary",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": "10.4%",
+        "snippet": "- Revenue growth y/y: FY2025 7.9%; Q1 FY2026 10.4% (year-ago 8.2%, better); Q2 FY2026 10.4% (year-ago 5.8%, better); Q3 FY2026 6.8% (year-ago -3.7%, better);..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "6.8%",
+      "value": 6.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...2026), S&P Global grew revenue 10.4% in Q1 and 10.4% in Q2, then 6.8% in Q3  . Q3 revenue was $3,678 million, up 7%,...",
+      "section": "Summary",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": "6.8%",
+        "snippet": "- FY2027E: revenue $15,686.7 million (range $15,498.4 million to $15,870.1 million, 21 analysts), growth +6.8%; EPS $20.12 (range $19.60 to $20.78); forward P/E 23.6x; EV/Sales 9.8x"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "7%",
+      "value": 7.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...10.4% in Q2, then 6.8% in Q3  . Q3 revenue was $3,678 million, up 7%, and adjusted diluted EPS rose 9% to $4.58  ....",
+      "section": "Summary",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "revenue",
+          "adjusted"
+        ],
+        "hl": "7.4%",
+        "snippet": "Revenue growth 7.4% to 8.4%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "9%",
+      "value": 9.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...Q3 revenue was $3,678 million, up 7%, and adjusted diluted EPS rose 9% to $4.58  . Full-year revenue growth guidance...",
+      "section": "Summary",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "adjusted",
+          "pershare"
+        ],
+        "hl": "9%",
+        "snippet": "...for the third quarter increased 4% to $1.337 billion and adjusted diluted earnings per share increased 9% to $4.58. Higher GAAP net income was driven by growth in operating profit, including the benefit from a gain..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "7.4%",
+      "value": 7.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...rose 9% to $4.58  . Full-year revenue growth guidance was raised to 7.4% to 8.4%  . Shareholder payouts still exceed free...",
+      "section": "Summary",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "guidance",
+          "revenue"
+        ],
+        "hl": "7.4%",
+        "snippet": "• 2026 guidance calls for revenue growth of 7.4% to 8.4%, and organic constant currency growth of 7.5% to 8.5%."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "8.4%",
+      "value": 8.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...to $4.58  . Full-year revenue growth guidance was raised to 7.4% to 8.4%  . Shareholder payouts still exceed free cash...",
+      "section": "Summary",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "guidance",
+          "revenue"
+        ],
+        "hl": "8.4%",
+        "snippet": "• 2026 guidance calls for revenue growth of 7.4% to 8.4%, and organic constant currency growth of 7.5% to 8.5%."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "30",
+      "value": 30.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...guidance reset. FY2026 consensus EPS of $17.94 is unchanged over 30 days, with 15 analysts raising and 2 cutting  ....",
+      "section": "Summary",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "cutting",
+          "raising",
+          "consensu",
+          "analyst",
+          "days",
+          "pershare"
+        ],
+        "hl": "30",
+        "snippet": "...today, $17.94 30 days ago, $17.88 90 days ago, change vs 90 days ago +0.4%; analysts raising/cutting in last 30 days: 15/2"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "15",
+      "value": 15.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...FY2026 consensus EPS of $17.94 is unchanged over 30 days, with 15 analysts raising and 2 cutting  . Thesis T1...",
+      "section": "Summary",
+      "source": "[2] Forms 10-Q",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "cutting",
+          "raising",
+          "consensu",
+          "analyst",
+          "days",
+          "pershare"
+        ],
+        "hl": "15",
+        "snippet": "...30 days ago, $17.88 90 days ago, change vs 90 days ago +0.4%; analysts raising/cutting in last 30 days: 15/2"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "2",
+      "value": 2.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...of $17.94 is unchanged over 30 days, with 15 analysts raising and 2 cutting  . Thesis T1 (Indices fees) is intact or...",
+      "section": "Summary",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "cutting",
+          "raising",
+          "analyst",
+          "days"
+        ],
+        "hl": "2",
+        "snippet": "...30 days ago, $17.88 90 days ago, change vs 90 days ago +0.4%; analysts raising/cutting in last 30 days: 15/2 - EPS consensus next fiscal year: $20.12 today, $20.18 30 days ago, $20.21 90 days ago, change vs 90 days ago..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$3,678 million",
+      "value": 3678.0,
+      "unit": "million",
+      "money_mn": 3678.0,
+      "decimals": 0,
+      "context": "...Revenue grew 10.4% in Q1 and 10.4% in Q2 but 6.8% in Q3, to $3,678 million from $3,443 million  . Management credited...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "3.678 billion",
+        "snippet": "...To exclude the impact of Mobility, the Company reported on a pro forma basis that revenue increased 11% to $3.678 billion, operating profit increased 21% to $1.757 billion, and net income increased 22% to $1.205 billion, with..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$3,443 million",
+      "value": 3443.0,
+      "unit": "million",
+      "money_mn": 3443.0,
+      "decimals": 0,
+      "context": "...10.4% in Q1 and 10.4% in Q2 but 6.8% in Q3, to $3,678 million from $3,443 million  . Management credited Indices and Market...",
+      "section": "Results and drivers",
+      "source": "[2] Forms 10-Q",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Forms 10-Q",
+        "origin": null,
+        "hl": "3,443",
+        "snippet": "Revenue $ 3,678 $ 3,443 7% $ 11,074 $ 10,117 9%"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$4.69",
+      "value": 4.69,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...does not quantify this. GAAP diluted EPS rose in each quarter ($4.69, $4.12 and $4.25 in Q1 to Q3)  , but partly on...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "4.69",
+        "snippet": "...GAAP net income increased 28% to $1.395 billion and GAAP diluted earnings per share increased 32% to $4.69. Adjusted net income for the first quarter increased 10% to $1.479 billion and adjusted diluted earnings per..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$4.12",
+      "value": 4.12,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...not quantify this. GAAP diluted EPS rose in each quarter ($4.69, $4.12 and $4.25 in Q1 to Q3)  , but partly on disposal...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "4.12",
+        "snippet": "...GAAP net income increased 14% to $1.217 billion and GAAP diluted earnings per share increased 18% to $4.12. To exclude the impact of Mobility, the Company reported on a pro forma basis that revenue increased 11% to..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$4.25",
+      "value": 4.25,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...this. GAAP diluted EPS rose in each quarter ($4.69, $4.12 and $4.25 in Q1 to Q3)  , but partly on disposal gains of...",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "4.25",
+        "snippet": "...EPS: FY2025 n/a; Q1 FY2026 4.69 (year-ago 3.54, better); Q2 FY2026 4.12 (year-ago 3.50, better); Q3 FY2026 4.25 (year-ago 3.86, better); trend deteriorating"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$175 million",
+      "value": 175.0,
+      "unit": "million",
+      "money_mn": 175.0,
+      "decimals": 0,
+      "context": "...$4.12 and $4.25 in Q1 to Q3)  , but partly on disposal gains of $175 million in Q1 and $200 million in Q3  . Adjusted diluted...",
+      "section": "Results and drivers",
+      "source": "[2] Forms 10-Q",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Forms 10-Q",
+        "origin": null,
+        "hl": "175 million",
+        "snippet": "2 2026 includes gain on dispositions of $175 million, disposition-related costs of $40 million, acquisition-related costs of $11 million, lease impairments of $5..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$200 million",
+      "value": 200.0,
+      "unit": "million",
+      "money_mn": 200.0,
+      "decimals": 0,
+      "context": "...Q1 to Q3)  , but partly on disposal gains of $175 million in Q1 and $200 million in Q3  . Adjusted diluted EPS grew 14% in Q1,...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "200",
+        "snippet": "• Pro forma operating margin increased 410 basis points and adjusted operating margin increased 200 basis points, driving 26% growth in pro forma diluted EPS and 23% growth in adjusted diluted EPS,..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$4.87",
+      "value": 4.87,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...14% in Q1, 23% in Q2 and 9% in Q3  . Yahoo reports a Q2 actual of $4.87 against a $5.02 estimate, a surprise of -2.9%...",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "4.87",
+        "snippet": "- Quarter ending 2026-06-30: EPS $4.87 vs estimate $5.02 (surprise -2.9%)"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$5.02",
+      "value": 5.02,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...in Q2 and 9% in Q3  . Yahoo reports a Q2 actual of $4.87 against a $5.02 estimate, a surprise of -2.9%  .  Margins and...",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "5.02",
+        "snippet": "- Quarter ending 2026-06-30: EPS $4.87 vs estimate $5.02 (surprise -2.9%)"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$2.6 billion",
+      "value": 2.6,
+      "unit": "billion",
+      "money_mn": 2600.0,
+      "decimals": 1,
+      "context": "...is roughly 1,159 (derived: 31.5% * 3,678), while Q3 buybacks were $2.6 billion  . Net debt was (11,024) at Q3 against (10,194)...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "2.6 billion",
+        "snippet": "• In the third quarter, the Company executed $2.6 billion in share repurchases, and has repurchased more than $4 billion in shares year-to-date. The Company continues..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$339 million",
+      "value": 339.0,
+      "unit": "million",
+      "money_mn": 339.0,
+      "decimals": 0,
+      "context": "...on year  .  Drivers and guidance. Asset-linked fees grew 18% to $339 million in Q1 from $288 million, on higher ETF and...",
+      "section": "Results and drivers",
+      "source": "[2] Forms 10-Q",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Forms 10-Q",
+        "origin": null,
+        "hl": "339",
+        "snippet": "...6% Non-subscription / transaction revenue 978 850 15% Non-transaction revenue 538 481 12% Asset-linked fees 339 288 18% Sales usage-based royalties 133 110 20% Recurring variable 169 150 12% % of total revenue:..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$288 million",
+      "value": 288.0,
+      "unit": "million",
+      "money_mn": 288.0,
+      "decimals": 0,
+      "context": "...and guidance. Asset-linked fees grew 18% to $339 million in Q1 from $288 million, on higher ETF and mutual fund assets  . In Q3...",
+      "section": "Results and drivers",
+      "source": "[2] Forms 10-Q",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Forms 10-Q",
+        "origin": null,
+        "hl": "288",
+        "snippet": "...Non-subscription / transaction revenue 978 850 15% Non-transaction revenue 538 481 12% Asset-linked fees 339 288 18% Sales usage-based royalties 133 110 20% Recurring variable 169 150 12% % of total revenue: Subscription..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$17.50",
+      "value": 17.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...Mobility spin on July 1 the FY2026 adjusted EPS guide was reset to $17.50 to $17.75  ; and in Q3 revenue growth was raised...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "17.50",
+        "snippet": "$17.50 to $17.75"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$17.75",
+      "value": 17.75,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...spin on July 1 the FY2026 adjusted EPS guide was reset to $17.50 to $17.75  ; and in Q3 revenue growth was raised to 7.4% to...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "17.75",
+        "snippet": "$17.50 to $17.75"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$17.70",
+      "value": 17.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...in Q3 revenue growth was raised to 7.4% to 8.4% and adjusted EPS to $17.70 to $17.95, while GAAP EPS was cut to $16.25 to...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "17.70",
+        "snippet": "$17.70 to $17.95"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$17.95",
+      "value": 17.95,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...growth was raised to 7.4% to 8.4% and adjusted EPS to $17.70 to $17.95, while GAAP EPS was cut to $16.25 to $16.50 on...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "17.95",
+        "snippet": "$17.70 to $17.95"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$16.25",
+      "value": 16.25,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...and adjusted EPS to $17.70 to $17.95, while GAAP EPS was cut to $16.25 to $16.50 on lower expected disposal gains  .",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "16.25",
+        "snippet": "Diluted EPS $16.25 to $16.50"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$16.50",
+      "value": 16.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...EPS to $17.70 to $17.95, while GAAP EPS was cut to $16.25 to $16.50 on lower expected disposal gains  .",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "16.50",
+        "snippet": "Diluted EPS $16.25 to $16.50 $17.70 to $17.95"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "10.4%",
+      "value": 10.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...growth slowed in Q3, the main problem this quarter. Revenue grew 10.4% in Q1 and 10.4% in Q2 but 6.8% in Q3, to $3,678...",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": "10.4%",
+        "snippet": "- Revenue growth y/y: FY2025 7.9%; Q1 FY2026 10.4% (year-ago 8.2%, better); Q2 FY2026 10.4% (year-ago 5.8%, better); Q3 FY2026 6.8% (year-ago -3.7%, better);..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "10.4%",
+      "value": 10.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...in Q3, the main problem this quarter. Revenue grew 10.4% in Q1 and 10.4% in Q2 but 6.8% in Q3, to $3,678 million from...",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": "10.4%",
+        "snippet": "- Revenue growth y/y: FY2025 7.9%; Q1 FY2026 10.4% (year-ago 8.2%, better); Q2 FY2026 10.4% (year-ago 5.8%, better); Q3 FY2026 6.8% (year-ago -3.7%, better);..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "6.8%",
+      "value": 6.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...problem this quarter. Revenue grew 10.4% in Q1 and 10.4% in Q2 but 6.8% in Q3, to $3,678 million from $3,443 million  ....",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": "6.8%",
+        "snippet": "- FY2027E: revenue $15,686.7 million (range $15,498.4 million to $15,870.1 million, 21 analysts), growth +6.8%; EPS $20.12 (range $19.60 to $20.78); forward P/E 23.6x; EV/Sales 9.8x"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "14%",
+      "value": 14.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...million in Q1 and $200 million in Q3  . Adjusted diluted EPS grew 14% in Q1, 23% in Q2 and 9% in Q3  . Yahoo reports a...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "adjusted",
+          "pershare"
+        ],
+        "hl": "14%",
+        "snippet": "...for the first quarter increased 10% to $1.479 billion and adjusted diluted earnings per share increased 14% to $4.97. Higher net income was driven primarily by strong growth in Ratings, Indices, and Market..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "23%",
+      "value": 23.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...Q1 and $200 million in Q3  . Adjusted diluted EPS grew 14% in Q1, 23% in Q2 and 9% in Q3  . Yahoo reports a Q2 actual...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "adjusted",
+          "pershare"
+        ],
+        "hl": "23%",
+        "snippet": "...quarter, adjusted operating profit increased 15% to $1.998 billion, and adjusted diluted EPS increased 23% to $4.83."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "9%",
+      "value": 9.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...million in Q3  . Adjusted diluted EPS grew 14% in Q1, 23% in Q2 and 9% in Q3  . Yahoo reports a Q2 actual of $4.87...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "adjusted",
+          "pershare"
+        ],
+        "hl": "9%",
+        "snippet": "...for the third quarter increased 4% to $1.337 billion and adjusted diluted earnings per share increased 9% to $4.58. Higher GAAP net income was driven by growth in operating profit, including the benefit from a gain..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "-2.9%",
+      "value": 2.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...a Q2 actual of $4.87 against a $5.02 estimate, a surprise of -2.9%  .  Margins and cash flow held up better than...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "surprise",
+          "estimate"
+        ],
+        "hl": "2.9%",
+        "snippet": "- Quarter ending 2026-06-30: EPS $4.87 vs estimate $5.02 (surprise -2.9%)"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "43.8%",
+      "value": 43.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...better than growth. Operating margin excluding disposal gains was 43.8% in Q1, 43.4% in Q2 and 47.7% in Q3  . The Q3...",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "operating",
+          "margin"
+        ],
+        "hl": "43.8%",
+        "snippet": "- Operating margin: FY2025 40.3%; Q1 FY2026 43.8% (year-ago 41.8%, better); Q2 FY2026 43.4% (year-ago 41.3%, better); Q3 FY2026 47.7% (year-ago 45.0%,..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "43.4%",
+      "value": 43.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...growth. Operating margin excluding disposal gains was 43.8% in Q1, 43.4% in Q2 and 47.7% in Q3  . The Q3 figure is...",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "operating",
+          "margin"
+        ],
+        "hl": "43.4%",
+        "snippet": "- Operating margin: FY2025 40.3%; Q1 FY2026 43.8% (year-ago 41.8%, better); Q2 FY2026 43.4% (year-ago 41.3%, better); Q3 FY2026 47.7% (year-ago 45.0%, better); YTD 44.9% vs 42.6% (better); trend..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "47.7%",
+      "value": 47.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...margin excluding disposal gains was 43.8% in Q1, 43.4% in Q2 and 47.7% in Q3  . The Q3 figure is derived: (operating...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "margin"
+        ],
+        "hl": "47.8%",
+        "snippet": "The Company’s second-quarter reported operating profit margin increased by 410 basis points to 47.8%, and adjusted operating profit margin increased 200 basis points to 54.3%. Margin improvement on both a GAAP..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "45.0%",
+      "value": 45.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...1,956 - gain 200) / revenue 3,678  . The year-ago Q3 margin was 45.0%  . Opex fell to 24.1% of revenue in Q3 from...",
+      "section": "Results and drivers",
+      "source": "[2] Forms 10-Q",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Forms 10-Q",
+        "origin": null,
+        "context_words": [
+          "margin"
+        ],
+        "hl": "45 %",
+        "snippet": "$ 1,956 $ 1,556 26% $ 5,627 $ 4,476 26% Operating margin % 53 % 45 % 51 % 44 % Diluted earnings per share from continuing operations $ 4.45 $ 3.54 26% $ 12.98 $ 10.10 29%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "24.1%",
+      "value": 24.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": ".../ revenue 3,678  . The year-ago Q3 margin was 45.0%  . Opex fell to 24.1% of revenue in Q3 from 26.4% a year earlier  ....",
+      "section": "Results and drivers",
+      "source": "[2] Forms 10-Q",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": "24.1%",
+        "snippet": "...revenue: FY2025 30.0%; Q1 FY2026 26.6% (year-ago n/a, n/a); Q2 FY2026 28.5% (year-ago n/a, n/a); Q3 FY2026 24.1% (year-ago 26.4%, better); trend improving"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "26.4%",
+      "value": 26.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...Q3 margin was 45.0%  . Opex fell to 24.1% of revenue in Q3 from 26.4% a year earlier  . The free cash flow margin was...",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": "26.4%",
+        "snippet": "...30.0%; Q1 FY2026 26.6% (year-ago n/a, n/a); Q2 FY2026 28.5% (year-ago n/a, n/a); Q3 FY2026 24.1% (year-ago 26.4%, better); trend improving"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "24.2%",
+      "value": 24.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...in Q3 from 26.4% a year earlier  . The free cash flow margin was 24.2% in Q1, below the 30% milestone, then 33.8% in Q2...",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "free",
+          "cashflow",
+          "margin"
+        ],
+        "hl": "24.2%",
+        "snippet": "- Free cash flow margin: FY2025 35.6%; Q1 FY2026 24.2% (year-ago n/a, n/a); Q2 FY2026 33.8% (year-ago n/a, n/a); Q3 FY2026 31.5% (year-ago 25.8%, better); trend..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "30%",
+      "value": 30.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...earlier  . The free cash flow margin was 24.2% in Q1, below the 30% milestone, then 33.8% in Q2 and 31.5% in Q3,...",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "free"
+        ],
+        "hl": "30.4%",
+        "snippet": "...better); Q2 FY2026 29.4% (year-ago 28.5%, stable); Q3 FY2026 33.7% (year-ago 34.2%, stable); YTD 32.1% vs 30.4% (better); trend stable"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "33.8%",
+      "value": 33.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...cash flow margin was 24.2% in Q1, below the 30% milestone, then 33.8% in Q2 and 31.5% in Q3, against 25.8% a year...",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "cashflow",
+          "margin"
+        ],
+        "hl": "33.8%",
+        "snippet": "- Free cash flow margin: FY2025 35.6%; Q1 FY2026 24.2% (year-ago n/a, n/a); Q2 FY2026 33.8% (year-ago n/a, n/a); Q3 FY2026 31.5% (year-ago 25.8%, better); trend improving"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "31.5%",
+      "value": 31.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...was 24.2% in Q1, below the 30% milestone, then 33.8% in Q2 and 31.5% in Q3, against 25.8% a year earlier  . Q3 free...",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "31.5%",
+        "snippet": "...margin: FY2025 35.6%; Q1 FY2026 24.2% (year-ago n/a, n/a); Q2 FY2026 33.8% (year-ago n/a, n/a); Q3 FY2026 31.5% (year-ago 25.8%, better); trend improving"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "25.8%",
+      "value": 25.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...below the 30% milestone, then 33.8% in Q2 and 31.5% in Q3, against 25.8% a year earlier  . Q3 free cash flow is roughly...",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "25.8%",
+        "snippet": "...35.6%; Q1 FY2026 24.2% (year-ago n/a, n/a); Q2 FY2026 33.8% (year-ago n/a, n/a); Q3 FY2026 31.5% (year-ago 25.8%, better); trend improving"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "31.5%",
+      "value": 31.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...a year earlier  . Q3 free cash flow is roughly 1,159 (derived: 31.5% * 3,678), while Q3 buybacks were $2.6 billion  ....",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "cashflow"
+        ],
+        "hl": "31.5%",
+        "snippet": "...margin: FY2025 35.6%; Q1 FY2026 24.2% (year-ago n/a, n/a); Q2 FY2026 33.8% (year-ago n/a, n/a); Q3 FY2026 31.5% (year-ago 25.8%, better); trend improving"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "8.1%",
+      "value": 8.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...was (11,024) at Q3 against (10,194) a year earlier, a widening of 8.1% (derived: 11,024 / 10,194 - 1)  . The share...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "8.0%",
+        "snippet": "...revenue growth of 6.3% to 8.3% , while still expecting organic constant currency revenue growth of 6.0% to 8.0%, and adjusted diluted EPS in the range of $19.40 to $19.65. Other GAAP guidance to be provided upon..."
+      },
+      "has_formula": true
+    },
+    {
+      "kind": "pct",
+      "text": "4.4%",
+      "value": 4.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": ".... The share count fell to 289.9 million from 303.4 million, down 4.4% year on year  .  Drivers and guidance....",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "count",
+          "pershare"
+        ],
+        "hl": "4.4%",
+        "snippet": "...at that burn self-funded, current ratio 0.7x, shares outstanding 289.9 million, change in share count y/y -4.4%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "18%",
+      "value": 18.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...4.4% year on year  .  Drivers and guidance. Asset-linked fees grew 18% to $339 million in Q1 from $288 million, on...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Forms 10-Q",
+        "origin": null,
+        "context_words": [
+          "fees",
+          "asset-linked"
+        ],
+        "hl": "18%",
+        "snippet": ".../ transaction revenue 978 850 15% Non-transaction revenue 538 481 12% Asset-linked fees 339 288 18% Sales usage-based royalties 133 110 20% Recurring variable 169 150 12% % of total revenue: Subscription..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "7.4%",
+      "value": 7.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...reset to $17.50 to $17.75  ; and in Q3 revenue growth was raised to 7.4% to 8.4% and adjusted EPS to $17.70 to $17.95,...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "revenue",
+          "adjusted"
+        ],
+        "hl": "7.4%",
+        "snippet": "Revenue growth 7.4% to 8.4%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "8.4%",
+      "value": 8.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...$17.50 to $17.75  ; and in Q3 revenue growth was raised to 7.4% to 8.4% and adjusted EPS to $17.70 to $17.95, while GAAP...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "revenue",
+          "gaap",
+          "adjusted"
+        ],
+        "hl": "8.4%",
+        "snippet": "Revenue growth 7.4% to 8.4%"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "1,956",
+      "value": 1956.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...Q2 and 47.7% in Q3  . The Q3 figure is derived: (operating profit 1,956 - gain 200) / revenue 3,678  . The year-ago Q3...",
+      "section": "Results and drivers",
+      "source": "[2] Forms 10-Q",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Forms 10-Q",
+        "origin": null,
+        "context_words": [
+          "operating",
+          "income"
+        ],
+        "hl": "1,956",
+        "snippet": "$ 1,956 $ 1,556 26% $ 5,627 $ 4,476 26% Operating margin % 53 % 45 % 51 % 44 % Diluted earnings per share from..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "200",
+      "value": 200.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...in Q3  . The Q3 figure is derived: (operating profit 1,956 - gain 200) / revenue 3,678  . The year-ago Q3 margin was...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "operating",
+          "income"
+        ],
+        "hl": "200",
+        "snippet": "...profit margin increased by 410 basis points to 47.8%, and adjusted operating profit margin increased 200 basis points to 54.3%. Margin improvement on both a GAAP and adjusted basis was driven primarily by growth..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "3,678",
+      "value": 3678.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...Q3 figure is derived: (operating profit 1,956 - gain 200) / revenue 3,678  . The year-ago Q3 margin was 45.0%  . Opex fell...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "operating",
+          "revenue",
+          "income"
+        ],
+        "hl": "3.678 billion",
+        "snippet": "...To exclude the impact of Mobility, the Company reported on a pro forma basis that revenue increased 11% to $3.678 billion, operating profit increased 21% to $1.757 billion, and net income increased 22% to $1.205 billion, with..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "1,159",
+      "value": 1159.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...in Q3, against 25.8% a year earlier  . Q3 free cash flow is roughly 1,159 (derived: 31.5% * 3,678), while Q3 buybacks were...",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "1,157,000,000 USD"
+      },
+      "has_formula": true
+    },
+    {
+      "kind": "plain",
+      "text": "3,678",
+      "value": 3678.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...earlier  . Q3 free cash flow is roughly 1,159 (derived: 31.5% * 3,678), while Q3 buybacks were $2.6 billion  . Net...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "3.678 billion",
+        "snippet": "...To exclude the impact of Mobility, the Company reported on a pro forma basis that revenue increased 11% to $3.678 billion, operating profit increased 21% to $1.757 billion, and net income increased 22% to $1.205 billion, with..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "11,024",
+      "value": 11024.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...* 3,678), while Q3 buybacks were $2.6 billion  . Net debt was (11,024) at Q3 against (10,194) a year earlier, a...",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "debt",
+          "net"
+        ],
+        "hl": "11,024.0 million",
+        "snippet": "...(2026-09-30): cash and short-term investments $2,441.0 million, total debt $13,465.0 million, net cash -$11,024.0 million, TTM free cash flow $5,270.0 million, cash runway at that burn self-funded, current ratio 0.7x, shares..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "10,194",
+      "value": 10194.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...buybacks were $2.6 billion  . Net debt was (11,024) at Q3 against (10,194) a year earlier, a widening of 8.1% (derived:...",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "debt"
+        ],
+        "hl": "10,194.0)",
+        "snippet": "...(11,966.0) (year-ago n/a, n/a); Q2 FY2026 (11,488.0) (year-ago n/a, n/a); Q3 FY2026 (11,024.0) (year-ago (10,194.0), worse); trend improving"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "11,024",
+      "value": 11024.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...at Q3 against (10,194) a year earlier, a widening of 8.1% (derived: 11,024 / 10,194 - 1)  . The share count fell to 289.9...",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "11,024.0)",
+        "snippet": "...(11,781.0); Q1 FY2026 (11,966.0) (year-ago n/a, n/a); Q2 FY2026 (11,488.0) (year-ago n/a, n/a); Q3 FY2026 (11,024.0) (year-ago (10,194.0), worse); trend improving"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "10,194",
+      "value": 10194.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...(10,194) a year earlier, a widening of 8.1% (derived: 11,024 / 10,194 - 1)  . The share count fell to 289.9 million...",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "10,194.0)",
+        "snippet": "...(11,966.0) (year-ago n/a, n/a); Q2 FY2026 (11,488.0) (year-ago n/a, n/a); Q3 FY2026 (11,024.0) (year-ago (10,194.0), worse); trend improving"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "289.9",
+      "value": 289.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...of 8.1% (derived: 11,024 / 10,194 - 1)  . The share count fell to 289.9 million from 303.4 million, down 4.4% year on...",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "count",
+          "pershare"
+        ],
+        "hl": "289.9",
+        "snippet": "...count: FY2025 298.8; Q1 FY2026 296.0 (year-ago n/a, n/a); Q2 FY2026 294.8 (year-ago n/a, n/a); Q3 FY2026 289.9 (year-ago 303.4, better); trend improving"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "303.4",
+      "value": 303.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...11,024 / 10,194 - 1)  . The share count fell to 289.9 million from 303.4 million, down 4.4% year on year  .  Drivers and...",
+      "section": "Results and drivers",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "count"
+        ],
+        "hl": "303.4",
+        "snippet": "...298.8; Q1 FY2026 296.0 (year-ago n/a, n/a); Q2 FY2026 294.8 (year-ago n/a, n/a); Q3 FY2026 289.9 (year-ago 303.4, better); trend improving"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "30",
+      "value": 30.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...moved in three steps: reported revenue growth was trimmed about 30 bps in Q1 on FX  ; after the Mobility spin on...",
+      "section": "Results and drivers",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "three"
+        ],
+        "hl": "30",
+        "snippet": "...1, 2023, for periods including fiscal years 2023, 2024 and 2025, and the three and six months ended June 30, 2026; the pro forma basis agrees to the Company’s unaudited pro forma combined consolidated financial..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$339 million",
+      "value": 339.0,
+      "unit": "million",
+      "money_mn": 339.0,
+      "decimals": 0,
+      "context": "...remains the main earnings driver. Q1: asset-linked fees rose 18% to $339 million from $288 million  , above the 10% signpost, so...",
+      "section": "Thesis check",
+      "source": "[2] Forms 10-Q",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Forms 10-Q",
+        "origin": null,
+        "hl": "339",
+        "snippet": "...6% Non-subscription / transaction revenue 978 850 15% Non-transaction revenue 538 481 12% Asset-linked fees 339 288 18% Sales usage-based royalties 133 110 20% Recurring variable 169 150 12% % of total revenue:..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$288 million",
+      "value": 288.0,
+      "unit": "million",
+      "money_mn": 288.0,
+      "decimals": 0,
+      "context": "...driver. Q1: asset-linked fees rose 18% to $339 million from $288 million  , above the 10% signpost, so the status moved...",
+      "section": "Thesis check",
+      "source": "[2] Forms 10-Q",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Forms 10-Q",
+        "origin": null,
+        "hl": "288",
+        "snippet": "...Non-subscription / transaction revenue 978 850 15% Non-transaction revenue 538 481 12% Asset-linked fees 339 288 18% Sales usage-based royalties 133 110 20% Recurring variable 169 150 12% % of total revenue: Subscription..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$1 billion",
+      "value": 1.0,
+      "unit": "billion",
+      "money_mn": 1000.0,
+      "decimals": 0,
+      "context": "...disposal proceeds, so leverage keeps rising. Q1 buybacks were $1 billion with a 24.2% free cash flow margin, and...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "1 billion",
+        "snippet": "• In the first quarter, the Company repurchased $1 billion in shares, and now expects to return 100% or more of adjusted Free Cash Flow through dividends and share..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$2.6 billion",
+      "value": 2.6,
+      "unit": "billion",
+      "money_mn": 2600.0,
+      "decimals": 1,
+      "context": "...or more of adjusted free cash flow returned  . In Q3 buybacks were $2.6 billion, more than $4 billion year to date, against a...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "2.6 billion",
+        "snippet": "• In the third quarter, the Company executed $2.6 billion in share repurchases, and has repurchased more than $4 billion in shares year-to-date. The Company continues..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$4 billion",
+      "value": 4.0,
+      "unit": "billion",
+      "money_mn": 4000.0,
+      "decimals": 0,
+      "context": "...cash flow returned  . In Q3 buybacks were $2.6 billion, more than $4 billion year to date, against a 2026 plan above $7...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "4 billion",
+        "snippet": "...In the third quarter, the Company executed $2.6 billion in share repurchases, and has repurchased more than $4 billion in shares year-to-date. The Company continues to expect to repurchase more than $7 billion in shares in..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$7 billion",
+      "value": 7.0,
+      "unit": "billion",
+      "money_mn": 7000.0,
+      "decimals": 0,
+      "context": "...more than $4 billion year to date, against a 2026 plan above $7 billion  ; net debt widened 8.1% year on year (derived:...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "7 billion",
+        "snippet": "...and has repurchased $1.5 billion in shares year-to-date. The Company now expects to repurchase more than $7 billion in shares in total in 2026."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$13,465 million",
+      "value": 13465.0,
+      "unit": "million",
+      "money_mn": 13465.0,
+      "decimals": 0,
+      "context": "...8.1% year on year (derived: 11,024 / 10,194 - 1)  . Total debt of $13,465 million is 0.9% below the FY2025 $13,582 million...",
+      "section": "Thesis check",
+      "source": "[3] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "13,465.0 million",
+        "snippet": "- Latest quarter (2026-09-30): cash and short-term investments $2,441.0 million, total debt $13,465.0 million, net cash -$11,024.0 million, TTM free cash flow $5,270.0 million, cash runway at that burn self-funded,..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$13,582 million",
+      "value": 13582.0,
+      "unit": "million",
+      "money_mn": 13582.0,
+      "decimals": 0,
+      "context": "...- 1)  . Total debt of $13,465 million is 0.9% below the FY2025 $13,582 million (derived: 13,465 / 13,582 - 1)  , so the debt...",
+      "section": "Thesis check",
+      "source": "[3] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "13,582.0 million",
+        "snippet": "- FY2025 (10-K): cash and short-term investments $1,801.0 million, total debt $13,582.0 million, net cash -$11,781.0 million, free cash flow $5,456.0 million, cash runway at that burn self-funded, current..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$17.50",
+      "value": 17.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...cleared the 7% milestone  . In Q2 FY2026 adjusted EPS guidance of $17.50 to $17.75 sat below the $17.94 signpost after...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "17.50",
+        "snippet": "$17.50 to $17.75"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$17.75",
+      "value": 17.75,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...the 7% milestone  . In Q2 FY2026 adjusted EPS guidance of $17.50 to $17.75 sat below the $17.94 signpost after the Mobility...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "17.75",
+        "snippet": "$17.50 to $17.75"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$17.94",
+      "value": 17.94,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...Q2 FY2026 adjusted EPS guidance of $17.50 to $17.75 sat below the $17.94 signpost after the Mobility spin  , so the...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "17.95",
+        "snippet": "$17.70 to $17.95"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$17.94",
+      "value": 17.94,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...full-year guidance of 7.4% to 8.4% and FY2026 consensus EPS of $17.94 (15 raises, 2 cuts over 30 days)   support the...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "17.95",
+        "snippet": "$17.70 to $17.95"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$20.12",
+      "value": 20.12,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...intact in Q1 and Q2 and strengthened in Q3. FY2027 consensus EPS is $20.12 against the $19.60 low end, but 12 analysts cut...",
+      "section": "Thesis check",
+      "source": "[3] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "20.12",
+        "snippet": "...revenue $15,686.7 million (range $15,498.4 million to $15,870.1 million, 21 analysts), growth +6.8%; EPS $20.12 (range $19.60 to $20.78); forward P/E 23.6x; EV/Sales 9.8x"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$19.60",
+      "value": 19.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...and strengthened in Q3. FY2027 consensus EPS is $20.12 against the $19.60 low end, but 12 analysts cut it in the last 30...",
+      "section": "Thesis check",
+      "source": "[3] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "19.60",
+        "snippet": "...million (range $15,498.4 million to $15,870.1 million, 21 analysts), growth +6.8%; EPS $20.12 (range $19.60 to $20.78); forward P/E 23.6x; EV/Sales 9.8x"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$175 million",
+      "value": 175.0,
+      "unit": "million",
+      "money_mn": 175.0,
+      "decimals": 0,
+      "context": "...Indices and Energy. Q1 reported margin was 48.0% including a $175 million disposal gain, and 43.8% excluding it  . Q2...",
+      "section": "Thesis check",
+      "source": "[2] Forms 10-Q",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Forms 10-Q",
+        "origin": null,
+        "hl": "175 million",
+        "snippet": "2 2026 includes gain on dispositions of $175 million, disposition-related costs of $40 million, acquisition-related costs of $11 million, lease impairments of $5..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$79 million",
+      "value": 79.0,
+      "unit": "million",
+      "money_mn": 79.0,
+      "decimals": 0,
+      "context": "...profit 1,812 - 11) / revenue 4,146)  , above the 40% signpost, with $79 million of disposition costs and $44 million of...",
+      "section": "Thesis check",
+      "source": "[2] Forms 10-Q",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Forms 10-Q",
+        "origin": null,
+        "hl": "79 million",
+        "snippet": "2 Operating profit for the three and six months ended June 30, 2026 includes disposition-related costs of $79 million and $118 million, respectively, employee severance charges of $44 million, gain on dispositions of $11..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$44 million",
+      "value": 44.0,
+      "unit": "million",
+      "money_mn": 44.0,
+      "decimals": 0,
+      "context": "..., above the 40% signpost, with $79 million of disposition costs and $44 million of severance  . Q3 margin excluding the $200...",
+      "section": "Thesis check",
+      "source": "[2] Forms 10-Q",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Forms 10-Q",
+        "origin": null,
+        "hl": "44 million",
+        "snippet": "...disposition-related costs of $79 million and $118 million, respectively, employee severance charges of $44 million, gain on dispositions of $11 million and $186 million, respectively, acquisition-related costs of $6 million..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$200 million",
+      "value": 200.0,
+      "unit": "million",
+      "money_mn": 200.0,
+      "decimals": 0,
+      "context": "...costs and $44 million of severance  . Q3 margin excluding the $200 million gain was 47.7% (derived: (operating profit 1,956...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "200",
+        "snippet": "• Pro forma operating margin increased 410 basis points and adjusted operating margin increased 200 basis points, driving 26% growth in pro forma diluted EPS and 23% growth in adjusted diluted EPS,..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "18%",
+      "value": 18.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...remains the main earnings driver. Q1: asset-linked fees rose 18% to $339 million from $288 million  , above the...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Forms 10-Q",
+        "origin": null,
+        "context_words": [
+          "fees",
+          "asset-linked"
+        ],
+        "hl": "18%",
+        "snippet": ".../ transaction revenue 978 850 15% Non-transaction revenue 538 481 12% Asset-linked fees 339 288 18% Sales usage-based royalties 133 110 20% Recurring variable 169 150 12% % of total revenue: Subscription..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "10%",
+      "value": 10.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...fees rose 18% to $339 million from $288 million  , above the 10% signpost, so the status moved up. Q2 and Q3: the...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[4] Annual report and thesis log",
+        "origin": null,
+        "context_words": [
+          "signpost"
+        ],
+        "hl": "10%",
+        "snippet": "...so Indices remains the main earnings driver.\", \"signpost\": \"Indices asset-linked fee growth of at least 10% reported in the FY2026 10-K (about February 2027). Interim test: ETF AUM rising, not falling, each..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "24.2%",
+      "value": 24.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...so leverage keeps rising. Q1 buybacks were $1 billion with a 24.2% free cash flow margin, and management now...",
+      "section": "Thesis check",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "free",
+          "cashflow",
+          "margin"
+        ],
+        "hl": "24.2%",
+        "snippet": "- Free cash flow margin: FY2025 35.6%; Q1 FY2026 24.2% (year-ago n/a, n/a); Q2 FY2026 33.8% (year-ago n/a, n/a); Q3 FY2026 31.5% (year-ago 25.8%, better); trend..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "100%",
+      "value": 100.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...with a 24.2% free cash flow margin, and management now targets 100% or more of adjusted free cash flow returned  ....",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "now",
+          "adjusted"
+        ],
+        "hl": "100%",
+        "snippet": "• In the first quarter, the Company repurchased $1 billion in shares, and now expects to return 100% or more of adjusted Free Cash Flow through dividends and share repurchases in 2026."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "8.1%",
+      "value": 8.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...to date, against a 2026 plan above $7 billion  ; net debt widened 8.1% year on year (derived: 11,024 / 10,194 - 1)  ....",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "8.0%",
+        "snippet": "...revenue growth of 6.3% to 8.3% , while still expecting organic constant currency revenue growth of 6.0% to 8.0%, and adjusted diluted EPS in the range of $19.40 to $19.65. Other GAAP guidance to be provided upon..."
+      },
+      "has_formula": true
+    },
+    {
+      "kind": "pct",
+      "text": "0.9%",
+      "value": 0.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...(derived: 11,024 / 10,194 - 1)  . Total debt of $13,465 million is 0.9% below the FY2025 $13,582 million (derived:...",
+      "section": "Thesis check",
+      "source": "[3] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "0.8%",
+        "snippet": "- Quarter ending 2025-12-31: EPS $4.30 vs estimate $4.34 (surprise -0.8%)"
+      },
+      "has_formula": true
+    },
+    {
+      "kind": "pct",
+      "text": "10%",
+      "value": 10.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...rates, which consensus does not yet forecast. Q1 revenue growth of 10% cleared the 7% milestone  . In Q2 FY2026...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": "10%",
+        "snippet": "The Company reported first-quarter 2026 revenue of $4.171 billion, an increase of 10% compared to the first quarter of 2025. First quarter GAAP net income increased 28% to $1.395 billion and..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "7%",
+      "value": 7.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...does not yet forecast. Q1 revenue growth of 10% cleared the 7% milestone  . In Q2 FY2026 adjusted EPS guidance...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": "7%",
+        "snippet": "The Company reported third-quarter 2026 revenue of $3.678 billion, an increase of 7% compared to the third quarter of 2025. Third quarter GAAP net income increased 20% to $1.298 billion and..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "6.8%",
+      "value": 6.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...the Mobility spin  , so the status fell. In Q3 revenue growth of 6.8% was just below the 7% milestone, though raised...",
+      "section": "Thesis check",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": "6.8%",
+        "snippet": "- FY2027E: revenue $15,686.7 million (range $15,498.4 million to $15,870.1 million, 21 analysts), growth +6.8%; EPS $20.12 (range $19.60 to $20.78); forward P/E 23.6x; EV/Sales 9.8x"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "7%",
+      "value": 7.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...so the status fell. In Q3 revenue growth of 6.8% was just below the 7% milestone, though raised full-year guidance of...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "guidance",
+          "revenue"
+        ],
+        "hl": "7.4%",
+        "snippet": "• 2026 guidance calls for revenue growth of 7.4% to 8.4%, and organic constant currency growth of 7.5% to 8.5%."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "7.4%",
+      "value": 7.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...just below the 7% milestone, though raised full-year guidance of 7.4% to 8.4% and FY2026 consensus EPS of $17.94 (15...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "guidance"
+        ],
+        "hl": "7.4%",
+        "snippet": "• 2026 guidance calls for revenue growth of 7.4% to 8.4%, and organic constant currency growth of 7.5% to 8.5%."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "8.4%",
+      "value": 8.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...below the 7% milestone, though raised full-year guidance of 7.4% to 8.4% and FY2026 consensus EPS of $17.94 (15 raises, 2...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "guidance"
+        ],
+        "hl": "8.4%",
+        "snippet": "• 2026 guidance calls for revenue growth of 7.4% to 8.4%, and organic constant currency growth of 7.5% to 8.5%."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "42%",
+      "value": 42.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...last 30 days  . T4: Regulatory and legal costs will not erode the 42% operating margin, so the margin story holds...",
+      "section": "Thesis check",
+      "source": "[2] Forms 10-Q",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Forms 10-Q",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "operating"
+        ],
+        "hl": "42 %",
+        "snippet": "$ 2,002 $ 1,578 27% Operating margin % 48 % 42 % Diluted earnings per share from net income $ 4.69 $ 3.54 32%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "48.0%",
+      "value": 48.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...supervision in Ratings, Indices and Energy. Q1 reported margin was 48.0% including a $175 million disposal gain, and...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "margin"
+        ],
+        "hl": "48.0%",
+        "snippet": "The Company’s first-quarter reported operating profit margin increased by 620 basis points to 48.0%, and adjusted operating profit margin increased 100 basis points to 51.8%. Margin improvement on both a GAAP..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "43.8%",
+      "value": 43.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...margin was 48.0% including a $175 million disposal gain, and 43.8% excluding it  . Q2 margin excluding disposal...",
+      "section": "Thesis check",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "margin"
+        ],
+        "hl": "43.8%",
+        "snippet": "- Operating margin: FY2025 40.3%; Q1 FY2026 43.8% (year-ago 41.8%, better); Q2 FY2026 43.4% (year-ago 41.3%, better); Q3 FY2026 47.7% (year-ago 45.0%,..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "43.4%",
+      "value": 43.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...and 43.8% excluding it  . Q2 margin excluding disposal gains was 43.4% (derived: (operating profit 1,812 - 11) /...",
+      "section": "Thesis check",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "operating",
+          "margin"
+        ],
+        "hl": "43.4%",
+        "snippet": "- Operating margin: FY2025 40.3%; Q1 FY2026 43.8% (year-ago 41.8%, better); Q2 FY2026 43.4% (year-ago 41.3%, better); Q3 FY2026 47.7% (year-ago 45.0%, better); YTD 44.9% vs 42.6% (better); trend..."
+      },
+      "has_formula": true
+    },
+    {
+      "kind": "pct",
+      "text": "40%",
+      "value": 40.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...(operating profit 1,812 - 11) / revenue 4,146)  , above the 40% signpost, with $79 million of disposition costs...",
+      "section": "Thesis check",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "operating"
+        ],
+        "hl": "40.3%",
+        "snippet": "- Operating margin: FY2025 40.3%; Q1 FY2026 43.8% (year-ago 41.8%, better); Q2 FY2026 43.4% (year-ago 41.3%, better); Q3 FY2026 47.7%..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "47.7%",
+      "value": 47.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...of severance  . Q3 margin excluding the $200 million gain was 47.7% (derived: (operating profit 1,956 - gain 200) /...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "operating",
+          "income"
+        ],
+        "hl": "47.8%",
+        "snippet": "The Company’s second-quarter reported operating profit margin increased by 410 basis points to 47.8%, and adjusted operating profit margin increased 200 basis points to 54.3%. Margin improvement on both a GAAP..."
+      },
+      "has_formula": true
+    },
+    {
+      "kind": "pct",
+      "text": "45.0%",
+      "value": 45.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...(operating profit 1,956 - gain 200) / revenue 3,678), against 45.0% a year earlier  . The filings do not separate...",
+      "section": "Thesis check",
+      "source": "[2] Forms 10-Q",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Forms 10-Q",
+        "origin": null,
+        "context_words": [
+          "operating",
+          "income"
+        ],
+        "hl": "45 %",
+        "snippet": "$ 1,956 $ 1,556 26% $ 5,627 $ 4,476 26% Operating margin % 53 % 45 % 51 % 44 % Diluted earnings per share from continuing operations $ 4.45 $ 3.54 26% $ 12.98 $ 10.10 29%"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "10",
+      "value": 10.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "..., above the 10% signpost, so the status moved up. Q2 and Q3: the 10-Qs cite higher ETF and mutual fund AUM  , but no...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "10",
+        "snippet": "Operating profit margin expansion 10 to 35 bps"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "11,024",
+      "value": 11024.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...above $7 billion  ; net debt widened 8.1% year on year (derived: 11,024 / 10,194 - 1)  . Total debt of $13,465 million...",
+      "section": "Thesis check",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "debt",
+          "net"
+        ],
+        "hl": "11,024.0 million",
+        "snippet": "...(2026-09-30): cash and short-term investments $2,441.0 million, total debt $13,465.0 million, net cash -$11,024.0 million, TTM free cash flow $5,270.0 million, cash runway at that burn self-funded, current ratio 0.7x, shares..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "10,194",
+      "value": 10194.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...$7 billion  ; net debt widened 8.1% year on year (derived: 11,024 / 10,194 - 1)  . Total debt of $13,465 million is 0.9%...",
+      "section": "Thesis check",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "debt"
+        ],
+        "hl": "10,194.0)",
+        "snippet": "...(11,966.0) (year-ago n/a, n/a); Q2 FY2026 (11,488.0) (year-ago n/a, n/a); Q3 FY2026 (11,024.0) (year-ago (10,194.0), worse); trend improving"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "13,465",
+      "value": 13465.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...$13,465 million is 0.9% below the FY2025 $13,582 million (derived: 13,465 / 13,582 - 1)  , so the debt test is not yet...",
+      "section": "Thesis check",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "debt"
+        ],
+        "hl": "13,465.0 million",
+        "snippet": "- Latest quarter (2026-09-30): cash and short-term investments $2,441.0 million, total debt $13,465.0 million, net cash -$11,024.0 million, TTM free cash flow $5,270.0 million, cash runway at that burn self-funded,..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "13,582",
+      "value": 13582.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...million is 0.9% below the FY2025 $13,582 million (derived: 13,465 / 13,582 - 1)  , so the debt test is not yet breached,...",
+      "section": "Thesis check",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "debt"
+        ],
+        "hl": "13,582.0 million",
+        "snippet": "- FY2025 (10-K): cash and short-term investments $1,801.0 million, total debt $13,582.0 million, net cash -$11,781.0 million, free cash flow $5,456.0 million, cash runway at that burn self-funded, current..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "15",
+      "value": 15.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...guidance of 7.4% to 8.4% and FY2026 consensus EPS of $17.94 (15 raises, 2 cuts over 30 days)   support the case;...",
+      "section": "Thesis check",
+      "source": "[2] Forms 10-Q",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "consensu",
+          "days",
+          "pershare"
+        ],
+        "hl": "15",
+        "snippet": "...30 days ago, $17.88 90 days ago, change vs 90 days ago +0.4%; analysts raising/cutting in last 30 days: 15/2"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "2",
+      "value": 2.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...of 7.4% to 8.4% and FY2026 consensus EPS of $17.94 (15 raises, 2 cuts over 30 days)   support the case; the...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "consensu",
+          "days",
+          "pershare"
+        ],
+        "hl": "2",
+        "snippet": "...30 days ago, $17.88 90 days ago, change vs 90 days ago +0.4%; analysts raising/cutting in last 30 days: 15/2 - EPS consensus next fiscal year: $20.12 today, $20.18 30 days ago, $20.21 90 days ago, change vs 90 days ago..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "30",
+      "value": 30.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...to 8.4% and FY2026 consensus EPS of $17.94 (15 raises, 2 cuts over 30 days)   support the case; the tracker keeps the...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "consensu",
+          "days",
+          "pershare"
+        ],
+        "hl": "30",
+        "snippet": "- EPS consensus current fiscal year: $17.94 today, $17.94 30 days ago, $17.88 90 days ago, change vs 90 days ago +0.4%; analysts raising/cutting in last 30 days: 15/2"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "12",
+      "value": 12.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...Q3. FY2027 consensus EPS is $20.12 against the $19.60 low end, but 12 analysts cut it in the last 30 days  . T4:...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "analyst",
+          "days",
+          "pershare"
+        ],
+        "hl": "12",
+        "snippet": "...30 days ago, $20.21 90 days ago, change vs 90 days ago -0.5%; analysts raising/cutting in last 30 days: 11/12 - Quarter ending 2026-09-30: EPS $4.58 vs estimate $4.42 (surprise +3.7%)"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "30",
+      "value": 30.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...against the $19.60 low end, but 12 analysts cut it in the last 30 days  . T4: Regulatory and legal costs will not...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "analyst",
+          "days"
+        ],
+        "hl": "30",
+        "snippet": "...today, $17.94 30 days ago, $17.88 90 days ago, change vs 90 days ago +0.4%; analysts raising/cutting in last 30 days: 15/2"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "1,812",
+      "value": 1812.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...excluding disposal gains was 43.4% (derived: (operating profit 1,812 - 11) / revenue 4,146)  , above the 40%...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "operating",
+          "income"
+        ],
+        "hl": "1.812 billion",
+        "snippet": "...of 10% compared to the second quarter of 2025. Second quarter GAAP operating profit increased 17% to $1.812 billion, GAAP net income increased 14% to $1.217 billion and GAAP diluted earnings per share increased 18% to $4.12...."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "11",
+      "value": 11.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...disposal gains was 43.4% (derived: (operating profit 1,812 - 11) / revenue 4,146)  , above the 40% signpost,...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Forms 10-Q",
+        "origin": null,
+        "context_words": [
+          "operating",
+          "income"
+        ],
+        "hl": "11)",
+        "snippet": "...expenses 2,344 2,210 6% Gain on dispositions (175) — N/M Equity in income on unconsolidated subsidiaries — (11) N/M Operating profit 2,002 1,578 27% Other (income) expense, net (2) 4 N/M Interest expense, net 96 78 24%..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "4,146",
+      "value": 4146.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...gains was 43.4% (derived: (operating profit 1,812 - 11) / revenue 4,146)  , above the 40% signpost, with $79 million of...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "4.146 billion",
+        "snippet": "The Company reported second-quarter 2026 GAAP revenue of $4.146 billion, an increase of 10% compared to the second quarter of 2025. Second quarter GAAP operating profit increased..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "1,956",
+      "value": 1956.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...the $200 million gain was 47.7% (derived: (operating profit 1,956 - gain 200) / revenue 3,678), against 45.0% a...",
+      "section": "Thesis check",
+      "source": "[2] Forms 10-Q",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Forms 10-Q",
+        "origin": null,
+        "context_words": [
+          "operating",
+          "income"
+        ],
+        "hl": "1,956",
+        "snippet": "$ 1,956 $ 1,556 26% $ 5,627 $ 4,476 26% Operating margin % 53 % 45 % 51 % 44 % Diluted earnings per share from..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "200",
+      "value": 200.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...million gain was 47.7% (derived: (operating profit 1,956 - gain 200) / revenue 3,678), against 45.0% a year earlier...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "operating",
+          "income"
+        ],
+        "hl": "200",
+        "snippet": "...profit margin increased by 410 basis points to 47.8%, and adjusted operating profit margin increased 200 basis points to 54.3%. Margin improvement on both a GAAP and adjusted basis was driven primarily by growth..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "3,678",
+      "value": 3678.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...was 47.7% (derived: (operating profit 1,956 - gain 200) / revenue 3,678), against 45.0% a year earlier  . The filings do...",
+      "section": "Thesis check",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "operating",
+          "revenue",
+          "income"
+        ],
+        "hl": "3.678 billion",
+        "snippet": "...To exclude the impact of Mobility, the Company reported on a pro forma basis that revenue increased 11% to $3.678 billion, operating profit increased 21% to $1.757 billion, and net income increased 22% to $1.205 billion, with..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$7 billion",
+      "value": 7.0,
+      "unit": "billion",
+      "money_mn": 7000.0,
+      "decimals": 0,
+      "context": "...payouts still exceed free cash flow, with a 2026 buyback plan above $7 billion against trailing free cash flow of $5,270...",
+      "section": "Risk update",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "7 billion",
+        "snippet": "...and has repurchased $1.5 billion in shares year-to-date. The Company now expects to repurchase more than $7 billion in shares in total in 2026."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$5,270 million",
+      "value": 5270.0,
+      "unit": "million",
+      "money_mn": 5270.0,
+      "decimals": 0,
+      "context": "...buyback plan above $7 billion against trailing free cash flow of $5,270 million  . Reliance on disposal gains increased: the...",
+      "section": "Risk update",
+      "source": "[3] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "5,270.0 million",
+        "snippet": "...investments $2,441.0 million, total debt $13,465.0 million, net cash -$11,024.0 million, TTM free cash flow $5,270.0 million, cash runway at that burn self-funded, current ratio 0.7x, shares outstanding 289.9 million, change in share..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$386 million",
+      "value": 386.0,
+      "unit": "million",
+      "money_mn": 386.0,
+      "decimals": 0,
+      "context": "...because expected gains were lowered, and nine-month gains reached $386 million  . New: the strategic review of Capital IQ and...",
+      "section": "Risk update",
+      "source": "[2] Forms 10-Q",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Forms 10-Q",
+        "origin": null,
+        "hl": "386 million",
+        "snippet": "...costs of $5 million and $12 million, respectively, gain on dispositions of $200 million and $386 million, respectively, acquisition-related costs of $8 million and $24 million, respectively, lease impairments of..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "31.5%",
+      "value": 31.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...0.97 a year earlier  . Eased: the Q3 free cash flow margin rose to 31.5% from 25.8%  , and the share count fell 4.4%  ....",
+      "section": "Risk update",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "cashflow",
+          "margin"
+        ],
+        "hl": "31.5%",
+        "snippet": "...margin: FY2025 35.6%; Q1 FY2026 24.2% (year-ago n/a, n/a); Q2 FY2026 33.8% (year-ago n/a, n/a); Q3 FY2026 31.5% (year-ago 25.8%, better); trend improving"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "25.8%",
+      "value": 25.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...earlier  . Eased: the Q3 free cash flow margin rose to 31.5% from 25.8%  , and the share count fell 4.4%  . The Energy...",
+      "section": "Risk update",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "pershare"
+        ],
+        "hl": "25.8%",
+        "snippet": "...35.6%; Q1 FY2026 24.2% (year-ago n/a, n/a); Q2 FY2026 33.8% (year-ago n/a, n/a); Q3 FY2026 31.5% (year-ago 25.8%, better); trend improving"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "4.4%",
+      "value": 4.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...flow margin rose to 31.5% from 25.8%  , and the share count fell 4.4%  . The Energy sanctions issue and the cyber and...",
+      "section": "Risk update",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "count",
+          "pershare"
+        ],
+        "hl": "4.4%",
+        "snippet": "...at that burn self-funded, current ratio 0.7x, shares outstanding 289.9 million, change in share count y/y -4.4%"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "0.74",
+      "value": 0.74,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...the Market Intelligence and Energy base  . Current ratio fell to 0.74 from 0.97 a year earlier  . Eased: the Q3 free...",
+      "section": "Risk update",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "ratio"
+        ],
+        "hl": "0.74",
+        "snippet": "...ratio: FY2025 0.82x; Q1 FY2026 0.68x (year-ago n/a, n/a); Q2 FY2026 0.95x (year-ago n/a, n/a); Q3 FY2026 0.74x (year-ago 0.97x, worse); trend improving"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "0.97",
+      "value": 0.97,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...Intelligence and Energy base  . Current ratio fell to 0.74 from 0.97 a year earlier  . Eased: the Q3 free cash flow...",
+      "section": "Risk update",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "ratio"
+        ],
+        "hl": "0.97",
+        "snippet": "...0.82x; Q1 FY2026 0.68x (year-ago n/a, n/a); Q2 FY2026 0.95x (year-ago n/a, n/a); Q3 FY2026 0.74x (year-ago 0.97x, worse); trend improving"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$17.70",
+      "value": 17.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...guidance (Q3): revenue growth 7.4% to 8.4%, adjusted diluted EPS $17.70 to $17.95, GAAP diluted EPS $16.25 to $16.50  ....",
+      "section": "Outlook",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "17.70",
+        "snippet": "$17.70 to $17.95"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$17.95",
+      "value": 17.95,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...(Q3): revenue growth 7.4% to 8.4%, adjusted diluted EPS $17.70 to $17.95, GAAP diluted EPS $16.25 to $16.50  . FY2026...",
+      "section": "Outlook",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "17.95",
+        "snippet": "$17.70 to $17.95"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$16.25",
+      "value": 16.25,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...to 8.4%, adjusted diluted EPS $17.70 to $17.95, GAAP diluted EPS $16.25 to $16.50  . FY2026 consensus EPS of $17.94 sits...",
+      "section": "Outlook",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "16.25",
+        "snippet": "Diluted EPS $16.25 to $16.50"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$16.50",
+      "value": 16.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...adjusted diluted EPS $17.70 to $17.95, GAAP diluted EPS $16.25 to $16.50  . FY2026 consensus EPS of $17.94 sits near the...",
+      "section": "Outlook",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "16.50",
+        "snippet": "Diluted EPS $16.25 to $16.50 $17.70 to $17.95"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$17.94",
+      "value": 17.94,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...GAAP diluted EPS $16.25 to $16.50  . FY2026 consensus EPS of $17.94 sits near the top of the adjusted range, and the...",
+      "section": "Outlook",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "17.95",
+        "snippet": "$17.70 to $17.95"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$475.38",
+      "value": 475.38,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...near the top of the adjusted range, and the forward P/E is 26.5x at $475.38  . FY2027 consensus EPS is $20.12, with 11...",
+      "section": "Outlook",
+      "source": "[3] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "475.67",
+        "snippet": "- Forward multiples use the current share price of $475.67 and the current enterprise value. EPS methodology: normalized."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$20.12",
+      "value": 20.12,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...and the forward P/E is 26.5x at $475.38  . FY2027 consensus EPS is $20.12, with 11 raising and 12 cutting over 30 days  ....",
+      "section": "Outlook",
+      "source": "[3] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "20.12",
+        "snippet": "...revenue $15,686.7 million (range $15,498.4 million to $15,870.1 million, 21 analysts), growth +6.8%; EPS $20.12 (range $19.60 to $20.78); forward P/E 23.6x; EV/Sales 9.8x"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$17.94",
+      "value": 17.94,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...margin excluding gains at least 40%, and FY2026 EPS at or above $17.94. Also watch the Capital IQ review and whether...",
+      "section": "Outlook",
+      "source": "[1] Earnings releases",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "hl": "17.95",
+        "snippet": "$17.70 to $17.95"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$19.60",
+      "value": 19.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...the Capital IQ review and whether FY2027 consensus holds above $19.60.",
+      "section": "Outlook",
+      "source": "[3] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "hl": "19.60",
+        "snippet": "...million (range $15,498.4 million to $15,870.1 million, 21 analysts), growth +6.8%; EPS $20.12 (range $19.60 to $20.78); forward P/E 23.6x; EV/Sales 9.8x"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "7.4%",
+      "value": 7.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "FY2026 guidance (Q3): revenue growth 7.4% to 8.4%, adjusted diluted EPS $17.70 to $17.95,...",
+      "section": "Outlook",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "guidance",
+          "revenue"
+        ],
+        "hl": "7.4%",
+        "snippet": "• 2026 guidance calls for revenue growth of 7.4% to 8.4%, and organic constant currency growth of 7.5% to 8.5%."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "8.4%",
+      "value": 8.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "FY2026 guidance (Q3): revenue growth 7.4% to 8.4%, adjusted diluted EPS $17.70 to $17.95, GAAP...",
+      "section": "Outlook",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] Earnings releases",
+        "origin": null,
+        "context_words": [
+          "revenue",
+          "gaap",
+          "adjusted"
+        ],
+        "hl": "8.4%",
+        "snippet": "Revenue growth 7.4% to 8.4%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "10%",
+      "value": 10.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...(about February 2027): asset-linked fee growth of at least 10%, buybacks plus dividends at or below free cash...",
+      "section": "Outlook",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[4] Annual report and thesis log",
+        "origin": null,
+        "context_words": [
+          "fee",
+          "asset-linked"
+        ],
+        "hl": "10%",
+        "snippet": "...so Indices remains the main earnings driver.\", \"signpost\": \"Indices asset-linked fee growth of at least 10% reported in the FY2026 10-K (about February 2027). Interim test: ETF AUM rising, not falling, each..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "10%",
+      "value": 10.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...plus dividends at or below free cash flow, total debt growth below 10%, margin excluding gains at least 40%, and FY2026...",
+      "section": "Outlook",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "margin"
+        ],
+        "hl": "10.1%",
+        "snippet": "...million in FY2035), assuming the free cash flow margin moves from 35.6% to 35.6% by year 10, a WACC of 10.1% (10y US Treasury (^TNX) 5.0% + beta 1.02 x 5.0% equity risk premium) and 2.5% terminal growth."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "40%",
+      "value": 40.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...flow, total debt growth below 10%, margin excluding gains at least 40%, and FY2026 EPS at or above $17.94. Also watch...",
+      "section": "Outlook",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "margin"
+        ],
+        "hl": "40.3%",
+        "snippet": "- Operating margin: FY2025 40.3%; Q1 FY2026 43.8% (year-ago 41.8%, better); Q2 FY2026 43.4% (year-ago 41.3%, better); Q3 FY2026 47.7%..."
+      }
+    },
+    {
+      "kind": "multiple",
+      "text": "26.5x",
+      "value": 26.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...sits near the top of the adjusted range, and the forward P/E is 26.5x at $475.38  . FY2027 consensus EPS is $20.12,...",
+      "section": "Outlook",
+      "source": "[3] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "forward",
+          "range"
+        ],
+        "hl": "26.5",
+        "snippet": "...million to $14,721.0 million, 16 analysts), growth -4.2%; EPS $17.94 (range $17.68 to $18.78); forward P/E 26.5x; EV/Sales 10.5x"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "11",
+      "value": 11.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...P/E is 26.5x at $475.38  . FY2027 consensus EPS is $20.12, with 11 raising and 12 cutting over 30 days  . Watch the...",
+      "section": "Outlook",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "cutting",
+          "raising",
+          "days",
+          "pershare"
+        ],
+        "hl": "11",
+        "snippet": "...30 days ago, $20.21 90 days ago, change vs 90 days ago -0.5%; analysts raising/cutting in last 30 days: 11/12"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "12",
+      "value": 12.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...at $475.38  . FY2027 consensus EPS is $20.12, with 11 raising and 12 cutting over 30 days  . Watch the FY2026...",
+      "section": "Outlook",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "cutting",
+          "raising",
+          "days",
+          "pershare"
+        ],
+        "hl": "12",
+        "snippet": "...30 days ago, $20.21 90 days ago, change vs 90 days ago -0.5%; analysts raising/cutting in last 30 days: 11/12 - Quarter ending 2026-09-30: EPS $4.58 vs estimate $4.42 (surprise +3.7%)"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "30",
+      "value": 30.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...FY2027 consensus EPS is $20.12, with 11 raising and 12 cutting over 30 days  . Watch the FY2026      (about February...",
+      "section": "Outlook",
+      "source": "[1] Earnings releases",
+      "context_ok": true,
+      "evidence": {
+        "source": "[3] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "cutting",
+          "raising",
+          "consensu",
+          "days",
+          "pershare"
+        ],
+        "hl": "30",
+        "snippet": "...today, $17.94 30 days ago, $17.88 90 days ago, change vs 90 days ago +0.4%; analysts raising/cutting in last 30 days: 15/2"
+      }
+    }
+  ],
+  "build_round": 1
+}

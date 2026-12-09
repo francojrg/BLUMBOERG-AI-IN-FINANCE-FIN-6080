@@ -39,7 +39,7 @@ STOP = {"inc", "inc.", "corp", "corp.", "corporation", "company", "co", "co.", "
 
 
 # ------------------------------------------------------------------ Kontext
-CONTEXT_KINDS = ("pct", "plain", "multiple")   # Arten, bei denen der Kontext passen muss
+CONTEXT_KINDS = ("pct", "plain", "multiple", "money")   # Arten mit Kontextpruefung (Betraege seit 9.12.)
 CTX_WORDS = 8                                 # Woerter links/rechts der Zahl in der Quelle
 CTX_MIN_IDF = 1.4                              # Wort darf hoechstens neben ~20 % aller Zahlen einer Quelle stehen
 CTX_RARE_IDF = 2.2                             # Einzelwort reicht, wenn es neben hoechstens ~10 % der Zahlen steht
@@ -65,6 +65,9 @@ CTX_SYN = {"us": "united", "u.s": "united", "domestic": "united", "sales": "reve
            "declined": "change", "decrease": "change", "decreased": "change", "fell": "change", "down": "change",
            "change": "change", "changes": "change", "higher": "change", "lower": "change"}
 WEAK = {"change"}                              # zaehlt nie allein als Kontext
+# Kennzahl-Zusaetze, die sich ausschliessen (9.12.): nennt der Satz "operating margin" und die Quelle an dieser Stelle nur
+# "EBITDA margin", passt der Kontext nicht, auch wenn "margin" gemeinsam ist. Ohne Zusatz im Satz gilt die Regel nicht.
+QUALIFIERS = {"gross", "operating", "ebitda", "pretax", "free"}
 
 
 def _stem(w):
@@ -175,7 +178,11 @@ class SourceIndex:
         for i, (kind, v, tid, a, b, origin, note) in enumerate(self._ev):
             if kind not in kinds or abs(abs(target) - v) > tol + 1e-9:
                 continue
-            both = self.window_terms(i) & terms
+            win = self.window_terms(i)
+            cq, wq = terms & QUALIFIERS, win & QUALIFIERS
+            if cq and wq and not (cq & wq):
+                continue                        # andere Kennzahl (z. B. EBITDA- statt operative Marge)
+            both = win & terms
             common = both - WEAK
             strong = [w for w in common if idf.get(w, 0) >= CTX_MIN_IDF]
             # ein haeufiges Kennzahlwort allein ("revenue", "net") reicht nicht: entweder ein seltenes Wort
@@ -265,12 +272,15 @@ class SourceIndex:
                     "snippet": self._snippet(tid, a, b) if tid is not None else (note or "")}
         kinds, target, tol = _targets(c)
         best = None
-        for kind, v, tid, a, b, origin, note in self._ev:
+        terms = claim_terms(c)                       # bei gleich gutem Wert: die Stelle mit den meisten gemeinsamen Woertern
+        for i, (kind, v, tid, a, b, origin, note) in enumerate(self._ev):
             if kind not in kinds:
                 continue
             d = abs(abs(target) - v)
-            if d <= tol + 1e-9 and (best is None or d < best[0]):
-                best = (d, tid, a, b, origin, note)
+            if d <= tol + 1e-9:
+                key = (-len(self.window_terms(i) & terms) if terms else 0, d)
+                if best is None or key < best[0]:
+                    best = (key, tid, a, b, origin, note)
         if best is None:
             return None
         _, tid, a, b, origin, note = best

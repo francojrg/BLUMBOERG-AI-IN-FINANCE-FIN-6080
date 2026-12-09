@@ -5,55 +5,99 @@
  "release_date": "2026-10-14",
  "fyear": "2025",
  "book_fy": "2025",
- "created": "2026-12-04T12:23",
+ "created": "2026-12-08T21:26",
  "model": "anthropic/claude-haiku-5.5",
- "cost": 0.0056499,
- "headline": "ASML Q3 2026: revenue up 55.2% y/y, gross margin 57.5%, demand exceeds 2027–28 supply; T1 and T2 strengthened.",
- "summary": "Q3 2026 net sales were €11,662m, up from €9,326m in Q2 and 55.2% above the year-ago 7,516.0 (derived from Yahoo figures). Gross margin was 57.5% as reported (Yahoo computes 57.4%), operating margin 44.4%, and net income €4,960m, with basic EPS of €12.95 versus €7.59 in Q2. New system units rose to 113 from 86, and Installed Base Management sales reached €3,289m. Cash and short-term investments were €12,735m. Consensus EPS, share price and largest-customer share were not in the sources.",
- "guidance": "Q4 2026 net sales guided to €14.2–15.2bn with gross margin around 57%; FY2026 net sales guided to €44–45bn (the €34–39bn range in the thesis signpost appears stale) with gross margin around 56%. Management also said planned 2027 and 2028 supply will not fully meet customer demand, and it is investigating capacity above the previously communicated 30% increase for 2028.",
+ "cost": 0.0057483,
+ "headline": "ASML Q3 margins strong; FY2026 guidance of €44–45bn breaks our thesis that €34–39bn is the right guide.",
+ "summary": "Q3 2026 net sales rose to €11,662m from €7,516m, +55.2% y/y (derived: 11,662/7,516−1). Gross margin was 57.5% (release) versus 51.6% a year earlier. Operating margin was 44.4% versus 32.8% (derived from Yahoo Finance statements, not in the release). Net income was €4,960m and buybacks totalled €4.1bn in the quarter. Net cash rose to €10,772m. Company FY2026 net sales guidance is now €44–45bn, above the €34–39bn range our thesis book relies on.",
+ "guidance": "FY2026 net sales guidance is €44–45bn with gross margin around 56%, versus the €34–39bn range in the thesis book. Q4 2026 guidance is net sales of €14.2–15.2bn, gross margin around 57%, R&D about €1.2bn and SG&A about €0.4bn.",
  "narrative": [
-  "Record Q3 sales were driven by strong execution of the ramp-up, with Installed Base Management sales above guidance.",
-  "Customer demand forecasts for the short and medium term are rising, driven mainly by views on AI-related investment size and duration.",
-  "Some customers want to place orders for 2029 and 2030, which gives management strong demand visibility.",
-  "Planned supply for 2027 and 2028 will not fully meet customer demand, so ASML is investigating capacity increases for 2028.",
-  "ASML bought back about €4.1bn of shares in Q3 and declared a 2026 interim dividend of €1.88 per share."
+  "Customers are raising short- and medium-term equipment demand forecasts, driven mainly by AI-related investment.",
+  "Some customers want to place orders for 2029 and 2030, which points to longer demand visibility.",
+  "Supply planned for 2027 and 2028 will not fully meet customer demand, so management is studying capacity beyond the 30% increase previously communicated for 2028.",
+  "Installed Base Management sales of €3.3bn beat guidance, driven by demand for productivity upgrades.",
+  "Management expects Q4 2026 net sales of €14.2–15.2bn and an interim dividend of €1.88 per share."
  ],
  "risks": [
-  "Planned supply for 2027–2028 falls short of demand, so execution or capacity delays could limit growth or raise costs.",
-  "Revenue depends on AI-related capex forecasts that customers are raising, so a change in that spending would hit the order outlook."
+  "Supply for 2027 and 2028 will not fully meet customer demand, which could cap growth and push back orders.",
+  "Customer demand depends heavily on AI-related investment sentiment, so forecasts and 2029–2030 order interest could reverse.",
+  "Q4 guidance of €14.2–15.2bn implies a steep step-up, so quarterly revenue remains lumpy and exposed to timing and export-control shifts."
  ],
  "theses": [
   {
    "id": "T1",
    "status": "strengthened",
-   "evidence": "Revenue growth of 55.2% y/y is far above the 15% milestone, and Q4 guidance of €14.2–15.2bn plus the 2027–28 supply shortfall point to sustained expansion. The FY2026 signpost range of €34–39bn is superseded by the €44–45bn guidance."
+   "evidence": "Gross margin of 57.5% is well above the 51% floor, and operating margin of 44.4% (derived) is above 30%, both with wide headroom. Q4 gross margin is guided to around 57%."
   },
   {
    "id": "T2",
-   "status": "strengthened",
-   "evidence": "Gross margin of 57.5% is above the 50% milestone with 7.5 points of room and above the company's own guidance. The EPS-beat-consensus part of the signpost cannot be verified because consensus data was not provided."
+   "status": "broken",
+   "evidence": "The company now guides FY2026 net sales to €44–45bn, above the €34–39bn range this thesis depends on and in line with the ~€44.4bn consensus it called too high. The break rests on guidance; the FY2026 annual report is still needed to confirm it."
   },
   {
    "id": "T3",
    "status": "intact",
-   "evidence": "The largest-customer share is disclosed in the 20-F, not in this quarter's release, so there is no new evidence on concentration. Order visibility into 2029–2030 is broad-based in the release and does not indicate a single-customer dependency change."
+   "evidence": "No top-two customer share was disclosed this quarter. Q3 new system units rose to 113 from 86 in Q2, but the thesis signpost (2026 units against 327 in 2025) cannot be assessed until the annual report."
   },
   {
    "id": "T4",
-   "status": "weakened",
-   "evidence": "Both bear milestones were missed: revenue growth of 55.2% is well above the 15% threshold, and the free cash flow margin of 97.3% is above the 20% threshold. The share price and FY2027 consensus were not provided, so the valuation test cannot be completed."
+   "status": "intact",
+   "evidence": "Derived Q3 free cash flow of about €11.3bn (97.3% margin × €11,662m) covers the €4.1bn buyback in the quarter, and net cash rose to €10,772m. This moves T4 from weakened to intact, but full-year FY2026 coverage is still unconfirmed."
+  }
+ ],
+ "thesis_texts": [
+  {
+   "id": "T1",
+   "thesis": "Operating margin stays above 30% through 2026 because EUV and service mix offset lower unit volumes.",
+   "short": "Operating margin stays above 30% through 2026",
+   "milestones": [
+    {
+     "kpi": "Gross margin",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 51.0,
+     "unit": "%",
+     "text": "Gross margin >= 51% in each quarter of 2026"
+    },
+    {
+     "kpi": "Operating margin",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 30.0,
+     "unit": "%",
+     "text": "Operating margin >= 30% in each quarter of 2026"
+    }
+   ]
+  },
+  {
+   "id": "T2",
+   "thesis": "Consensus FY2026 revenue of €44.4 billion is too high, so the company's own guidance of €34–39 billion is the better guide.",
+   "short": "Consensus €44.4bn too high; guidance €34–39bn",
+   "milestones": [
+    {
+     "kpi": "Revenue growth y/y",
+     "measure": "yoy",
+     "op": "<=",
+     "threshold": 19.0,
+     "unit": "%",
+     "text": "Revenue growth <= 19% y/y, the top of the guided range, not consensus of ~36%"
+    }
+   ]
+  },
+  {
+   "id": "T3",
+   "thesis": "Customer concentration rises rather than falls, so revenue stays lumpy and tied to a few buyers.",
+   "short": "Customer concentration rises; revenue stays lumpy",
+   "milestones": []
+  },
+  {
+   "id": "T4",
+   "thesis": "Shareholder returns stay covered by free cash flow, so the buyback programme does not need new debt.",
+   "short": "Free cash flow covers buybacks without new debt",
+   "milestones": []
   }
  ],
  "kpis": [
-  {
-   "name": "Revenue growth y/y",
-   "unit": "%",
-   "value": 55.2,
-   "prior": null,
-   "good_direction": "up",
-   "verified": "yes",
-   "source": "release"
-  },
   {
    "name": "Gross margin",
    "unit": "%",
@@ -64,10 +108,19 @@
    "source": "release"
   },
   {
-   "name": "Free cash flow margin",
+   "name": "Operating margin",
    "unit": "%",
-   "value": 97.3,
-   "prior": 3.2,
+   "value": 44.4,
+   "prior": 32.8,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "release"
+  },
+  {
+   "name": "Revenue growth y/y",
+   "unit": "%",
+   "value": 55.2,
+   "prior": null,
    "good_direction": "up",
    "verified": "yes",
    "source": "release"
@@ -140,10 +193,15 @@
    "unit": "mn"
   }
  },
+ "metrics_source": "Yahoo Finance",
  "fc": {
-  "matched": 29,
-  "total": 35,
+  "matched": 35,
+  "total": 41,
   "unmatched": [
+   {
+    "section": "Summary",
+    "text": "€34"
+   },
    {
     "section": "Guidance",
     "text": "€34"
@@ -154,19 +212,15 @@
    },
    {
     "section": "Theses",
-    "text": "15%"
+    "text": "€44.4bn"
    },
    {
     "section": "Theses",
-    "text": "50%"
+    "text": "€11.3bn"
    },
    {
     "section": "Theses",
-    "text": "15%"
-   },
-   {
-    "section": "Theses",
-    "text": "20%"
+    "text": "51%"
    }
   ]
  },

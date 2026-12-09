@@ -1,0 +1,5532 @@
+{
+  "context_kinds": [
+    "pct",
+    "plain",
+    "multiple"
+  ],
+  "context_matched": 176,
+  "context_match_rate": 0.793,
+  "number_only": [
+    {
+      "kind": "plain",
+      "text": "19",
+      "value": 19.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...with the two largest customers at 36% of 2025 revenue (derived: 19 + 17)  , trade and export licences, and a...",
+      "section": "Investment Summary",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "19",
+        "snippet": "19 Internet of Things (“IoT”): Following the three megatrends of the IoT segment, “Everything Connected, Smart..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "17",
+      "value": 17.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...the two largest customers at 36% of 2025 revenue (derived: 19 + 17)  , trade and export licences, and a largely...",
+      "section": "Investment Summary",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "17 million",
+        "snippet": "In 2025 , our annual capacity (in 12-inch equivalent wafers) exceeded 17 million wafers, compared to approximately"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "51%",
+      "value": 51.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...48% to NT$2,192,931 million and reached 58% of net revenue, up from 51% in 2024 and 43% in 2023  . Smartphone revenue...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "51%",
+        "snippet": "51%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "43%",
+      "value": 43.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...million and reached 58% of net revenue, up from 51% in 2024 and 43% in 2023  . Smartphone revenue rose 11% to...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "43%",
+        "snippet": "43%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "35%",
+      "value": 35.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...rose 11% to NT$1,110,816 million, but its share fell to 29% from 35%, because HPC grew faster  . Automotive rose...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "35%",
+        "snippet": "35%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "34.0%",
+      "value": 34.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...fell to 29% from 35%, because HPC grew faster  . Automotive rose 34.0% to NT$186,667 million and IoT rose 15.4% to...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "34 %",
+        "snippet": "34 %"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "15.4%",
+      "value": 15.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...faster  . Automotive rose 34.0% to NT$186,667 million and IoT rose 15.4% to NT$191,047 million; Digital Consumer...",
+      "section": "Business Overview",
+      "source": "[2] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.UMC.roic.FY2023 = 15.3%"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "100",
+      "value": 100.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...design and royalty income made up the remaining 14% (derived: 100 - 86)  .  Growth came mainly from the platform...",
+      "section": "Business Overview",
+      "source": "[2] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Hedging Assets Current 2025-12-31: 100,200,000 USD"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "7",
+      "value": 7.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...Electronics was flat at NT$47,997 million  . Advanced nodes at 7 nanometers and below made up 74% of wafer...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "7",
+        "snippet": "semiconductors of 7-nanometer and below and are one of the leaders in the semiconductor manufacturing industry for"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "52,000",
+      "value": 52000.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...US dollars  . The low end of the plan is 27.2% above 2025 (derived: 52,000 / 40,895 - 1). Consensus, retrieved after the...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "52 billion",
+        "snippet": "capital expenditures in 2026 are expected to be between US$52 billion and US$56 billion, which, depending on market"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "40,895",
+      "value": 40895.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": ".... The low end of the plan is 27.2% above 2025 (derived: 52,000 / 40,895 - 1). Consensus, retrieved after the     ,...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "40,895 million",
+        "snippet": "million (US$ 40,895 million, translated from a weighted average exchange rate of NT$ 31.11 to US$1.00), respectively. Our"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "75%",
+      "value": 75.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...where its customers are headquartered. North America accounted for 75% of 2025 net revenue, followed by China at 9%,...",
+      "section": "Market Position",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "75%",
+        "snippet": "75%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "3%",
+      "value": 3.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...by China at 9%, Asia Pacific at 9%, Japan at 4% and EMEA at 3%  . The filing describes its customers as many of...",
+      "section": "Market Position",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "3%",
+        "snippet": "3%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "36%",
+      "value": 36.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...largest rose from 11% to 17%  . The two largest together were 36% in both 2023 and 2025 (derived: 25 + 11 and 19 +...",
+      "section": "Market Position",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "36 %",
+        "snippet": "36 %"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "25",
+      "value": 25.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": ".... The two largest together were 36% in both 2023 and 2025 (derived: 25 + 11 and 19 + 17)  . The filing links the trend...",
+      "section": "Market Position",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "025",
+        "snippet": "Grade-1 requirements in 2 025. 22ULL resistive random-access memory ( “ RRAM ” ) technology also passed Automotive"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "11",
+      "value": 11.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...two largest together were 36% in both 2023 and 2025 (derived: 25 + 11 and 19 + 17)  . The filing links the trend to...",
+      "section": "Market Position",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "11",
+        "snippet": "11 1998"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "19",
+      "value": 19.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...together were 36% in both 2023 and 2025 (derived: 25 + 11 and 19 + 17)  . The filing links the trend to HPC and...",
+      "section": "Market Position",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "19",
+        "snippet": "19 Internet of Things (“IoT”): Following the three megatrends of the IoT segment, “Everything Connected, Smart..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "17",
+      "value": 17.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...together were 36% in both 2023 and 2025 (derived: 25 + 11 and 19 + 17)  . The filing links the trend to HPC and...",
+      "section": "Market Position",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "17 million",
+        "snippet": "In 2025 , our annual capacity (in 12-inch equivalent wafers) exceeded 17 million wafers, compared to approximately"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "4.5%",
+      "value": 4.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...rose 31.6% to NT$3.81 trillion in FY2025  , after a decline of 4.5% in FY2023  . The      credits the advanced-node...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "4.500%",
+        "snippet": "Guaranteed Notes due 2032, and (viii) US$1 billion aggregate principal amount of the 4.500% Guaranteed Notes due 2052."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "16.4%",
+      "value": 16.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...15 million 12-inch equivalent wafers from 13 million, a rise of 16.4% (derived: wafer shipments 15,022 / prior-year...",
+      "section": "Operating Results",
+      "source": "[2] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.INTC.ebitda_margin.FY2024 = 16.4%"
+      },
+      "has_formula": true
+    },
+    {
+      "kind": "pct",
+      "text": "20.7%",
+      "value": 20.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...items weighed on the result. Cost of revenue rose 20.3%  . R&D rose 20.7% to NT$246.4 billion, driven by 10-, 14- and...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "20.7%",
+        "snippet": "20.7%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "1.7%",
+      "value": 1.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...to 17.50  . The last four quarters beat EPS estimates by between 1.7% and 10.9%  . Yahoo does not state the currency...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "1.7%",
+        "snippet": "(1.7%)"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "10.9%",
+      "value": 10.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": ".... The last four quarters beat EPS estimates by between 1.7% and 10.9%  . Yahoo does not state the currency of its EPS,...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "11%",
+        "snippet": "11%"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "32.13",
+      "value": 32.13,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...mix and higher wafer shipments. NT dollar appreciation, from 32.13 to 31.11 per US dollar, reduced reported revenue...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "32.13",
+        "snippet": "our revenue, with weighted average exchange rates of the NT dollar per U.S. dollar appreciating from NT$ 32.13 in 2024 to"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "15,022",
+      "value": 15022.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...wafers from 13 million, a rise of 16.4% (derived: wafer shipments 15,022 / prior-year wafer shipments 12,910 - 1)...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "15,022",
+        "snippet": "15,022 15,022"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "12,910",
+      "value": 12910.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...16.4% (derived: wafer shipments 15,022 / prior-year wafer shipments 12,910 - 1)  .  Costs rose more slowly than revenue,...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "12,910",
+        "snippet": "12,910 —"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "36%",
+      "value": 36.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...second largest rose to 17% from 11%, so the two together stayed at 36% (derived: 19 + 17)  . The      states that the...",
+      "section": "Risk Assessment",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "36 %",
+        "snippet": "36 %"
+      },
+      "has_formula": true
+    },
+    {
+      "kind": "plain",
+      "text": "19",
+      "value": 19.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...rose to 17% from 11%, so the two together stayed at 36% (derived: 19 + 17)  . The      states that the loss of, or...",
+      "section": "Risk Assessment",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "19",
+        "snippet": "19 Internet of Things (“IoT”): Following the three megatrends of the IoT segment, “Everything Connected, Smart..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "17",
+      "value": 17.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...to 17% from 11%, so the two together stayed at 36% (derived: 19 + 17)  . The      states that the loss of, or...",
+      "section": "Risk Assessment",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "17 million",
+        "snippet": "In 2025 , our annual capacity (in 12-inch equivalent wafers) exceeded 17 million wafers, compared to approximately"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "34.8%",
+      "value": 34.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...of 59.9% was above UMC's 30.3%, GLOBALFOUNDRIES' 24.9% and Intel's 34.8%  . Revenue rose 68.3% from FY2022 to FY2025...",
+      "section": "Competitors Analysis",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "34.8 %",
+        "snippet": "Exchange in November 2006. As of February 28, 2026 , we owned approximatel y 34.8 % o f the equity interest in GUC."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "14.3%",
+      "value": 14.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...revenue 3,809,054 / 2,263,891 - 1), while UMC's FY2025 revenue was 14.3% below its FY2022 level (derived: revenue 227,595...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Net income growth FY2023 vs FY2022 (computed from the statements): -14.2%"
+      },
+      "has_formula": true
+    },
+    {
+      "kind": "pct",
+      "text": "1.2%",
+      "value": 1.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...26.7% for TSMC, against 9.9% for UMC, 7.2% for GLOBALFOUNDRIES and 1.2% for Intel  . UMC's ROIC fell from 25.3% in...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.INTC.roic.FY2025 = 1.2%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "23.7%",
+      "value": 23.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...was 71.8%, against 47.6% for UMC, 32.4% for GLOBALFOUNDRIES and 23.7% for Intel  . The weak point is FCF conversion:...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.INTC.ebitda_margin.FY2025 = 23.7%"
+      }
+    },
+    {
+      "kind": "multiple",
+      "text": "1.14x",
+      "value": 1.14,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...TSMC's ratio of 0.58x was below UMC's 1.22x and GLOBALFOUNDRIES' 1.14x  . The source does not state the definition of...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.GFS.fcf_conversion.FY2025 = 1.14x"
+      }
+    },
+    {
+      "kind": "multiple",
+      "text": "17.32x",
+      "value": 17.32,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...in FY2025, against 5.22x for UMC, 8.78x for GLOBALFOUNDRIES and 17.32x for Intel  . The premium to UMC is 3.33 times...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.INTC.ev_ebitda.FY2025 = 17.32x"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "3.33",
+      "value": 3.33,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...for GLOBALFOUNDRIES and 17.32x for Intel  . The premium to UMC is 3.33 times (derived: 17.37 / 5.22) and to...",
+      "section": "Competitors Analysis",
+      "source": "[2][3] Liquidity and consensus",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "hl": "3.33",
+        "snippet": "- Quarter ending 2026-03-31: EPS 3.49 vs estimate 3.33 (surprise +4.7%)"
+      },
+      "has_formula": true
+    },
+    {
+      "kind": "plain",
+      "text": "17.37",
+      "value": 17.37,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...and 17.32x for Intel  . The premium to UMC is 3.33 times (derived: 17.37 / 5.22) and to GLOBALFOUNDRIES 1.98 times...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "EV/EBITDA 2025: 17.37"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "17.37",
+      "value": 17.37,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...(derived: 17.37 / 5.22) and to GLOBALFOUNDRIES 1.98 times (derived: 17.37 / 8.78)  . Peer data contains no forecasts, so...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "EV/EBITDA 2025: 17.37"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "8.78",
+      "value": 8.78,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...17.37 / 5.22) and to GLOBALFOUNDRIES 1.98 times (derived: 17.37 / 8.78)  . Peer data contains no forecasts, so it...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.GFS.ev_ebitda.FY2025 = 8.78x"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "51%",
+      "value": 51.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...above its FY2024 level. HPC rose to 58% of 2025 net revenue from 51%  ; gross margin rose to 59.9% from 56.1%  ....",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "51%",
+        "snippet": "51%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "10.9%",
+      "value": 10.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...growth is 46.7% for FY2026 and 38.1% for FY2027  ; implied return 10.9% vs WACC 11.2%  . FY2026      (filed 2027)...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "11%",
+        "snippet": "11%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "36%",
+      "value": 36.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...of 2025 net revenue, up from 70% in 2023  ; the two largest were 36% in 2025 (derived: 19 + 17)  . The top-ten...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "36 %",
+        "snippet": "36 %"
+      },
+      "has_formula": true
+    },
+    {
+      "kind": "pct",
+      "text": "70%",
+      "value": 70.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...(filed 2027) stays above 70%. The top-ten share falls below 70%, which would show the customer base is...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "70%",
+        "snippet": "70%"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "19",
+      "value": 19.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...up from 70% in 2023  ; the two largest were 36% in 2025 (derived: 19 + 17)  . The top-ten customer share in the...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "19",
+        "snippet": "19 Internet of Things (“IoT”): Following the three megatrends of the IoT segment, “Everything Connected, Smart..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "17",
+      "value": 17.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...from 70% in 2023  ; the two largest were 36% in 2025 (derived: 19 + 17)  . The top-ten customer share in the FY2026...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "17 million",
+        "snippet": "In 2025 , our annual capacity (in 12-inch equivalent wafers) exceeded 17 million wafers, compared to approximately"
+      }
+    }
+  ],
+  "total_claims": 222,
+  "matched": 221,
+  "match_rate": 0.995,
+  "by_kind": {
+    "money": {
+      "total": 41,
+      "matched": 41,
+      "context_matched": 41
+    },
+    "pct": {
+      "total": 116,
+      "matched": 116,
+      "context_matched": 94
+    },
+    "multiple": {
+      "total": 11,
+      "matched": 11,
+      "context_matched": 9
+    },
+    "plain": {
+      "total": 54,
+      "matched": 53,
+      "context_matched": 32
+    }
+  },
+  "by_source": {
+    "[1] 10-K": 146,
+    "[2] Yahoo Finance": 69,
+    "[2][3] Liquidity and consensus": 3,
+    "[4] Peer data": 0,
+    "Calculated from sourced figures (formula checked)": 3
+  },
+  "derivations": [
+    {
+      "claim": "36%",
+      "formula": "19 + 17",
+      "computed": 36.0,
+      "ok": true,
+      "note": "",
+      "section": "Investment Summary",
+      "inputs_found": true
+    },
+    {
+      "claim": "14%",
+      "formula": "100 - 86",
+      "computed": 14.0,
+      "ok": true,
+      "note": "",
+      "section": "Business Overview",
+      "inputs_found": false
+    },
+    {
+      "claim": "27.2%",
+      "formula": "52,000 / 40,895 - 1",
+      "computed": 27.15,
+      "ok": true,
+      "note": "",
+      "section": "Business Overview",
+      "inputs_found": true
+    },
+    {
+      "claim": "5",
+      "formula": "25 + 11 and 19 + 17",
+      "computed": null,
+      "ok": null,
+      "note": "formula not readable (needs two named inputs and + - * /)",
+      "section": "Market Position",
+      "inputs_found": true
+    },
+    {
+      "claim": "16.4%",
+      "formula": "wafer shipments 15,022 / prior-year wafer shipments 12,910 - 1",
+      "computed": 16.36,
+      "ok": true,
+      "note": "",
+      "section": "Operating Results",
+      "inputs_found": true
+    },
+    {
+      "claim": "39.6%",
+      "formula": "tax 346,530 / prior-year tax 248,316 - 1",
+      "computed": 39.55,
+      "ok": true,
+      "note": "",
+      "section": "Operating Results",
+      "inputs_found": true
+    },
+    {
+      "claim": "47.0%",
+      "formula": "dividends 466,779 / free cash flow 992,378",
+      "computed": 47.04,
+      "ok": true,
+      "note": "",
+      "section": "Operating Results",
+      "inputs_found": true
+    },
+    {
+      "claim": "36%",
+      "formula": "19 + 17",
+      "computed": 36.0,
+      "ok": true,
+      "note": "",
+      "section": "Risk Assessment",
+      "inputs_found": true
+    },
+    {
+      "claim": "68.3%",
+      "formula": "revenue 3,809,054 / 2,263,891 - 1",
+      "computed": 68.25,
+      "ok": true,
+      "note": "",
+      "section": "Competitors Analysis",
+      "inputs_found": true
+    },
+    {
+      "claim": "14.3%",
+      "formula": "revenue 227,595 / 265,600 - 1",
+      "computed": 14.31,
+      "ok": true,
+      "note": "",
+      "section": "Competitors Analysis",
+      "inputs_found": true
+    },
+    {
+      "claim": "3.33",
+      "formula": "17.37 / 5.22",
+      "computed": 3.328,
+      "ok": true,
+      "note": "",
+      "section": "Competitors Analysis",
+      "inputs_found": true
+    },
+    {
+      "claim": "1.98",
+      "formula": "17.37 / 8.78",
+      "computed": 1.978,
+      "ok": true,
+      "note": "",
+      "section": "Competitors Analysis",
+      "inputs_found": true
+    },
+    {
+      "claim": "36%",
+      "formula": "19 + 17",
+      "computed": 36.0,
+      "ok": true,
+      "note": "",
+      "section": "Investment Thesis",
+      "inputs_found": true
+    }
+  ],
+  "derived_summary": {
+    "formulas": 13,
+    "correct": 12,
+    "wrong": 0,
+    "unreadable": 1,
+    "inputs_missing": 1,
+    "accepted_by_formula": 3,
+    "unsourced_without_formula": 1
+  },
+  "unmatched": [
+    {
+      "kind": "plain",
+      "text": "86",
+      "value": 86.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...design and royalty income made up the remaining 14% (derived: 100 - 86)  .  Growth came mainly from the platform mix....",
+      "section": "Business Overview",
+      "source": null,
+      "context_ok": null
+    }
+  ],
+  "name_issues": [],
+  "claims": [
+    {
+      "kind": "money",
+      "text": "NT$2.06 trillion",
+      "value": 2.06,
+      "unit": "trillion",
+      "money_mn": 2060000.0,
+      "decimals": 2,
+      "context": "...18.9% historical CAGR  . Funding is not the constraint: net cash of NT$2.06 trillion and free cash flow of NT$992.4 billion cover the...",
+      "section": "Key Takeaways",
+      "source": "[2] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Net debt FY2025 (computed from the statements): -2,063,485 million"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "NT$992.4 billion",
+      "value": 992.4,
+      "unit": "billion",
+      "money_mn": 992400.0,
+      "decimals": 1,
+      "context": "...the constraint: net cash of NT$2.06 trillion and free cash flow of NT$992.4 billion cover the dividend, but the 2026 capex plan...",
+      "section": "Key Takeaways",
+      "source": "[2] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Free Cash Flow 2025-12-31: 992,378,400,000 USD"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "59.9%",
+      "value": 59.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...because margins are rising with HPC volume: gross margin reached 59.9%  . The price asks for more than history: the...",
+      "section": "Key Takeaways",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "gross",
+          "margin"
+        ],
+        "hl": "59.9%",
+        "snippet": "In 2025 , our gross margin increased to 59.9% of net revenue from 56.1% in 2024 , mainly attributable to higher"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "24.5%",
+      "value": 24.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": ".... The price asks for more than history: the reverse DCF implies 24.5% growth a year for ten years, above the 18.9%...",
+      "section": "Key Takeaways",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "dcf",
+          "reverse"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from Own calculation (reverse DCF) from Yahoo Finance data [2][3]: rdcf.implied_growth = 24.5%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "18.9%",
+      "value": 18.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...reverse DCF implies 24.5% growth a year for ten years, above the 18.9% historical CAGR  . Funding is not the...",
+      "section": "Key Takeaways",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "cagr",
+          "dcf",
+          "reverse"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from Own calculation (reverse DCF) from Yahoo Finance data [2][3]: rdcf.hist_cagr3 = 18.9%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "78%",
+      "value": 78.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...concentration is the main risk: the ten largest customers provided 78% of 2025 net revenue, so one customer's cycle can...",
+      "section": "Key Takeaways",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "largest",
+          "customer",
+          "revenue",
+          "net"
+        ],
+        "hl": "78%",
+        "snippet": "approximately, 70% , 76% and 78% of our net revenue in the respective year. Our largest customer in 2023 , 2024 and 2025"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "NT$3.81 trillion",
+      "value": 3.81,
+      "unit": "trillion",
+      "money_mn": 3810000.0,
+      "decimals": 2,
+      "context": "TSMC's FY2025 result was a strong recovery: net revenue rose 31.6% to NT$3.81 trillion and net income rose 46.5%  . Gross margin...",
+      "section": "Investment Summary",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "3,809,054",
+        "snippet": "3,809,054 100%"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "NT$992.4 billion",
+      "value": 992.4,
+      "unit": "billion",
+      "money_mn": 992400.0,
+      "decimals": 1,
+      "context": "...now 58% of revenue, carries the growth  . Free cash flow of NT$992.4 billion covered dividends of NT$466.8 billion  , and net...",
+      "section": "Investment Summary",
+      "source": "[2] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Free Cash Flow 2025-12-31: 992,378,400,000 USD"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "NT$466.8 billion",
+      "value": 466.8,
+      "unit": "billion",
+      "money_mn": 466800.0,
+      "decimals": 1,
+      "context": "...growth  . Free cash flow of NT$992.4 billion covered dividends of NT$466.8 billion  , and net cash stood at NT$2.06 trillion...",
+      "section": "Investment Summary",
+      "source": "[2] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Cash Dividends Paid 2025-12-31: -466,779,200,000 USD"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "NT$2.06 trillion",
+      "value": 2.06,
+      "unit": "trillion",
+      "money_mn": 2060000.0,
+      "decimals": 2,
+      "context": "...covered dividends of NT$466.8 billion  , and net cash stood at NT$2.06 trillion  .  The price requires more than the recent...",
+      "section": "Investment Summary",
+      "source": "[2] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Net debt FY2025 (computed from the statements): -2,063,485 million"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "US$52",
+      "value": 52.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "..., trade and export licences, and a largely fixed cost base during a US$52 to 56 billion capex plan  . Consensus and...",
+      "section": "Investment Summary",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "52 billion",
+        "snippet": "capital expenditures in 2026 are expected to be between US$52 billion and US$56 billion, which, depending on market"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "31.6%",
+      "value": 31.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "TSMC's FY2025 result was a strong recovery: net revenue rose 31.6% to NT$3.81 trillion and net income rose 46.5%  ....",
+      "section": "Investment Summary",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "revenue",
+          "net"
+        ],
+        "hl": "31.6%",
+        "snippet": "Our net revenue in 2025 increased by 31.6% from 2024 , which was mainly attributed to an increase in ASP due to a"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "46.5%",
+      "value": 46.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...net revenue rose 31.6% to NT$3.81 trillion and net income rose 46.5%  . Gross margin reached 59.9%, and High...",
+      "section": "Investment Summary",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "net",
+          "income"
+        ],
+        "hl": null,
+        "snippet": "Net income growth FY2025 vs FY2024 (computed from the statements): +46.5%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "59.9%",
+      "value": 59.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...NT$3.81 trillion and net income rose 46.5%  . Gross margin reached 59.9%, and High Performance Computing, now 58% of...",
+      "section": "Investment Summary",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "gross",
+          "margin"
+        ],
+        "hl": "59.9%",
+        "snippet": "In 2025 , our gross margin increased to 59.9% of net revenue from 56.1% in 2024 , mainly attributable to higher"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "58%",
+      "value": 58.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": ".... Gross margin reached 59.9%, and High Performance Computing, now 58% of revenue, carries the growth  . Free cash flow...",
+      "section": "Investment Summary",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "computing",
+          "high",
+          "performance"
+        ],
+        "hl": "58%",
+        "snippet": "million, or a 58% year-over-year increase, and from Smartphone of NT$ 190,216 million, or a 23% year-over-year increase."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "24.5%",
+      "value": 24.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...than the recent pace. The reverse DCF implies revenue growth of 24.5% a year for ten years, against a historical...",
+      "section": "Investment Summary",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "dcf",
+          "reverse"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from Own calculation (reverse DCF) from Yahoo Finance data [2][3]: rdcf.implied_growth = 24.5%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "18.9%",
+      "value": 18.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...24.5% a year for ten years, against a historical three-year CAGR of 18.9% and consensus growth of 46.7% for FY2026  . On...",
+      "section": "Investment Summary",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "cagr"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from Own calculation (reverse DCF) from Yahoo Finance data [2][3]: rdcf.hist_cagr3 = 18.9%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "46.7%",
+      "value": 46.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...a historical three-year CAGR of 18.9% and consensus growth of 46.7% for FY2026  . On the consensus path the implied...",
+      "section": "Investment Summary",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "consensu"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from [3] Yahoo Finance consensus, retrieved 2026-12-08: cons.revenue_growth.FY2026 = 46.7%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "10.9%",
+      "value": 10.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...of 46.7% for FY2026  . On the consensus path the implied return is 10.9%, against a WACC of 11.2%  . Forward EV/Sales is...",
+      "section": "Investment Summary",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "context_words": [
+          "path"
+        ],
+        "hl": "10.9%",
+        "snippet": "...assuming consensus revenue for two years, growth fading to 2.5% by year 10 and the same margin path yields 10.9% per year (-0.3 percentage points vs the WACC)."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "11.2%",
+      "value": 11.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...the consensus path the implied return is 10.9%, against a WACC of 11.2%  . Forward EV/Sales is 9.99x  .  The main risks...",
+      "section": "Investment Summary",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "wacc"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from Own calculation (reverse DCF) from Yahoo Finance data [2][3]: rdcf.wacc = 11.2%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "36%",
+      "value": 36.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...risks are customer concentration, with the two largest customers at 36% of 2025 revenue (derived: 19 + 17)  , trade and...",
+      "section": "Investment Summary",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": "36%",
+        "snippet": "In 2025 , the 3-nanometer, 5-nanometer and 7-nanometer revenues represented 24% , 36% and 14% of total wafer"
+      },
+      "has_formula": true
+    },
+    {
+      "kind": "multiple",
+      "text": "9.99x",
+      "value": 9.99,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...return is 10.9%, against a WACC of 11.2%  . Forward EV/Sales is 9.99x  .  The main risks are customer concentration,...",
+      "section": "Investment Summary",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from [3] Yahoo Finance consensus, retrieved 2026-12-08: cons.ev_sales.FY2026 = 9.99x"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "19",
+      "value": 19.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...with the two largest customers at 36% of 2025 revenue (derived: 19 + 17)  , trade and export licences, and a...",
+      "section": "Investment Summary",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "19",
+        "snippet": "19 Internet of Things (“IoT”): Following the three megatrends of the IoT segment, “Everything Connected, Smart..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "17",
+      "value": 17.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...the two largest customers at 36% of 2025 revenue (derived: 19 + 17)  , trade and export licences, and a largely...",
+      "section": "Investment Summary",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "17 million",
+        "snippet": "In 2025 , our annual capacity (in 12-inch equivalent wafers) exceeded 17 million wafers, compared to approximately"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "56",
+      "value": 56.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...export licences, and a largely fixed cost base during a US$52 to 56 billion capex plan  . Consensus and liquidity...",
+      "section": "Investment Summary",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "united"
+        ],
+        "hl": "56 billion",
+        "snippet": "capital expenditures in 2026 are expected to be between US$52 billion and US$56 billion, which, depending on market"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "NT$3.81 trillion",
+      "value": 3.81,
+      "unit": "trillion",
+      "money_mn": 3810000.0,
+      "decimals": 2,
+      "context": "...packaging and testing services  . FY2025 net revenue reached NT$3.81 trillion, up 31.6% from FY2024  . Wafer fabrication made...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "3,809,054",
+        "snippet": "3,809,054 100%"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "NT$2,192,931 million",
+      "value": 2192931.0,
+      "unit": "million",
+      "money_mn": 2192931.0,
+      "decimals": 0,
+      "context": "...from the platform mix. High Performance Computing rose 48% to NT$2,192,931 million and reached 58% of net revenue, up from 51% in...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "2,192,931",
+        "snippet": "2,192,931 58%"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "NT$1,110,816 million",
+      "value": 1110816.0,
+      "unit": "million",
+      "money_mn": 1110816.0,
+      "decimals": 0,
+      "context": "...from 51% in 2024 and 43% in 2023  . Smartphone revenue rose 11% to NT$1,110,816 million, but its share fell to 29% from 35%, because HPC...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "1,110,816",
+        "snippet": "1,110,816 29%"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "NT$186,667 million",
+      "value": 186667.0,
+      "unit": "million",
+      "money_mn": 186667.0,
+      "decimals": 0,
+      "context": "...29% from 35%, because HPC grew faster  . Automotive rose 34.0% to NT$186,667 million and IoT rose 15.4% to NT$191,047 million;...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "186,667",
+        "snippet": "186,667 5%"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "NT$191,047 million",
+      "value": 191047.0,
+      "unit": "million",
+      "money_mn": 191047.0,
+      "decimals": 0,
+      "context": ".... Automotive rose 34.0% to NT$186,667 million and IoT rose 15.4% to NT$191,047 million; Digital Consumer Electronics was flat at...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "191,047",
+        "snippet": "191,047 5%"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "NT$47,997 million",
+      "value": 47997.0,
+      "unit": "million",
+      "money_mn": 47997.0,
+      "decimals": 0,
+      "context": "...to NT$191,047 million; Digital Consumer Electronics was flat at NT$47,997 million  . Advanced nodes at 7 nanometers and below made...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "47,997",
+        "snippet": "47,997 1%"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "US$52",
+      "value": 52.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...equivalent wafers  .  Management plans capital expenditure of US$52 to 56 billion for 2026, against US$40,895...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "52 billion",
+        "snippet": "capital expenditures in 2026 are expected to be between US$52 billion and US$56 billion, which, depending on market"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "US$40,895 million",
+      "value": 40895.0,
+      "unit": "million",
+      "money_mn": 40895.0,
+      "decimals": 0,
+      "context": "...plans capital expenditure of US$52 to 56 billion for 2026, against US$40,895 million in 2025; the filing states these amounts in US...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "40,895 million",
+        "snippet": "million (US$ 40,895 million, translated from a weighted average exchange rate of NT$ 31.11 to US$1.00), respectively. Our"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "NT$5.59 trillion",
+      "value": 5.59,
+      "unit": "trillion",
+      "money_mn": 5590000.0,
+      "decimals": 2,
+      "context": "...1). Consensus, retrieved after the     , expects FY2026 revenue of NT$5.59 trillion, growth of 46.7%, and FY2027 revenue of NT$7.71...",
+      "section": "Business Overview",
+      "source": "[2] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Inserted by Python from [3] Yahoo Finance consensus, retrieved 2026-12-08: cons.revenue.FY2026 = NT$5.59 trillion"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "NT$7.71 trillion",
+      "value": 7.71,
+      "unit": "trillion",
+      "money_mn": 7710000.0,
+      "decimals": 2,
+      "context": "...revenue of NT$5.59 trillion, growth of 46.7%, and FY2027 revenue of NT$7.71 trillion  . The filing presents one business and does not...",
+      "section": "Business Overview",
+      "source": "[2] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Inserted by Python from [3] Yahoo Finance consensus, retrieved 2026-12-08: cons.revenue.FY2027 = NT$7.71 trillion"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "31.6%",
+      "value": 31.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...testing services  . FY2025 net revenue reached NT$3.81 trillion, up 31.6% from FY2024  . Wafer fabrication made up about...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "revenue",
+          "net"
+        ],
+        "hl": "31.6%",
+        "snippet": "Our net revenue in 2025 increased by 31.6% from 2024 , which was mainly attributed to an increase in ASP due to a"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "86%",
+      "value": 86.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...trillion, up 31.6% from FY2024  . Wafer fabrication made up about 86% of net revenue; packaging, testing, mask making,...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "fabrication",
+          "wafer",
+          "revenue",
+          "net"
+        ],
+        "hl": "86%",
+        "snippet": "The principal source of our revenue is wafer fabrication, which accounted for approximately 86% of our net revenue"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "14%",
+      "value": 14.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...mask making, design and royalty income made up the remaining 14% (derived: 100 - 86)  .  Growth came mainly from...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "income"
+        ],
+        "hl": null,
+        "snippet": "Net income growth FY2023 vs FY2022 (computed from the statements): -14.2%"
+      },
+      "has_formula": true
+    },
+    {
+      "kind": "pct",
+      "text": "48%",
+      "value": 48.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...came mainly from the platform mix. High Performance Computing rose 48% to NT$2,192,931 million and reached 58% of net...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "computing",
+          "high",
+          "performance"
+        ],
+        "hl": "48%",
+        "snippet": "million, or a 48% year-over-year increase, and from Smartphone of NT$ 105,686 million, or a 11% year-over-year increase."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "58%",
+      "value": 58.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...Performance Computing rose 48% to NT$2,192,931 million and reached 58% of net revenue, up from 51% in 2024 and 43% in...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "computing",
+          "performance"
+        ],
+        "hl": "58%",
+        "snippet": "million, or a 58% year-over-year increase, and from Smartphone of NT$ 190,216 million, or a 23% year-over-year increase."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "51%",
+      "value": 51.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...48% to NT$2,192,931 million and reached 58% of net revenue, up from 51% in 2024 and 43% in 2023  . Smartphone revenue...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "51%",
+        "snippet": "51%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "43%",
+      "value": 43.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...million and reached 58% of net revenue, up from 51% in 2024 and 43% in 2023  . Smartphone revenue rose 11% to...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "43%",
+        "snippet": "43%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "11%",
+      "value": 11.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...up from 51% in 2024 and 43% in 2023  . Smartphone revenue rose 11% to NT$1,110,816 million, but its share fell to...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "smartphone"
+        ],
+        "hl": "11%",
+        "snippet": "million, or a 48% year-over-year increase, and from Smartphone of NT$ 105,686 million, or a 11% year-over-year increase."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "29%",
+      "value": 29.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...revenue rose 11% to NT$1,110,816 million, but its share fell to 29% from 35%, because HPC grew faster  . Automotive...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": null,
+        "snippet": "Cost of revenue growth FY2024 vs FY2023 (computed from the statements): +28.7%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "35%",
+      "value": 35.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...rose 11% to NT$1,110,816 million, but its share fell to 29% from 35%, because HPC grew faster  . Automotive rose...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "35%",
+        "snippet": "35%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "34.0%",
+      "value": 34.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...fell to 29% from 35%, because HPC grew faster  . Automotive rose 34.0% to NT$186,667 million and IoT rose 15.4% to...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "34 %",
+        "snippet": "34 %"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "15.4%",
+      "value": 15.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...faster  . Automotive rose 34.0% to NT$186,667 million and IoT rose 15.4% to NT$191,047 million; Digital Consumer...",
+      "section": "Business Overview",
+      "source": "[2] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.UMC.roic.FY2023 = 15.3%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "74%",
+      "value": 74.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...million  . Advanced nodes at 7 nanometers and below made up 74% of wafer revenue, up from 69%  . The 2-nanometer...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "below",
+          "advanced",
+          "wafer",
+          "revenue",
+          "nanometer"
+        ],
+        "hl": "74%",
+        "snippet": "revenue, respectively. Advanced technologies (7-nanometer and below) accounted for 74% of total wafer revenue, up from"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "69%",
+      "value": 69.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...at 7 nanometers and below made up 74% of wafer revenue, up from 69%  . The 2-nanometer node entered volume...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "below",
+          "wafer",
+          "revenue",
+          "nanometer"
+        ],
+        "hl": "69%",
+        "snippet": "revenue, respectively. Advanced technologies (7-nanometer and below) accounted for 69% of total wafer revenue, up from"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "27.2%",
+      "value": 27.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...states these amounts in US dollars  . The low end of the plan is 27.2% above 2025 (derived: 52,000 / 40,895 - 1)....",
+      "section": "Business Overview",
+      "source": "Calculated from sourced figures (formula checked)",
+      "context_ok": null,
+      "has_formula": true,
+      "derived": true
+    },
+    {
+      "kind": "pct",
+      "text": "46.7%",
+      "value": 46.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...the     , expects FY2026 revenue of NT$5.59 trillion, growth of 46.7%, and FY2027 revenue of NT$7.71 trillion  . The...",
+      "section": "Business Overview",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from [3] Yahoo Finance consensus, retrieved 2026-12-08: cons.revenue_growth.FY2026 = 46.7%"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "100",
+      "value": 100.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...design and royalty income made up the remaining 14% (derived: 100 - 86)  .  Growth came mainly from the platform...",
+      "section": "Business Overview",
+      "source": "[2] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Hedging Assets Current 2025-12-31: 100,200,000 USD"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "86",
+      "value": 86.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...design and royalty income made up the remaining 14% (derived: 100 - 86)  .  Growth came mainly from the platform mix....",
+      "section": "Business Overview",
+      "source": null,
+      "context_ok": null
+    },
+    {
+      "kind": "plain",
+      "text": "7",
+      "value": 7.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...Electronics was flat at NT$47,997 million  . Advanced nodes at 7 nanometers and below made up 74% of wafer...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "7",
+        "snippet": "semiconductors of 7-nanometer and below and are one of the leaders in the semiconductor manufacturing industry for"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "2",
+      "value": 2.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...and below made up 74% of wafer revenue, up from 69%  . The 2-nanometer node entered volume production in...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "entered",
+          "volume",
+          "production",
+          "nanometer"
+        ],
+        "hl": "2025",
+        "snippet": "mainstream and specialty technologies. Our 2-nanometer technology entered volume production in 2025. Also, the"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "17",
+      "value": 17.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...entered volume production in 2025, and annual capacity exceeded 17 million 12-inch equivalent wafers  .  Management...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "exceeded",
+          "annual",
+          "capacity",
+          "equivalent",
+          "wafer",
+          "inch"
+        ],
+        "hl": "17 million",
+        "snippet": "In 2025 , our annual capacity (in 12-inch equivalent wafers) exceeded 17 million wafers, compared to approximately"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "12",
+      "value": 12.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...volume production in 2025, and annual capacity exceeded 17 million 12-inch equivalent wafers  .  Management plans...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "exceeded",
+          "annual",
+          "capacity",
+          "equivalent",
+          "wafer",
+          "inch"
+        ],
+        "hl": "12",
+        "snippet": "In 2025 , our annual capacity (in 12-inch equivalent wafers) exceeded 17 million wafers, compared to approximately"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "56",
+      "value": 56.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...wafers  .  Management plans capital expenditure of US$52 to 56 billion for 2026, against US$40,895 million in...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "united"
+        ],
+        "hl": "56 billion",
+        "snippet": "capital expenditures in 2026 are expected to be between US$52 billion and US$56 billion, which, depending on market"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "52,000",
+      "value": 52000.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...US dollars  . The low end of the plan is 27.2% above 2025 (derived: 52,000 / 40,895 - 1). Consensus, retrieved after the...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "52 billion",
+        "snippet": "capital expenditures in 2026 are expected to be between US$52 billion and US$56 billion, which, depending on market"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "40,895",
+      "value": 40895.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": ".... The low end of the plan is 27.2% above 2025 (derived: 52,000 / 40,895 - 1). Consensus, retrieved after the     ,...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "40,895 million",
+        "snippet": "million (US$ 40,895 million, translated from a weighted average exchange rate of NT$ 31.11 to US$1.00), respectively. Our"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$338.74",
+      "value": 338.74,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...to the peers widened over FY2022 to FY2025  . The share price is $338.74 per ADR  . The consensus data returned no...",
+      "section": "Market Position",
+      "source": "[2] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Inserted by Python from [3] Yahoo Finance quote, retrieved 2026-12-08: market.price = $338.74"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "75%",
+      "value": 75.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...where its customers are headquartered. North America accounted for 75% of 2025 net revenue, followed by China at 9%,...",
+      "section": "Market Position",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "75%",
+        "snippet": "75%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "9%",
+      "value": 9.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...America accounted for 75% of 2025 net revenue, followed by China at 9%, Asia Pacific at 9%, Japan at 4% and EMEA at 3%...",
+      "section": "Market Position",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "net"
+        ],
+        "hl": "8.5%",
+        "snippet": "representing 8.5% , 7.1% and 6.5% of our net revenue, respectively. We plan to continue significant investment in research"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "9%",
+      "value": 9.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...75% of 2025 net revenue, followed by China at 9%, Asia Pacific at 9%, Japan at 4% and EMEA at 3%  . The filing...",
+      "section": "Market Position",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "net"
+        ],
+        "hl": "8.5%",
+        "snippet": "representing 8.5% , 7.1% and 6.5% of our net revenue, respectively. We plan to continue significant investment in research"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "4%",
+      "value": 4.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...net revenue, followed by China at 9%, Asia Pacific at 9%, Japan at 4% and EMEA at 3%  . The filing describes its...",
+      "section": "Market Position",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": null,
+        "snippet": "Revenue Growth 2023: -4.5%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "3%",
+      "value": 3.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...by China at 9%, Asia Pacific at 9%, Japan at 4% and EMEA at 3%  . The filing describes its customers as many of...",
+      "section": "Market Position",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "3%",
+        "snippet": "3%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "70%",
+      "value": 70.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...has risen. The ten largest customers accounted for approximately 70%, 76% and 78% of net revenue in 2023, 2024 and...",
+      "section": "Market Position",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "ten",
+          "largest",
+          "accounted",
+          "customer",
+          "net"
+        ],
+        "hl": "70%",
+        "snippet": "approximately, 70% , 76% and 78% of our net revenue in the respective year. Our largest customer in 2023 , 2024 and 2025"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "76%",
+      "value": 76.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...risen. The ten largest customers accounted for approximately 70%, 76% and 78% of net revenue in 2023, 2024 and 2025  ....",
+      "section": "Market Position",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "ten",
+          "largest",
+          "accounted",
+          "customer",
+          "net"
+        ],
+        "hl": "76%",
+        "snippet": "approximately, 70% , 76% and 78% of our net revenue in the respective year. Our largest customer in 2023 , 2024 and 2025"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "78%",
+      "value": 78.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...The ten largest customers accounted for approximately 70%, 76% and 78% of net revenue in 2023, 2024 and 2025  . The...",
+      "section": "Market Position",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "largest",
+          "accounted",
+          "customer",
+          "revenue",
+          "net"
+        ],
+        "hl": "78%",
+        "snippet": "approximately, 70% , 76% and 78% of our net revenue in the respective year. Our largest customer in 2023 , 2024 and 2025"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "25%",
+      "value": 25.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...revenue in 2023, 2024 and 2025  . The largest customer fell from 25% of revenue in 2023 to 19% in 2025, while the...",
+      "section": "Market Position",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "largest",
+          "customer"
+        ],
+        "hl": "25%",
+        "snippet": "accounted for 25% , 22% and 19% of our net revenue in the respective year. Our second largest customer in 2023 , 2024 and"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "19%",
+      "value": 19.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...2025  . The largest customer fell from 25% of revenue in 2023 to 19% in 2025, while the second largest rose from 11%...",
+      "section": "Market Position",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "largest",
+          "customer",
+          "revenue"
+        ],
+        "hl": "19%",
+        "snippet": "accounted for 25% , 22% and 19% of our net revenue in the respective year. Our second largest customer in 2023 , 2024 and"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "11%",
+      "value": 11.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...revenue in 2023 to 19% in 2025, while the second largest rose from 11% to 17%  . The two largest together were 36% in...",
+      "section": "Market Position",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "largest"
+        ],
+        "hl": "11%",
+        "snippet": "2025 accounted for 11% , 12% , and 17% of our net revenue in the respective year. A more concentrated customer base may"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "17%",
+      "value": 17.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...in 2023 to 19% in 2025, while the second largest rose from 11% to 17%  . The two largest together were 36% in both...",
+      "section": "Market Position",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "largest"
+        ],
+        "hl": "17%",
+        "snippet": "2025 accounted for 11% , 12% , and 17% of our net revenue in the respective year. A more concentrated customer base may"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "36%",
+      "value": 36.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...largest rose from 11% to 17%  . The two largest together were 36% in both 2023 and 2025 (derived: 25 + 11 and 19 +...",
+      "section": "Market Position",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "36 %",
+        "snippet": "36 %"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "26.7%",
+      "value": 26.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...in net revenue from 7-nanometer and below nodes  . Its ROIC of 26.7% is the highest of the four companies compared,...",
+      "section": "Market Position",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "roic"
+        ],
+        "hl": null,
+        "snippet": "ROIC 2022: 26.7%"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "25",
+      "value": 25.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": ".... The two largest together were 36% in both 2023 and 2025 (derived: 25 + 11 and 19 + 17)  . The filing links the trend...",
+      "section": "Market Position",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "025",
+        "snippet": "Grade-1 requirements in 2 025. 22ULL resistive random-access memory ( “ RRAM ” ) technology also passed Automotive"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "11",
+      "value": 11.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...two largest together were 36% in both 2023 and 2025 (derived: 25 + 11 and 19 + 17)  . The filing links the trend to...",
+      "section": "Market Position",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "11",
+        "snippet": "11 1998"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "19",
+      "value": 19.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...together were 36% in both 2023 and 2025 (derived: 25 + 11 and 19 + 17)  . The filing links the trend to HPC and...",
+      "section": "Market Position",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "19",
+        "snippet": "19 Internet of Things (“IoT”): Following the three megatrends of the IoT segment, “Everything Connected, Smart..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "17",
+      "value": 17.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...together were 36% in both 2023 and 2025 (derived: 25 + 11 and 19 + 17)  . The filing links the trend to HPC and...",
+      "section": "Market Position",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "17 million",
+        "snippet": "In 2025 , our annual capacity (in 12-inch equivalent wafers) exceeded 17 million wafers, compared to approximately"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "7",
+      "value": 7.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...states that it leads dedicated foundries in net revenue from 7-nanometer and below nodes  . Its ROIC of 26.7%...",
+      "section": "Market Position",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "below",
+          "revenue",
+          "net",
+          "nanometer"
+        ],
+        "hl": "7",
+        "snippet": "semiconductors of 7-nanometer and below and are one of the leaders in the semiconductor manufacturing industry for"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "NT$3.81 trillion",
+      "value": 3.81,
+      "unit": "trillion",
+      "money_mn": 3810000.0,
+      "decimals": 2,
+      "context": "Revenue rose 31.6% to NT$3.81 trillion in FY2025  , after a decline of 4.5% in FY2023...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "3,809,054",
+        "snippet": "3,809,054 100%"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "NT$246.4 billion",
+      "value": 246.4,
+      "unit": "billion",
+      "money_mn": 246400.0,
+      "decimals": 1,
+      "context": "...on the result. Cost of revenue rose 20.3%  . R&D rose 20.7% to NT$246.4 billion, driven by 10-, 14- and 16-angstrom process...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "246,427 million",
+        "snippet": "NT$ 204,182 million, and NT$ 246,427 million (US$ 7,855 million), respectively, on research and development,"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "NT$1.70 trillion",
+      "value": 1.7,
+      "unit": "trillion",
+      "money_mn": 1700000.0,
+      "decimals": 2,
+      "context": "...reached 50.8% and net margin 44.6%  . Net income rose 46.5% to NT$1.70 trillion  .  Operating cash flow rose 24.6% to NT$2.27...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "1,697,604 million",
+        "snippet": "NT$ 3,809,054 million (US$ 121,423 million) and NT$ 1,697,604 million (US$ 54,116 million) in 2025 , respectively. Please"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "NT$2.27 trillion",
+      "value": 2.27,
+      "unit": "trillion",
+      "money_mn": 2270000.0,
+      "decimals": 2,
+      "context": "...46.5% to NT$1.70 trillion  .  Operating cash flow rose 24.6% to NT$2.27 trillion  . Capital expenditure rose 32.9% to NT$1.28...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "2,274,976\nmillion",
+        "snippet": "Our primary source of liquidity is cash flow from operations. Cash flow from operations for 2025 was NT$ 2,274,976 million (US$ 72,521 million), reflecting an increase of NT$ 448,799 million from 2024 ."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "NT$1.28 trillion",
+      "value": 1.28,
+      "unit": "trillion",
+      "money_mn": 1280000.0,
+      "decimals": 2,
+      "context": "...rose 24.6% to NT$2.27 trillion  . Capital expenditure rose 32.9% to NT$1.28 trillion, or 33.7% of revenue  . Free cash flow reached...",
+      "section": "Operating Results",
+      "source": "[2] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Payables And Accrued Expenses 2025-12-31: 1,279,048,300,000 USD"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "NT$992.4 billion",
+      "value": 992.4,
+      "unit": "billion",
+      "money_mn": 992400.0,
+      "decimals": 1,
+      "context": "...to NT$1.28 trillion, or 33.7% of revenue  . Free cash flow reached NT$992.4 billion, a 26.1% margin  . Dividends of NT$466.8 billion...",
+      "section": "Operating Results",
+      "source": "[2] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Free Cash Flow 2025-12-31: 992,378,400,000 USD"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "NT$466.8 billion",
+      "value": 466.8,
+      "unit": "billion",
+      "money_mn": 466800.0,
+      "decimals": 1,
+      "context": "...cash flow reached NT$992.4 billion, a 26.1% margin  . Dividends of NT$466.8 billion took 47.0% of free cash flow (derived: dividends...",
+      "section": "Operating Results",
+      "source": "[2] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Cash Dividends Paid 2025-12-31: -466,779,200,000 USD"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "NT$5.36 trillion",
+      "value": 5.36,
+      "unit": "trillion",
+      "money_mn": 5360000.0,
+      "decimals": 2,
+      "context": "...flow 992,378), and there were no buybacks  . Equity rose 26.2% to NT$5.36 trillion, lifting the equity ratio to 67.5% from 63.4%  ....",
+      "section": "Operating Results",
+      "source": "[2] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Common Stock Equity 2025-12-31: 5,355,038,700,000 USD"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "NT$1.06 trillion",
+      "value": 1.06,
+      "unit": "trillion",
+      "money_mn": 1060000.0,
+      "decimals": 2,
+      "context": "...the equity ratio to 67.5% from 63.4%  . Total debt grew 1.7% to NT$1.06 trillion, and the current ratio was 2.51x  . Net cash...",
+      "section": "Operating Results",
+      "source": "[2] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Total Non Current Liabilities Net Minority Interest 2022-12-31: 1,060,063,100,000 USD"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "NT$2.06 trillion",
+      "value": 2.06,
+      "unit": "trillion",
+      "money_mn": 2060000.0,
+      "decimals": 2,
+      "context": "...trillion, and the current ratio was 2.51x  . Net cash stood at NT$2.06 trillion at year-end  .  Consensus, retrieved after the...",
+      "section": "Operating Results",
+      "source": "[2] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Net debt FY2025 (computed from the statements): -2,063,485 million"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "NT$5.59 trillion",
+      "value": 5.59,
+      "unit": "trillion",
+      "money_mn": 5590000.0,
+      "decimals": 2,
+      "context": "....  Consensus, retrieved after the     , expects FY2026 revenue of NT$5.59 trillion, growth of 46.7%  . Analysts raised the...",
+      "section": "Operating Results",
+      "source": "[2] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Inserted by Python from [3] Yahoo Finance consensus, retrieved 2026-12-08: cons.revenue.FY2026 = NT$5.59 trillion"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "NT$3.03 trillion",
+      "value": 3.03,
+      "unit": "trillion",
+      "money_mn": 3030000.0,
+      "decimals": 2,
+      "context": "...30 September 2026, is also dated after the     : net cash rose to NT$3.03 trillion  .",
+      "section": "Operating Results",
+      "source": "[2] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Inserted by Python from [2] Yahoo Finance balance sheet and cash flow, Latest quarter (2026-09-30): liq.net_cash.LQ = NT$3.03 trillion"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "31.6%",
+      "value": 31.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "Revenue rose 31.6% to NT$3.81 trillion in FY2025  , after a decline...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": "31.6%",
+        "snippet": "Our net revenue in 2025 increased by 31.6% from 2024 , which was mainly attributed to an increase in ASP due to a"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "4.5%",
+      "value": 4.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...rose 31.6% to NT$3.81 trillion in FY2025  , after a decline of 4.5% in FY2023  . The      credits the advanced-node...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "4.500%",
+        "snippet": "Guaranteed Notes due 2032, and (viii) US$1 billion aggregate principal amount of the 4.500% Guaranteed Notes due 2052."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "16.4%",
+      "value": 16.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...15 million 12-inch equivalent wafers from 13 million, a rise of 16.4% (derived: wafer shipments 15,022 / prior-year...",
+      "section": "Operating Results",
+      "source": "[2] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.INTC.ebitda_margin.FY2024 = 16.4%"
+      },
+      "has_formula": true
+    },
+    {
+      "kind": "pct",
+      "text": "20.3%",
+      "value": 20.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...revenue, but two items weighed on the result. Cost of revenue rose 20.3%  . R&D rose 20.7% to NT$246.4 billion, driven by...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "cost",
+          "revenue"
+        ],
+        "hl": null,
+        "snippet": "Cost of revenue growth FY2025 vs FY2024 (computed from the statements): +20.3%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "20.7%",
+      "value": 20.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...items weighed on the result. Cost of revenue rose 20.3%  . R&D rose 20.7% to NT$246.4 billion, driven by 10-, 14- and...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "20.7%",
+        "snippet": "20.7%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "17.0%",
+      "value": 17.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...and 16-angstrom process research  . The effective tax rate rose to 17.0% from 17.7%  . Tax expense rose 39.6% (derived:...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "effective",
+          "rate",
+          "tax"
+        ],
+        "hl": null,
+        "snippet": "Effective tax rate FY2025 (computed from the statements): 17.0%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "17.7%",
+      "value": 17.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...process research  . The effective tax rate rose to 17.0% from 17.7%  . Tax expense rose 39.6% (derived: tax 346,530...",
+      "section": "Operating Results",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "effective",
+          "rate",
+          "tax"
+        ],
+        "hl": null,
+        "snippet": "Effective tax rate FY2024 (computed from the statements): 17.7%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "39.6%",
+      "value": 39.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...The effective tax rate rose to 17.0% from 17.7%  . Tax expense rose 39.6% (derived: tax 346,530 / prior-year tax 248,316 -...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "tax"
+        ],
+        "hl": "39.6%",
+        "snippet": "Income tax expenses increased by NT$ 98,214 million in 2025 , or 39.6% , from 2024 . The increase was mainly"
+      },
+      "has_formula": true
+    },
+    {
+      "kind": "pct",
+      "text": "59.9%",
+      "value": 59.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...attributes to higher taxable income  . Even so, gross margin rose to 59.9% from 56.1%  . Operating margin reached 50.8% and...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "gross",
+          "margin"
+        ],
+        "hl": "59.9%",
+        "snippet": "In 2025 , our gross margin increased to 59.9% of net revenue from 56.1% in 2024 , mainly attributable to higher"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "56.1%",
+      "value": 56.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...higher taxable income  . Even so, gross margin rose to 59.9% from 56.1%  . Operating margin reached 50.8% and net margin...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "gross",
+          "margin"
+        ],
+        "hl": "56.1%",
+        "snippet": "In 2025 , our gross margin increased to 59.9% of net revenue from 56.1% in 2024 , mainly attributable to higher"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "50.8%",
+      "value": 50.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...gross margin rose to 59.9% from 56.1%  . Operating margin reached 50.8% and net margin 44.6%  . Net income rose 46.5% to...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "operating"
+        ],
+        "hl": null,
+        "snippet": "Operating margin FY2025 (computed from the statements): 50.8%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "44.6%",
+      "value": 44.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...59.9% from 56.1%  . Operating margin reached 50.8% and net margin 44.6%  . Net income rose 46.5% to NT$1.70 trillion...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "net"
+        ],
+        "hl": null,
+        "snippet": "Net margin FY2025 (computed from the statements): 44.6%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "46.5%",
+      "value": 46.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...margin reached 50.8% and net margin 44.6%  . Net income rose 46.5% to NT$1.70 trillion  .  Operating cash flow rose...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "net",
+          "income"
+        ],
+        "hl": null,
+        "snippet": "Net income growth FY2025 vs FY2024 (computed from the statements): +46.5%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "24.6%",
+      "value": 24.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...income rose 46.5% to NT$1.70 trillion  .  Operating cash flow rose 24.6% to NT$2.27 trillion  . Capital expenditure rose...",
+      "section": "Operating Results",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "operating",
+          "cashflow"
+        ],
+        "hl": null,
+        "snippet": "Operating cash flow growth FY2025 vs FY2024 (computed from the statements): +24.6%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "32.9%",
+      "value": 32.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...flow rose 24.6% to NT$2.27 trillion  . Capital expenditure rose 32.9% to NT$1.28 trillion, or 33.7% of revenue  . Free...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "capital"
+        ],
+        "hl": null,
+        "snippet": "Capital expenditure growth FY2025 vs FY2024 (computed from the statements): +32.9%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "33.7%",
+      "value": 33.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...trillion  . Capital expenditure rose 32.9% to NT$1.28 trillion, or 33.7% of revenue  . Free cash flow reached NT$992.4...",
+      "section": "Operating Results",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "capital",
+          "revenue"
+        ],
+        "hl": null,
+        "snippet": "Capital expenditure to revenue FY2025 (computed from the statements): 33.7%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "26.1%",
+      "value": 26.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...or 33.7% of revenue  . Free cash flow reached NT$992.4 billion, a 26.1% margin  . Dividends of NT$466.8 billion took...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "free",
+          "margin",
+          "cashflow"
+        ],
+        "hl": null,
+        "snippet": "Free cash flow margin FY2025 (computed from the statements): 26.1%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "47.0%",
+      "value": 47.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...billion, a 26.1% margin  . Dividends of NT$466.8 billion took 47.0% of free cash flow (derived: dividends 466,779 /...",
+      "section": "Operating Results",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "cashflow"
+        ],
+        "hl": null,
+        "snippet": "Operating cash flow growth FY2024 vs FY2023 (computed from the statements): +47.0%"
+      },
+      "has_formula": true
+    },
+    {
+      "kind": "pct",
+      "text": "26.2%",
+      "value": 26.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...free cash flow 992,378), and there were no buybacks  . Equity rose 26.2% to NT$5.36 trillion, lifting the equity ratio to...",
+      "section": "Operating Results",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "equity"
+        ],
+        "hl": null,
+        "snippet": "Shareholders' equity growth FY2025 vs FY2024 (computed from the statements): +26.2%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "67.5%",
+      "value": 67.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": ".... Equity rose 26.2% to NT$5.36 trillion, lifting the equity ratio to 67.5% from 63.4%  . Total debt grew 1.7% to NT$1.06...",
+      "section": "Operating Results",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "ratio",
+          "equity"
+        ],
+        "hl": null,
+        "snippet": "Equity ratio (equity / total assets) FY2025 (computed from the statements): 67.5%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "63.4%",
+      "value": 63.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...26.2% to NT$5.36 trillion, lifting the equity ratio to 67.5% from 63.4%  . Total debt grew 1.7% to NT$1.06 trillion, and...",
+      "section": "Operating Results",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "ratio",
+          "equity"
+        ],
+        "hl": null,
+        "snippet": "Equity ratio (equity / total assets) FY2024 (computed from the statements): 63.4%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "1.7%",
+      "value": 1.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...lifting the equity ratio to 67.5% from 63.4%  . Total debt grew 1.7% to NT$1.06 trillion, and the current ratio was...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "debt"
+        ],
+        "hl": null,
+        "snippet": "Total debt growth FY2025 vs FY2024 (computed from the statements): +1.7%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "46.7%",
+      "value": 46.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...the     , expects FY2026 revenue of NT$5.59 trillion, growth of 46.7%  . Analysts raised the current-year EPS...",
+      "section": "Operating Results",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from [3] Yahoo Finance consensus, retrieved 2026-12-08: cons.revenue_growth.FY2026 = 46.7%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "3.6%",
+      "value": 3.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...of 46.7%  . Analysts raised the current-year EPS consensus by 3.6% over 90 days, to 17.50  . The last four quarters...",
+      "section": "Operating Results",
+      "source": "[2][3] Liquidity and consensus",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "context_words": [
+          "days",
+          "analyst"
+        ],
+        "hl": "3.6%",
+        "snippet": "...EPS consensus current fiscal year: 17.50 today, 17.50 30 days ago, 16.89 90 days ago, change vs 90 days ago +3.6%; analysts raising/cutting in last 30 days: 9/2"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "1.7%",
+      "value": 1.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...to 17.50  . The last four quarters beat EPS estimates by between 1.7% and 10.9%  . Yahoo does not state the currency...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "1.7%",
+        "snippet": "(1.7%)"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "10.9%",
+      "value": 10.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": ".... The last four quarters beat EPS estimates by between 1.7% and 10.9%  . Yahoo does not state the currency of its EPS,...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "11%",
+        "snippet": "11%"
+      }
+    },
+    {
+      "kind": "multiple",
+      "text": "2.51x",
+      "value": 2.51,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...Total debt grew 1.7% to NT$1.06 trillion, and the current ratio was 2.51x  . Net cash stood at NT$2.06 trillion at...",
+      "section": "Operating Results",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "ratio"
+        ],
+        "hl": null,
+        "snippet": "Current ratio FY2025 (computed from the statements): 2.51x"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "32.13",
+      "value": 32.13,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...mix and higher wafer shipments. NT dollar appreciation, from 32.13 to 31.11 per US dollar, reduced reported revenue...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "32.13",
+        "snippet": "our revenue, with weighted average exchange rates of the NT dollar per U.S. dollar appreciating from NT$ 32.13 in 2024 to"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "31.11",
+      "value": 31.11,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...and higher wafer shipments. NT dollar appreciation, from 32.13 to 31.11 per US dollar, reduced reported revenue  . Wafer...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "united"
+        ],
+        "hl": "31.11",
+        "snippet": "million (US$ 40,895 million, translated from a weighted average exchange rate of NT$ 31.11 to US$1.00), respectively. Our"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "15",
+      "value": 15.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...dollar, reduced reported revenue  . Wafer shipments rose to about 15 million 12-inch equivalent wafers from 13...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "equivalent",
+          "wafer",
+          "inch"
+        ],
+        "hl": "15 million",
+        "snippet": "offset by an appreciation of the NT dollar against the U.S. dollar. We shipped approximately 15 million 12-inch equivalent"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "12",
+      "value": 12.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...reported revenue  . Wafer shipments rose to about 15 million 12-inch equivalent wafers from 13 million, a rise...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "shipment",
+          "equivalent",
+          "wafer",
+          "inch"
+        ],
+        "hl": "12",
+        "snippet": "Wafer (12-inch equivalent)"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "13",
+      "value": 13.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...shipments rose to about 15 million 12-inch equivalent wafers from 13 million, a rise of 16.4% (derived: wafer...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "equivalent",
+          "wafer",
+          "inch"
+        ],
+        "hl": "13 million",
+        "snippet": "wafers in 2025 compared to 13 million in 2024 ."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "15,022",
+      "value": 15022.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...wafers from 13 million, a rise of 16.4% (derived: wafer shipments 15,022 / prior-year wafer shipments 12,910 - 1)...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "15,022",
+        "snippet": "15,022 15,022"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "12,910",
+      "value": 12910.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...16.4% (derived: wafer shipments 15,022 / prior-year wafer shipments 12,910 - 1)  .  Costs rose more slowly than revenue,...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "12,910",
+        "snippet": "12,910 —"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "10",
+      "value": 10.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...revenue rose 20.3%  . R&D rose 20.7% to NT$246.4 billion, driven by 10-, 14- and 16-angstrom process research  . The...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "angstrom",
+          "research"
+        ],
+        "hl": "10",
+        "snippet": "were mainly attributed to a higher level of research activities for 10-angstrom, 14-angstrom, and 16-angstrom process"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "14",
+      "value": 14.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...rose 20.3%  . R&D rose 20.7% to NT$246.4 billion, driven by 10-, 14- and 16-angstrom process research  . The...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "angstrom",
+          "research",
+          "process"
+        ],
+        "hl": "14",
+        "snippet": "were mainly attributed to a higher level of research activities for 10-angstrom, 14-angstrom, and 16-angstrom process"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "16",
+      "value": 16.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...20.3%  . R&D rose 20.7% to NT$246.4 billion, driven by 10-, 14- and 16-angstrom process research  . The effective tax...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "angstrom",
+          "research",
+          "process"
+        ],
+        "hl": "16",
+        "snippet": "were mainly attributed to a higher level of research activities for 10-angstrom, 14-angstrom, and 16-angstrom process"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "346,530",
+      "value": 346530.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...rose to 17.0% from 17.7%  . Tax expense rose 39.6% (derived: tax 346,530 / prior-year tax 248,316 - 1), which the...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "tax"
+        ],
+        "hl": null,
+        "snippet": "Tax Provision 2025-12-31: 346,529,800,000 USD"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "248,316",
+      "value": 248316.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": ".... Tax expense rose 39.6% (derived: tax 346,530 / prior-year tax 248,316 - 1), which the      attributes to higher...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "tax"
+        ],
+        "hl": null,
+        "snippet": "Tax Provision 2024-12-31: 248,316,100,000 USD"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "466,779",
+      "value": 466779.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...NT$466.8 billion took 47.0% of free cash flow (derived: dividends 466,779 / free cash flow 992,378), and there were no...",
+      "section": "Operating Results",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "dividend",
+          "cashflow"
+        ],
+        "hl": null,
+        "snippet": "Cash Dividends Paid 2025-12-31: -466,779,200,000 USD"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "992,378",
+      "value": 992378.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...of free cash flow (derived: dividends 466,779 / free cash flow 992,378), and there were no buybacks  . Equity rose...",
+      "section": "Operating Results",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "free",
+          "cashflow"
+        ],
+        "hl": null,
+        "snippet": "Free Cash Flow 2025-12-31: 992,378,400,000 USD"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "90",
+      "value": 90.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": ".... Analysts raised the current-year EPS consensus by 3.6% over 90 days, to 17.50  . The last four quarters beat...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "context_words": [
+          "consensu",
+          "days"
+        ],
+        "hl": "90",
+        "snippet": "- EPS consensus current fiscal year: 17.50 today, 17.50 30 days ago, 16.89 90 days ago, change vs 90 days ago +3.6%; analysts raising/cutting in last 30 days: 9/2"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "17.50",
+      "value": 17.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...raised the current-year EPS consensus by 3.6% over 90 days, to 17.50  . The last four quarters beat EPS estimates by...",
+      "section": "Operating Results",
+      "source": "[2][3] Liquidity and consensus",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "context_words": [
+          "consensu",
+          "days"
+        ],
+        "hl": "17.50",
+        "snippet": "- EPS consensus current fiscal year: 17.50 today, 17.50 30 days ago, 16.89 90 days ago, change vs 90 days ago +3.6%; analysts raising/cutting in last 30..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "US$52",
+      "value": 52.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...upturn may not be possible  . The 2026 capital expenditure plan of US$52 to 56 billion, against US$40,895 million in...",
+      "section": "Risk Assessment",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "52 billion",
+        "snippet": "capital expenditures in 2026 are expected to be between US$52 billion and US$56 billion, which, depending on market"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "US$40,895 million",
+      "value": 40895.0,
+      "unit": "million",
+      "money_mn": 40895.0,
+      "decimals": 0,
+      "context": ".... The 2026 capital expenditure plan of US$52 to 56 billion, against US$40,895 million in 2025, adds fixed cost while the Arizona,...",
+      "section": "Risk Assessment",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "40,895 million",
+        "snippet": "million (US$ 40,895 million, translated from a weighted average exchange rate of NT$ 31.11 to US$1.00), respectively. Our"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "NT$992.4 billion",
+      "value": 992.4,
+      "unit": "billion",
+      "money_mn": 992400.0,
+      "decimals": 1,
+      "context": "...the Arizona, Kumamoto and Dresden fabs ramp  . Free cash flow of NT$992.4 billion covered 2025 dividends  , but it must keep pace...",
+      "section": "Risk Assessment",
+      "source": "[2] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Free Cash Flow 2025-12-31: 992,378,400,000 USD"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "NT$3 billion",
+      "value": 3.0,
+      "unit": "billion",
+      "money_mn": 3000.0,
+      "decimals": 0,
+      "context": "..., but it must keep pace with this plan. Earthquake losses of about NT$3 billion in April 2024 and NT$5.3 billion in January...",
+      "section": "Risk Assessment",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "3\nbillion",
+        "snippet": "...causing damage to our inventories, plant facilities, machinery and equipment. We recognized approximately NT$3 billion and NT$5.3 billion in losses from earthquakes, net of insurance claim, respectively, in the second quarter..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "NT$5.3 billion",
+      "value": 5.3,
+      "unit": "billion",
+      "money_mn": 5300.0,
+      "decimals": 1,
+      "context": "...plan. Earthquake losses of about NT$3 billion in April 2024 and NT$5.3 billion in January 2025, net of insurance, show that...",
+      "section": "Risk Assessment",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "5.3 billion",
+        "snippet": "billion and NT$5.3 billion in losses from earthquakes, net of insurance claim, respectively, in the second quarter of 2024"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "70%",
+      "value": 70.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...concentration. The ten largest customers were approximately 70%, 76% and 78% of net revenue in 2023, 2024 and...",
+      "section": "Risk Assessment",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "ten",
+          "largest",
+          "customer",
+          "net"
+        ],
+        "hl": "70%",
+        "snippet": "approximately, 70% , 76% and 78% of our net revenue in the respective year. Our largest customer in 2023 , 2024 and 2025"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "76%",
+      "value": 76.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...concentration. The ten largest customers were approximately 70%, 76% and 78% of net revenue in 2023, 2024 and 2025  ....",
+      "section": "Risk Assessment",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "ten",
+          "largest",
+          "customer",
+          "net"
+        ],
+        "hl": "76%",
+        "snippet": "approximately, 70% , 76% and 78% of our net revenue in the respective year. Our largest customer in 2023 , 2024 and 2025"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "78%",
+      "value": 78.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...The ten largest customers were approximately 70%, 76% and 78% of net revenue in 2023, 2024 and 2025  . The...",
+      "section": "Risk Assessment",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "largest",
+          "customer",
+          "revenue",
+          "net"
+        ],
+        "hl": "78%",
+        "snippet": "approximately, 70% , 76% and 78% of our net revenue in the respective year. Our largest customer in 2023 , 2024 and 2025"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "19%",
+      "value": 19.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...net revenue in 2023, 2024 and 2025  . The largest customer fell to 19% in 2025 from 25% in 2023, but the second largest...",
+      "section": "Risk Assessment",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "largest",
+          "customer"
+        ],
+        "hl": "19%",
+        "snippet": "accounted for 25% , 22% and 19% of our net revenue in the respective year. Our second largest customer in 2023 , 2024 and"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "25%",
+      "value": 25.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...2024 and 2025  . The largest customer fell to 19% in 2025 from 25% in 2023, but the second largest rose to 17% from...",
+      "section": "Risk Assessment",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "largest",
+          "customer"
+        ],
+        "hl": "25%",
+        "snippet": "accounted for 25% , 22% and 19% of our net revenue in the respective year. Our second largest customer in 2023 , 2024 and"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "17%",
+      "value": 17.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...to 19% in 2025 from 25% in 2023, but the second largest rose to 17% from 11%, so the two together stayed at 36%...",
+      "section": "Risk Assessment",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "largest"
+        ],
+        "hl": "17%",
+        "snippet": "2025 accounted for 11% , 12% , and 17% of our net revenue in the respective year. A more concentrated customer base may"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "11%",
+      "value": 11.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...in 2025 from 25% in 2023, but the second largest rose to 17% from 11%, so the two together stayed at 36% (derived: 19...",
+      "section": "Risk Assessment",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "largest"
+        ],
+        "hl": "11%",
+        "snippet": "2025 accounted for 11% , 12% , and 17% of our net revenue in the respective year. A more concentrated customer base may"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "36%",
+      "value": 36.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...second largest rose to 17% from 11%, so the two together stayed at 36% (derived: 19 + 17)  . The      states that the...",
+      "section": "Risk Assessment",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "36 %",
+        "snippet": "36 %"
+      },
+      "has_formula": true
+    },
+    {
+      "kind": "pct",
+      "text": "10%",
+      "value": 10.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...all sales are in US dollars  . The      lists several items. A 10% baseline US tariff applied in 2025, with...",
+      "section": "Risk Assessment",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "baseline",
+          "tariff"
+        ],
+        "hl": "10%",
+        "snippet": "products and services. For example, in April 2025, the U.S. President announced a 10% baseline tariff on imports into the"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "25%",
+      "value": 25.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...in 2025, with semiconductors excluded from reciprocal tariffs. A 25% Section 232 tariff on certain advanced computing...",
+      "section": "Risk Assessment",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "tariff"
+        ],
+        "hl": "25%",
+        "snippet": "Items, which concluded in December 2025. As a result, the U.S. issues a proclamation imposing a 25% ad valorem tariff on"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "1%",
+      "value": 1.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...that the      says is not assured of renewal  . For currency, each 1% depreciation of the US dollar against the NT...",
+      "section": "Risk Assessment",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "depreciation"
+        ],
+        "hl": "1%",
+        "snippet": "expressed in NT dollars. For example, every 1% depreciation of the U.S. dollar against the NT dollar would result in an"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "38.1%",
+      "value": 38.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": ".... Consensus, dated after the     , expects revenue growth to slow to 38.1% in FY2027  . Slower growth matters most for a...",
+      "section": "Risk Assessment",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "consensu",
+          "revenue"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from [3] Yahoo Finance consensus, retrieved 2026-12-08: cons.revenue_growth.FY2027 = 38.1%"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "19",
+      "value": 19.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...rose to 17% from 11%, so the two together stayed at 36% (derived: 19 + 17)  . The      states that the loss of, or...",
+      "section": "Risk Assessment",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "19",
+        "snippet": "19 Internet of Things (“IoT”): Following the three megatrends of the IoT segment, “Everything Connected, Smart..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "17",
+      "value": 17.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...to 17% from 11%, so the two together stayed at 36% (derived: 19 + 17)  . The      states that the loss of, or...",
+      "section": "Risk Assessment",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "17 million",
+        "snippet": "In 2025 , our annual capacity (in 12-inch equivalent wafers) exceeded 17 million wafers, compared to approximately"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "232",
+      "value": 232.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...with semiconductors excluded from reciprocal tariffs. A 25% Section 232 tariff on certain advanced computing chips was...",
+      "section": "Risk Assessment",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "section",
+          "tariff"
+        ],
+        "hl": "232",
+        "snippet": "tariffs . Also, in April 2025, the U.S. government initiated a Section 232 investigation related to imports of Semiconductor"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "0.3",
+      "value": 0.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...dollar against the NT dollar would reduce operating margin by about 0.3 percentage points  . The signals that would show...",
+      "section": "Risk Assessment",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "context_words": [
+          "margin"
+        ],
+        "hl": "0.3",
+        "snippet": "...revenue for two years, growth fading to 2.5% by year 10 and the same margin path yields 10.9% per year (-0.3 percentage points vs the WACC)."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "232",
+      "value": 232.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...are a failure to renew the Nanjing licence, an expansion of Section 232 tariffs, or an adverse outcome of the Section...",
+      "section": "Risk Assessment",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "section",
+          "tariff"
+        ],
+        "hl": "232",
+        "snippet": "tariffs . Also, in April 2025, the U.S. government initiated a Section 232 investigation related to imports of Semiconductor"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "301",
+      "value": 301.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...of Section 232 tariffs, or an adverse outcome of the Section 301 investigations started in March 2026  .  The...",
+      "section": "Risk Assessment",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "section",
+          "march"
+        ],
+        "hl": "301",
+        "snippet": "of 1974 and in March 2026, the U.S. Trade Representative, using authority in Section 301 of the Trade Act of 1974,"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "56",
+      "value": 56.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...not be possible  . The 2026 capital expenditure plan of US$52 to 56 billion, against US$40,895 million in 2025, adds...",
+      "section": "Risk Assessment",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "united"
+        ],
+        "hl": "56 billion",
+        "snippet": "capital expenditures in 2026 are expected to be between US$52 billion and US$56 billion, which, depending on market"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "59.9%",
+      "value": 59.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "TSMC's FY2025 gross margin of 59.9% was above UMC's 30.3%, GLOBALFOUNDRIES' 24.9%...",
+      "section": "Competitors Analysis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "gross",
+          "margin"
+        ],
+        "hl": "59.9%",
+        "snippet": "In 2025 , our gross margin increased to 59.9% of net revenue from 56.1% in 2024 , mainly attributable to higher"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "30.3%",
+      "value": 30.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "TSMC's FY2025 gross margin of 59.9% was above UMC's 30.3%, GLOBALFOUNDRIES' 24.9% and Intel's 34.8%  ....",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "umc",
+          "gross"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.UMC.gross_margin.FY2025 = 30.3%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "24.9%",
+      "value": 24.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...gross margin of 59.9% was above UMC's 30.3%, GLOBALFOUNDRIES' 24.9% and Intel's 34.8%  . Revenue rose 68.3% from...",
+      "section": "Competitors Analysis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "gross"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.GFS.gross_margin.FY2025 = 24.9%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "34.8%",
+      "value": 34.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...of 59.9% was above UMC's 30.3%, GLOBALFOUNDRIES' 24.9% and Intel's 34.8%  . Revenue rose 68.3% from FY2022 to FY2025...",
+      "section": "Competitors Analysis",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "34.8 %",
+        "snippet": "Exchange in November 2006. As of February 28, 2026 , we owned approximatel y 34.8 % o f the equity interest in GUC."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "68.3%",
+      "value": 68.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...30.3%, GLOBALFOUNDRIES' 24.9% and Intel's 34.8%  . Revenue rose 68.3% from FY2022 to FY2025 (derived: revenue...",
+      "section": "Competitors Analysis",
+      "source": "Calculated from sourced figures (formula checked)",
+      "context_ok": null,
+      "has_formula": true,
+      "derived": true
+    },
+    {
+      "kind": "pct",
+      "text": "14.3%",
+      "value": 14.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...revenue 3,809,054 / 2,263,891 - 1), while UMC's FY2025 revenue was 14.3% below its FY2022 level (derived: revenue 227,595...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Net income growth FY2023 vs FY2022 (computed from the statements): -14.2%"
+      },
+      "has_formula": true
+    },
+    {
+      "kind": "pct",
+      "text": "26.7%",
+      "value": 26.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...favour TSMC on profitability but not on cash conversion. ROIC was 26.7% for TSMC, against 9.9% for UMC, 7.2% for...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "roic"
+        ],
+        "hl": null,
+        "snippet": "ROIC 2022: 26.7%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "9.9%",
+      "value": 9.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...but not on cash conversion. ROIC was 26.7% for TSMC, against 9.9% for UMC, 7.2% for GLOBALFOUNDRIES and 1.2% for...",
+      "section": "Competitors Analysis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "roic",
+          "umc"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.UMC.roic.FY2025 = 9.9%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "7.2%",
+      "value": 7.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...on cash conversion. ROIC was 26.7% for TSMC, against 9.9% for UMC, 7.2% for GLOBALFOUNDRIES and 1.2% for Intel  . UMC's...",
+      "section": "Competitors Analysis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "roic"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.GFS.roic.FY2025 = 7.2%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "1.2%",
+      "value": 1.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...26.7% for TSMC, against 9.9% for UMC, 7.2% for GLOBALFOUNDRIES and 1.2% for Intel  . UMC's ROIC fell from 25.3% in...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.INTC.roic.FY2025 = 1.2%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "25.3%",
+      "value": 25.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...7.2% for GLOBALFOUNDRIES and 1.2% for Intel  . UMC's ROIC fell from 25.3% in FY2022, so the gap widened  . TSMC's EBITDA...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "roic",
+          "umc"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.UMC.roic.FY2022 = 25.3%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "71.8%",
+      "value": 71.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...25.3% in FY2022, so the gap widened  . TSMC's EBITDA margin was 71.8%, against 47.6% for UMC, 32.4% for...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "ebitda"
+        ],
+        "hl": null,
+        "snippet": "EBITDA Margin 2024: 71.8%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "47.6%",
+      "value": 47.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...so the gap widened  . TSMC's EBITDA margin was 71.8%, against 47.6% for UMC, 32.4% for GLOBALFOUNDRIES and 23.7% for...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "umc",
+          "ebitda"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.UMC.ebitda_margin.FY2024 = 47.7%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "32.4%",
+      "value": 32.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...widened  . TSMC's EBITDA margin was 71.8%, against 47.6% for UMC, 32.4% for GLOBALFOUNDRIES and 23.7% for Intel  . The...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "ebitda"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.GFS.ebitda_margin.FY2025 = 32.4%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "23.7%",
+      "value": 23.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...was 71.8%, against 47.6% for UMC, 32.4% for GLOBALFOUNDRIES and 23.7% for Intel  . The weak point is FCF conversion:...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.INTC.ebitda_margin.FY2025 = 23.7%"
+      }
+    },
+    {
+      "kind": "multiple",
+      "text": "0.06x",
+      "value": 0.06,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...level (derived: revenue 227,595 / 265,600 - 1)  . UMC's revenue is 0.06x of TSMC's  . The three peers were chosen from...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "umc",
+          "revenue"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from Own calculation from [4] Yahoo Finance peer revenue: peer.UMC.revenue_vs_TSM.FY2025 = 0.06x"
+      }
+    },
+    {
+      "kind": "multiple",
+      "text": "0.58x",
+      "value": 0.58,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...for Intel  . The weak point is FCF conversion: TSMC's ratio of 0.58x was below UMC's 1.22x and GLOBALFOUNDRIES' 1.14x...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "conversion",
+          "cashflow"
+        ],
+        "hl": null,
+        "snippet": "FCF Conversion 2025: 0.58"
+      }
+    },
+    {
+      "kind": "multiple",
+      "text": "1.22x",
+      "value": 1.22,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...weak point is FCF conversion: TSMC's ratio of 0.58x was below UMC's 1.22x and GLOBALFOUNDRIES' 1.14x  . The source does...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "conversion",
+          "umc",
+          "cashflow"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.UMC.fcf_conversion.FY2025 = 1.22x"
+      }
+    },
+    {
+      "kind": "multiple",
+      "text": "1.14x",
+      "value": 1.14,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...TSMC's ratio of 0.58x was below UMC's 1.22x and GLOBALFOUNDRIES' 1.14x  . The source does not state the definition of...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.GFS.fcf_conversion.FY2025 = 1.14x"
+      }
+    },
+    {
+      "kind": "multiple",
+      "text": "17.37x",
+      "value": 17.37,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...is where the comparison is least favourable. TSMC's EV/EBITDA was 17.37x in FY2025, against 5.22x for UMC, 8.78x for...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "ebitda"
+        ],
+        "hl": null,
+        "snippet": "EV/EBITDA 2025: 17.37"
+      }
+    },
+    {
+      "kind": "multiple",
+      "text": "5.22x",
+      "value": 5.22,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...is least favourable. TSMC's EV/EBITDA was 17.37x in FY2025, against 5.22x for UMC, 8.78x for GLOBALFOUNDRIES and 17.32x...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "umc",
+          "ebitda"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.UMC.ev_ebitda.FY2025 = 5.22x"
+      }
+    },
+    {
+      "kind": "multiple",
+      "text": "8.78x",
+      "value": 8.78,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...TSMC's EV/EBITDA was 17.37x in FY2025, against 5.22x for UMC, 8.78x for GLOBALFOUNDRIES and 17.32x for Intel  . The...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "ebitda"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.GFS.ev_ebitda.FY2025 = 8.78x"
+      }
+    },
+    {
+      "kind": "multiple",
+      "text": "17.32x",
+      "value": 17.32,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...in FY2025, against 5.22x for UMC, 8.78x for GLOBALFOUNDRIES and 17.32x for Intel  . The premium to UMC is 3.33 times...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.INTC.ev_ebitda.FY2025 = 17.32x"
+      }
+    },
+    {
+      "kind": "multiple",
+      "text": "9.99x",
+      "value": 9.99,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...by future growth  . Forward EV/Sales on consensus revenue is 9.99x for FY2026  , which is a forward measure. The...",
+      "section": "Competitors Analysis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "consensu",
+          "revenue"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from [3] Yahoo Finance consensus, retrieved 2026-12-08: cons.ev_sales.FY2026 = 9.99x"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "3,809,054",
+      "value": 3809054.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...34.8%  . Revenue rose 68.3% from FY2022 to FY2025 (derived: revenue 3,809,054 / 2,263,891 - 1), while UMC's FY2025 revenue was...",
+      "section": "Competitors Analysis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": null,
+        "snippet": "Total Revenue 2025-12-31: 3,809,054,300,000 USD"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "2,263,891",
+      "value": 2263891.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...rose 68.3% from FY2022 to FY2025 (derived: revenue 3,809,054 / 2,263,891 - 1), while UMC's FY2025 revenue was 14.3% below...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": null,
+        "snippet": "Total Revenue 2022-12-31: 2,263,891,300,000 USD"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "227,595",
+      "value": 227595.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...FY2025 revenue was 14.3% below its FY2022 level (derived: revenue 227,595 / 265,600 - 1)  . UMC's revenue is 0.06x of...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.UMC.revenue.FY2025 = NT$227.6 billion"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "265,600",
+      "value": 265600.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...was 14.3% below its FY2022 level (derived: revenue 227,595 / 265,600 - 1)  . UMC's revenue is 0.06x of TSMC's  . The...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.UMC.revenue.FY2022 = NT$265.6 billion"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "3.33",
+      "value": 3.33,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...for GLOBALFOUNDRIES and 17.32x for Intel  . The premium to UMC is 3.33 times (derived: 17.37 / 5.22) and to...",
+      "section": "Competitors Analysis",
+      "source": "[2][3] Liquidity and consensus",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "hl": "3.33",
+        "snippet": "- Quarter ending 2026-03-31: EPS 3.49 vs estimate 3.33 (surprise +4.7%)"
+      },
+      "has_formula": true
+    },
+    {
+      "kind": "plain",
+      "text": "17.37",
+      "value": 17.37,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...and 17.32x for Intel  . The premium to UMC is 3.33 times (derived: 17.37 / 5.22) and to GLOBALFOUNDRIES 1.98 times...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "EV/EBITDA 2025: 17.37"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "5.22",
+      "value": 5.22,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...for Intel  . The premium to UMC is 3.33 times (derived: 17.37 / 5.22) and to GLOBALFOUNDRIES 1.98 times (derived:...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "umc"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.UMC.ev_ebitda.FY2025 = 5.22x"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "1.98",
+      "value": 1.98,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...to UMC is 3.33 times (derived: 17.37 / 5.22) and to GLOBALFOUNDRIES 1.98 times (derived: 17.37 / 8.78)  . Peer data...",
+      "section": "Competitors Analysis",
+      "source": "Calculated from sourced figures (formula checked)",
+      "context_ok": null,
+      "has_formula": true,
+      "derived": true
+    },
+    {
+      "kind": "plain",
+      "text": "17.37",
+      "value": 17.37,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...(derived: 17.37 / 5.22) and to GLOBALFOUNDRIES 1.98 times (derived: 17.37 / 8.78)  . Peer data contains no forecasts, so...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "EV/EBITDA 2025: 17.37"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "8.78",
+      "value": 8.78,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...17.37 / 5.22) and to GLOBALFOUNDRIES 1.98 times (derived: 17.37 / 8.78)  . Peer data contains no forecasts, so it...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.GFS.ev_ebitda.FY2025 = 8.78x"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "NT$5.59 trillion",
+      "value": 5.59,
+      "unit": "trillion",
+      "money_mn": 5590000.0,
+      "decimals": 2,
+      "context": "...(filed 2027) reports revenue at or above the consensus of NT$5.59 trillion. FY2026 revenue growth falls clearly below the...",
+      "section": "Investment Thesis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Inserted by Python from [3] Yahoo Finance consensus, retrieved 2026-12-08: cons.revenue.FY2026 = NT$5.59 trillion"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "NT$2.27 trillion",
+      "value": 2.27,
+      "unit": "trillion",
+      "money_mn": 2270000.0,
+      "decimals": 2,
+      "context": "...2026 capex plan without taking on net debt. Operating cash flow was NT$2.27 trillion and free cash flow NT$992.4 billion in 2025  ;...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "2,274,976\nmillion",
+        "snippet": "Our primary source of liquidity is cash flow from operations. Cash flow from operations for 2025 was NT$ 2,274,976 million (US$ 72,521 million), reflecting an increase of NT$ 448,799 million from 2024 ."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "NT$992.4 billion",
+      "value": 992.4,
+      "unit": "billion",
+      "money_mn": 992400.0,
+      "decimals": 1,
+      "context": "...debt. Operating cash flow was NT$2.27 trillion and free cash flow NT$992.4 billion in 2025  ; net cash was NT$2.06 trillion at...",
+      "section": "Investment Thesis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Free Cash Flow 2025-12-31: 992,378,400,000 USD"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "NT$2.06 trillion",
+      "value": 2.06,
+      "unit": "trillion",
+      "money_mn": 2060000.0,
+      "decimals": 2,
+      "context": "...and free cash flow NT$992.4 billion in 2025  ; net cash was NT$2.06 trillion at year-end and NT$3.03 trillion at           ,...",
+      "section": "Investment Thesis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Net debt FY2025 (computed from the statements): -2,063,485 million"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "NT$3.03 trillion",
+      "value": 3.03,
+      "unit": "trillion",
+      "money_mn": 3030000.0,
+      "decimals": 2,
+      "context": "...billion in 2025  ; net cash was NT$2.06 trillion at year-end and NT$3.03 trillion at           , a date after the       . The...",
+      "section": "Investment Thesis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Inserted by Python from [2] Yahoo Finance balance sheet and cash flow, Latest quarter (2026-09-30): liq.net_cash.LQ = NT$3.03 trillion"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "US$52",
+      "value": 52.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...(filed 2027) shows net cash still positive after the capex plan of US$52 to 56 billion and the dividend. Net cash turns...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "52 billion",
+        "snippet": "capital expenditures in 2026 are expected to be between US$52 billion and US$56 billion, which, depending on market"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "58%",
+      "value": 58.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...lifting TSMC's gross margin above its FY2024 level. HPC rose to 58% of 2025 net revenue from 51%  ; gross margin...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": "58%",
+        "snippet": "58% in 2023 ."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "51%",
+      "value": 51.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...above its FY2024 level. HPC rose to 58% of 2025 net revenue from 51%  ; gross margin rose to 59.9% from 56.1%  ....",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "51%",
+        "snippet": "51%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "59.9%",
+      "value": 59.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...rose to 58% of 2025 net revenue from 51%  ; gross margin rose to 59.9% from 56.1%  . FY2026      (filed 2027) shows HPC...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "gross",
+          "margin"
+        ],
+        "hl": "59.9%",
+        "snippet": "In 2025 , our gross margin increased to 59.9% of net revenue from 56.1% in 2024 , mainly attributable to higher"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "56.1%",
+      "value": 56.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...58% of 2025 net revenue from 51%  ; gross margin rose to 59.9% from 56.1%  . FY2026      (filed 2027) shows HPC above 58%...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "gross",
+          "margin"
+        ],
+        "hl": "56.1%",
+        "snippet": "In 2025 , our gross margin increased to 59.9% of net revenue from 56.1% in 2024 , mainly attributable to higher"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "58%",
+      "value": 58.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...to 59.9% from 56.1%  . FY2026      (filed 2027) shows HPC above 58% of net revenue and gross margin at or above...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": "58%",
+        "snippet": "58% in 2023 ."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "59.9%",
+      "value": 59.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...shows HPC above 58% of net revenue and gross margin at or above 59.9%. HPC share falls, or gross margin drops below...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "gross",
+          "margin",
+          "revenue",
+          "net"
+        ],
+        "hl": "59.9%",
+        "snippet": "In 2025 , our gross margin increased to 59.9% of net revenue from 56.1% in 2024 , mainly attributable to higher"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "56.1%",
+      "value": 56.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...HPC share falls, or gross margin drops below the FY2024 level of 56.1%. Revenue growth stays near consensus, so the...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "gross",
+          "margin"
+        ],
+        "hl": "56.1%",
+        "snippet": "In 2025 , our gross margin increased to 59.9% of net revenue from 56.1% in 2024 , mainly attributable to higher"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "24.5%",
+      "value": 24.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...by earnings growth rather than a re-rating. Reverse DCF implies 24.5% a year for ten years vs historical 18.9%  ;...",
+      "section": "Investment Thesis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "dcf",
+          "reverse"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from Own calculation (reverse DCF) from Yahoo Finance data [2][3]: rdcf.implied_growth = 24.5%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "18.9%",
+      "value": 18.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...Reverse DCF implies 24.5% a year for ten years vs historical 18.9%  ; consensus growth is 46.7% for FY2026 and...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "dcf",
+          "reverse"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from Own calculation (reverse DCF) from Yahoo Finance data [2][3]: rdcf.hist_cagr3 = 18.9%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "46.7%",
+      "value": 46.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...a year for ten years vs historical 18.9%  ; consensus growth is 46.7% for FY2026 and 38.1% for FY2027  ; implied...",
+      "section": "Investment Thesis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "consensu"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from [3] Yahoo Finance consensus, retrieved 2026-12-08: cons.revenue_growth.FY2026 = 46.7%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "38.1%",
+      "value": 38.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...vs historical 18.9%  ; consensus growth is 46.7% for FY2026 and 38.1% for FY2027  ; implied return 10.9% vs WACC 11.2%...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "consensu"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from [3] Yahoo Finance consensus, retrieved 2026-12-08: cons.revenue_growth.FY2027 = 38.1%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "10.9%",
+      "value": 10.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...growth is 46.7% for FY2026 and 38.1% for FY2027  ; implied return 10.9% vs WACC 11.2%  . FY2026      (filed 2027)...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "11%",
+        "snippet": "11%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "11.2%",
+      "value": 11.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...for FY2026 and 38.1% for FY2027  ; implied return 10.9% vs WACC 11.2%  . FY2026      (filed 2027) reports revenue at...",
+      "section": "Investment Thesis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "wacc"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from Own calculation (reverse DCF) from Yahoo Finance data [2][3]: rdcf.wacc = 11.2%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "46.7%",
+      "value": 46.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...trillion. FY2026 revenue growth falls clearly below the consensus 46.7%, or FY2026 EPS consensus is cut over 90 days....",
+      "section": "Investment Thesis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "consensu",
+          "revenue"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from [3] Yahoo Finance consensus, retrieved 2026-12-08: cons.revenue_growth.FY2026 = 46.7%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "78%",
+      "value": 78.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...earnings swing factor. The ten largest customers were approximately 78% of 2025 net revenue, up from 70% in 2023  ; the...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "largest",
+          "customer",
+          "revenue",
+          "net"
+        ],
+        "hl": "78%",
+        "snippet": "approximately, 70% , 76% and 78% of our net revenue in the respective year. Our largest customer in 2023 , 2024 and 2025"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "70%",
+      "value": 70.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...customers were approximately 78% of 2025 net revenue, up from 70% in 2023  ; the two largest were 36% in 2025...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "customer",
+          "net"
+        ],
+        "hl": "70%",
+        "snippet": "approximately, 70% , 76% and 78% of our net revenue in the respective year. Our largest customer in 2023 , 2024 and 2025"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "36%",
+      "value": 36.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...of 2025 net revenue, up from 70% in 2023  ; the two largest were 36% in 2025 (derived: 19 + 17)  . The top-ten...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "36 %",
+        "snippet": "36 %"
+      },
+      "has_formula": true
+    },
+    {
+      "kind": "pct",
+      "text": "70%",
+      "value": 70.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...top-ten customer share in the FY2026      (filed 2027) stays above 70%. The top-ten share falls below 70%, which would...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "customer"
+        ],
+        "hl": "70%",
+        "snippet": "approximately, 70% , 76% and 78% of our net revenue in the respective year. Our largest customer in 2023 , 2024 and 2025"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "70%",
+      "value": 70.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...(filed 2027) stays above 70%. The top-ten share falls below 70%, which would show the customer base is...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "70%",
+        "snippet": "70%"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "90",
+      "value": 90.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...below the consensus 46.7%, or FY2026 EPS consensus is cut over 90 days. Customer concentration stays high, so the...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "context_words": [
+          "consensu",
+          "days"
+        ],
+        "hl": "90",
+        "snippet": "- EPS consensus current fiscal year: 17.50 today, 17.50 30 days ago, 16.89 90 days ago, change vs 90 days ago +3.6%; analysts raising/cutting in last 30 days: 9/2"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "19",
+      "value": 19.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...up from 70% in 2023  ; the two largest were 36% in 2025 (derived: 19 + 17)  . The top-ten customer share in the...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "19",
+        "snippet": "19 Internet of Things (“IoT”): Following the three megatrends of the IoT segment, “Everything Connected, Smart..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "17",
+      "value": 17.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...from 70% in 2023  ; the two largest were 36% in 2025 (derived: 19 + 17)  . The top-ten customer share in the FY2026...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "17 million",
+        "snippet": "In 2025 , our annual capacity (in 12-inch equivalent wafers) exceeded 17 million wafers, compared to approximately"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "56",
+      "value": 56.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...shows net cash still positive after the capex plan of US$52 to 56 billion and the dividend. Net cash turns to net...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "united"
+        ],
+        "hl": "56 billion",
+        "snippet": "capital expenditures in 2026 are expected to be between US$52 billion and US$56 billion, which, depending on market"
+      }
+    }
+  ],
+  "peer_tickers": [],
+  "build_round": 2,
+  "self_correct": true,
+  "round1": {
+    "total_claims": 225,
+    "matched": 223,
+    "match_rate": 0.991,
+    "name_issues": 0
+  }
+}

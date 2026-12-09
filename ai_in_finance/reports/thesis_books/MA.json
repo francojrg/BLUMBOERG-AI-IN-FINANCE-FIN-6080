@@ -1,82 +1,108 @@
 {
  "ticker": "MA",
  "fyear": "2025",
- "created": "2026-12-08T12:54",
+ "created": "2026-12-08T20:28",
  "model": "anthropic/claude-haiku-5.5",
- "cost": 0.0012605,
+ "cost": 0.0012607,
  "annual_report": "../reports/MA_2025_claude-haiku-5.5_pipeline/MA_2025_annual_report.pdf",
  "theses": [
   {
    "id": "T1",
-   "thesis": "Revenue growth stays in the mid-teens because value-added services keep growing faster than the payment network.",
-   "signpost": "Quarterly VAS growth of at least 20% in each 2026 quarterly filing (Q1 to Q3 2026).",
-   "short": "Revenue growth in mid-teens on services outgrowth",
+   "thesis": "Value-added services keep total growth near the rate the current price requires.",
+   "signpost": "The 2026 annual report (filed early 2027) shows VAS growth of at least 20% on a currency-neutral basis.",
+   "short": "VAS keeps total growth near price-implied rate",
    "milestones": [
     {
      "kpi": "Revenue growth y/y",
-     "measure": "level",
+     "measure": "yoy",
      "op": ">=",
-     "threshold": 14.0,
+     "threshold": 10.0,
      "unit": "%",
-     "text": "Revenue growth y/y at or above 14% each quarter in 2026; VAS growth >= 20% in each quarter"
+     "text": "Revenue growth >= 10% YoY, consistent with VAS growth >= 20% currency-neutral in the FY202"
     }
    ]
   },
   {
    "id": "T2",
-   "thesis": "Operating margin holds above 55% even with higher G&A costs and a higher tax rate.",
-   "signpost": "Operating margin at or above the 2024 level of 55.3% in each 2026 quarterly report.",
-   "short": "Operating margin stays above 55% despite cost pressure",
+   "thesis": "Operating leverage persists: operating margin stays at or above the FY2025 level.",
+   "signpost": "The FY2026 annual report (filed early 2027) shows GAAP operating margin at or above 57.6%.",
+   "short": "Operating margin holds at or above FY2025 level",
    "milestones": [
     {
-     "kpi": "Operating margin",
+     "kpi": "GAAP operating margin",
      "measure": "level",
      "op": ">=",
-     "threshold": 55.3,
+     "threshold": 57.6,
      "unit": "%",
-     "text": "Operating margin at or above 55.3% (2024 level) in each 2026 quarterly report"
+     "text": "GAAP operating margin >= 57.6%, matching the FY2026 annual report signpost"
+    },
+    {
+     "kpi": "Adjusted operating margin",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 57.6,
+     "unit": "%",
+     "text": "Adjusted operating margin >= 57.6%, confirming operating leverage is not eroded by adjustm"
     }
    ]
   },
   {
    "id": "T3",
-   "thesis": "Free cash flow keeps covering shareholder payouts while debt stays manageable.",
-   "signpost": "Trailing-twelve-month free cash flow above shareholder payouts in each 2026 quarterly report, and total debt growth below free cash flow growth.",
-   "short": "Free cash flow keeps covering payouts and debt",
-   "milestones": [
-    {
-     "kpi": "Free cash flow margin",
-     "measure": "level",
-     "op": ">=",
-     "threshold": 40.0,
-     "unit": "%",
-     "text": "Free cash flow margin at or above 40% each quarter, keeping TTM free cash flow above share"
-    }
-   ]
+   "thesis": "At the current price, consensus growth gives a return below the cost of capital, so the stock needs growth above consensus to earn its cost of capital.",
+   "signpost": "Consensus FY2027 EPS rises above $23.20 within the next four quarters with the share price unchanged.",
+   "short": "Growth must beat consensus to earn cost of capital",
+   "milestones": []
   },
   {
    "id": "T4",
-   "thesis": "Consensus earnings estimates keep rising, which supports the valuation.",
-   "signpost": "FY2026E consensus EPS at or above $20.06 at each quarterly report during 2026.",
-   "short": "Rising consensus earnings support the valuation",
-   "milestones": []
+   "thesis": "Payment network growth stays near 10% despite rebates and regulatory pressure.",
+   "signpost": "The FY2026 annual report shows payment network growth of at least 10% and a five-largest-customer share at or below 21%.",
+   "short": "Network growth resists rebates and regulatory pressure",
+   "milestones": [
+    {
+     "kpi": "Revenue growth y/y",
+     "measure": "yoy",
+     "op": ">=",
+     "threshold": 10.0,
+     "unit": "%",
+     "text": "Revenue growth >= 10% YoY, supporting payment network growth >= 10% in the FY2026 annual r"
+    },
+    {
+     "kpi": "Gross margin",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 75.0,
+     "unit": "%",
+     "text": "Gross margin >= 75%, showing rebates are not compressing network economics"
+    }
+   ]
   }
  ],
  "kpis": [
   {
    "name": "Revenue growth y/y",
    "unit": "%",
-   "definition": "Net revenue growth versus the same quarter a year earlier, in percent."
+   "definition": "Percentage change in net revenue versus the same quarter a year earlier."
+  },
+  {
+   "name": "Gross margin",
+   "unit": "%",
+   "definition": "Gross profit as a percentage of net revenue."
   },
   {
    "name": "Operating margin",
    "unit": "%",
-   "definition": "Operating income as a percentage of net revenue, GAAP basis."
+   "definition": "Operating income as a percentage of net revenue."
   },
   {
-   "name": "Free cash flow margin",
+   "name": "GAAP operating margin",
    "unit": "%",
-   "definition": "Free cash flow as a percentage of net revenue, trailing twelve months."
+   "definition": "GAAP operating income as a percentage of net revenue, unadjusted."
+  },
+  {
+   "name": "Adjusted operating margin",
+   "unit": "%",
+   "definition": "Operating margin excluding non-recurring and non-GAAP items."
   }
  ]
 }

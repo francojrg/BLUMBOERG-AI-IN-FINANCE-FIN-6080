@@ -387,3 +387,17 @@ and review financing activities to understand debt, equity movements, and divide
 to prior periods to discern trends, sustainability, and liquidity risks. Conclude with an informed analysis of the company's 
 cash management effectiveness, liquidity position, and potential for future growth or financial challenges in a single paragraph. 
 Less than 130 words.
+
+
+FIGURE IDS for FICO (from the Yahoo Finance statements, source [2]; amounts in $ millions, fiscal years ended 2026-09-30, 2025-09-30, 2024-09-30, 2023-09-30).
+For every figure in this table, do NOT write the number. Write its id and fiscal year in double curly brackets, for example {{revenue.FY2026}} or {{revenue.growth.FY2026}}, and cite it as [2]. Python inserts the figure with currency and unit (for example "$32.8 billion", "16.4%"), so put no currency symbol, unit or % sign next to a placeholder. Growth ids insert the size of the change without a sign: choose the verb (rose, fell) from the sign shown here. Use only the ids listed here. Figures that are not in this table are written as digits as before, and inside a "(derived: ...)" note you write digits.
+id                      FY2026      FY2025      FY2024      FY2023   meaning
+ocf                      1,072         779         633         469   Operating cash flow (millions)
+ocf.growth              +37.7%      +23.0%      +35.0%         n/a   Operating cash flow, change vs prior year
+capex                       38          39          26           4   Capital expenditure (millions)
+capex.growth             -4.4%      +54.2%     +503.0%         n/a   Capital expenditure, change vs prior year
+fcf                      1,034         739         607         465   Free cash flow (millions)
+fcf.growth              +39.9%      +21.7%      +30.7%         n/a   Free cash flow, change vs prior year
+buybacks                 3,046       1,415         822         406   Share repurchases (millions)
+fcf_margin               40.8%       37.1%       35.4%       30.7%   Free cash flow margin
+capex_to_revenue          1.5%        2.0%        1.5%        0.3%   Capital expenditure to revenue

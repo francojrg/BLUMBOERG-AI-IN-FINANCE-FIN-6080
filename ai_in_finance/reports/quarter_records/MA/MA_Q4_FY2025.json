@@ -5,97 +5,103 @@
  "release_date": "2026-01-29",
  "fyear": "2025",
  "book_fy": "2025",
- "created": "2026-12-08T12:55",
+ "created": "2026-12-08T20:28",
  "model": "anthropic/claude-haiku-5.5",
- "cost": 0.0027129,
- "headline": "Q4 FY2025 beat the thesis signposts on revenue, VAS and margin; cash generation remains strong; consensus data is missing.",
- "summary": "Q4 FY2025 net revenue rose 18% to $8.8B (15% currency-neutral). Value-added services grew 26% (22% currency-neutral) and payment network revenue grew 12%. GAAP operating margin was 55.8% versus 52.6% a year earlier, above the 55.3% threshold, though new government grants helped. The effective tax rate rose to 16.7% from 14.1%. Free cash flow margin was 53.5% (computed metric, Yahoo-derived). Q4 buybacks of $3.6B and dividends of $684M were covered by derived quarterly free cash flow of about $4.7B.",
- "guidance": "No guidance change. The release excerpt provided contains no explicit 2026 guidance.",
+ "cost": 0.0027219,
+ "headline": "Q4 2025 revenue up 18% with adjusted margin up; payment network growth slowed on faster rebates, weakening T4.",
+ "summary": "Q4 2025 net revenue rose 18% to $8.8bn (15% currency-neutral). Payment network revenue grew 12% (9% currency-neutral) while rebates and incentives rose 20%. Value-added services grew 26% (22% currency-neutral, including 3pp from acquisitions). GAAP operating margin was 55.8% (52.6% a year earlier); adjusted was 57.7% (56.3%). Gross margin was 79.4%. Yahoo-computed operating margin of 58.2% differs from the release's GAAP figure and was not used.",
+ "guidance": "No guidance change. The release gives quarter-to-date buybacks (1.3M shares for $715M through January 26) and $16.7bn remaining authorization, but no new outlook.",
  "narrative": [
-  "Management says 2025 was strong, with net revenue up 16% and value-added services and solutions up 23%.",
-  "Management attributes Q4 operating expense growth mainly to higher general and administrative costs, partly offset by new government grants.",
-  "Management links the higher effective tax rate to the Singapore operations, including the 15% Pillar 2 minimum tax, and to a shift in earnings geography.",
+  "Management attributes the strong year to Apple Card wins and value-added services growth at 23% (21% currency-neutral).",
   "Management describes the macro backdrop as supportive, with healthy consumer and business spending.",
-  "Management continues capital returns, with $16.7B remaining under repurchase programs as of late January 2026."
+  "Payment network growth was held back by rebates and incentives, which rose 20% on new and renewed deals.",
+  "Adjusted opex growth of 14% was driven mainly by higher G&A, partly offset by new government grants."
  ],
- "risks": [
-  "Government grants and a one-time tax-related interest benefit flattered Q4 results and may not recur, which could pressure margin in 2026.",
-  "Payment network rebates and incentives rose 20%, which could compress network revenue growth if they keep outpacing volume.",
-  "A higher effective tax rate (16.7% versus 14.1%) from Pillar 2 and geographic mix reduces earnings per d"
- ],
+ "risks": [],
  "theses": [
   {
    "id": "T1",
    "status": "intact",
-   "evidence": "Q4 revenue growth was 18% (15% currency-neutral), above the 14% milestone, and reported VAS growth was 26%, above 20%. Acquisitions contributed 1 point to revenue and 3 points to VAS, so organic VAS growth is about 23% reported (derived: 26 minus 3) and about 19% currency-neutral (derived: 22 minus 3), slightly below the 20% bar."
+   "evidence": "VAS grew 22% currency-neutral in Q4 and 21% for FY2025, above the 20% signpost. About 3pp of the 26% reported VAS growth came from acquisitions, so organic currency-neutral growth is roughly 19% (22% less 3pp, derived), which sits just below the bar. Revenue growth of 18% (15% currency-neutral) meets the 10% milestone."
   },
   {
    "id": "T2",
    "status": "intact",
-   "evidence": "GAAP operating margin of 55.8% was above the 55.3% threshold, and adjusted operating margin was 57.7%. The margin benefited from one-off government grants, and the 0.5-point cushion over the threshold is thin."
+   "evidence": "Adjusted operating margin of 57.7% meets the 57.6% milestone, and GAAP operating margin rose 3.2pp YoY to 55.8%. GAAP is below the 57.6% FY2025 level, but Q4 2024 was also below its full-year figure (52.6% vs 55.3%), so this looks like seasonality."
   },
   {
    "id": "T3",
    "status": "intact",
-   "evidence": "Derived Q4 free cash flow of about $4.7B (53.5% margin times $8,806M revenue) exceeded Q4 payouts of $4.28B (derived: $3.6B buybacks plus $684M dividends). The 40% margin milestone is well cleared. TTM free cash flow and total debt growth were not provided, so the TTM test cannot be confirmed."
-  },
-  {
-   "id": "T4",
-   "status": "intact",
-   "evidence": "No consensus EPS data was provided, so the $20.06 FY2026E signpost cannot be checked. FY2025 adjusted diluted EPS was $17.01 (up 17%), and reaching $20.06 would require about 17.9% growth (derived: 20.06 / 17.01 minus 1)."
+   "evidence": "The release gives no consens"
   }
  ],
  "thesis_texts": [
   {
    "id": "T1",
-   "thesis": "Revenue growth stays in the mid-teens because value-added services keep growing faster than the payment network.",
-   "short": "Revenue growth in mid-teens on services outgrowth",
+   "thesis": "Value-added services keep total growth near the rate the current price requires.",
+   "short": "VAS keeps total growth near price-implied rate",
    "milestones": [
     {
      "kpi": "Revenue growth y/y",
-     "measure": "level",
+     "measure": "yoy",
      "op": ">=",
-     "threshold": 14.0,
+     "threshold": 10.0,
      "unit": "%",
-     "text": "Revenue growth y/y at or above 14% each quarter in 2026; VAS growth >= 20% in each quarter"
+     "text": "Revenue growth >= 10% YoY, consistent with VAS growth >= 20% currency-neutral in the FY202"
     }
    ]
   },
   {
    "id": "T2",
-   "thesis": "Operating margin holds above 55% even with higher G&A costs and a higher tax rate.",
-   "short": "Operating margin stays above 55% despite cost pressure",
+   "thesis": "Operating leverage persists: operating margin stays at or above the FY2025 level.",
+   "short": "Operating margin holds at or above FY2025 level",
    "milestones": [
     {
-     "kpi": "Operating margin",
+     "kpi": "GAAP operating margin",
      "measure": "level",
      "op": ">=",
-     "threshold": 55.3,
+     "threshold": 57.6,
      "unit": "%",
-     "text": "Operating margin at or above 55.3% (2024 level) in each 2026 quarterly report"
+     "text": "GAAP operating margin >= 57.6%, matching the FY2026 annual report signpost"
+    },
+    {
+     "kpi": "Adjusted operating margin",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 57.6,
+     "unit": "%",
+     "text": "Adjusted operating margin >= 57.6%, confirming operating leverage is not eroded by adjustm"
     }
    ]
   },
   {
    "id": "T3",
-   "thesis": "Free cash flow keeps covering shareholder payouts while debt stays manageable.",
-   "short": "Free cash flow keeps covering payouts and debt",
-   "milestones": [
-    {
-     "kpi": "Free cash flow margin",
-     "measure": "level",
-     "op": ">=",
-     "threshold": 40.0,
-     "unit": "%",
-     "text": "Free cash flow margin at or above 40% each quarter, keeping TTM free cash flow above share"
-    }
-   ]
+   "thesis": "At the current price, consensus growth gives a return below the cost of capital, so the stock needs growth above consensus to earn its cost of capital.",
+   "short": "Growth must beat consensus to earn cost of capital",
+   "milestones": []
   },
   {
    "id": "T4",
-   "thesis": "Consensus earnings estimates keep rising, which supports the valuation.",
-   "short": "Rising consensus earnings support the valuation",
-   "milestones": []
+   "thesis": "Payment network growth stays near 10% despite rebates and regulatory pressure.",
+   "short": "Network growth resists rebates and regulatory pressure",
+   "milestones": [
+    {
+     "kpi": "Revenue growth y/y",
+     "measure": "yoy",
+     "op": ">=",
+     "threshold": 10.0,
+     "unit": "%",
+     "text": "Revenue growth >= 10% YoY, supporting payment network growth >= 10% in the FY2026 annual r"
+    },
+    {
+     "kpi": "Gross margin",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 75.0,
+     "unit": "%",
+     "text": "Gross margin >= 75%, showing rebates are not compressing network economics"
+    }
+   ]
   }
  ],
  "kpis": [
@@ -103,6 +109,15 @@
    "name": "Revenue growth y/y",
    "unit": "%",
    "value": 18.0,
+   "prior": null,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "release"
+  },
+  {
+   "name": "Gross margin",
+   "unit": "%",
+   "value": 79.4,
    "prior": null,
    "good_direction": "up",
    "verified": "yes",
@@ -118,10 +133,19 @@
    "source": "release"
   },
   {
-   "name": "Free cash flow margin",
+   "name": "GAAP operating margin",
    "unit": "%",
-   "value": 53.5,
-   "prior": null,
+   "value": 55.8,
+   "prior": 52.6,
+   "good_direction": "up",
+   "verified": "yes",
+   "source": "release"
+  },
+  {
+   "name": "Adjusted operating margin",
+   "unit": "%",
+   "value": 57.7,
+   "prior": 56.3,
    "good_direction": "up",
    "verified": "yes",
    "source": "release"
@@ -196,34 +220,9 @@
  },
  "metrics_source": "Yahoo Finance",
  "fc": {
-  "matched": 45,
-  "total": 51,
-  "unmatched": [
-   {
-    "section": "Theses",
-    "text": "$4.28B"
-   },
-   {
-    "section": "Theses",
-    "text": "$20.06"
-   },
-   {
-    "section": "Theses",
-    "text": "$20.06"
-   },
-   {
-    "section": "Theses",
-    "text": "40%"
-   },
-   {
-    "section": "Theses",
-    "text": "0.5"
-   },
-   {
-    "section": "Theses",
-    "text": "20.06"
-   }
-  ]
+  "matched": 35,
+  "total": 35,
+  "unmatched": []
  },
  "sources": {
   "release": "https://www.sec.gov/Archives/edgar/data/1141391/000114139126000003/ma12312025-exx991xearnings.htm",

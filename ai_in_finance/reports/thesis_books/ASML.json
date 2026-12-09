@@ -1,90 +1,81 @@
 {
  "ticker": "ASML",
  "fyear": "2025",
- "created": "2026-12-03T22:10",
- "model": "google/gemini-4-neon",
- "cost": 0.063063,
+ "created": "2026-12-08T21:23",
+ "model": "anthropic/claude-haiku-5.5",
+ "cost": 0.001295,
  "annual_report": "../reports/ASML_2025_claude-haiku-5.5_pipeline/ASML_2025_annual_report.pdf",
  "theses": [
   {
    "id": "T1",
-   "thesis": "EUV and service growth can sustain revenue expansion above 15% a year as AI capacity spending continues.",
-   "signpost": "Q4 2026 results show full-year 2026 net sales within or above the €34–39bn guidance, with service growing above 20% [1].",
-   "short": "EUV and service drive 15%+ revenue growth",
-   "milestones": [
-    {
-     "kpi": "Revenue growth y/y",
-     "measure": "level",
-     "op": ">=",
-     "threshold": 15.0,
-     "unit": "%",
-     "text": "Revenue growth >= 15% y/y"
-    }
-   ]
-  },
-  {
-   "id": "T2",
-   "thesis": "Margins can stay near 50%+ gross as mix shifts to EUV and service, supporting earnings growth.",
-   "signpost": "Gross margin holds above 50% in each 2026 quarterly report, with EPS beating consensus as it has in Q1 to Q3 2026 [3].",
-   "short": "Gross margins hold 50%+, supporting earnings growth",
+   "thesis": "Operating margin stays above 30% through 2026 because EUV and service mix offset lower unit volumes.",
+   "signpost": "Reported gross margin at or above the 51% floor of the 2026 guidance range in each quarter of 2026 [1].",
+   "short": "Operating margin stays above 30% through 2026",
    "milestones": [
     {
      "kpi": "Gross margin",
      "measure": "level",
      "op": ">=",
-     "threshold": 50.0,
+     "threshold": 51.0,
      "unit": "%",
-     "text": "Gross margin >= 50%"
+     "text": "Gross margin >= 51% in each quarter of 2026"
+    },
+    {
+     "kpi": "Operating margin",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 30.0,
+     "unit": "%",
+     "text": "Operating margin >= 30% in each quarter of 2026"
+    }
+   ]
+  },
+  {
+   "id": "T2",
+   "thesis": "Consensus FY2026 revenue of €44.4 billion is too high, so the company's own guidance of €34–39 billion is the better guide.",
+   "signpost": "FY2026 reported net sales within or below the €34–39 billion range, confirmed in the FY2026 annual report [1].",
+   "short": "Consensus €44.4bn too high; guidance €34–39bn",
+   "milestones": [
+    {
+     "kpi": "Revenue growth y/y",
+     "measure": "yoy",
+     "op": "<=",
+     "threshold": 19.0,
+     "unit": "%",
+     "text": "Revenue growth <= 19% y/y, the top of the guided range, not consensus of ~36%"
     }
    ]
   },
   {
    "id": "T3",
-   "thesis": "Customer concentration is a material risk that could cut revenue faster than the cycle would otherwise imply.",
-   "signpost": "Largest-customer share is reported in the FY2026 20-F, with a decline below 20% alongside rising unit shipments [1].",
-   "short": "Customer concentration risks sharper revenue declines",
+   "thesis": "Customer concentration rises rather than falls, so revenue stays lumpy and tied to a few buyers.",
+   "signpost": "Top-two customer share in the FY2026 annual report, and system unit shipments in 2026 against 327 in 2025 [1].",
+   "short": "Customer concentration rises; revenue stays lumpy",
    "milestones": []
   },
   {
    "id": "T4",
-   "thesis": "The current price is fully valued: the shares need growth that history has not delivered for a decade.",
-   "signpost": "Consensus FY2027 revenue (currently $57.4bn) is cut by more than 10% in a 2027 quarterly update, or the share price falls below the implied value [3].",
-   "short": "Valuation is stretched, requiring exceptional growth",
-   "milestones": [
-    {
-     "kpi": "Revenue growth y/y",
-     "measure": "level",
-     "op": "<=",
-     "threshold": 15.0,
-     "unit": "%",
-     "text": "Revenue growth <= 15% y/y"
-    },
-    {
-     "kpi": "Free cash flow margin",
-     "measure": "level",
-     "op": "<=",
-     "threshold": 20.0,
-     "unit": "%",
-     "text": "Free cash flow margin <= 20%"
-    }
-   ]
+   "thesis": "Shareholder returns stay covered by free cash flow, so the buyback programme does not need new debt.",
+   "signpost": "Free cash flow at or above buybacks plus dividends in FY2026, with the €12 billion buyback programme through 2028 [1].",
+   "short": "Free cash flow covers buybacks without new debt",
+   "milestones": []
   }
  ],
  "kpis": [
   {
-   "name": "Revenue growth y/y",
-   "unit": "%",
-   "definition": "Year-over-year percentage change in total net sales."
-  },
-  {
    "name": "Gross margin",
    "unit": "%",
-   "definition": "Gross profit as a percentage of total net sales."
+   "definition": ""
   },
   {
-   "name": "Free cash flow margin",
+   "name": "Operating margin",
    "unit": "%",
-   "definition": "Free cash flow as a percentage of total net sales."
+   "definition": ""
+  },
+  {
+   "name": "Revenue growth y/y",
+   "unit": "%",
+   "definition": ""
   }
  ]
 }

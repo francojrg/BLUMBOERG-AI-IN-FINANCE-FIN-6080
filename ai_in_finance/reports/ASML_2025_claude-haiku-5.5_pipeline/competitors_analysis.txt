@@ -1,318 +1,51 @@
-Company names (use exactly these names): ASML = ASML Holding N.V.; AMAT = Applied Materials, Inc.; LRCX = Lam Research Corporation; KLAC = KLA Corporation
+## ASML Holding N.V.: Financial Profile Against AMAT, LRCX and KLAC, FY2022 to FY2026
 
+ASML's margins and returns improved over the period, but its valuation is the highest of the four companies in most years, and the FY2024 slowdown in revenue growth is the main weakness in its record. ASML's FY2025 revenue was {{peer.ASML.revenue.FY2025}} [4], the largest of the four companies under the same fiscal label. The fiscal labels are used as given in the source. The source does not state fiscal year ends, so the four companies cannot be aligned to calendar periods from this data. ASML and AMAT cover FY2022 to FY2025, while LRCX and KLAC cover FY2023 to FY2026, so the comparison for each label is on the overlapping years FY2023 to FY2025.
 
-Revenue:
-ASML: 2022    21173
-2023    27558
-2024    28263
-2025    32667
-Name: Revenue, dtype: object
-AMAT: 2022    25785
-2023    26517
-2024    27176
-2025    28368
-Name: Revenue, dtype: object
-LRCX: 2023    17429
-2024    14905
-2025    18436
-2026    23233
-Name: Revenue, dtype: object
-KLAC: 2023    10496
-2024     9812
-2025    12156
-2026    13579
-Name: Revenue, dtype: object
+### Revenue and Revenue Growth
 
+ASML's revenue moved from {{peer.ASML.revenue.FY2022}} in FY2022 to {{peer.ASML.revenue.FY2023}} in FY2023, {{peer.ASML.revenue.FY2024}} in FY2024 and {{peer.ASML.revenue.FY2025}} in FY2025 [4]. Growth was {{peer.ASML.revenue_growth.FY2023}} in FY2023, {{peer.ASML.revenue_growth.FY2024}} in FY2024 and {{peer.ASML.revenue_growth.FY2025}} in FY2025 [4]. Cumulative growth from FY2022 to FY2025 was 54.3% (derived: FY2025 revenue 32667 / FY2022 revenue 21173 - 1). The problem in this series is the FY2024 slowdown, where growth fell to near the level of the peers. The source provides no cause for it, so none is assigned here. The recovery in FY2025 is the offsetting point, with growth returning to {{peer.ASML.revenue_growth.FY2025}} [4].
 
-Revenue Growth:
-ASML: 2022      n/a
-2023    30.2%
-2024     2.6%
-2025    15.6%
-Name: Revenue Growth, dtype: object
-AMAT: 2022     n/a
-2023    2.8%
-2024    2.5%
-2025    4.4%
-Name: Revenue Growth, dtype: object
-LRCX: 2023       n/a
-2024    -14.5%
-2025     23.7%
-2026     26.0%
-Name: Revenue Growth, dtype: object
-KLAC: 2023      n/a
-2024    -6.5%
-2025    23.9%
-2026    11.7%
-Name: Revenue Growth, dtype: object
+Against the peers, ASML's FY2023 growth was ahead of AMAT's {{peer.AMAT.revenue_growth.FY2023}} [4]. In FY2024 ASML's {{peer.ASML.revenue_growth.FY2024}} was close to AMAT's {{peer.AMAT.revenue_growth.FY2024}} [4], while LRCX ({{peer.LRCX.revenue_growth.FY2024}}) and KLAC ({{peer.KLAC.revenue_growth.FY2024}}) both declined [4]. In FY2025 ASML's growth of {{peer.ASML.revenue_growth.FY2025}} was below LRCX ({{peer.LRCX.revenue_growth.FY2025}}) and KLAC ({{peer.KLAC.revenue_growth.FY2025}}) but above AMAT's {{peer.AMAT.revenue_growth.FY2025}} [4]. AMAT's revenue rose steadily but slowly, from {{peer.AMAT.revenue.FY2022}} in FY2022 to {{peer.AMAT.revenue.FY2025}} in FY2025 [4]. LRCX and KLAC grew faster in FY2025 and FY2026, with LRCX reaching {{peer.LRCX.revenue.FY2026}} and KLAC reaching {{peer.KLAC.revenue.FY2026}} in FY2026 [4]. The FY2026 figures are not available for ASML, so the most recent growth comparison cannot be made for ASML from this data.
 
+### Gross Margin
 
-Gross Profit:
-ASML: 2022    10700
-2023    14136
-2024    14492
-2025    17258
-Name: Gross Profit, dtype: object
-AMAT: 2022    11993
-2023    12384
-2024    12897
-2025    13808
-Name: Gross Profit, dtype: object
-LRCX: 2023     7777
-2024     7053
-2025     8979
-2026    11725
-Name: Gross Profit, dtype: object
-KLAC: 2023    6278
-2024    5884
-2025    7404
-2026    8324
-Name: Gross Profit, dtype: object
+ASML's gross margin rose from {{peer.ASML.gross_margin.FY2022}} in FY2022 to {{peer.ASML.gross_margin.FY2023}} in FY2023, held at {{peer.ASML.gross_margin.FY2024}} in FY2024 and reached {{peer.ASML.gross_margin.FY2025}} in FY2025 [4]. The series is stable and rising, with no year of decline. Gross profit followed revenue, reaching {{peer.ASML.gross_profit.FY2025}} in FY2025 [4].
 
+Relative to peers, ASML's FY2025 gross margin of {{peer.ASML.gross_margin.FY2025}} sits above AMAT's {{peer.AMAT.gross_margin.FY2025}} [4] but below LRCX's {{peer.LRCX.gross_margin.FY2025}} [4] and well below KLAC's {{peer.KLAC.gross_margin.FY2025}} [4]. In FY2023 ASML's {{peer.ASML.gross_margin.FY2023}} was also above AMAT's {{peer.AMAT.gross_margin.FY2023}} and LRCX's {{peer.LRCX.gross_margin.FY2023}}, and below KLAC's {{peer.KLAC.gross_margin.FY2023}} [4]. ASML's gross margin is therefore not the highest in the group. KLAC's gross margin is consistently about 8 to 10 points above ASML's in these years, which is a gap ASML has not closed.
 
-Gross Margin:
-ASML: 2022    50.5%
-2023    51.3%
-2024    51.3%
-2025    52.8%
-Name: Gross Margin, dtype: object
-AMAT: 2022    46.5%
-2023    46.7%
-2024    47.5%
-2025    48.7%
-Name: Gross Margin, dtype: object
-LRCX: 2023    44.6%
-2024    47.3%
-2025    48.7%
-2026    50.5%
-Name: Gross Margin, dtype: object
-KLAC: 2023    59.8%
-2024    60.0%
-2025    60.9%
-2026    61.3%
-Name: Gross Margin, dtype: object
+### EBITDA and EBITDA Margin
 
+ASML's EBITDA was {{peer.ASML.ebitda.FY2022}} in FY2022, {{peer.ASML.ebitda.FY2023}} in FY2023, {{peer.ASML.ebitda.FY2024}} in FY2024 and {{peer.ASML.ebitda.FY2025}} in FY2025 [4]. The EBITDA margin was {{peer.ASML.ebitda_margin.FY2022}}, {{peer.ASML.ebitda_margin.FY2023}}, {{peer.ASML.ebitda_margin.FY2024}} and {{peer.ASML.ebitda_margin.FY2025}} across the same years [4]. The one setback is FY2024, where the margin eased slightly from FY2023. The FY2025 margin of {{peer.ASML.ebitda_margin.FY2025}} is the highest in ASML's series.
 
-EBITDA:
-ASML: 2022     7100
-2023     9976
-2024    10124
-2025    12550
-Name: EBITDA, dtype: object
-AMAT: 2022    8271
-2023    8469
-2024    8791
-2025    9975
-Name: EBITDA, dtype: object
-LRCX: 2023    5638
-2024    4905
-2025    6523
-2026    8861
-Name: EBITDA, dtype: object
-KLAC: 2023    4501
-2024    3903
-2025    5341
-2026    6284
-Name: EBITDA, dtype: object
+In FY2025 ASML's margin was above AMAT ({{peer.AMAT.ebitda_margin.FY2025}}) and LRCX ({{peer.LRCX.ebitda_margin.FY2025}}) [4], but below KLAC ({{peer.KLAC.ebitda_margin.FY2025}}) [4]. In FY2023 ASML's {{peer.ASML.ebitda_margin.FY2023}} was above AMAT's {{peer.AMAT.ebitda_margin.FY2023}} and LRCX's {{peer.LRCX.ebitda_margin.FY2023}}, and below KLAC's {{peer.KLAC.ebitda_margin.FY2023}} [4]. ASML's profitability relative to AMAT and LRCX is therefore consistent across the years, while KLAC holds the highest margin in the group.
 
+### EV/EBITDA
 
-EBITDA Margin:
-ASML: 2022    33.5%
-2023    36.2%
-2024    35.8%
-2025    38.4%
-Name: EBITDA Margin, dtype: object
-AMAT: 2022    32.1%
-2023    31.9%
-2024    32.3%
-2025    35.2%
-Name: EBITDA Margin, dtype: object
-LRCX: 2023    32.3%
-2024    32.9%
-2025    35.4%
-2026    38.1%
-Name: EBITDA Margin, dtype: object
-KLAC: 2023    42.9%
-2024    39.8%
-2025    43.9%
-2026    46.3%
-Name: EBITDA Margin, dtype: object
+ASML's EV/EBITDA was {{peer.ASML.ev_ebitda.FY2022}} in FY2022, {{peer.ASML.ev_ebitda.FY2023}} in FY2023, {{peer.ASML.ev_ebitda.FY2024}} in FY2024 and {{peer.ASML.ev_ebitda.FY2025}} in FY2025 [4]. The multiple compressed in FY2023 and FY2024 and rose again in FY2025. ASML's multiple has been high throughout the period, staying above {{peer.ASML.ev_ebitda.FY2024}} in every year.
 
+Comparing label by label, ASML was the most expensive of the four in FY2025, with a multiple of {{peer.ASML.ev_ebitda.FY2025}} against AMAT's {{peer.AMAT.ev_ebitda.FY2025}}, LRCX's {{peer.LRCX.ev_ebitda.FY2025}} and KLAC's {{peer.KLAC.ev_ebitda.FY2025}} [4]. In FY2023 ASML's {{peer.ASML.ev_ebitda.FY2023}} was above AMAT ({{peer.AMAT.ev_ebitda.FY2023}}), LRCX ({{peer.LRCX.ev_ebitda.FY2023}}) and KLAC ({{peer.KLAC.ev_ebitda.FY2023}}) [4]. In FY2024 ASML's multiple of {{peer.ASML.ev_ebitda.FY2024}} was above AMAT's {{peer.AMAT.ev_ebitda.FY2024}} but below LRCX's {{peer.LRCX.ev_ebitda.FY2024}} and KLAC's {{peer.KLAC.ev_ebitda.FY2024}} [4]. The valuation is therefore not uniformly high relative to peers: ASML traded below LRCX and KLAC in FY2024, and above all three in FY2023 and FY2025.
 
-FCF:
-ASML: 2022     7168
-2023     3247
-2024     9083
-2025    11027
-Name: FCF, dtype: object
-AMAT: 2022    4612
-2023    7594
-2024    7487
-2025    5698
-Name: FCF, dtype: object
-LRCX: 2023    4677
-2024    4256
-2025    5414
-2026    4891
-Name: FCF, dtype: object
-KLAC: 2023    3328
-2024    3031
-2025    3747
-2026    3767
-Name: FCF, dtype: object
+The table's EV/EBITDA and EV/Sales figures are consistent with its EBITDA margins. For ASML FY2025, EV/Sales {{peer.ASML.ev_sales.FY2025}} divided by EV/EBITDA {{peer.ASML.ev_ebitda.FY2025}} gives 38.4%, the same as the reported EBITDA margin. This supports the reading that the valuation multiples are computed on the same EBITDA figures shown in the table.
 
+### FCF and FCF Conversion
 
-FCF Conversion:
-ASML: 2022    1.27
-2023    0.41
-2024     1.2
-2025    1.15
-Name: FCF Conversion, dtype: object
-AMAT: 2022    0.71
-2023    1.11
-2024    1.04
-2025    0.81
-Name: FCF Conversion, dtype: object
-LRCX: 2023    1.04
-2024    1.11
-2025    1.01
-2026    0.67
-Name: FCF Conversion, dtype: object
-KLAC: 2023    0.98
-2024     1.1
-2025    0.92
-2026    0.78
-Name: FCF Conversion, dtype: object
+ASML's FCF was {{peer.ASML.fcf.FY2022}} in FY2022, {{peer.ASML.fcf.FY2023}} in FY2023, {{peer.ASML.fcf.FY2024}} in FY2024 and {{peer.ASML.fcf.FY2025}} in FY2025 [4]. FY2023 is the weak year. FCF fell 54.7% from FY2022 (derived: FY2023 FCF 3247 / FY2022 FCF 7168 - 1). FCF then recovered to {{peer.ASML.fcf.FY2024}} in FY2024 and {{peer.ASML.fcf.FY2025}} in FY2025, the FY2025 figure being 21.4% above FY2024 (derived: FY2025 FCF 11027 / FY2024 FCF 9083 - 1).
 
+FCF conversion followed the same pattern, at {{peer.ASML.fcf_conversion.FY2022}} in FY2022, {{peer.ASML.fcf_conversion.FY2023}} in FY2023, {{peer.ASML.fcf_conversion.FY2024}} in FY2024 and {{peer.ASML.fcf_conversion.FY2025}} in FY2025 [4]. The source does not define FCF conversion. The FY2023 value does not match FCF divided by EBITDA, which would give 0.33 (derived: FY2023 FCF 3247 / FY2023 EBITDA 9976). The definition used in the source therefore differs from that simple ratio, and the figures should be read as the source reports them.
 
-ROIC:
-ASML: 2022    42.4%
-2023    43.0%
-2024    32.3%
-2025    39.5%
-Name: ROIC, dtype: object
-AMAT: 2022    38.1%
-2023    32.3%
-2024    29.3%
-2025    26.7%
-Name: ROIC, dtype: object
-LRCX: 2023    35.5%
-2024    29.5%
-2025    38.5%
-2026    45.7%
-Name: ROIC, dtype: object
-KLAC: 2023    41.5%
-2024    30.3%
-2025    40.9%
-2026    41.5%
-Name: ROIC, dtype: object
+Against peers, ASML's conversion in FY2024 and FY2025 was above AMAT's {{peer.AMAT.fcf_conversion.FY2024}} and {{peer.AMAT.fcf_conversion.FY2025}} [4], and LRCX's FY2025 figure of {{peer.LRCX.fcf_conversion.FY2025}} [4]. KLAC's FY2025 conversion of {{peer.KLAC.fcf_conversion.FY2025}} is below ASML's [4]. In FY2023 ASML's {{peer.ASML.fcf_conversion.FY2023}} was the lowest of the four in that label, below AMAT's {{peer.AMAT.fcf_conversion.FY2023}}, LRCX's {{peer.LRCX.fcf_conversion.FY2023}} and KLAC's {{peer.KLAC.fcf_conversion.FY2023}} [4]. Over the period, peer conversion ratios also declined in FY2026 for LRCX ({{peer.LRCX.fcf_conversion.FY2026}}) and KLAC ({{peer.KLAC.fcf_conversion.FY2026}}), so the cash-flow efficiency of the group is not uniformly improving.
 
+### ROIC
 
-EV/EBITDA:
-ASML: 2022    28.06
-2023    26.73
-2024    25.08
-2025    27.29
-Name: EV/EBITDA, dtype: object
-AMAT: 2022     9.47
-2023     13.0
-2024    16.73
-2025    18.51
-Name: EV/EBITDA, dtype: object
-LRCX: 2023    15.14
-2024    28.13
-2025    18.64
-2026    60.98
-Name: EV/EBITDA, dtype: object
-KLAC: 2023    15.65
-2024    29.64
-2025    22.89
-2026    63.46
-Name: EV/EBITDA, dtype: object
+ASML's ROIC was {{peer.ASML.roic.FY2022}} in FY2022, {{peer.ASML.roic.FY2023}} in FY2023, {{peer.ASML.roic.FY2024}} in FY2024 and {{peer.ASML.roic.FY2025}} in FY2025 [4]. The series dipped in FY2024 and recovered in FY2025, but the FY2025 figure remains below the FY2022 and FY2023 levels. This is the most important point to watch in ASML's record: the return on capital has not yet returned to its earlier peak.
 
+In FY2025 ASML's ROIC of {{peer.ASML.roic.FY2025}} was close to KLAC's {{peer.KLAC.roic.FY2025}} and LRCX's {{peer.LRCX.roic.FY2025}}, and well above AMAT's {{peer.AMAT.roic.FY2025}} [4]. AMAT's ROIC declined in every year, from {{peer.AMAT.roic.FY2022}} in FY2022 to {{peer.AMAT.roic.FY2025}} in FY2025 [4]. In FY2023 ASML's {{peer.ASML.roic.FY2023}} was above LRCX's {{peer.LRCX.roic.FY2023}} and KLAC's {{peer.KLAC.roic.FY2023}} [4]. LRCX's ROIC rose from {{peer.LRCX.roic.FY2024}} in FY2024 to {{peer.LRCX.roic.FY2026}} in FY2026 [4], so by FY2026 LRCX has moved ahead of ASML's FY2025 level, though those years are not aligned on the same fiscal dates.
 
-EV/Sales:
-ASML: 2022     9.41
-2023     9.68
-2024     8.98
-2025    10.48
-Name: EV/Sales, dtype: object
-AMAT: 2022    3.04
-2023    4.15
-2024    5.41
-2025    6.51
-Name: EV/Sales, dtype: object
-LRCX: 2023      4.9
-2024     9.26
-2025      6.6
-2026    23.26
-Name: EV/Sales, dtype: object
-KLAC: 2023     6.71
-2024    11.79
-2025    10.06
-2026    29.37
-Name: EV/Sales, dtype: object
+### Conclusion
 
+On the metrics in this data, ASML's operating record is strong and improving. Gross margin rose across the period to {{peer.ASML.gross_margin.FY2025}}, EBITDA margin reached {{peer.ASML.ebitda_margin.FY2025}} in FY2025, and FCF in FY2025 was {{peer.ASML.fcf.FY2025}} [4]. The weaknesses are the FY2024 slowdown in revenue growth, the FY2023 collapse in FCF conversion to {{peer.ASML.fcf_conversion.FY2023}}, and the FY2024 dip in ROIC to {{peer.ASML.roic.FY2024}} [4]. Each of these is a specific, dated setback, and the FY2025 figures show recovery on all three.
 
-PE Ratio:
-ASML: 2022    35.96
-2023    34.32
-2024    34.59
-2025    36.53
-Name: PE Ratio, dtype: object
-AMAT: 2022      n/m
-2023    16.32
-2024    21.09
-2025    26.92
-Name: PE Ratio, dtype: object
-LRCX: 2023    19.36
-2024    36.72
-2025    23.46
-2026    75.23
-Name: PE Ratio, dtype: object
-KLAC: 2023    20.08
-2024    40.66
-2025    29.49
-2026    82.43
-Name: PE Ratio, dtype: object
+The valuation is harder to justify on these numbers alone. ASML's FY2025 EV/EBITDA of {{peer.ASML.ev_ebitda.FY2025}} is higher than AMAT's {{peer.AMAT.ev_ebitda.FY2025}}, LRCX's {{peer.LRCX.ev_ebitda.FY2025}} and KLAC's {{peer.KLAC.ev_ebitda.FY2025}} [4]. ASML's FY2025 EBITDA margin is above AMAT's and LRCX's but below KLAC's, and its gross margin trails KLAC's by a wide margin [4]. ASML's ROIC is in line with the strongest peers. The multiple is therefore supported by the margin and return profile relative to AMAT and LRCX, but not clearly by a lead over KLAC on profitability. The premium over peers depends on growth continuing. The FY2024 slowdown shows that growth can stall, and the source provides no FY2026 ASML figures to show whether the FY2025 acceleration has continued.
 
-
-PB Ratio:
-ASML: 2022    22.95
-2023     20.0
-2024    14.18
-2025     17.9
-Name: PB Ratio, dtype: object
-AMAT: 2022    6.11
-2023    6.74
-2024    7.82
-2025    9.05
-Name: PB Ratio, dtype: object
-LRCX: 2023    10.44
-2024    16.26
-2025    12.52
-2026    43.48
-Name: PB Ratio, dtype: object
-KLAC: 2023    22.72
-2024     32.9
-2025     25.2
-2026     62.1
-Name: PB Ratio, dtype: object
-
-
-Resource: Financial metrics for ASML and ['AMAT', 'LRCX', 'KLAC'].
-
-Instruction: 
-Analyze the financial metrics for {company}/ticker_symbol and its competitors: {competitors} across multiple fiscal years (the year labels in the data are the fiscal years; note that fiscal year ends can differ between companies). Focus on the following metrics: EBITDA Margin, EV/EBITDA, FCF Conversion, Gross Margin, ROIC, Revenue, and Revenue Growth. 
-For each year: Year-over-Year Trends: Identify and discuss the trends for each metric from the earliest to the latest fiscal year for {company}, using the fiscal year labels exactly as given in the data. Highlight any significant improvements, declines, or stability in these metrics over time.
-Competitor Comparison: For each year, compare {company} against its {competitors} for each metric. Evaluate how {company} performs relative to its {competitors}, noting where it outperforms or lags behind.
-Metric-Specific Insights:
-
-EBITDA Margin: Discuss the profitability of {company} compared to its {competitors}, particularly in the most recent year.
-EV/EBITDA: Provide insights on the valuation and whether {company} is over or undervalued compared to its {competitors} in each year.
-FCF Conversion: Evaluate the cash flow efficiency of {company} relative to its {competitors} over time.
-Gross Margin: Analyze the cost efficiency and profitability in each year.
-ROIC: Discuss the return on invested capital and what it suggests about the company's efficiency in generating returns from its investments, especially focusing on recent trends.
-Revenue and Revenue Growth: Provide a comprehensive view of {company}’s revenue performance and growth trajectory, noting any significant changes or patterns.
-Conclusion: Summarize the overall financial health of {company} based on these metrics. Discuss how {company}’s performance over these years and across these metrics might justify or contradict its current market valuation (as reflected in the EV/EBITDA ratio).
-Avoid using any bullet points.
+The view would be weakened by any of the following: a return of FCF conversion to the FY2023 level of {{peer.ASML.fcf_conversion.FY2023}}, a fall in ROIC below the FY2024 level of {{peer.ASML.roic.FY2024}}, or a slowdown in revenue growth comparable to FY2024 after the FY2025 rate of {{peer.ASML.revenue_growth.FY2025}} [4]. Any of these would make the current multiple harder to support on the evidence in this data.

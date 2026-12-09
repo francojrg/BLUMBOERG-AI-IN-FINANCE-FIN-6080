@@ -94,48 +94,48 @@ Name: Gross Margin, dtype: object
 
 
 EBITDA:
-FICO: 2023     664
+FICO: 2023     662
 2024     761
-2025     951
-2026    1340
+2025     962
+2026    1367
 Name: EBITDA, dtype: object
-TRU: 2022    1133
-2023     667
-2024    1204
-2025    1454
+TRU: 2022    1157
+2023    1176
+2024    1300
+2025    1492
 Name: EBITDA, dtype: object
 EFX: 2022    1681
 2023    1579
 2024    1720
 2025    1834
 Name: EBITDA, dtype: object
-VRSK: 2022    1741
-2023    1424
-2024    1659
-2025    1669
+VRSK: 2022    1746
+2023    1413
+2024    1560
+2025    1671
 Name: EBITDA, dtype: object
 
 
 EBITDA Margin:
-FICO: 2023    43.9%
+FICO: 2023    43.7%
 2024    44.3%
-2025    47.8%
-2026    52.9%
+2025    48.3%
+2026    53.9%
 Name: EBITDA Margin, dtype: object
-TRU: 2022    30.5%
-2023    17.4%
-2024    28.8%
-2025    31.8%
+TRU: 2022    31.2%
+2023    30.7%
+2024    31.1%
+2025    32.6%
 Name: EBITDA Margin, dtype: object
 EFX: 2022    32.8%
 2023    30.0%
 2024    30.3%
 2025    30.2%
 Name: EBITDA Margin, dtype: object
-VRSK: 2022    69.7%
-2023    53.1%
-2024    57.6%
-2025    54.3%
+VRSK: 2022    69.9%
+2023    52.7%
+2024    54.1%
+2025    54.4%
 Name: EBITDA Margin, dtype: object
 
 
@@ -209,25 +209,25 @@ Name: ROIC, dtype: object
 
 
 EV/EBITDA:
-FICO: 2023    35.07
+FICO: 2023    35.17
 2024    64.99
-2025    40.48
-2026    13.23
+2025    40.02
+2026    12.96
 Name: EV/EBITDA, dtype: object
-TRU: 2022    14.26
-2023    27.41
-2024    18.77
-2025    14.31
+TRU: 2022    13.97
+2023    15.56
+2024    17.39
+2025    13.95
 Name: EV/EBITDA, dtype: object
 EFX: 2022    17.43
 2023    22.79
 2024    21.18
 2025    16.92
 Name: EV/EBITDA, dtype: object
-VRSK: 2022    17.88
-2023     26.0
-2024    25.09
-2025    20.18
+VRSK: 2022    17.83
+2023     26.2
+2024    26.69
+2025    20.16
 Name: EV/EBITDA, dtype: object
 
 
@@ -255,25 +255,25 @@ Name: EV/Sales, dtype: object
 
 
 PE Ratio:
-FICO: 2023     51.3
-2024    95.04
-2025    56.39
-2026    16.31
+FICO: 2023    n/m
+2024    n/m
+2025    n/m
+2026    n/m
 Name: PE Ratio, dtype: object
-TRU: 2022    40.54
-2023      n/m
-2024    63.94
-2025    36.96
+TRU: 2022    n/m
+2023    n/m
+2024    n/m
+2025    n/m
 Name: PE Ratio, dtype: object
-EFX: 2022     34.4
-2023     56.2
-2024    52.65
-2025    40.79
+EFX: 2022    n/m
+2023    n/m
+2024    n/m
+2025    n/m
 Name: PE Ratio, dtype: object
-VRSK: 2022     29.4
-2023    57.28
-2024    41.05
-2025    34.52
+VRSK: 2022    n/m
+2023    n/m
+2024    n/m
+2025    n/m
 Name: PE Ratio, dtype: object
 
 
@@ -316,3 +316,58 @@ ROIC: Discuss the return on invested capital and what it suggests about the comp
 Revenue and Revenue Growth: Provide a comprehensive view of {company}’s revenue performance and growth trajectory, noting any significant changes or patterns.
 Conclusion: Summarize the overall financial health of {company} based on these metrics. Discuss how {company}’s performance over these years and across these metrics might justify or contradict its current market valuation (as reflected in the EV/EBITDA ratio).
 Avoid using any bullet points.
+
+
+FIGURE IDS for the peer comparison of FICO (Yahoo Finance peer metrics, source [4]; amounts in millions of each company's reporting currency).
+For every figure in this table, do NOT write the number. Write its id with the fiscal year in double curly brackets, for example {{peer.FICO.revenue.FY2023}}, and cite it as [4]. Python inserts the figure with currency and unit, so put no currency symbol, unit, x or % sign next to a placeholder. revenue_vs_FICO is the company's revenue as a multiple of FICO's revenue in the same fiscal year: use it instead of computing the ratio yourself. Figures that are not in this table are written as digits.
+id                         values by fiscal year (append .FYyyyy to the id)   meaning
+peer.FICO.revenue          FY2023=1,514  FY2024=1,718  FY2025=1,991  FY2026=2,535   Fair Isaac Corporation: Revenue
+peer.FICO.revenue_growth   FY2024=13.5%  FY2025=15.9%  FY2026=27.3%   Fair Isaac Corporation: Revenue Growth
+peer.FICO.gross_profit     FY2023=1,203  FY2024=1,369  FY2025=1,637  FY2026=2,183   Fair Isaac Corporation: Gross Profit
+peer.FICO.gross_margin     FY2023=79.4%  FY2024=79.7%  FY2025=82.2%  FY2026=86.1%   Fair Isaac Corporation: Gross Margin
+peer.FICO.ebitda           FY2023=662  FY2024=761  FY2025=962  FY2026=1,367   Fair Isaac Corporation: EBITDA
+peer.FICO.ebitda_margin    FY2023=43.7%  FY2024=44.3%  FY2025=48.3%  FY2026=53.9%   Fair Isaac Corporation: EBITDA Margin
+peer.FICO.fcf              FY2023=465  FY2024=607  FY2025=739  FY2026=1,034   Fair Isaac Corporation: FCF
+peer.FICO.fcf_conversion   FY2023=1.08x  FY2024=1.18x  FY2025=1.13x  FY2026=1.24x   Fair Isaac Corporation: FCF Conversion
+peer.FICO.roic             FY2023=42.9%  FY2024=47.9%  FY2025=58.1%  FY2026=72.5%   Fair Isaac Corporation: ROIC
+peer.FICO.ev_ebitda        FY2023=35.17x  FY2024=64.99x  FY2025=40.02x  FY2026=12.96x   Fair Isaac Corporation: EV/EBITDA
+peer.FICO.ev_sales         FY2023=15.38x  FY2024=28.81x  FY2025=19.34x  FY2026=6.99x   Fair Isaac Corporation: EV/Sales
+peer.TRU.revenue           FY2022=3,710  FY2023=3,831  FY2024=4,184  FY2025=4,576   TransUnion: Revenue
+peer.TRU.revenue_growth    FY2023=3.3%  FY2024=9.2%  FY2025=9.4%   TransUnion: Revenue Growth
+peer.TRU.gross_profit      FY2022=2,325  FY2023=2,314  FY2024=2,510  FY2025=2,704   TransUnion: Gross Profit
+peer.TRU.gross_margin      FY2022=62.7%  FY2023=60.4%  FY2024=60.0%  FY2025=59.1%   TransUnion: Gross Margin
+peer.TRU.ebitda            FY2022=1,157  FY2023=1,176  FY2024=1,300  FY2025=1,492   TransUnion: EBITDA
+peer.TRU.ebitda_margin     FY2022=31.2%  FY2023=30.7%  FY2024=31.1%  FY2025=32.6%   TransUnion: EBITDA Margin
+peer.TRU.fcf               FY2022=-1  FY2023=335  FY2024=517  FY2025=662   TransUnion: FCF
+peer.TRU.fcf_conversion    FY2022=-0.00x  FY2024=1.82x  FY2025=1.45x   TransUnion: FCF Conversion
+peer.TRU.roic              FY2022=4.3%  FY2023=1.1%  FY2024=5.4%  FY2025=6.7%   TransUnion: ROIC
+peer.TRU.ev_ebitda         FY2022=13.97x  FY2023=15.56x  FY2024=17.39x  FY2025=13.95x   TransUnion: EV/EBITDA
+peer.TRU.ev_sales          FY2022=4.35x  FY2023=4.77x  FY2024=5.40x  FY2025=4.55x   TransUnion: EV/Sales
+peer.TRU.pb                FY2022=2.62x  FY2023=3.32x  FY2024=4.28x  FY2025=3.72x   TransUnion: PB Ratio
+peer.EFX.revenue           FY2022=5,122  FY2023=5,265  FY2024=5,681  FY2025=6,074   Equifax Inc.: Revenue
+peer.EFX.revenue_growth    FY2023=2.8%  FY2024=7.9%  FY2025=6.9%   Equifax Inc.: Revenue Growth
+peer.EFX.gross_profit      FY2022=2,945  FY2023=2,930  FY2024=3,162  FY2025=3,429   Equifax Inc.: Gross Profit
+peer.EFX.gross_margin      FY2022=57.5%  FY2023=55.7%  FY2024=55.7%  FY2025=56.4%   Equifax Inc.: Gross Margin
+peer.EFX.ebitda            FY2022=1,681  FY2023=1,579  FY2024=1,720  FY2025=1,834   Equifax Inc.: EBITDA
+peer.EFX.ebitda_margin     FY2022=32.8%  FY2023=30.0%  FY2024=30.3%  FY2025=30.2%   Equifax Inc.: EBITDA Margin
+peer.EFX.fcf               FY2022=133  FY2023=516  FY2024=813  FY2025=1,134   Equifax Inc.: FCF
+peer.EFX.fcf_conversion    FY2022=0.19x  FY2023=0.95x  FY2024=1.35x  FY2025=1.72x   Equifax Inc.: FCF Conversion
+peer.EFX.roic              FY2022=8.6%  FY2023=7.2%  FY2024=7.9%  FY2025=8.5%   Equifax Inc.: ROIC
+peer.EFX.ev_ebitda         FY2022=17.43x  FY2023=22.79x  FY2024=21.18x  FY2025=16.92x   Equifax Inc.: EV/EBITDA
+peer.EFX.ev_sales          FY2022=5.72x  FY2023=6.83x  FY2024=6.41x  FY2025=5.11x   Equifax Inc.: EV/Sales
+peer.EFX.pb                FY2022=6.02x  FY2023=6.72x  FY2024=6.59x  FY2025=5.67x   Equifax Inc.: PB Ratio
+peer.VRSK.revenue          FY2022=2,497  FY2023=2,681  FY2024=2,882  FY2025=3,073   Verisk Analytics, Inc.: Revenue
+peer.VRSK.revenue_growth   FY2023=7.4%  FY2024=7.5%  FY2025=6.6%   Verisk Analytics, Inc.: Revenue Growth
+peer.VRSK.gross_profit     FY2022=1,672  FY2023=1,805  FY2024=1,981  FY2025=2,147   Verisk Analytics, Inc.: Gross Profit
+peer.VRSK.gross_margin     FY2022=67.0%  FY2023=67.3%  FY2024=68.7%  FY2025=69.9%   Verisk Analytics, Inc.: Gross Margin
+peer.VRSK.ebitda           FY2022=1,746  FY2023=1,413  FY2024=1,560  FY2025=1,671   Verisk Analytics, Inc.: EBITDA
+peer.VRSK.ebitda_margin    FY2022=69.9%  FY2023=52.7%  FY2024=54.1%  FY2025=54.4%   Verisk Analytics, Inc.: EBITDA Margin
+peer.VRSK.fcf              FY2022=784  FY2023=831  FY2024=920  FY2025=1,192   Verisk Analytics, Inc.: FCF
+peer.VRSK.fcf_conversion   FY2022=0.82x  FY2023=1.35x  FY2024=0.96x  FY2025=1.31x   Verisk Analytics, Inc.: FCF Conversion
+peer.VRSK.roic             FY2022=21.1%  FY2023=27.2%  FY2024=33.6%  FY2025=20.7%   Verisk Analytics, Inc.: ROIC
+peer.VRSK.ev_ebitda        FY2022=17.83x  FY2023=26.20x  FY2024=26.69x  FY2025=20.16x   Verisk Analytics, Inc.: EV/EBITDA
+peer.VRSK.ev_sales         FY2022=12.47x  FY2023=13.81x  FY2024=14.45x  FY2025=10.96x   Verisk Analytics, Inc.: EV/Sales
+peer.VRSK.pb               FY2022=15.60x  FY2023=110.42x  FY2024=386.36x  FY2025=100.19x   Verisk Analytics, Inc.: PB Ratio
+peer.TRU.revenue_vs_FICO   FY2023=2.53x  FY2024=2.44x  FY2025=2.30x   TransUnion: revenue as a multiple of Fair Isaac Corporation's revenue
+peer.EFX.revenue_vs_FICO   FY2023=3.48x  FY2024=3.31x  FY2025=3.05x   Equifax Inc.: revenue as a multiple of Fair Isaac Corporation's revenue
+peer.VRSK.revenue_vs_FICO  FY2023=1.77x  FY2024=1.68x  FY2025=1.54x   Verisk Analytics, Inc.: revenue as a multiple of Fair Isaac Corporation's revenue

@@ -5,116 +5,114 @@
  "release_date": "2026-01-15",
  "fyear": "2025",
  "book_fy": "2025",
- "created": "2026-12-07T19:32",
+ "created": "2026-12-08T20:57",
  "model": "anthropic/claude-haiku-5.5",
- "cost": 0.0043156,
- "headline": "Margins and advanced-node mix clear thesis levels; NT$ revenue growth of 20.5 falls short of 25.",
- "summary": "TSMC reported Q4 2025 revenue of NT$1,046,090 million, up 20.5 percent year on year in NT$ (25.5 percent in US$), and net income of NT$505,744 million, up 35.0 percent. Gross margin was 62.3 percent and operating margin 54.0 percent. Advanced technologies (7-nanometer and more advanced) made up 77 percent of wafer revenue. The NT$ growth rate is below the 25 percent the thesis requires, while margins and mix remain well above thesis thresholds.",
- "guidance": "Q1 2026 guidance: revenue US$34.6 to 35.8 billion, gross margin 63 to 65 percent, operating margin 54 to 56 percent at an exchange rate of 31.6 NT$ per US$; 2026 capital budget US$52 to 56 billion. No change to previously given guidance was disclosed.",
+ "cost": 0.0023744,
+ "headline": "TSMC Q4 2025: revenue up 20.5%, gross margin 62.3%, all four theses intact or stronger; T2 is a narrow pass.",
+ "summary": "Q4 FY2025 revenue was NT$1,046,090 million, up 20.5% y/y, and net income was NT$505,744 million, up 35.0% (release). Gross margin was 62.3% and operating margin 54.0%. Prior-year comparables of 59.0% and 52.1% are derived from the release table (512,379/868,461 and 452,713/868,461). Free cash flow margin of 34.8% is Yahoo-derived and was not company-disclosed, so it is not reported as a KPI. Q1 2026 guidance was given.",
+ "guidance": "Initial Q1 2026 guidance given: revenue US$34.6-35.8 billion, gross margin 63-65%, operating margin 54-56%, at 31.6 NT$ per US$. The 2026 capital budget of US$52-56 billion was stated. No prior guidance is in the record to compare against.",
  "narrative": [
-  "Management says demand for leading-edge process technologies was strong in the fourth quarter and remains strong into Q1 2026.",
-  "Q1 2026 revenue, gross margin and operating margin are guided to ranges above the Q4 2025 levels in US dollar terms.",
-  "The 2026 capital budget is set at US$52 to 56 billion.",
-  "Advanced nodes made up 77 percent of wafer revenue, with 3-nanometer at 28 percent, 5-nanometer at 35 percent and 7-nanometer at 14 percent."
+  "Management says demand for leading-edge process technologies was strong in the fourth quarter.",
+  "Management expects Q1 2026 to be supported by continued strong demand for leading-edge technologies.",
+  "Q1 2026 outlook assumes revenue of US$34.6-35.8 billion, with gross margin of 63-65% and operating margin of 54-56%.",
+  "The 2026 capital budget is expected to be US$52-56 billion.",
+  "Advanced technologies (7nm and below) made up 77% of wafer revenue, with 3nm at 28% and 5nm at 35%."
  ],
- "risks": [
-  "Currency translation: NT$ revenue growth of 20.5 percent trailed US$ growth of 25.5 percent, so reported NT$ growth may keep lagging the thesis threshold.",
-  "Concentration of demand in leading-edge nodes: advanced nodes at 77 percent of wafer revenue increase exposure to a small set of large customers.",
-  "Capex step-up: the 2026 budget of US$52 to 56 billion is large and will test whether operating cash keeps covering it."
- ],
+ "risks": [],
  "theses": [
   {
    "id": "T1",
    "status": "strengthened",
-   "evidence": "Gross margin of 62.3 percent is well above the 56.1 percent floor, and advanced nodes at 77 percent exceed the 70 percent milestone. Both sit with room to spare, although the formal signpost starts with Q1 2026."
+   "evidence": "Gross margin of 62.3% clears the 59.9% milestone by 2.4 points, up from a derived 59.0% in 4Q24 (release). HPC share of revenue was not disclosed this quarter."
   },
   {
    "id": "T2",
-   "status": "weakened",
-   "evidence": "Revenue growth was 20.5 percent y/y in NT$, below the 25 percent threshold (derived as the NT$ growth rate in the release; US$ growth of 25.5 percent would have met it). This is a first miss, so the thesis is at risk but not broken; Q1 2026 guidance will be the next test."
+   "status": "intact",
+   "evidence": "Revenue growth of 20.5% just clears the 20% milestone. Net income growth of 35.0% exceeds revenue growth, consistent with earnings-driven gains (release)."
   },
   {
    "id": "T3",
    "status": "intact",
-   "evidence": "The top-ten customer share is not disclosed in this quarter's release and will come with the 2026 annual report. The advanced-node share of 77 percent exceeds the 70 percent proxy milestone."
+   "evidence": "Operating margin of 54.0% is well above the 40% milestone, but the top-ten customer share was not disclosed this quarter, so the concentration signpost cannot be checked."
   },
   {
    "id": "T4",
    "status": "intact",
-   "evidence": "The 2026 capex plan of US$52 to 56 billion is confirmed. Net cash was NT$2,063,485.4 million at year-end 2025, and the computed free cash flow margin of 34.8 percent (derived from Yahoo Finance statements, not the release) is well above the 15 percent milestone."
+   "evidence": "The 2026 capex budget of US$52-56 billion was reaffirmed. Yahoo shows net cash of 2,063,485.4 and cash plus short-term investments of 3,128,068.1, but the company did not disclose free cash flow, so the FCF milestone is"
   }
  ],
  "thesis_texts": [
   {
    "id": "T1",
-   "thesis": "HPC demand keeps the mix moving toward advanced nodes, so gross margin stays at or above the 2024 level of 56.1% through 2026.",
-   "short": "Gross margin holds at or above 56.1%",
+   "thesis": "HPC demand keeps lifting TSMC's gross margin above its FY2024 level.",
+   "short": "HPC demand lifts gross margin above FY2024",
    "milestones": [
     {
      "kpi": "Gross margin",
      "measure": "level",
      "op": ">=",
-     "threshold": 56.1,
+     "threshold": 59.9,
      "unit": "%",
-     "text": "Gross margin >= 56.1% in each 2026 quarterly report, starting Q1 2026"
-    },
-    {
-     "kpi": "Advanced nodes (7nm and below) share of wafer revenue",
-     "measure": "level",
-     "op": ">=",
-     "threshold": 70.0,
-     "unit": "%",
-     "text": "Advanced nodes share of wafer revenue >= 70% each quarter, showing the mix shift that supp"
+     "text": "Gross margin >= 59.9% (FY2026 20-F signpost, reported per quarter)"
     }
    ]
   },
   {
    "id": "T2",
-   "thesis": "Revenue growth stays above the 24.7% the reverse DCF requires, at least through 2027.",
-   "short": "Revenue growth stays above 25% through 2027",
+   "thesis": "Revenue growth stays near consensus, so the current price is supported by earnings growth rather than a re-rating.",
+   "short": "Earnings growth, not re-rating, supports price",
    "milestones": [
     {
      "kpi": "Revenue growth y/y",
      "measure": "yoy",
      "op": ">=",
-     "threshold": 25.0,
+     "threshold": 20.0,
      "unit": "%",
-     "text": "Revenue growth y/y >= 25% in each 2026 quarterly report"
+     "text": "Revenue growth >= 20% YoY, showing earnings rather than multiple drive the gain"
     }
    ]
   },
   {
    "id": "T3",
-   "thesis": "Customer concentration rises further, so the top-ten share stays above 75% and single-customer order cycles matter more.",
-   "short": "Customer concentration rises; advanced-node dependence grows",
+   "thesis": "Customer concentration stays high, so the cycle of a few large customers remains the main earnings swing factor.",
+   "short": "Few large customers remain main earnings swing",
    "milestones": [
     {
-     "kpi": "Advanced nodes (7nm and below) share of wafer revenue",
+     "kpi": "Operating margin",
      "measure": "level",
      "op": ">=",
-     "threshold": 70.0,
+     "threshold": 40.0,
      "unit": "%",
-     "text": "Advanced nodes share >= 70% each quarter as a proxy for concentration in leading customers"
+     "text": "Operating margin >= 40% shows large-customer volumes still drive the earnings swing"
     }
    ]
   },
   {
    "id": "T4",
-   "thesis": "The 2026 capex plan of US$52 to 56 billion is funded from operating cash, and net cash does not fall.",
-   "short": "Capex funded internally; net cash not falling",
+   "thesis": "Operating cash flow funds the 2026 capex plan without taking on net debt.",
+   "short": "Operating cash funds capex without net debt",
    "milestones": [
     {
      "kpi": "Free cash flow margin",
      "measure": "level",
      "op": ">=",
-     "threshold": 15.0,
+     "threshold": 0.0,
      "unit": "%",
-     "text": "Free cash flow margin >= 15% each quarter, showing capex is covered by operating cash"
+     "text": "Free cash fl"
     }
    ]
   }
  ],
  "kpis": [
+  {
+   "name": "Gross margin",
+   "unit": "%",
+   "value": 62.3,
+   "prior": 59.0,
+   "good_direction": "up",
+   "verified": "partial",
+   "source": "release"
+  },
   {
    "name": "Revenue growth y/y",
    "unit": "%",
@@ -125,30 +123,12 @@
    "source": "release"
   },
   {
-   "name": "Gross margin",
-   "unit": "%",
-   "value": 62.3,
-   "prior": null,
-   "good_direction": "up",
-   "verified": "yes",
-   "source": "release"
-  },
-  {
    "name": "Operating margin",
    "unit": "%",
    "value": 54.0,
-   "prior": null,
+   "prior": 52.1,
    "good_direction": "up",
-   "verified": "yes",
-   "source": "release"
-  },
-  {
-   "name": "Advanced nodes (7nm and below) share of wafer revenue",
-   "unit": "%",
-   "value": 77.0,
-   "prior": null,
-   "good_direction": "up",
-   "verified": "yes",
+   "verified": "partial",
    "source": "release"
   }
  ],
@@ -221,56 +201,40 @@
  },
  "metrics_source": "Yahoo Finance",
  "fc": {
-  "matched": 27,
-  "total": 42,
+  "matched": 38,
+  "total": 46,
   "unmatched": [
    {
     "section": "Summary",
-    "text": "NT$ (25.5"
+    "text": "59.0%"
    },
    {
     "section": "Summary",
-    "text": "62.3"
-   },
-   {
-    "section": "Summary",
-    "text": "54.0"
-   },
-   {
-    "section": "Summary",
-    "text": "77"
+    "text": "52.1%"
    },
    {
     "section": "Guidance",
     "text": "63"
    },
    {
-    "section": "Guidance",
-    "text": "65"
-   },
-   {
     "section": "Management",
-    "text": "77"
-   },
-   {
-    "section": "Management",
-    "text": "28"
+    "text": "63"
    },
    {
     "section": "Theses",
-    "text": "62.3"
+    "text": "59.9%"
    },
    {
     "section": "Theses",
-    "text": "77"
+    "text": "59.0%"
    },
    {
     "section": "Theses",
-    "text": "70"
+    "text": "40%"
    },
    {
     "section": "Theses",
-    "text": "25.5"
+    "text": "2.4"
    }
   ]
  },

@@ -7,10 +7,10 @@ TSM: 2022    2263891
 2024    2894308
 2025    3809054
 Name: Revenue, dtype: object
-UMC: 2022    278705
-2023    222533
-2024    232303
-2025    237553
+UMC: 2022    265600
+2023    211751
+2024    221820
+2025    227595
 Name: Revenue, dtype: object
 GFS: 2022    8108
 2023    7392
@@ -31,9 +31,9 @@ TSM: 2022      n/a
 2025    31.6%
 Name: Revenue Growth, dtype: object
 UMC: 2022       n/a
-2023    -20.2%
-2024      4.4%
-2025      2.3%
+2023    -20.3%
+2024      4.8%
+2025      2.6%
 Name: Revenue Growth, dtype: object
 GFS: 2022      n/a
 2023    -8.8%
@@ -76,10 +76,10 @@ TSM: 2022    59.6%
 2024    56.1%
 2025    59.9%
 Name: Gross Margin, dtype: object
-UMC: 2022    45.1%
-2023    34.9%
-2024    32.6%
-2025    29.0%
+UMC: 2022    47.4%
+2023    36.7%
+2024    34.1%
+2025    30.3%
 Name: Gross Margin, dtype: object
 GFS: 2022    27.6%
 2023    28.4%
@@ -94,48 +94,48 @@ Name: Gross Margin, dtype: object
 
 
 EBITDA:
-TSM: 2022    1593076
-2023    1523507
-2024    2079132
-2025    2742122
+TSM: 2022    1589603
+2023    1520127
+2024    2078012
+2025    2736742
 Name: EBITDA, dtype: object
-UMC: 2022    155581
-2023    110408
-2024    106891
-2025    108870
+UMC: 2022    153775
+2023    108914
+2024    105743
+2025    108426
 Name: EBITDA, dtype: object
-GFS: 2022    3247
-2023    2636
-2024    1504
-2025    2275
+GFS: 2022    2938
+2023    2785
+2024    2528
+2025    2199
 Name: EBITDA, dtype: object
-INTC: 2022    21299
-2023    11242
-2024     1203
-2025    14354
+INTC: 2022    16033
+2023    11140
+2024     8686
+2025    12503
 Name: EBITDA, dtype: object
 
 
 EBITDA Margin:
-TSM: 2022    70.4%
-2023    70.5%
+TSM: 2022    70.2%
+2023    70.3%
 2024    71.8%
-2025    72.0%
+2025    71.8%
 Name: EBITDA Margin, dtype: object
-UMC: 2022    55.8%
-2023    49.6%
-2024    46.0%
-2025    45.8%
+UMC: 2022    57.9%
+2023    51.4%
+2024    47.7%
+2025    47.6%
 Name: EBITDA Margin, dtype: object
-GFS: 2022    40.0%
-2023    35.7%
-2024    22.3%
-2025    33.5%
+GFS: 2022    36.2%
+2023    37.7%
+2024    37.5%
+2025    32.4%
 Name: EBITDA Margin, dtype: object
-INTC: 2022    33.8%
-2023    20.7%
-2024     2.3%
-2025    27.2%
+INTC: 2022    25.4%
+2023    20.5%
+2024    16.4%
+2025    23.7%
 Name: EBITDA Margin, dtype: object
 
 
@@ -209,25 +209,25 @@ Name: ROIC, dtype: object
 
 
 EV/EBITDA:
-TSM: 2022     7.15
-2023    10.53
-2024    15.62
-2025    17.34
+TSM: 2022     7.17
+2023    10.56
+2024    15.63
+2025    17.37
 Name: EV/EBITDA, dtype: object
-UMC: 2022    2.39
-2023    5.26
-2024    4.66
-2025     5.2
+UMC: 2022    2.42
+2023    5.34
+2024    4.72
+2025    5.22
 Name: EV/EBITDA, dtype: object
-GFS: 2022     9.25
-2023    12.86
-2024    15.86
-2025     8.49
+GFS: 2022    10.22
+2023    12.18
+2024     9.44
+2025     8.78
 Name: EV/EBITDA, dtype: object
-INTC: 2022      6.58
-2023     22.65
-2024    106.88
-2025     15.09
+INTC: 2022     8.74
+2023    22.86
+2024     14.8
+2025    17.32
 Name: EV/EBITDA, dtype: object
 
 
@@ -237,10 +237,10 @@ TSM: 2022     5.03
 2024    11.22
 2025    12.48
 Name: EV/Sales, dtype: object
-UMC: 2022    1.33
-2023    2.61
-2024    2.15
-2025    2.38
+UMC: 2022     1.4
+2023    2.75
+2024    2.25
+2025    2.49
 Name: EV/Sales, dtype: object
 GFS: 2022     3.7
 2023    4.59
@@ -316,3 +316,59 @@ ROIC: Discuss the return on invested capital and what it suggests about the comp
 Revenue and Revenue Growth: Provide a comprehensive view of {company}’s revenue performance and growth trajectory, noting any significant changes or patterns.
 Conclusion: Summarize the overall financial health of {company} based on these metrics. Discuss how {company}’s performance over these years and across these metrics might justify or contradict its current market valuation (as reflected in the EV/EBITDA ratio).
 Avoid using any bullet points.
+
+
+FIGURE IDS for the peer comparison of TSM (Yahoo Finance peer metrics, source [4]; amounts in millions of each company's reporting currency).
+For every figure in this table, do NOT write the number. Write its id with the fiscal year in double curly brackets, for example {{peer.TSM.revenue.FY2022}}, and cite it as [4]. Python inserts the figure with currency and unit, so put no currency symbol, unit, x or % sign next to a placeholder. revenue_vs_TSM is the company's revenue as a multiple of TSM's revenue in the same fiscal year: use it instead of computing the ratio yourself. Figures that are not in this table are written as digits.
+id                        values by fiscal year (append .FYyyyy to the id)   meaning
+peer.TSM.revenue          FY2022=2,263,891  FY2023=2,161,736  FY2024=2,894,308  FY2025=3,809,054   Taiwan Semiconductor Manufacturing Company Limited: Revenue
+peer.TSM.revenue_growth   FY2023=-4.5%  FY2024=33.9%  FY2025=31.6%   Taiwan Semiconductor Manufacturing Company Limited: Revenue Growth
+peer.TSM.gross_profit     FY2022=1,348,355  FY2023=1,175,111  FY2024=1,624,354  FY2025=2,281,294   Taiwan Semiconductor Manufacturing Company Limited: Gross Profit
+peer.TSM.gross_margin     FY2022=59.6%  FY2023=54.4%  FY2024=56.1%  FY2025=59.9%   Taiwan Semiconductor Manufacturing Company Limited: Gross Margin
+peer.TSM.ebitda           FY2022=1,589,603  FY2023=1,520,127  FY2024=2,078,012  FY2025=2,736,742   Taiwan Semiconductor Manufacturing Company Limited: EBITDA
+peer.TSM.ebitda_margin    FY2022=70.2%  FY2023=70.3%  FY2024=71.8%  FY2025=71.8%   Taiwan Semiconductor Manufacturing Company Limited: EBITDA Margin
+peer.TSM.fcf              FY2022=520,973  FY2023=286,569  FY2024=861,196  FY2025=992,378   Taiwan Semiconductor Manufacturing Company Limited: FCF
+peer.TSM.fcf_conversion   FY2022=0.52x  FY2023=0.34x  FY2024=0.74x  FY2025=0.58x   Taiwan Semiconductor Manufacturing Company Limited: FCF Conversion
+peer.TSM.roic             FY2022=26.7%  FY2023=19.8%  FY2024=22.2%  FY2025=26.7%   Taiwan Semiconductor Manufacturing Company Limited: ROIC
+peer.TSM.ev_ebitda        FY2022=7.17x  FY2023=10.56x  FY2024=15.63x  FY2025=17.37x   Taiwan Semiconductor Manufacturing Company Limited: EV/EBITDA
+peer.TSM.ev_sales         FY2022=5.03x  FY2023=7.42x  FY2024=11.22x  FY2025=12.48x   Taiwan Semiconductor Manufacturing Company Limited: EV/Sales
+peer.TSM.pe               FY2022=11.94x  FY2023=19.44x  FY2024=28.97x  FY2025=29.01x   Taiwan Semiconductor Manufacturing Company Limited: PE Ratio
+peer.TSM.pb               FY2022=4.08x  FY2023=4.83x  FY2024=7.91x  FY2025=9.20x   Taiwan Semiconductor Manufacturing Company Limited: PB Ratio
+peer.UMC.revenue          FY2022=265,600  FY2023=211,751  FY2024=221,820  FY2025=227,595   United Microelectronics Corporation: Revenue
+peer.UMC.revenue_growth   FY2023=-20.3%  FY2024=4.8%  FY2025=2.6%   United Microelectronics Corporation: Revenue Growth
+peer.UMC.gross_profit     FY2022=125,764  FY2023=77,744  FY2024=75,654  FY2025=68,906   United Microelectronics Corporation: Gross Profit
+peer.UMC.gross_margin     FY2022=47.4%  FY2023=36.7%  FY2024=34.1%  FY2025=30.3%   United Microelectronics Corporation: Gross Margin
+peer.UMC.ebitda           FY2022=153,775  FY2023=108,914  FY2024=105,743  FY2025=108,426   United Microelectronics Corporation: EBITDA
+peer.UMC.ebitda_margin    FY2022=57.9%  FY2023=51.4%  FY2024=47.7%  FY2025=47.6%   United Microelectronics Corporation: EBITDA Margin
+peer.UMC.fcf              FY2022=62,977  FY2023=-8,020  FY2024=2,529  FY2025=49,131   United Microelectronics Corporation: FCF
+peer.UMC.fcf_conversion   FY2022=0.70x  FY2023=-0.13x  FY2024=0.05x  FY2025=1.22x   United Microelectronics Corporation: FCF Conversion
+peer.UMC.roic             FY2022=25.3%  FY2023=15.3%  FY2024=11.7%  FY2025=9.9%   United Microelectronics Corporation: ROIC
+peer.UMC.ev_ebitda        FY2022=2.42x  FY2023=5.34x  FY2024=4.72x  FY2025=5.22x   United Microelectronics Corporation: EV/EBITDA
+peer.UMC.ev_sales         FY2022=1.40x  FY2023=2.75x  FY2024=2.25x  FY2025=2.49x   United Microelectronics Corporation: EV/Sales
+peer.UMC.pe               FY2022=5.59x  FY2023=10.88x  FY2024=10.93x  FY2025=15.29x   United Microelectronics Corporation: PE Ratio
+peer.UMC.pb               FY2022=1.55x  FY2023=1.89x  FY2024=1.46x  FY2025=1.69x   United Microelectronics Corporation: PB Ratio
+peer.GFS.revenue          FY2022=8,108  FY2023=7,392  FY2024=6,750  FY2025=6,791   GLOBALFOUNDRIES Inc.: Revenue
+peer.GFS.revenue_growth   FY2023=-8.8%  FY2024=-8.7%  FY2025=0.6%   GLOBALFOUNDRIES Inc.: Revenue Growth
+peer.GFS.gross_profit     FY2022=2,239  FY2023=2,101  FY2024=1,651  FY2025=1,690   GLOBALFOUNDRIES Inc.: Gross Profit
+peer.GFS.gross_margin     FY2022=27.6%  FY2023=28.4%  FY2024=24.5%  FY2025=24.9%   GLOBALFOUNDRIES Inc.: Gross Margin
+peer.GFS.ebitda           FY2022=2,938  FY2023=2,785  FY2024=2,528  FY2025=2,199   GLOBALFOUNDRIES Inc.: EBITDA
+peer.GFS.ebitda_margin    FY2022=36.2%  FY2023=37.7%  FY2024=37.5%  FY2025=32.4%   GLOBALFOUNDRIES Inc.: EBITDA Margin
+peer.GFS.fcf              FY2022=-435  FY2023=321  FY2024=1,097  FY2025=1,009   GLOBALFOUNDRIES Inc.: FCF
+peer.GFS.fcf_conversion   FY2022=-0.30x  FY2023=0.31x  FY2025=1.14x   GLOBALFOUNDRIES Inc.: FCF Conversion
+peer.GFS.roic             FY2022=12.3%  FY2023=8.3%  FY2024=-0.4%  FY2025=7.2%   GLOBALFOUNDRIES Inc.: ROIC
+peer.GFS.ev_ebitda        FY2022=10.22x  FY2023=12.18x  FY2024=9.44x  FY2025=8.78x   GLOBALFOUNDRIES Inc.: EV/EBITDA
+peer.GFS.ev_sales         FY2022=3.70x  FY2023=4.59x  FY2024=3.53x  FY2025=2.84x   GLOBALFOUNDRIES Inc.: EV/Sales
+peer.GFS.pb               FY2022=2.98x  FY2023=3.02x  FY2024=2.20x  FY2025=1.63x   GLOBALFOUNDRIES Inc.: PB Ratio
+peer.INTC.revenue         FY2022=63,054  FY2023=54,228  FY2024=53,101  FY2025=52,853   Intel Corporation: Revenue
+peer.INTC.revenue_growth  FY2023=-14.0%  FY2024=-2.1%  FY2025=-0.5%   Intel Corporation: Revenue Growth
+peer.INTC.gross_profit    FY2022=26,866  FY2023=21,711  FY2024=17,345  FY2025=18,375   Intel Corporation: Gross Profit
+peer.INTC.gross_margin    FY2022=42.6%  FY2023=40.0%  FY2024=32.7%  FY2025=34.8%   Intel Corporation: Gross Margin
+peer.INTC.ebitda          FY2022=16,033  FY2023=11,140  FY2024=8,686  FY2025=12,503   Intel Corporation: EBITDA
+peer.INTC.ebitda_margin   FY2022=25.4%  FY2023=20.5%  FY2024=16.4%  FY2025=23.7%   Intel Corporation: EBITDA Margin
+peer.INTC.fcf             FY2022=-9,411  FY2023=-14,279  FY2024=-15,656  FY2025=-4,949   Intel Corporation: FCF
+peer.INTC.fcf_conversion  FY2022=-1.17x  FY2023=-8.45x   Intel Corporation: FCF Conversion
+peer.INTC.roic            FY2022=4.3%  FY2023=0.8%  FY2024=-5.1%  FY2025=1.2%   Intel Corporation: ROIC
+peer.INTC.ev_ebitda       FY2022=8.74x  FY2023=22.86x  FY2024=14.80x  FY2025=17.32x   Intel Corporation: EV/EBITDA
+peer.INTC.ev_sales        FY2022=2.22x  FY2023=4.70x  FY2024=2.42x  FY2025=4.10x   Intel Corporation: EV/Sales
+peer.INTC.pb              FY2022=1.08x  FY2023=2.01x  FY2024=0.87x  FY2025=1.61x   Intel Corporation: PB Ratio
+peer.UMC.revenue_vs_TSM   FY2022=0.12x  FY2023=0.10x  FY2024=0.08x  FY2025=0.06x   United Microelectronics Corporation: revenue as a multiple of Taiwan Semiconductor Manufacturing Company Limited's revenue

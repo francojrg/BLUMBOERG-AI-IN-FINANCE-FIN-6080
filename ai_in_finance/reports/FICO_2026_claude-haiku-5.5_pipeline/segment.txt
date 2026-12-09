@@ -1,5 +1,6 @@
 Income statement (Segment Analysis):
 2026-09-30    2025-09-30    2024-09-30    2023-09-30  2022-09-30
+Total Revenue                                               2.534873e+09  1.990869e+09  1.717526e+09  1.513557e+09         NaN
 Tax Effect Of Unusual Items                                -6.576892e+06 -2.050086e+06  0.000000e+00  4.347840e+05         NaN
 Tax Rate For Calcs                                          2.409740e-01  1.877020e-01  2.010000e-01  2.240000e-01         NaN
 Normalized EBITDA                                           1.367375e+09  9.621160e+08  7.614900e+08  6.618670e+08         NaN
@@ -8,7 +9,6 @@ Total Unusual Items Excluding Goodwill                     -2.729300e+07 -1.0922
 Net Income From Continuing Operation Net Minority Interest  8.349670e+08  6.519460e+08  5.128110e+08  4.293750e+08         NaN
 Reconciled Depreciation                                     1.671800e+07  1.495200e+07  1.382700e+07  1.463800e+07         NaN
 Reconciled Cost Of Revenue                                  3.347620e+08  3.387700e+08  3.352960e+08  2.975150e+08         NaN
-EBITDA                                                      1.340082e+09  9.511940e+08  7.614900e+08  6.638080e+08         NaN
 EBIT                                                        1.323364e+09  9.362420e+08  7.476630e+08  6.491700e+08         NaN
 Net Interest Income                                        -2.233140e+08 -1.336470e+08 -1.056380e+08 -9.554600e+07         NaN
 Interest Expense                                            2.233140e+08  1.336470e+08  1.056380e+08  9.554600e+07         NaN
@@ -16,10 +16,6 @@ Normalized Income                                           8.556831e+08  6.6081
 Net Income From Continuing And Discontinued Operation       8.349670e+08  6.519460e+08  5.128110e+08  4.293750e+08         NaN
 Total Expenses                                              1.241886e+09  1.055097e+09  9.838970e+08  8.726680e+08         NaN
 Total Operating Income As Reported                          1.265694e+09  9.248500e+08  7.336290e+08  6.428300e+08         NaN
-Diluted Average Shares                                      2.298800e+07  2.456100e+07  2.507900e+07  2.536700e+07         NaN
-Basic Average Shares                                        2.286300e+07  2.423900e+07  2.467600e+07  2.498600e+07         NaN
-Diluted EPS                                                 3.632000e+01  2.654000e+01  2.045000e+01  1.693000e+01         NaN
-Basic EPS                                                   3.652000e+01  2.690000e+01  2.078000e+01  1.718000e+01         NaN
 Diluted NI Availto Com Stockholders                         8.349670e+08  6.519460e+08  5.128110e+08  4.293750e+08         NaN
 Net Income Common Stockholders                              8.349670e+08  6.519460e+08  5.128110e+08  4.293750e+08         NaN
 Net Income                                                  8.349670e+08  6.519460e+08  5.128110e+08  4.293750e+08         NaN
@@ -44,7 +40,6 @@ Research And Development                                    2.093070e+08  1.8834
 Selling General And Administration                          6.810990e+08  5.130280e+08  4.628340e+08  4.005650e+08         NaN
 Gross Profit                                                2.183393e+09  1.637147e+09  1.369320e+09  1.202504e+09         NaN
 Cost Of Revenue                                             3.514800e+08  3.537220e+08  3.482060e+08  3.110530e+08         NaN
-Total Revenue                                               2.534873e+09  1.990869e+09  1.717526e+09  1.513557e+09         NaN
 Operating Revenue                                           2.534873e+09  1.990869e+09  1.717526e+09  1.513557e+09         NaN
 
 Resource:  Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations 
@@ -377,3 +372,26 @@ detailing operational costs, innovation investments, and expenses from channel e
 keeping each segment analysis concise and under 60 words, accurately sourcing information. For each segment, consolidate the most 
 significant findings into one clear, concise paragraph, excluding less critical or vaguely described aspects to ensure clarity and 
 reliance on evidence-backed information. For each segment, the output should be one single paragraph within 150 words.
+
+
+FIGURE IDS for FICO (from the Yahoo Finance statements, source [2]; amounts in $ millions, fiscal years ended 2026-09-30, 2025-09-30, 2024-09-30, 2023-09-30).
+For every figure in this table, do NOT write the number. Write its id and fiscal year in double curly brackets, for example {{revenue.FY2026}} or {{revenue.growth.FY2026}}, and cite it as [2]. Python inserts the figure with currency and unit (for example "$32.8 billion", "16.4%"), so put no currency symbol, unit or % sign next to a placeholder. Growth ids insert the size of the change without a sign: choose the verb (rose, fell) from the sign shown here. Use only the ids listed here. Figures that are not in this table are written as digits as before, and inside a "(derived: ...)" note you write digits.
+id                             FY2026      FY2025      FY2024      FY2023   meaning
+revenue                         2,535       1,991       1,718       1,514   Revenue (millions)
+revenue.growth                 +27.3%      +15.9%      +13.5%         n/a   Revenue, change vs prior year
+cost_of_revenue                   351         354         348         311   Cost of revenue (millions)
+cost_of_revenue.growth          -0.6%       +1.6%      +11.9%         n/a   Cost of revenue, change vs prior year
+gross_profit                    2,183       1,637       1,369       1,203   Gross profit (millions)
+gross_profit.growth            +33.4%      +19.6%      +13.9%         n/a   Gross profit, change vs prior year
+operating_income                1,266         925         734         643   Operating income (millions)
+operating_income.growth        +36.9%      +26.1%      +14.1%         n/a   Operating income, change vs prior year
+net_income                        835         652         513         429   Net income (millions)
+net_income.growth              +28.1%      +27.1%      +19.4%         n/a   Net income, change vs prior year
+pretax_income                   1,100         803         642         554   Pretax income (millions)
+tax                               265         151         129         124   Tax provision (millions)
+rd                                209         188         172         160   R&D expense (millions)
+gross_margin                    86.1%       82.2%       79.7%       79.4%   Gross margin
+operating_margin                49.9%       46.5%       42.7%       42.5%   Operating margin
+net_margin                      32.9%       32.7%       29.9%       28.4%   Net margin
+rd_to_revenue                    8.3%        9.5%       10.0%       10.6%   R&D to revenue
+tax_rate                        24.1%       18.8%       20.1%       22.4%   Effective tax rate

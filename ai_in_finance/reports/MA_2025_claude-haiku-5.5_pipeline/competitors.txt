@@ -316,3 +316,53 @@ ROIC: Discuss the return on invested capital and what it suggests about the comp
 Revenue and Revenue Growth: Provide a comprehensive view of {company}’s revenue performance and growth trajectory, noting any significant changes or patterns.
 Conclusion: Summarize the overall financial health of {company} based on these metrics. Discuss how {company}’s performance over these years and across these metrics might justify or contradict its current market valuation (as reflected in the EV/EBITDA ratio).
 Avoid using any bullet points.
+
+
+FIGURE IDS for the peer comparison of MA (Yahoo Finance peer metrics, source [4]; amounts in millions of each company's reporting currency).
+For every figure in this table, do NOT write the number. Write its id with the fiscal year in double curly brackets, for example {{peer.MA.revenue.FY2022}}, and cite it as [4]. Python inserts the figure with currency and unit, so put no currency symbol, unit, x or % sign next to a placeholder. revenue_vs_MA is the company's revenue as a multiple of MA's revenue in the same fiscal year: use it instead of computing the ratio yourself. Figures that are not in this table are written as digits.
+id                        values by fiscal year (append .FYyyyy to the id)   meaning
+peer.MA.revenue           FY2022=22,237  FY2023=25,098  FY2024=28,167  FY2025=32,791   Mastercard Incorporated: Revenue
+peer.MA.revenue_growth    FY2023=12.9%  FY2024=12.2%  FY2025=16.4%   Mastercard Incorporated: Revenue Growth
+peer.MA.gross_profit      FY2022=16,974  FY2023=19,076  FY2024=21,494  FY2025=25,540   Mastercard Incorporated: Gross Profit
+peer.MA.gross_margin      FY2022=76.3%  FY2023=76.0%  FY2024=76.3%  FY2025=77.9%   Mastercard Incorporated: Gross Margin
+peer.MA.ebitda            FY2022=13,495  FY2023=15,422  FY2024=17,244  FY2025=20,823   Mastercard Incorporated: EBITDA
+peer.MA.ebitda_margin     FY2022=60.7%  FY2023=61.4%  FY2024=61.2%  FY2025=63.5%   Mastercard Incorporated: EBITDA Margin
+peer.MA.fcf               FY2022=10,098  FY2023=10,892  FY2024=13,586  FY2025=16,433   Mastercard Incorporated: FCF
+peer.MA.fcf_conversion    FY2022=1.02x  FY2023=0.97x  FY2024=1.06x  FY2025=1.10x   Mastercard Incorporated: FCF Conversion
+peer.MA.roic              FY2022=50.8%  FY2023=51.6%  FY2024=54.3%  FY2025=58.2%   Mastercard Incorporated: ROIC
+peer.MA.ev_ebitda         FY2022=25.15x  FY2023=26.29x  FY2024=28.46x  FY2025=24.92x   Mastercard Incorporated: EV/EBITDA
+peer.MA.ev_sales          FY2022=15.26x  FY2023=16.15x  FY2024=17.42x  FY2025=15.82x   Mastercard Incorporated: EV/Sales
+peer.MA.pb                FY2022=52.78x  FY2023=57.49x  FY2024=74.17x  FY2025=65.97x   Mastercard Incorporated: PB Ratio
+peer.V.revenue            FY2023=42,471  FY2024=46,493  FY2025=51,698  FY2026=58,543   Visa Inc.: Revenue
+peer.V.revenue_growth     FY2024=9.5%  FY2025=11.2%  FY2026=13.2%   Visa Inc.: Revenue Growth
+peer.V.gross_profit       FY2023=26,086  FY2024=28,884  FY2025=32,145  FY2026=36,903   Visa Inc.: Gross Profit
+peer.V.gross_margin       FY2023=61.4%  FY2024=62.1%  FY2025=62.2%  FY2026=63.0%   Visa Inc.: Gross Margin
+peer.V.ebitda             FY2023=22,870  FY2024=25,091  FY2025=27,776  FY2026=31,277   Visa Inc.: EBITDA
+peer.V.ebitda_margin      FY2023=53.8%  FY2024=54.0%  FY2025=53.7%  FY2026=53.4%   Visa Inc.: EBITDA Margin
+peer.V.fcf                FY2023=19,696  FY2024=18,693  FY2025=21,577  FY2026=22,057   Visa Inc.: FCF
+peer.V.fcf_conversion     FY2023=1.14x  FY2024=0.95x  FY2025=1.08x  FY2026=0.94x   Visa Inc.: FCF Conversion
+peer.V.roic               FY2023=31.0%  FY2024=34.4%  FY2025=33.0%  FY2026=41.9%   Visa Inc.: ROIC
+peer.V.ev_ebitda          FY2023=20.54x  FY2024=21.97x  FY2025=23.95x  FY2026=21.76x   Visa Inc.: EV/EBITDA
+peer.V.ev_sales           FY2023=11.06x  FY2024=11.86x  FY2025=12.87x  FY2026=11.63x   Visa Inc.: EV/Sales
+peer.V.pb                 FY2023=12.02x  FY2024=13.86x  FY2025=17.34x  FY2026=18.60x   Visa Inc.: PB Ratio
+peer.PYPL.revenue         FY2022=27,518  FY2023=29,771  FY2024=31,797  FY2025=33,172   PayPal Holdings, Inc.: Revenue
+peer.PYPL.revenue_growth  FY2023=8.2%  FY2024=6.8%  FY2025=4.3%   PayPal Holdings, Inc.: Revenue Growth
+peer.PYPL.gross_profit    FY2022=13,773  FY2023=13,704  FY2024=14,658  FY2025=15,465   PayPal Holdings, Inc.: Gross Profit
+peer.PYPL.gross_margin    FY2022=50.1%  FY2023=46.0%  FY2024=46.1%  FY2025=46.6%   PayPal Holdings, Inc.: Gross Margin
+peer.PYPL.ebitda          FY2022=5,498  FY2023=6,545  FY2024=7,466  FY2025=7,865   PayPal Holdings, Inc.: EBITDA
+peer.PYPL.ebitda_margin   FY2022=20.0%  FY2023=22.0%  FY2024=23.5%  FY2025=23.7%   PayPal Holdings, Inc.: EBITDA Margin
+peer.PYPL.fcf             FY2022=5,107  FY2023=4,220  FY2024=6,767  FY2025=5,564   PayPal Holdings, Inc.: FCF
+peer.PYPL.fcf_conversion  FY2022=2.11x  FY2023=0.99x  FY2024=1.63x  FY2025=1.06x   PayPal Holdings, Inc.: FCF Conversion
+peer.PYPL.roic            FY2022=8.6%  FY2023=14.7%  FY2024=14.7%  FY2025=18.5%   PayPal Holdings, Inc.: ROIC
+peer.PYPL.ev_ebitda       FY2022=15.20x  FY2023=10.15x  FY2024=11.78x  FY2025=7.08x   PayPal Holdings, Inc.: EV/EBITDA
+peer.PYPL.ev_sales        FY2022=3.04x  FY2023=2.23x  FY2024=2.77x  FY2025=1.68x   PayPal Holdings, Inc.: EV/Sales
+peer.PYPL.pb              FY2022=3.99x  FY2023=3.13x  FY2024=4.15x  FY2025=2.65x   PayPal Holdings, Inc.: PB Ratio
+peer.AXP.revenue          FY2022=52,862  FY2023=60,515  FY2024=65,949  FY2025=72,230   American Express Company: Revenue
+peer.AXP.revenue_growth   FY2023=14.5%  FY2024=9.0%  FY2025=9.5%   American Express Company: Revenue Growth
+peer.AXP.fcf              FY2022=19,224  FY2023=16,996  FY2024=12,139  FY2025=16,003   American Express Company: FCF
+peer.AXP.fcf_conversion   FY2022=2.56x  FY2023=2.03x  FY2024=1.20x  FY2025=1.48x   American Express Company: FCF Conversion
+peer.AXP.ev_sales         FY2022=2.27x  FY2023=2.28x  FY2024=3.32x  FY2025=3.65x   American Express Company: EV/Sales
+peer.AXP.pb               FY2022=4.44x  FY2023=4.83x  FY2024=6.88x  FY2025=7.58x   American Express Company: PB Ratio
+peer.V.revenue_vs_MA      FY2023=1.69x  FY2024=1.65x  FY2025=1.58x   Visa Inc.: revenue as a multiple of Mastercard Incorporated's revenue
+peer.PYPL.revenue_vs_MA   FY2022=1.24x  FY2023=1.19x  FY2024=1.13x  FY2025=1.01x   PayPal Holdings, Inc.: revenue as a multiple of Mastercard Incorporated's revenue
+peer.AXP.revenue_vs_MA    FY2022=2.38x  FY2023=2.41x  FY2024=2.34x  FY2025=2.20x   American Express Company: revenue as a multiple of Mastercard Incorporated's revenue

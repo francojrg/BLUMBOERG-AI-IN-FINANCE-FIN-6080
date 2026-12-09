@@ -2,7 +2,7 @@
 Seitentest fuer die App (Streamlit AppTest): oeffnet jede Seite, jede Firmenansicht und die Einrichtung mit jeder
 Musterdatei und meldet Abstuerze. Startet keine Analyse und ruft kein LLM auf.
 
-    python ai_in_finance/scripts/test_app.py            (alle Seiten und Firmen)
+    python ai_in_finance/scripts/test_app.py            (alle Seiten, alle Firmen mit jedem Reiter)
     python ai_in_finance/scripts/test_app.py --quick    (nur die Seiten)
 """
 import argparse
@@ -15,12 +15,21 @@ from pathlib import Path
 AIF = Path(__file__).resolve().parents[1]
 APP = AIF / "app" / "app.py"
 sys.path.insert(0, str(AIF))
-PAGES = ["home", "news", "portfolio", "analysis", "research", "chat", "run", "log", "settings"]
+sys.path.insert(0, str(AIF.parent / "finrobot_autogen"))     # falls finrobot nicht als Paket installiert ist
+try:                                                         # FinRobots RAG-Modul braucht chromadb; die App nutzt es nicht
+    import chromadb  # noqa: F401  (nur Verfuegbarkeit pruefen)
+except ImportError:
+    import types
+    sys.modules["finrobot.functional.rag"] = types.SimpleNamespace(get_rag_function=None)
+PAGES = ["home", "news", "portfolio", "analysis", "research", "funds", "chat", "run", "agents", "log", "settings"]
+CO_TABS = ["overview", "theses", "earnings", "kpis", "news", "ratings", "valuation", "downloads"]
 
 
 def run_page(page, state=None, actions=None, timeout=180):
     from streamlit.testing.v1 import AppTest
     os.environ["BLUMBOERG_TEST_PAGE"] = page
+    for m in [m for m in sys.modules if m.endswith("_view")]:   # Bausteine (components v2) melden sich beim Import an:
+        sys.modules.pop(m, None)                                  # je Testlauf neu laden, sonst "not registered"
     at = AppTest.from_file(str(APP), default_timeout=timeout)
     for k, v in (state or {}).items():
         at.session_state[k] = v
@@ -44,7 +53,7 @@ def report(name, res):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--quick", action="store_true")
-    a = ap.parse_args()
+    a, _ = ap.parse_known_args()          # Verknuepfungen haengen manchmal einen Pfad an
     ok = total = 0
 
     def do(name, *args, **kw):
@@ -76,7 +85,8 @@ def main():
             tickers = []
             print(f"FAIL Firmenliste nicht lesbar: {e}")
         for t in [x for x in tickers if x]:
-            do(f"research: {t}", "research", state={"company": t})
+            for tab in CO_TABS:                                  # jeder Reiter der Firmenseite
+                do(f"research: {t} / {tab}", "research", state={"company": t, f"co_tab_{t}": tab})
     print(f"\n{ok} von {total} Seiten ohne Absturz.")
 
 

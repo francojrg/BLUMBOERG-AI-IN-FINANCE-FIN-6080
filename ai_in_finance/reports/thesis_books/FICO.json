@@ -1,88 +1,88 @@
 {
  "ticker": "FICO",
  "fyear": "2026",
- "created": "2026-12-04T12:25",
+ "created": "2026-12-09T13:23",
  "model": "anthropic/claude-haiku-5.5",
- "cost": 0.0012983,
+ "cost": 0.0012218,
  "annual_report": "../reports/FICO_2026_claude-haiku-5.5_pipeline/FICO_2026_annual_report.pdf",
  "theses": [
   {
    "id": "T1",
-   "thesis": "Scores will keep driving FICO's earnings in FY2027, because mortgage origination pricing holds even as VantageScore gains acceptance.",
-   "signpost": "Scores segment revenue growth stays above 5% year over year in each quarterly report through FY2027 (fiscal year ends September 30, 2027; annual report due around November 2027).",
-   "short": "Scores growth holds despite VantageScore competition",
+   "thesis": "Platform ARR keeps compounding fast enough to offset the Software margin decline and the slowing Scores growth.",
+   "signpost": "Platform ARR and Platform net retention in the quarterly reports for the quarters ending December 2026 and March 2027.",
+   "short": "Platform ARR compounding offsets margin and Scores slowdown",
    "milestones": [
     {
      "kpi": "Revenue growth y/y",
+     "measure": "yoy",
+     "op": ">=",
+     "threshold": 10.0,
+     "unit": "%",
+     "text": "Revenue growth >= 10% YoY in the quarters ending December 2026 and March 2027, as a proxy "
+    },
+    {
+     "kpi": "Gross margin",
      "measure": "level",
      "op": ">=",
-     "threshold": 5.0,
+     "threshold": 75.0,
      "unit": "%",
-     "text": "Scores segment revenue growth >= 5% y/y in each quarterly report through FY2027 (total rev"
+     "text": "Gross margin >= 75% despite the Software margin decline"
     }
    ]
   },
   {
    "id": "T2",
-   "thesis": "Leverage, not cash generation, becomes the binding constraint, so buybacks must slow or debt keeps rising.",
-   "signpost": "Total debt to operating income below 4.0x and share repurchases below free cash flow in FY2027, reported with the 10-K around November 2027.",
-   "short": "Leverage limits buybacks as debt rises",
+   "thesis": "Scores profitability holds through the mortgage policy shift, including FHA acceptance of VantageScore from January 1, 2027.",
+   "signpost": "Scores segment revenue in the quarterly reports after January 1, 2027, and the mortgage volume disclosed for those quarters.",
+   "short": "Scores profitability holds through FHA VantageScore acceptance",
    "milestones": [
     {
-     "kpi": "Free cash flow margin",
-     "measure": "level",
+     "kpi": "Revenue growth y/y",
+     "measure": "yoy",
      "op": ">=",
-     "threshold": 35.0,
+     "threshold": 5.0,
      "unit": "%",
-     "text": "Free cash flow margin >= 35% each quarter, so cash generation still covers buybacks and de"
+     "text": "Revenue growth >= 5% YoY in quarters after January 1, 2027, showing Scores segment revenue"
     },
     {
      "kpi": "Operating margin",
      "measure": "level",
      "op": ">=",
-     "threshold": 40.0,
+     "threshold": 35.0,
      "unit": "%",
-     "text": "Operating margin >= 40% supports total debt to operating income below 4.0x in FY2027"
+     "text": "Operating margin >= 35% in quarters after January 1, 2027, showing Scores profitability is"
     }
    ]
   },
   {
    "id": "T3",
-   "thesis": "At $707.40 the shares are priced for growth that consensus does not forecast, so the stock earns less than its 11.5% cost of capital unless revenue growth re-accelerates to around 10%.",
-   "signpost": "FY2027 consensus revenue rises above $2,590.6 million at the next quarterly update, and the FY2027 result reported around November 2027 shows revenue growth above 10%.",
-   "short": "Valuation needs revenue re-acceleration toward 10%",
+   "thesis": "Free cash flow covers buybacks and debt service, so the leverage added in fiscal 2026 does not constrain the business.",
+   "signpost": "Free cash flow in the fiscal 2027 quarterly reports relative to buybacks, and repayment of the 337.5 million term loan principal due within twelve months [1].",
+   "short": "Free cash flow covers buybacks and term loan debt service",
    "milestones": [
     {
-     "kpi": "Revenue growth y/y",
+     "kpi": "Free cash flow margin",
      "measure": "level",
      "op": ">=",
-     "threshold": 10.0,
+     "threshold": 25.0,
      "unit": "%",
-     "text": "Revenue growth >= 10% y/y in the FY2027 result (around November 2027), with quarterly reve"
+     "text": "Free cash flow margin >= 25% in fiscal 2027 quarters, covering buybacks and the $337.5M te"
     }
    ]
   },
   {
    "id": "T4",
-   "thesis": "Software growth depends on platform migration, and the non-platform decline offsets platform gains unless the Software margin recovers.",
-   "signpost": "Total software ARR growth stays above 14%, the FY2026 rate, and the Software segment margin returns to 30% in FY2027 results reported around November 2027.",
-   "short": "Software margin must recover for platform gains",
+   "thesis": "The current price is justified only if growth stays well above consensus, so estimate cuts are the main risk to the case.",
+   "signpost": "The FY2027 consensus EPS and revenue at the next quarterly reports, relative to $44.36 EPS and $2.59 billion revenue [3].",
+   "short": "Growth must beat consensus; estimate cuts are the risk",
    "milestones": [
     {
-     "kpi": "Gross margin",
-     "measure": "level",
-     "op": ">=",
-     "threshold": 60.0,
-     "unit": "%",
-     "text": "Gross margin >= 60% as a proxy for Software segment margin recovering toward 30% in FY2027"
-    },
-    {
      "kpi": "Revenue growth y/y",
-     "measure": "level",
+     "measure": "yoy",
      "op": ">=",
      "threshold": 10.0,
      "unit": "%",
-     "text": "Revenue growth >= 10% y/y, consistent with software ARR growth staying above 14%"
+     "text": "Revenue growth >= 10% YoY, keeping FY2027 revenue on track for $2.59B consensus"
     }
    ]
   }
@@ -91,22 +91,27 @@
   {
    "name": "Revenue growth y/y",
    "unit": "%",
-   "definition": ""
-  },
-  {
-   "name": "Free cash flow margin",
-   "unit": "%",
-   "definition": ""
-  },
-  {
-   "name": "Operating margin",
-   "unit": "%",
-   "definition": ""
+   "definition": "Percent change in reported revenue versus the same quarter a year earlier."
   },
   {
    "name": "Gross margin",
    "unit": "%",
-   "definition": ""
+   "definition": "Gross profit as a percentage of revenue for the quarter."
+  },
+  {
+   "name": "Operating margin",
+   "unit": "%",
+   "definition": "Operating income as a percentage of revenue for the quarter."
+  },
+  {
+   "name": "Free cash flow margin",
+   "unit": "%",
+   "definition": "Operating cash flow minus capital expenditures, as a percentage of revenue."
+  },
+  {
+   "name": "Net margin",
+   "unit": "%",
+   "definition": "Net income as a percentage of revenue for the quarter."
   }
  ]
 }

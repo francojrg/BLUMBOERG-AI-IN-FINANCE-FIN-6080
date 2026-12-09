@@ -1,0 +1,4334 @@
+{
+  "context_kinds": [
+    "pct",
+    "plain",
+    "multiple"
+  ],
+  "context_matched": 171,
+  "context_match_rate": 0.895,
+  "number_only": [
+    {
+      "kind": "pct",
+      "text": "60%",
+      "value": 60.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...should keep carrying the case, but three bureau agreements at 60% of revenue make policy the main risk  . At...",
+      "section": "Key Takeaways",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "60%",
+        "snippet": "...revenues generated from our agreements with Experian, TransUnion and Equifax collectively accounted for 60%, 51% and 45% of our total revenues, respectively. In October 2025, we announced a significant change in the..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "9.6%",
+      "value": 9.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...of revenue make policy the main risk  . At $644.11, the shares need 9.6% annual growth for ten years, against 2.2%...",
+      "section": "Key Takeaways",
+      "source": "[2] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Inserted by Python from Own calculation (reverse DCF) from Yahoo Finance data [2][3]: rdcf.implied_growth = 9.6%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "8.9%",
+      "value": 8.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...ten years, against 2.2% consensus for FY2027  . Consensus return of 8.9% sits below the 11.6% WACC, so the case depends...",
+      "section": "Key Takeaways",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "9 %",
+        "snippet": "$ 808,118 $ 740,145 $ 711,340 $ 67,973 $ 28,805 9 % 4 % Professional services 74,533 82,149 86,536 (7,616) (4,387) (9) % (5) % Total $ 882,651 $ 822,294 $..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "60%",
+      "value": 60.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...channels, and concentration, with three bureau agreements producing 60% of revenue  . Consensus and price data are dated...",
+      "section": "Investment Summary",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "60%",
+        "snippet": "...revenues generated from our agreements with Experian, TransUnion and Equifax collectively accounted for 60%, 51% and 45% of our total revenues, respectively. In October 2025, we announced a significant change in the..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "206",
+      "value": 206.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...Score is used in most U.S. credit decisions, and the company holds 206 U.S. and 37 foreign patents, with 96...",
+      "section": "Market Position",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "206",
+        "snippet": "...patent applications or on any future applications that we may submit. As of September 30, 2026, we held 206 U.S. and 37 foreign patents, with 96 applications pending."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "2.6%",
+      "value": 2.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...including a $65.0 million antitrust settlement accrual, equal to 2.6% of revenue (derived: 65.0 / 2534.873 * 100)  ....",
+      "section": "Operating Results",
+      "source": "[2][3] Liquidity and consensus",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "hl": "2.5%",
+        "snippet": "...40.8% by year 10, a WACC of 11.6% (10y US Treasury (^TNX) 5.0% + beta 1.33 x 5.0% equity risk premium) and 2.5% terminal growth."
+      },
+      "has_formula": true
+    },
+    {
+      "kind": "plain",
+      "text": "100",
+      "value": 100.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...accrual, equal to 2.6% of revenue (derived: 65.0 / 2534.873 * 100)  . Operating income rose 36.9% to $1.27...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "100",
+        "snippet": "...healthcare and public agencies. End users of our products include more than three-quarters of the largest 100 financial institutions in the U.S. and nearly all of the largest 100 banks in the world. Our customers also..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "92%",
+      "value": 92.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...without giving a percentage  .  The second risk is concentration. 92% of fiscal 2026 revenue came from the banking...",
+      "section": "Risk Assessment",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "92%",
+        "snippet": "Our largest market segment is financial services, representing 92% of our total revenue during fiscal 2026. Our largest geographic market is the Americas, representing 89% of..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "16.4%",
+      "value": 16.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...ARR is on FICO Platform  . Consensus EPS for FY2027 has fallen 16.4% over 90 days, and the FY2028 estimate has fallen...",
+      "section": "Risk Assessment",
+      "source": "[2][3] Liquidity and consensus",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "hl": "16.4%",
+        "snippet": "...consensus current fiscal year: $44.36 today, $44.75 30 days ago, $53.06 90 days ago, change vs 90 days ago -16.4%; analysts raising/cutting in last 30 days: 1/18"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "20.7%",
+      "value": 20.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...has fallen 16.4% over 90 days, and the FY2028 estimate has fallen 20.7%  . Only 1 of 18 analysts raised or cut the...",
+      "section": "Risk Assessment",
+      "source": "[2] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.VRSK.roic.FY2025 = 20.7%"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "18",
+      "value": 18.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...over 90 days, and the FY2028 estimate has fallen 20.7%  . Only 1 of 18 analysts raised or cut the current-year estimate...",
+      "section": "Risk Assessment",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "18",
+        "snippet": "...of fiscal 2026 for a proposed settlement of the antitrust class action lawsuits, as described in Note 18 to the accompanying consolidated financial statements, and increased third-party consulting costs. The..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "6.6%",
+      "value": 6.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...growth was 15.9%, against 9.4% for TransUnion, 6.9% for Equifax and 6.6% for Verisk  . Gross margin in FY2025 was 82.2%...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.VRSK.revenue_growth.FY2025 = 6.6%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "69.9%",
+      "value": 69.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...was 82.2% for FICO, 59.1% for TransUnion, 56.4% for Equifax and 69.9% for Verisk  . EBITDA margin in FY2025 was 48.3%...",
+      "section": "Competitors Analysis",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "70) %",
+        "snippet": "...$ 822,294 $ 797,876 100 % 100 % 100 % Segment operating expenses (633,030) (574,600) (540,347) (72) % (70) % (68) % Segment operating income $ 249,621 $ 247,694 $ 257,529 28 % 30 % 32 %"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "20.7%",
+      "value": 20.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...FY2025 was 58.1%, against 6.7% for TransUnion, 8.5% for Equifax and 20.7% for Verisk  . The returns gap is large, and it...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.VRSK.roic.FY2025 = 20.7%"
+      }
+    },
+    {
+      "kind": "multiple",
+      "text": "1.31x",
+      "value": 1.31,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...1.13x, below TransUnion at 1.45x, Equifax at 1.72x and Verisk at 1.31x  . The data do not define FCF conversion, so the...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.VRSK.fcf_conversion.FY2025 = 1.31x"
+      }
+    },
+    {
+      "kind": "multiple",
+      "text": "20.16x",
+      "value": 20.16,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...was 40.02x, against 13.95x for TransUnion, 16.92x for Equifax and 20.16x for Verisk  . FICO's FY2026 EV/EBITDA is 12.96x...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.VRSK.ev_ebitda.FY2025 = 20.16x"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "88%",
+      "value": 88.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...Program takes lender volume, or the segment margin falls back below 88%, the fiscal 2025 level. Software shifts to FICO...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "88 %",
+        "snippet": "...(142,332) (106,296) (10) % (12) % (12) % Segment operating income $ 1,489,862 $ 1,026,243 $ 813,354 90 % 88 % 88 %"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "30%",
+      "value": 30.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...ARR fell 18% year over year  . Platform ARR growth above 30% year over year in the next annual report, and a...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "30 %",
+        "snippet": "...% 1 % Income before income taxes 43 % 40 % 38 % Provision for income taxes 10 % 7 % 8 % Net income 33 % 33 % 30 %"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "15%",
+      "value": 15.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...narrowing of the non-platform decline. Platform ARR growth below 15%, or the Software segment margin stays at or...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "15%",
+        "snippet": "...we incurred charges of $27.3 million in employee separation costs due to the elimination of approximately 15% of positions across the Company. Cash payments for the remaining employee separation costs will be paid by..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "8.9%",
+      "value": 8.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...CAGR  . Consensus growth is 2.2% for FY2027  . Implied return 8.9% is below the 11.6% WACC  . FY2027 consensus EPS...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "9 %",
+        "snippet": "$ 808,118 $ 740,145 $ 711,340 $ 67,973 $ 28,805 9 % 4 % Professional services 74,533 82,149 86,536 (7,616) (4,387) (9) % (5) % Total $ 882,651 $ 822,294 $..."
+      }
+    }
+  ],
+  "total_claims": 191,
+  "matched": 191,
+  "match_rate": 1.0,
+  "by_kind": {
+    "money": {
+      "total": 55,
+      "matched": 55,
+      "context_matched": 55
+    },
+    "pct": {
+      "total": 103,
+      "matched": 103,
+      "context_matched": 88
+    },
+    "multiple": {
+      "total": 13,
+      "matched": 13,
+      "context_matched": 11
+    },
+    "plain": {
+      "total": 20,
+      "matched": 20,
+      "context_matched": 17
+    }
+  },
+  "by_source": {
+    "[1] 10-K": 130,
+    "[2] Yahoo Finance": 59,
+    "[2][3] Liquidity and consensus": 2,
+    "[4] Peer data": 0
+  },
+  "derivations": [
+    {
+      "claim": "2.6%",
+      "formula": "65.0 / 2534.873 * 100",
+      "computed": 2.56,
+      "ok": true,
+      "note": "",
+      "section": "Operating Results",
+      "inputs_found": true
+    }
+  ],
+  "derived_summary": {
+    "formulas": 1,
+    "correct": 1,
+    "wrong": 0,
+    "unreadable": 0,
+    "inputs_missing": 0,
+    "accepted_by_formula": 0,
+    "unsourced_without_formula": 0
+  },
+  "unmatched": [],
+  "name_issues": [],
+  "claims": [
+    {
+      "kind": "money",
+      "text": "$3.05 billion",
+      "value": 3.05,
+      "unit": "billion",
+      "money_mn": 3050.0,
+      "decimals": 2,
+      "context": "Buybacks of $3.05 billion outran free cash flow of $1.03 billion, so...",
+      "section": "Key Takeaways",
+      "source": "[2] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Repurchase Of Capital Stock 2026-09-30: -3,045,991,000 USD"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$1.03 billion",
+      "value": 1.03,
+      "unit": "billion",
+      "money_mn": 1030.0,
+      "decimals": 2,
+      "context": "Buybacks of $3.05 billion outran free cash flow of $1.03 billion, so borrowing, not operations, funded the share...",
+      "section": "Key Takeaways",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "1,026,243",
+        "snippet": "...2024 2026 to 2025 2025 to 2024 2026 to 2025 2025 to 2024 (In thousands) (In thousands) Scores $ 1,489,862 $ 1,026,243 $ 813,354 $ 463,619 $ 212,889 45 % 26 % Software 249,621 247,694 257,529 1,927 (9,835) 1 % (4) % Total..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$644.11",
+      "value": 644.11,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...bureau agreements at 60% of revenue make policy the main risk  . At $644.11, the shares need 9.6% annual growth for ten...",
+      "section": "Key Takeaways",
+      "source": "[2] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Inserted by Python from [3] Yahoo Finance quote, retrieved 2026-12-08: market.price = $644.11"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "60%",
+      "value": 60.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...should keep carrying the case, but three bureau agreements at 60% of revenue make policy the main risk  . At...",
+      "section": "Key Takeaways",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "60%",
+        "snippet": "...revenues generated from our agreements with Experian, TransUnion and Equifax collectively accounted for 60%, 51% and 45% of our total revenues, respectively. In October 2025, we announced a significant change in the..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "9.6%",
+      "value": 9.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...of revenue make policy the main risk  . At $644.11, the shares need 9.6% annual growth for ten years, against 2.2%...",
+      "section": "Key Takeaways",
+      "source": "[2] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Inserted by Python from Own calculation (reverse DCF) from Yahoo Finance data [2][3]: rdcf.implied_growth = 9.6%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "2.2%",
+      "value": 2.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...$644.11, the shares need 9.6% annual growth for ten years, against 2.2% consensus for FY2027  . Consensus return of 8.9%...",
+      "section": "Key Takeaways",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "consensu"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from [3] Yahoo Finance consensus, retrieved 2026-12-08: cons.revenue_growth.FY2027 = 2.2%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "8.9%",
+      "value": 8.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...ten years, against 2.2% consensus for FY2027  . Consensus return of 8.9% sits below the 11.6% WACC, so the case depends...",
+      "section": "Key Takeaways",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "9 %",
+        "snippet": "$ 808,118 $ 740,145 $ 711,340 $ 67,973 $ 28,805 9 % 4 % Professional services 74,533 82,149 86,536 (7,616) (4,387) (9) % (5) % Total $ 882,651 $ 822,294 $..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "11.6%",
+      "value": 11.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...consensus for FY2027  . Consensus return of 8.9% sits below the 11.6% WACC, so the case depends on growth above...",
+      "section": "Key Takeaways",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "wacc"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from Own calculation (reverse DCF) from Yahoo Finance data [2][3]: rdcf.wacc = 11.6%"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$2.53 billion",
+      "value": 2.53,
+      "unit": "billion",
+      "money_mn": 2530.0,
+      "decimals": 2,
+      "context": "FICO grew revenue 27.3% to $2.53 billion in fiscal 2026, and operating income rose 36.9%...",
+      "section": "Investment Summary",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "2,534,873",
+        "snippet": "...$ 919,650 $ 483,647 $ 248,925 41 % 27 % Software 882,651 822,294 797,876 60,357 24,418 7 % 3 % Total $ 2,534,873 $ 1,990,869 $ 1,717,526 544,004 273,343 27 % 16 %"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$3.05 billion",
+      "value": 3.05,
+      "unit": "billion",
+      "money_mn": 3050.0,
+      "decimals": 2,
+      "context": "...18%  . The growth was partly funded with debt. Share repurchases of $3.05 billion exceeded free cash flow of $1.03 billion, total...",
+      "section": "Investment Summary",
+      "source": "[2] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Repurchase Of Capital Stock 2026-09-30: -3,045,991,000 USD"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$1.03 billion",
+      "value": 1.03,
+      "unit": "billion",
+      "money_mn": 1030.0,
+      "decimals": 2,
+      "context": "...debt. Share repurchases of $3.05 billion exceeded free cash flow of $1.03 billion, total debt rose to $5.28 billion, and the...",
+      "section": "Investment Summary",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "1,026,243",
+        "snippet": "...2024 2026 to 2025 2025 to 2024 2026 to 2025 2025 to 2024 (In thousands) (In thousands) Scores $ 1,489,862 $ 1,026,243 $ 813,354 $ 463,619 $ 212,889 45 % 26 % Software 249,621 247,694 257,529 1,927 (9,835) 1 % (4) % Total..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$5.28 billion",
+      "value": 5.28,
+      "unit": "billion",
+      "money_mn": 5280.0,
+      "decimals": 2,
+      "context": "...exceeded free cash flow of $1.03 billion, total debt rose to $5.28 billion, and the current ratio fell to 0.99x  .  The...",
+      "section": "Investment Summary",
+      "source": "[2] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Total Debt 2026-09-30: 5,277,920,000 USD"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$644.11",
+      "value": 644.11,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...ratio fell to 0.99x  .  The valuation is the central question. At $644.11 a share, the enterprise value implies revenue...",
+      "section": "Investment Summary",
+      "source": "[2] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Inserted by Python from [3] Yahoo Finance quote, retrieved 2026-12-08: market.price = $644.11"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "27.3%",
+      "value": 27.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "FICO grew revenue 27.3% to $2.53 billion in fiscal 2026, and operating...",
+      "section": "Investment Summary",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "fico",
+          "revenue"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.FICO.revenue_growth.FY2026 = 27.3%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "36.9%",
+      "value": 36.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...27.3% to $2.53 billion in fiscal 2026, and operating income rose 36.9%  . Scores, at a 90% segment margin, supplied...",
+      "section": "Investment Summary",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "income",
+          "operating"
+        ],
+        "hl": "37%",
+        "snippet": "• Operating income was $1.3 billion during fiscal 2026, a 37% increase from fiscal 2025."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "90%",
+      "value": 90.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...in fiscal 2026, and operating income rose 36.9%  . Scores, at a 90% segment margin, supplied most of the gain, while...",
+      "section": "Investment Summary",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "scor",
+          "segment"
+        ],
+        "hl": "90%",
+        "snippet": "...operating expenses. Segment operating income as a percentage of segment revenue for Scores increased to 90% from 88%, primarily due to higher business-to-business scores revenue driven by both a higher unit price and..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "7%",
+      "value": 7.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...90% segment margin, supplied most of the gain, while Software grew 7% and its non-platform ARR fell 18%  . The growth...",
+      "section": "Investment Summary",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "software"
+        ],
+        "hl": "7 %",
+        "snippet": "...1,652,222 $ 1,168,575 $ 919,650 $ 483,647 $ 248,925 41 % 27 % Software 882,651 822,294 797,876 60,357 24,418 7 % 3 % Total $ 2,534,873 $ 1,990,869 $ 1,717,526 544,004 273,343 27 % 16 %"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "18%",
+      "value": 18.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...of the gain, while Software grew 7% and its non-platform ARR fell 18%  . The growth was partly funded with debt. Share...",
+      "section": "Investment Summary",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "non-platform"
+        ],
+        "hl": "18 %",
+        "snippet": "...65 % 60 % 56 % 49 % 47 % Total 100 % 100 % 100 % 100 % 100 % 100 % 100 % 100 % YoY Change Platform 20 % 17 % 18 % 16 % 33 % 49 % 62 % 72 % Non-platform 1 % (3) % (2) % (2) % (8) % (8) % (17) % (18) % Total 6 % 3 % 4 % 4 %..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "9.6%",
+      "value": 9.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...At $644.11 a share, the enterprise value implies revenue growth of 9.6% a year for ten years, against a historical...",
+      "section": "Investment Summary",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "context_words": [
+          "imply",
+          "value",
+          "enterprise",
+          "revenue"
+        ],
+        "hl": "9.6%",
+        "snippet": "- The current enterprise value of $19,039.5 million implies revenue growth of 9.6% per year for 10 years (FY2026 revenue $2,534.9 million -> about $6,363.6 million in FY2036), assuming the..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "18.8%",
+      "value": 18.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...9.6% a year for ten years, against a historical three-year CAGR of 18.8%  . Consensus expects only 2.2% for FY2027 and...",
+      "section": "Investment Summary",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "cagr"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from Own calculation (reverse DCF) from Yahoo Finance data [2][3]: rdcf.hist_cagr3 = 18.8%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "2.2%",
+      "value": 2.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...a historical three-year CAGR of 18.8%  . Consensus expects only 2.2% for FY2027 and 6.5% for FY2028  . The implied...",
+      "section": "Investment Summary",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "consensu"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from [3] Yahoo Finance consensus, retrieved 2026-12-08: cons.revenue_growth.FY2027 = 2.2%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "6.5%",
+      "value": 6.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...CAGR of 18.8%  . Consensus expects only 2.2% for FY2027 and 6.5% for FY2028  . The implied return on the...",
+      "section": "Investment Summary",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "consensu"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from [3] Yahoo Finance consensus, retrieved 2026-12-08: cons.revenue_growth.FY2028 = 6.5%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "8.9%",
+      "value": 8.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...and 6.5% for FY2028  . The implied return on the consensus path is 8.9%, below the 11.6% WACC  . The current price...",
+      "section": "Investment Summary",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "context_words": [
+          "path"
+        ],
+        "hl": "8.9%",
+        "snippet": "...assuming consensus revenue for two years, growth fading to 2.5% by year 10 and the same margin path yields 8.9% per year (-2.7 percentage points vs the WACC)."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "11.6%",
+      "value": 11.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": ".... The implied return on the consensus path is 8.9%, below the 11.6% WACC  . The current price therefore requires...",
+      "section": "Investment Summary",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "wacc"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from Own calculation (reverse DCF) from Yahoo Finance data [2][3]: rdcf.wacc = 11.6%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "60%",
+      "value": 60.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...channels, and concentration, with three bureau agreements producing 60% of revenue  . Consensus and price data are dated...",
+      "section": "Investment Summary",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "60%",
+        "snippet": "...revenues generated from our agreements with Experian, TransUnion and Equifax collectively accounted for 60%, 51% and 45% of our total revenues, respectively. In October 2025, we announced a significant change in the..."
+      }
+    },
+    {
+      "kind": "multiple",
+      "text": "0.99x",
+      "value": 0.99,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...total debt rose to $5.28 billion, and the current ratio fell to 0.99x  .  The valuation is the central question. At...",
+      "section": "Investment Summary",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "ratio"
+        ],
+        "hl": null,
+        "snippet": "Current ratio FY2026 (computed from the statements): 0.99x"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$2.53 billion",
+      "value": 2.53,
+      "unit": "billion",
+      "money_mn": 2530.0,
+      "decimals": 2,
+      "context": "...or on-premises subscriptions  . Fiscal 2026 revenue rose 27.3% to $2.53 billion  , and Scores supplied most of the gain.  Scores...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "2,534,873",
+        "snippet": "...$ 919,650 $ 483,647 $ 248,925 41 % 27 % Software 882,651 822,294 797,876 60,357 24,418 7 % 3 % Total $ 2,534,873 $ 1,990,869 $ 1,717,526 544,004 273,343 27 % 16 %"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$1,652.2 million",
+      "value": 1652.2,
+      "unit": "million",
+      "money_mn": 1652.2,
+      "decimals": 1,
+      "context": "...the gain.  Scores is the profit engine. Scores revenue rose 41% to $1,652.2 million, 65% of total revenue, and segment operating...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "1,652,222",
+        "snippet": "...2026 2025 2024 2026 to 2025 2025 to 2024 2026 to 2025 2025 to 2024 (In thousands) (In thousands) Scores $ 1,652,222 $ 1,168,575 $ 919,650 $ 483,647 $ 248,925 41 % 27 % Software 882,651 822,294 797,876 60,357 24,418 7 % 3 %..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$1,489.9 million",
+      "value": 1489.9,
+      "unit": "million",
+      "money_mn": 1489.9,
+      "decimals": 1,
+      "context": "...million, 65% of total revenue, and segment operating income reached $1,489.9 million, a 90% margin, up from 88%  . The increase came...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "1,489,862",
+        "snippet": "...2026 2025 2024 2026 to 2025 2025 to 2024 2026 to 2025 2025 to 2024 (In thousands) (In thousands) Scores $ 1,489,862 $ 1,026,243 $ 813,354 $ 463,619 $ 212,889 45 % 26 % Software 249,621 247,694 257,529 1,927 (9,835) 1 % (4) %..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$473.6 million",
+      "value": 473.6,
+      "unit": "million",
+      "money_mn": 473.6,
+      "decimals": 1,
+      "context": ".... The increase came from business-to-business revenue, which grew $473.6 million on higher unit prices and mortgage origination...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "473.6 million",
+        "snippet": "Scores segment revenues increased $483.6 million in fiscal 2026 from 2025 due to an increase of $473.6 million in our business-to-business scores revenue and an increase of $10.0 million in our business-to-consumer..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$882.7 million",
+      "value": 882.7,
+      "unit": "million",
+      "money_mn": 882.7,
+      "decimals": 1,
+      "context": "...and mortgage origination volume  . Software revenue rose 7% to $882.7 million. Platform ARR reached $452.6 million, 53% of the...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "882,651",
+        "snippet": "...thousands) (In thousands) Scores $ 1,652,222 $ 1,168,575 $ 919,650 $ 483,647 $ 248,925 41 % 27 % Software 882,651 822,294 797,876 60,357 24,418 7 % 3 % Total $ 2,534,873 $ 1,990,869 $ 1,717,526 544,004 273,343 27 % 16 %..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$452.6 million",
+      "value": 452.6,
+      "unit": "million",
+      "money_mn": 452.6,
+      "decimals": 1,
+      "context": ".... Software revenue rose 7% to $882.7 million. Platform ARR reached $452.6 million, 53% of the $850.9 million software ARR, and...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "452.6 million",
+        "snippet": "Our annual recurring revenue (“ARR”) from FICO ® Platform-based products was $452.6 million as of September 30, 2026, representing 53% of our total software ARR. For information about ARR, refer to..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$850.9 million",
+      "value": 850.9,
+      "unit": "million",
+      "money_mn": 850.9,
+      "decimals": 1,
+      "context": "...to $882.7 million. Platform ARR reached $452.6 million, 53% of the $850.9 million software ARR, and Dollar-Based Net Retention was...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "850.9 million",
+        "snippet": "• Annual Recurring Revenue for our Software segment as of September 30, 2026 was $850.9 million, a 14% increase from September 30, 2025."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$78.1 million",
+      "value": 78.1,
+      "unit": "million",
+      "money_mn": 78.1,
+      "decimals": 1,
+      "context": "...data center hosting costs and lower point-in-time license revenue ($78.1 million against $90.2 million)  .  Financial services...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "78,099",
+        "snippet": "$ 78,099 $ 90,238 $ 76,284 $ (12,139) $ 13,954 (13) % 18 %"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$90.2 million",
+      "value": 90.2,
+      "unit": "million",
+      "money_mn": 90.2,
+      "decimals": 1,
+      "context": "...and lower point-in-time license revenue ($78.1 million against $90.2 million)  .  Financial services provided 92% of fiscal...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "90,238",
+        "snippet": "$ 78,099 $ 90,238 $ 76,284 $ (12,139) $ 13,954 (13) % 18 %"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$2.59 billion",
+      "value": 2.59,
+      "unit": "billion",
+      "money_mn": 2590.0,
+      "decimals": 2,
+      "context": "...2025 and 45% in fiscal 2024  . Consensus expects FY2027 revenue of $2.59 billion, growth of 2.2%, from 19 analysts  . That is a...",
+      "section": "Business Overview",
+      "source": "[2] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Inserted by Python from [3] Yahoo Finance consensus, retrieved 2026-12-08: cons.revenue.FY2027 = $2.59 billion"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "27.3%",
+      "value": 27.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...as SaaS or on-premises subscriptions  . Fiscal 2026 revenue rose 27.3% to $2.53 billion  , and Scores supplied most of...",
+      "section": "Business Overview",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": null,
+        "snippet": "Revenue Growth 2026: 27.3%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "41%",
+      "value": 41.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...most of the gain.  Scores is the profit engine. Scores revenue rose 41% to $1,652.2 million, 65% of total revenue, and...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "scor",
+          "revenue"
+        ],
+        "hl": "41 %",
+        "snippet": "...Percentage of Revenues Year Ended September 30, Segment 2026 2025 2024 Scores 65 % 59 % 54 % Software 35 % 41 % 46 % Total 100 % 100 % 100 %"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "65%",
+      "value": 65.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...is the profit engine. Scores revenue rose 41% to $1,652.2 million, 65% of total revenue, and segment operating income...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "scor",
+          "segment",
+          "revenue"
+        ],
+        "hl": "65 %",
+        "snippet": "Percentage of Revenues Year Ended September 30, Segment 2026 2025 2024 Scores 65 % 59 % 54 % Software 35 % 41 % 46 % Total 100 % 100 % 100 %"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "90%",
+      "value": 90.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...revenue, and segment operating income reached $1,489.9 million, a 90% margin, up from 88%  . The increase came from...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "segment",
+          "income",
+          "revenue",
+          "operating"
+        ],
+        "hl": "90 %",
+        "snippet": "...(142,332) (106,296) (10) % (12) % (12) % Segment operating income $ 1,489,862 $ 1,026,243 $ 813,354 90 % 88 % 88 %"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "88%",
+      "value": 88.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...operating income reached $1,489.9 million, a 90% margin, up from 88%  . The increase came from business-to-business...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "income",
+          "operating"
+        ],
+        "hl": "88 %",
+        "snippet": "...(142,332) (106,296) (10) % (12) % (12) % Segment operating income $ 1,489,862 $ 1,026,243 $ 813,354 90 % 88 % 88 %"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "7%",
+      "value": 7.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...prices and mortgage origination volume  . Software revenue rose 7% to $882.7 million. Platform ARR reached $452.6...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "software"
+        ],
+        "hl": "7 %",
+        "snippet": "...1,652,222 $ 1,168,575 $ 919,650 $ 483,647 $ 248,925 41 % 27 % Software 882,651 822,294 797,876 60,357 24,418 7 % 3 % Total $ 2,534,873 $ 1,990,869 $ 1,717,526 544,004 273,343 27 % 16 %"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "53%",
+      "value": 53.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...rose 7% to $882.7 million. Platform ARR reached $452.6 million, 53% of the $850.9 million software ARR, and...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "platform"
+        ],
+        "hl": "53 %",
+        "snippet": "...714.6 $ 739.1 $ 747.3 $ 766.0 $ 788.8 $ 815.8 $ 850.9 Percentage Platform 31 % 33 % 34 % 35 % 40 % 44 % 51 % 53 % Non-platform 69 % 67 % 66 % 65 % 60 % 56 % 49 % 47 % Total 100 % 100 % 100 % 100 % 100 % 100 % 100 % 100 %..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "112%",
+      "value": 112.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...the $850.9 million software ARR, and Dollar-Based Net Retention was 112%  . Non-platform ARR fell 18% year over year  ....",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "retention",
+          "net",
+          "software"
+        ],
+        "hl": "112%",
+        "snippet": "• Dollar-Based Net Retention Rate for our Software segment was 112% as of September 30, 2026."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "18%",
+      "value": 18.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...and Dollar-Based Net Retention was 112%  . Non-platform ARR fell 18% year over year  . The Software segment margin...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "non-platform"
+        ],
+        "hl": "18 %",
+        "snippet": "...65 % 60 % 56 % 49 % 47 % Total 100 % 100 % 100 % 100 % 100 % 100 % 100 % 100 % YoY Change Platform 20 % 17 % 18 % 16 % 33 % 49 % 62 % 72 % Non-platform 1 % (3) % (2) % (2) % (8) % (8) % (17) % (18) % Total 6 % 3 % 4 % 4 %..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "28%",
+      "value": 28.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...ARR fell 18% year over year  . The Software segment margin fell to 28% from 30%, mainly on higher third-party data...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "software",
+          "segment"
+        ],
+        "hl": "28%",
+        "snippet": "...operating expenses. Segment operating income as a percentage of segment revenue for Software decreased to 28% from 30%, primarily attributable to the increases in third-party data center hosting costs and a decrease in..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "30%",
+      "value": 30.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...18% year over year  . The Software segment margin fell to 28% from 30%, mainly on higher third-party data center...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "software",
+          "segment"
+        ],
+        "hl": "30%",
+        "snippet": "...expenses. Segment operating income as a percentage of segment revenue for Software decreased to 28% from 30%, primarily attributable to the increases in third-party data center hosting costs and a decrease in sales of..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "92%",
+      "value": 92.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...million against $90.2 million)  .  Financial services provided 92% of fiscal 2026 revenue and the Americas 89%  ....",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "financial",
+          "servic",
+          "revenue"
+        ],
+        "hl": "92%",
+        "snippet": "Our largest market segment is financial services, representing 92% of our total revenue during fiscal 2026. Our largest geographic market is the Americas, representing 89% of..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "89%",
+      "value": 89.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...services provided 92% of fiscal 2026 revenue and the Americas 89%  . Concentration is rising. Agreements with...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "america",
+          "revenue"
+        ],
+        "hl": "89%",
+        "snippet": "...92% of our total revenue during fiscal 2026. Our largest geographic market is the Americas, representing 89% of our total revenue during fiscal 2026."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "60%",
+      "value": 60.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...rising. Agreements with Experian, TransUnion and Equifax generated 60% of revenue, up from 51% in fiscal 2025 and 45%...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "transunion",
+          "experian",
+          "equifax"
+        ],
+        "hl": "60%",
+        "snippet": "...revenues generated from our agreements with Experian, TransUnion and Equifax collectively accounted for 60%, 51% and 45% of our total revenues, respectively. In October 2025, we announced a significant change in the..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "51%",
+      "value": 51.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...Experian, TransUnion and Equifax generated 60% of revenue, up from 51% in fiscal 2025 and 45% in fiscal 2024  ....",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "transunion",
+          "experian",
+          "equifax"
+        ],
+        "hl": "51%",
+        "snippet": "...revenues generated from our agreements with Experian, TransUnion and Equifax collectively accounted for 60%, 51% and 45% of our total revenues, respectively. In October 2025, we announced a significant change in the..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "45%",
+      "value": 45.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...Equifax generated 60% of revenue, up from 51% in fiscal 2025 and 45% in fiscal 2024  . Consensus expects FY2027...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "equifax",
+          "revenue"
+        ],
+        "hl": "45%",
+        "snippet": "...generated from our agreements with Experian, TransUnion and Equifax collectively accounted for 60%, 51% and 45% of our total revenues, respectively. In October 2025, we announced a significant change in the delivery of..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "2.2%",
+      "value": 2.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": ".... Consensus expects FY2027 revenue of $2.59 billion, growth of 2.2%, from 19 analysts  . That is a sharp slowdown...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "consensu",
+          "revenue"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from [3] Yahoo Finance consensus, retrieved 2026-12-08: cons.revenue_growth.FY2027 = 2.2%"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "70",
+      "value": 70.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...scores and decisioning software to businesses in more than 70 countries  . It reports two segments. Scores...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "business",
+          "country"
+        ],
+        "hl": "70",
+        "snippet": "...and the widely used FICO ® Score operationalize analytics, enabling thousands of businesses in more than 70 countries to uncover new opportunities, make timely decisions that matter, and execute them at scale. Most..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "300",
+      "value": 300.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": ".... It reports two segments. Scores sells the FICO Score, a 300-850 measure that is the standard for U.S....",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "standard",
+          "fico",
+          "scor"
+        ],
+        "hl": "300",
+        "snippet": "...history with mobile phone, landline phone and cable/internet payments, to generate scores on the same 300-850 scale as standard FICO ® Scores. FICO Score XD is available to lenders through our distribution..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "850",
+      "value": 850.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": ".... It reports two segments. Scores sells the FICO Score, a 300-850 measure that is the standard for U.S. consumer...",
+      "section": "Business Overview",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "standard",
+          "fico",
+          "scor"
+        ],
+        "hl": "850",
+        "snippet": "...history with mobile phone, landline phone and cable/internet payments, to generate scores on the same 300-850 scale as standard FICO ® Scores. FICO Score XD is available to lenders through our distribution partners,..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "19",
+      "value": 19.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...expects FY2027 revenue of $2.59 billion, growth of 2.2%, from 19 analysts  . That is a sharp slowdown from the...",
+      "section": "Business Overview",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "analyst"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from [3] Yahoo Finance consensus, retrieved 2026-12-08: cons.analysts.FY2027 = 19"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "20%",
+      "value": 20.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...volume the program will move. International business accounted for 20% of fiscal 2026 revenue  . Large language model...",
+      "section": "Market Position",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "international",
+          "revenue"
+        ],
+        "hl": "20%",
+        "snippet": "A large portion of our revenues is derived from international sales. During fiscal 2026, 20% of our revenues was derived from business outside the U.S. As part of our growth strategy, we plan to..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "206",
+      "value": 206.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...Score is used in most U.S. credit decisions, and the company holds 206 U.S. and 37 foreign patents, with 96...",
+      "section": "Market Position",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "206",
+        "snippet": "...patent applications or on any future applications that we may submit. As of September 30, 2026, we held 206 U.S. and 37 foreign patents, with 96 applications pending."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "37",
+      "value": 37.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...in most U.S. credit decisions, and the company holds 206 U.S. and 37 foreign patents, with 96 applications pending  ....",
+      "section": "Market Position",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "patent",
+          "application",
+          "foreign"
+        ],
+        "hl": "37",
+        "snippet": "...or on any future applications that we may submit. As of September 30, 2026, we held 206 U.S. and 37 foreign patents, with 96 applications pending."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "96",
+      "value": 96.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...and the company holds 206 U.S. and 37 foreign patents, with 96 applications pending  . Its customers include...",
+      "section": "Market Position",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "pending",
+          "patent",
+          "application",
+          "foreign"
+        ],
+        "hl": "96",
+        "snippet": "...applications that we may submit. As of September 30, 2026, we held 206 U.S. and 37 foreign patents, with 96 applications pending."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "100",
+      "value": 100.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": ".... Its customers include more than three-quarters of the largest 100 U.S. financial institutions, nearly all of the...",
+      "section": "Market Position",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "three-quarter",
+          "largest"
+        ],
+        "hl": "100",
+        "snippet": "...healthcare and public agencies. End users of our products include more than three-quarters of the largest 100 financial institutions in the U.S. and nearly all of the largest 100 banks in the world. Our customers also..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "100",
+      "value": 100.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...largest 100 U.S. financial institutions, nearly all of the largest 100 banks worldwide, more than 600 insurers and...",
+      "section": "Market Position",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "largest"
+        ],
+        "hl": "100",
+        "snippet": "...healthcare and public agencies. End users of our products include more than three-quarters of the largest 100 financial institutions in the U.S. and nearly all of the largest 100 banks in the world. Our customers also..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "600",
+      "value": 600.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...nearly all of the largest 100 banks worldwide, more than 600 insurers and seven of the top ten Fortune 500...",
+      "section": "Market Position",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "insurer"
+        ],
+        "hl": "600",
+        "snippet": "...in the U.S. and nearly all of the largest 100 banks in the world. Our customers also include more than 600 insurers, including all of the top ten U.S. property and casualty insurers; more than 300 retailers and..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "500",
+      "value": 500.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...worldwide, more than 600 insurers and seven of the top ten Fortune 500 companies  . The filing does not disclose a...",
+      "section": "Market Position",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "fortune",
+          "ten",
+          "top"
+        ],
+        "hl": "500",
+        "snippet": "...and more than 200 government or public agencies. Seven of the top ten companies on the 2026 Fortune 500 list use one or more of our solutions. In addition, our consumer solutions are marketed to more than 200..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$2.53 billion",
+      "value": 2.53,
+      "unit": "billion",
+      "money_mn": 2530.0,
+      "decimals": 2,
+      "context": "Fiscal 2026 revenue rose 27.3% to $2.53 billion  , and gross margin reached 86.1%, up from 82.2%...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "2,534,873",
+        "snippet": "...$ 919,650 $ 483,647 $ 248,925 41 % 27 % Software 882,651 822,294 797,876 60,357 24,418 7 % 3 % Total $ 2,534,873 $ 1,990,869 $ 1,717,526 544,004 273,343 27 % 16 %"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$65.0 million",
+      "value": 65.0,
+      "unit": "million",
+      "money_mn": 65.0,
+      "decimals": 1,
+      "context": "...and administrative expense rose to 27% of revenue, including a $65.0 million antitrust settlement accrual, equal to 2.6% of...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "65.0 million",
+        "snippet": "...incentive compensation costs. The increase in outside services costs was primarily attributable to a $65.0 million liability recorded in the fourth quarter of fiscal 2026 for a proposed settlement of the antitrust class..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$1.27 billion",
+      "value": 1.27,
+      "unit": "billion",
+      "money_mn": 1270.0,
+      "decimals": 2,
+      "context": "...(derived: 65.0 / 2534.873 * 100)  . Operating income rose 36.9% to $1.27 billion, and operating margin reached 49.9%, up from...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "1,269,179",
+        "snippet": "...— (917) — % (100) % Restructuring charges 27,293 10,922 — 16,371 10,922 150 % — % Total operating expenses 1,269,179 1,066,019 983,897 203,160 82,122 19 % 8 % Operating income 1,265,694 924,850 733,629 340,844 191,221 37 % 26..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$835 million",
+      "value": 835.0,
+      "unit": "million",
+      "money_mn": 835.0,
+      "decimals": 0,
+      "context": "...share-based compensation tax benefits declined  . Net income was $835 million, up 28.1%  . Interest expense rose 67% to $223.3...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "835.0 million",
+        "snippet": "• Net income was $835.0 million during fiscal 2026, a 28% increase from fiscal 2025."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$223.3 million",
+      "value": 223.3,
+      "unit": "million",
+      "money_mn": 223.3,
+      "decimals": 1,
+      "context": "...income was $835 million, up 28.1%  . Interest expense rose 67% to $223.3 million  , and the company recorded $27.3 million of...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "223,314)",
+        "snippet": "...82,122 19 % 8 % Operating income 1,265,694 924,850 733,629 340,844 191,221 37 % 26 % Interest expense, net (223,314) (133,647) (105,638) (89,667) (28,009) 67 % 27 % Other income, net 57,670 11,392 14,034 46,278 (2,642) 406 %..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$27.3 million",
+      "value": 27.3,
+      "unit": "million",
+      "money_mn": 27.3,
+      "decimals": 1,
+      "context": "...expense rose 67% to $223.3 million  , and the company recorded $27.3 million of restructuring charges for the elimination of...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "27.3 million",
+        "snippet": "...charges, such as our recent plan of workforce reduction pursuant to which we incurred pre-tax charges of $27.3 million in the fourth quarter of fiscal 2026, substantially all of which are expected to result in future cash..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$1,652.2 million",
+      "value": 1652.2,
+      "unit": "million",
+      "money_mn": 1652.2,
+      "decimals": 1,
+      "context": "...15% of positions  .  Scores drove the result. Scores revenue was $1,652.2 million, up 41% from $1,168.6 million, and Software...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "1,652,222",
+        "snippet": "...2026 2025 2024 2026 to 2025 2025 to 2024 2026 to 2025 2025 to 2024 (In thousands) (In thousands) Scores $ 1,652,222 $ 1,168,575 $ 919,650 $ 483,647 $ 248,925 41 % 27 % Software 882,651 822,294 797,876 60,357 24,418 7 % 3 %..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$1,168.6 million",
+      "value": 1168.6,
+      "unit": "million",
+      "money_mn": 1168.6,
+      "decimals": 1,
+      "context": "...drove the result. Scores revenue was $1,652.2 million, up 41% from $1,168.6 million, and Software revenue was $882.7 million, up 7%...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "1,168,575",
+        "snippet": "...2024 2026 to 2025 2025 to 2024 2026 to 2025 2025 to 2024 (In thousands) (In thousands) Scores $ 1,652,222 $ 1,168,575 $ 919,650 $ 483,647 $ 248,925 41 % 27 % Software 882,651 822,294 797,876 60,357 24,418 7 % 3 % Total $..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$882.7 million",
+      "value": 882.7,
+      "unit": "million",
+      "money_mn": 882.7,
+      "decimals": 1,
+      "context": "...million, up 41% from $1,168.6 million, and Software revenue was $882.7 million, up 7% from $822.3 million  . Software segment...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "882,651",
+        "snippet": "...thousands) (In thousands) Scores $ 1,652,222 $ 1,168,575 $ 919,650 $ 483,647 $ 248,925 41 % 27 % Software 882,651 822,294 797,876 60,357 24,418 7 % 3 % Total $ 2,534,873 $ 1,990,869 $ 1,717,526 544,004 273,343 27 % 16 %..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$822.3 million",
+      "value": 822.3,
+      "unit": "million",
+      "money_mn": 822.3,
+      "decimals": 1,
+      "context": "...million, and Software revenue was $882.7 million, up 7% from $822.3 million  . Software segment operating income was flat at...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "822,294",
+        "snippet": "...(In thousands) Scores $ 1,652,222 $ 1,168,575 $ 919,650 $ 483,647 $ 248,925 41 % 27 % Software 882,651 822,294 797,876 60,357 24,418 7 % 3 % Total $ 2,534,873 $ 1,990,869 $ 1,717,526 544,004 273,343 27 % 16 %"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$249.6 million",
+      "value": 249.6,
+      "unit": "million",
+      "money_mn": 249.6,
+      "decimals": 1,
+      "context": "...$822.3 million  . Software segment operating income was flat at $249.6 million, because point-in-time revenue fell and hosting...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "249,621",
+        "snippet": "...thousands) (In thousands) Scores $ 1,489,862 $ 1,026,243 $ 813,354 $ 463,619 $ 212,889 45 % 26 % Software 249,621 247,694 257,529 1,927 (9,835) 1 % (4) % Total segment operating income 1,739,483 1,273,937 1,070,883 465,546..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$36.32",
+      "value": 36.32,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...in fiscal 2026, while Scores added most of it. Diluted EPS of $36.32 rose 37%, helped by a 10.0% fall in the share...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "36.32",
+        "snippet": "• Diluted EPS was $36.32 during fiscal 2026, a 37% increase from fiscal 2025."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$1.03 billion",
+      "value": 1.03,
+      "unit": "billion",
+      "money_mn": 1030.0,
+      "decimals": 2,
+      "context": "...helped by a 10.0% fall in the share count  .  Free cash flow was $1.03 billion, a 40.8% margin, after operating cash flow of...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "1,026,243",
+        "snippet": "...2024 2026 to 2025 2025 to 2024 2026 to 2025 2025 to 2024 (In thousands) (In thousands) Scores $ 1,489,862 $ 1,026,243 $ 813,354 $ 463,619 $ 212,889 45 % 26 % Software 249,621 247,694 257,529 1,927 (9,835) 1 % (4) % Total..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$1.07 billion",
+      "value": 1.07,
+      "unit": "billion",
+      "money_mn": 1070.0,
+      "decimals": 2,
+      "context": "...was $1.03 billion, a 40.8% margin, after operating cash flow of $1.07 billion, up 37.7%, and capital expenditure of $37.7...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "1,070,883",
+        "snippet": "...Software 249,621 247,694 257,529 1,927 (9,835) 1 % (4) % Total segment operating income 1,739,483 1,273,937 1,070,883 465,546 203,054 37 % 19 % Unallocated corporate expenses (261,039) (181,498) (186,898) (79,541) 5,400 44 %..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$37.7 million",
+      "value": 37.7,
+      "unit": "million",
+      "money_mn": 37.7,
+      "decimals": 1,
+      "context": "...cash flow of $1.07 billion, up 37.7%, and capital expenditure of $37.7 million  . Share repurchases of $3.05 billion exceeded...",
+      "section": "Operating Results",
+      "source": "[2] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Capital Expenditure 2026-09-30: -37,690,000 USD"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$3.05 billion",
+      "value": 3.05,
+      "unit": "billion",
+      "money_mn": 3050.0,
+      "decimals": 2,
+      "context": "...and capital expenditure of $37.7 million  . Share repurchases of $3.05 billion exceeded free cash flow, and the gap was covered...",
+      "section": "Operating Results",
+      "source": "[2] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Repurchase Of Capital Stock 2026-09-30: -3,045,991,000 USD"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$5.28 billion",
+      "value": 5.28,
+      "unit": "billion",
+      "money_mn": 5280.0,
+      "decimals": 2,
+      "context": "...and the gap was covered by new borrowing. Total debt rose 71.6% to $5.28 billion, against cash of $218 million  . Equity was...",
+      "section": "Operating Results",
+      "source": "[2] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Total Debt 2026-09-30: 5,277,920,000 USD"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$218 million",
+      "value": 218.0,
+      "unit": "million",
+      "money_mn": 218.0,
+      "decimals": 0,
+      "context": "...borrowing. Total debt rose 71.6% to $5.28 billion, against cash of $218 million  . Equity was -$3.87 billion, because treasury...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "217.6 million",
+        "snippet": "As of September 30, 2026, we had $217.6 million in cash and cash equivalents, which included $165.9 million held by our foreign subsidiaries. We believe our..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "-$3.87 billion",
+      "value": 3.87,
+      "unit": "billion",
+      "money_mn": 3870.0,
+      "decimals": 2,
+      "context": "...71.6% to $5.28 billion, against cash of $218 million  . Equity was -$3.87 billion, because treasury stock exceeds retained...",
+      "section": "Operating Results",
+      "source": "[2] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Common Stock Equity 2026-09-30: -3,873,211,000 USD"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$337.5 million",
+      "value": 337.5,
+      "unit": "million",
+      "money_mn": 337.5,
+      "decimals": 1,
+      "context": ".... The current ratio fell to 0.99x from 0.83x, partly because $337.5 million of term loan principal falls due within twelve...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "337.5 million",
+        "snippet": "...requirements for at least the next 12 months and thereafter for the foreseeable future, including the $337.5 million principal payments due on our term loan over the next 12 months. Under our current financing arrangements,..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "27.3%",
+      "value": 27.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "Fiscal 2026 revenue rose 27.3% to $2.53 billion  , and gross margin reached...",
+      "section": "Operating Results",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": null,
+        "snippet": "Revenue Growth 2026: 27.3%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "86.1%",
+      "value": 86.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...revenue rose 27.3% to $2.53 billion  , and gross margin reached 86.1%, up from 82.2% in fiscal 2025  . Cost of revenue...",
+      "section": "Operating Results",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "gross"
+        ],
+        "hl": null,
+        "snippet": "Gross Margin 2026: 86.1%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "82.2%",
+      "value": 82.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...27.3% to $2.53 billion  , and gross margin reached 86.1%, up from 82.2% in fiscal 2025  . Cost of revenue fell 0.6%  ,...",
+      "section": "Operating Results",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "gross"
+        ],
+        "hl": null,
+        "snippet": "Gross Margin 2025: 82.2%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "0.6%",
+      "value": 0.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...reached 86.1%, up from 82.2% in fiscal 2025  . Cost of revenue fell 0.6%  , so the gain came from the revenue side, not...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "cost",
+          "revenue"
+        ],
+        "hl": null,
+        "snippet": "Cost of revenue growth FY2026 vs FY2025 (computed from the statements): -0.6%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "27%",
+      "value": 27.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...from cost cuts. Selling, general and administrative expense rose to 27% of revenue, including a $65.0 million antitrust...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "administrative",
+          "selling",
+          "general",
+          "revenue"
+        ],
+        "hl": "27 %",
+        "snippet": "...Cost of revenues 14 % 18 % 20 % Research and development 8 % 9 % 10 % Selling, general and administrative 27 % 26 % 27 % Amortization of intangible assets — % — % — % Restructuring charges 1 % 1 % — % Total operating..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "2.6%",
+      "value": 2.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...including a $65.0 million antitrust settlement accrual, equal to 2.6% of revenue (derived: 65.0 / 2534.873 * 100)  ....",
+      "section": "Operating Results",
+      "source": "[2][3] Liquidity and consensus",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "hl": "2.5%",
+        "snippet": "...40.8% by year 10, a WACC of 11.6% (10y US Treasury (^TNX) 5.0% + beta 1.33 x 5.0% equity risk premium) and 2.5% terminal growth."
+      },
+      "has_formula": true
+    },
+    {
+      "kind": "pct",
+      "text": "36.9%",
+      "value": 36.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...revenue (derived: 65.0 / 2534.873 * 100)  . Operating income rose 36.9% to $1.27 billion, and operating margin reached...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "income",
+          "operating"
+        ],
+        "hl": "37%",
+        "snippet": "• Operating income was $1.3 billion during fiscal 2026, a 37% increase from fiscal 2025."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "49.9%",
+      "value": 49.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...income rose 36.9% to $1.27 billion, and operating margin reached 49.9%, up from 46.5%  . The effective tax rate rose to...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "income",
+          "operating"
+        ],
+        "hl": "50 %",
+        "snippet": "...% Amortization of intangible assets — % — % — % Restructuring charges 1 % 1 % — % Total operating expenses 50 % 54 % 57 % Operating income 50 % 46 % 43 % Interest expense, net (9) % (7) % (6) % Other income, net 2 % 1 %..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "46.5%",
+      "value": 46.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...36.9% to $1.27 billion, and operating margin reached 49.9%, up from 46.5%  . The effective tax rate rose to 24.1% from...",
+      "section": "Operating Results",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "operating"
+        ],
+        "hl": null,
+        "snippet": "Operating margin FY2025 (computed from the statements): 46.5%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "24.1%",
+      "value": 24.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...reached 49.9%, up from 46.5%  . The effective tax rate rose to 24.1% from 18.8%, because excess share-based...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "effective",
+          "tax"
+        ],
+        "hl": "24.1%",
+        "snippet": "Our effective income tax rates were 24.1%, 18.8% and 20.1% in fiscal 2026, 2025 and 2024, respectively."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "18.8%",
+      "value": 18.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...49.9%, up from 46.5%  . The effective tax rate rose to 24.1% from 18.8%, because excess share-based compensation tax...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "effective",
+          "tax"
+        ],
+        "hl": "18.8%",
+        "snippet": "Our effective income tax rates were 24.1%, 18.8% and 20.1% in fiscal 2026, 2025 and 2024, respectively."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "28.1%",
+      "value": 28.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...tax benefits declined  . Net income was $835 million, up 28.1%  . Interest expense rose 67% to $223.3 million...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "net",
+          "income"
+        ],
+        "hl": "28%",
+        "snippet": "• Net income was $835.0 million during fiscal 2026, a 28% increase from fiscal 2025."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "67%",
+      "value": 67.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": ".... Net income was $835 million, up 28.1%  . Interest expense rose 67% to $223.3 million  , and the company recorded...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "expense",
+          "interest"
+        ],
+        "hl": "67 %",
+        "snippet": "...733,629 340,844 191,221 37 % 26 % Interest expense, net (223,314) (133,647) (105,638) (89,667) (28,009) 67 % 27 % Other income, net 57,670 11,392 14,034 46,278 (2,642) 406 % (19) % Income before income taxes 1,100,050..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "15%",
+      "value": 15.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...$27.3 million of restructuring charges for the elimination of about 15% of positions  .  Scores drove the result. Scores...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "elimination",
+          "position"
+        ],
+        "hl": "15%",
+        "snippet": "...we incurred charges of $27.3 million in employee separation costs due to the elimination of approximately 15% of positions across the Company. Cash payments for the remaining employee separation costs will be paid by..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "41%",
+      "value": 41.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "....  Scores drove the result. Scores revenue was $1,652.2 million, up 41% from $1,168.6 million, and Software revenue was...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "scor",
+          "software",
+          "revenue"
+        ],
+        "hl": "41 %",
+        "snippet": "...Percentage of Revenues Year Ended September 30, Segment 2026 2025 2024 Scores 65 % 59 % 54 % Software 35 % 41 % 46 % Total 100 % 100 % 100 %"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "7%",
+      "value": 7.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...from $1,168.6 million, and Software revenue was $882.7 million, up 7% from $822.3 million  . Software segment...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "software"
+        ],
+        "hl": "7 %",
+        "snippet": "...1,652,222 $ 1,168,575 $ 919,650 $ 483,647 $ 248,925 41 % 27 % Software 882,651 822,294 797,876 60,357 24,418 7 % 3 % Total $ 2,534,873 $ 1,990,869 $ 1,717,526 544,004 273,343 27 % 16 %"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "37%",
+      "value": 37.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...2026, while Scores added most of it. Diluted EPS of $36.32 rose 37%, helped by a 10.0% fall in the share count...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "pershare"
+        ],
+        "hl": "37%",
+        "snippet": "• Diluted EPS was $36.32 during fiscal 2026, a 37% increase from fiscal 2025."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "10.0%",
+      "value": 10.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...added most of it. Diluted EPS of $36.32 rose 37%, helped by a 10.0% fall in the share count  .  Free cash flow was...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "pershare"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from [2] Yahoo Finance balance sheet and cash flow, FY2026 (10-K): liq.share_change.FY2026 = -10.0%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "40.8%",
+      "value": 40.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...fall in the share count  .  Free cash flow was $1.03 billion, a 40.8% margin, after operating cash flow of $1.07...",
+      "section": "Operating Results",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "free",
+          "margin",
+          "cashflow"
+        ],
+        "hl": null,
+        "snippet": "Free cash flow margin FY2026 (computed from the statements): 40.8%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "37.7%",
+      "value": 37.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...a 40.8% margin, after operating cash flow of $1.07 billion, up 37.7%, and capital expenditure of $37.7 million  ....",
+      "section": "Operating Results",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "operating",
+          "cashflow"
+        ],
+        "hl": null,
+        "snippet": "Operating cash flow growth FY2026 vs FY2025 (computed from the statements): +37.7%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "71.6%",
+      "value": 71.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...flow, and the gap was covered by new borrowing. Total debt rose 71.6% to $5.28 billion, against cash of $218 million...",
+      "section": "Operating Results",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "debt"
+        ],
+        "hl": null,
+        "snippet": "Total debt growth FY2026 vs FY2025 (computed from the statements): +71.6%"
+      }
+    },
+    {
+      "kind": "multiple",
+      "text": "0.99x",
+      "value": 0.99,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...stock exceeds retained earnings  . The current ratio fell to 0.99x from 0.83x, partly because $337.5 million of...",
+      "section": "Operating Results",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "ratio"
+        ],
+        "hl": null,
+        "snippet": "Current ratio FY2026 (computed from the statements): 0.99x"
+      }
+    },
+    {
+      "kind": "multiple",
+      "text": "0.83x",
+      "value": 0.83,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...exceeds retained earnings  . The current ratio fell to 0.99x from 0.83x, partly because $337.5 million of term loan...",
+      "section": "Operating Results",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "ratio"
+        ],
+        "hl": null,
+        "snippet": "Current ratio FY2025 (computed from the statements): 0.83x"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "65.0",
+      "value": 65.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...antitrust settlement accrual, equal to 2.6% of revenue (derived: 65.0 / 2534.873 * 100)  . Operating income rose 36.9%...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "accrual"
+        ],
+        "hl": "65.0 million",
+        "snippet": "...terms, that a loss is probable and reasonably estimable, and therefore we have recorded an accrual of $65.0 million included in selling, general and administrative expenses for the fourth quarter. The settlement remains..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "2534.873",
+      "value": 2534.873,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 3,
+      "context": "...settlement accrual, equal to 2.6% of revenue (derived: 65.0 / 2534.873 * 100)  . Operating income rose 36.9% to $1.27...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": null,
+        "snippet": "Total Revenue 2026-09-30: 2,534,873,000 USD"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "100",
+      "value": 100.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...accrual, equal to 2.6% of revenue (derived: 65.0 / 2534.873 * 100)  . Operating income rose 36.9% to $1.27...",
+      "section": "Operating Results",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "100",
+        "snippet": "...healthcare and public agencies. End users of our products include more than three-quarters of the largest 100 financial institutions in the U.S. and nearly all of the largest 100 banks in the world. Our customers also..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$223.3 million",
+      "value": 223.3,
+      "unit": "million",
+      "money_mn": 223.3,
+      "decimals": 1,
+      "context": "...would cut operating income by more than 10%. Interest expense of $223.3 million in fiscal 2026   adds a cost that does not move...",
+      "section": "Risk Assessment",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "223,314)",
+        "snippet": "...82,122 19 % 8 % Operating income 1,265,694 924,850 733,629 340,844 191,221 37 % 26 % Interest expense, net (223,314) (133,647) (105,638) (89,667) (28,009) 67 % 27 % Other income, net 57,670 11,392 14,034 46,278 (2,642) 406 %..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "92%",
+      "value": 92.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...without giving a percentage  .  The second risk is concentration. 92% of fiscal 2026 revenue came from the banking...",
+      "section": "Risk Assessment",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "92%",
+        "snippet": "Our largest market segment is financial services, representing 92% of our total revenue during fiscal 2026. Our largest geographic market is the Americas, representing 89% of..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "60%",
+      "value": 60.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": ".... Agreements with Experian, TransUnion and Equifax produced 60% of revenue, up from 45% in fiscal 2024  . The...",
+      "section": "Risk Assessment",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "transunion",
+          "experian",
+          "equifax"
+        ],
+        "hl": "60%",
+        "snippet": "...revenues generated from our agreements with Experian, TransUnion and Equifax collectively accounted for 60%, 51% and 45% of our total revenues, respectively. In October 2025, we announced a significant change in the..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "45%",
+      "value": 45.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...Experian, TransUnion and Equifax produced 60% of revenue, up from 45% in fiscal 2024  . The filing says many customers...",
+      "section": "Risk Assessment",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "transunion",
+          "experian",
+          "equifax",
+          "revenue"
+        ],
+        "hl": "45%",
+        "snippet": "...generated from our agreements with Experian, TransUnion and Equifax collectively accounted for 60%, 51% and 45% of our total revenues, respectively. In October 2025, we announced a significant change in the delivery of..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "10%",
+      "value": 10.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...not quantify this. Illustratively, if costs were fully fixed, a 10% revenue shortfall would cut operating income by...",
+      "section": "Risk Assessment",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "cost",
+          "revenue",
+          "operating"
+        ],
+        "hl": "10 %",
+        "snippet": "...353,722 348,206 (2,242) 5,516 (1) % 2 % Research and development 209,307 188,347 171,940 20,960 16,407 11 % 10 % Selling, general and administrative 681,099 513,028 462,834 168,071 50,194 33 % 11 % Amortization of..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "10%",
+      "value": 10.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...a 10% revenue shortfall would cut operating income by more than 10%. Interest expense of $223.3 million in fiscal...",
+      "section": "Risk Assessment",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "income",
+          "revenue",
+          "operating"
+        ],
+        "hl": "10) %",
+        "snippet": "...1,652,222 $ 1,168,575 $ 919,650 100 % 100 % 100 % Segment operating expenses (162,360) (142,332) (106,296) (10) % (12) % (12) % Segment operating income $ 1,489,862 $ 1,026,243 $ 813,354 90 % 88 % 88 %"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "18%",
+      "value": 18.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...is the more exposed part of the business. Non-platform ARR fell 18% year over year  , and only 53% of software ARR...",
+      "section": "Risk Assessment",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "non-platform"
+        ],
+        "hl": "18 %",
+        "snippet": "...65 % 60 % 56 % 49 % 47 % Total 100 % 100 % 100 % 100 % 100 % 100 % 100 % 100 % YoY Change Platform 20 % 17 % 18 % 16 % 33 % 49 % 62 % 72 % Non-platform 1 % (3) % (2) % (2) % (8) % (8) % (17) % (18) % Total 6 % 3 % 4 % 4 %..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "53%",
+      "value": 53.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...the business. Non-platform ARR fell 18% year over year  , and only 53% of software ARR is on FICO Platform  . Consensus...",
+      "section": "Risk Assessment",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "non-platform",
+          "platform"
+        ],
+        "hl": "53 %",
+        "snippet": "...714.6 $ 739.1 $ 747.3 $ 766.0 $ 788.8 $ 815.8 $ 850.9 Percentage Platform 31 % 33 % 34 % 35 % 40 % 44 % 51 % 53 % Non-platform 69 % 67 % 66 % 65 % 60 % 56 % 49 % 47 % Total 100 % 100 % 100 % 100 % 100 % 100 % 100 % 100 %..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "16.4%",
+      "value": 16.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...ARR is on FICO Platform  . Consensus EPS for FY2027 has fallen 16.4% over 90 days, and the FY2028 estimate has fallen...",
+      "section": "Risk Assessment",
+      "source": "[2][3] Liquidity and consensus",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "hl": "16.4%",
+        "snippet": "...consensus current fiscal year: $44.36 today, $44.75 30 days ago, $53.06 90 days ago, change vs 90 days ago -16.4%; analysts raising/cutting in last 30 days: 1/18"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "20.7%",
+      "value": 20.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...has fallen 16.4% over 90 days, and the FY2028 estimate has fallen 20.7%  . Only 1 of 18 analysts raised or cut the...",
+      "section": "Risk Assessment",
+      "source": "[2] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.VRSK.roic.FY2025 = 20.7%"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "90",
+      "value": 90.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...on FICO Platform  . Consensus EPS for FY2027 has fallen 16.4% over 90 days, and the FY2028 estimate has fallen 20.7%...",
+      "section": "Risk Assessment",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "context_words": [
+          "consensu",
+          "days"
+        ],
+        "hl": "90",
+        "snippet": "- EPS consensus current fiscal year: $44.36 today, $44.75 30 days ago, $53.06 90 days ago, change vs 90 days ago -16.4%; analysts raising/cutting in last 30 days: 1/18"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "18",
+      "value": 18.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...over 90 days, and the FY2028 estimate has fallen 20.7%  . Only 1 of 18 analysts raised or cut the current-year estimate...",
+      "section": "Risk Assessment",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "18",
+        "snippet": "...of fiscal 2026 for a proposed settlement of the antitrust class action lawsuits, as described in Note 18 to the accompanying consolidated financial statements, and increased third-party consulting costs. The..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "30",
+      "value": 30.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...of 18 analysts raised or cut the current-year estimate in the last 30 days  . The thesis would be confirmed wrong if...",
+      "section": "Risk Assessment",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "context_words": [
+          "estimate",
+          "days",
+          "analyst"
+        ],
+        "hl": "30",
+        "snippet": "- Quarter ending 2026-09-30: EPS $11.10 vs estimate $10.71 (surprise +3.6%)"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "60%",
+      "value": 60.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...TransUnion and Equifax as the bureaus whose agreements produce 60% of FICO's revenue, so they are the closest...",
+      "section": "Competitors Analysis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "transunion",
+          "equifax"
+        ],
+        "hl": "60%",
+        "snippet": "...revenues generated from our agreements with Experian, TransUnion and Equifax collectively accounted for 60%, 51% and 45% of our total revenues, respectively. In October 2025, we announced a significant change in the..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "15.9%",
+      "value": 15.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...run to FY2025 only  .  On growth, FICO's FY2025 revenue growth was 15.9%, against 9.4% for TransUnion, 6.9% for Equifax...",
+      "section": "Competitors Analysis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "fico",
+          "revenue"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.FICO.revenue_growth.FY2025 = 15.9%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "9.4%",
+      "value": 9.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...only  .  On growth, FICO's FY2025 revenue growth was 15.9%, against 9.4% for TransUnion, 6.9% for Equifax and 6.6% for...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": null,
+        "snippet": "R&D to revenue FY2025 (computed from the statements): 9.5%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "6.9%",
+      "value": 6.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...FY2025 revenue growth was 15.9%, against 9.4% for TransUnion, 6.9% for Equifax and 6.6% for Verisk  . Gross margin...",
+      "section": "Competitors Analysis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "revenue"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.EFX.revenue_growth.FY2025 = 6.9%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "6.6%",
+      "value": 6.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...growth was 15.9%, against 9.4% for TransUnion, 6.9% for Equifax and 6.6% for Verisk  . Gross margin in FY2025 was 82.2%...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.VRSK.revenue_growth.FY2025 = 6.6%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "82.2%",
+      "value": 82.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...6.9% for Equifax and 6.6% for Verisk  . Gross margin in FY2025 was 82.2% for FICO, 59.1% for TransUnion, 56.4% for...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "fico",
+          "gross"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.FICO.gross_margin.FY2025 = 82.2%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "59.1%",
+      "value": 59.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...and 6.6% for Verisk  . Gross margin in FY2025 was 82.2% for FICO, 59.1% for TransUnion, 56.4% for Equifax and 69.9% for...",
+      "section": "Competitors Analysis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "gross"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.TRU.gross_margin.FY2025 = 59.1%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "56.4%",
+      "value": 56.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": ".... Gross margin in FY2025 was 82.2% for FICO, 59.1% for TransUnion, 56.4% for Equifax and 69.9% for Verisk  . EBITDA...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "gross"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.EFX.gross_margin.FY2025 = 56.4%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "69.9%",
+      "value": 69.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...was 82.2% for FICO, 59.1% for TransUnion, 56.4% for Equifax and 69.9% for Verisk  . EBITDA margin in FY2025 was 48.3%...",
+      "section": "Competitors Analysis",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "70) %",
+        "snippet": "...$ 822,294 $ 797,876 100 % 100 % 100 % Segment operating expenses (633,030) (574,600) (540,347) (72) % (70) % (68) % Segment operating income $ 249,621 $ 247,694 $ 257,529 28 % 30 % 32 %"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "48.3%",
+      "value": 48.3,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...for Equifax and 69.9% for Verisk  . EBITDA margin in FY2025 was 48.3% for FICO, against 32.6%, 30.2% and 54.4%  ....",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "fico",
+          "ebitda"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.FICO.ebitda_margin.FY2025 = 48.3%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "32.6%",
+      "value": 32.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...for Verisk  . EBITDA margin in FY2025 was 48.3% for FICO, against 32.6%, 30.2% and 54.4%  . FICO's ROIC in FY2025 was...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "ebitda"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.TRU.ebitda_margin.FY2025 = 32.6%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "30.2%",
+      "value": 30.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": ".... EBITDA margin in FY2025 was 48.3% for FICO, against 32.6%, 30.2% and 54.4%  . FICO's ROIC in FY2025 was 58.1%,...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "margin",
+          "ebitda"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.EFX.ebitda_margin.FY2024 = 30.3%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "54.4%",
+      "value": 54.4,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...margin in FY2025 was 48.3% for FICO, against 32.6%, 30.2% and 54.4%  . FICO's ROIC in FY2025 was 58.1%, against 6.7%...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "margin"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.VRSK.ebitda_margin.FY2025 = 54.4%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "58.1%",
+      "value": 58.1,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...FICO, against 32.6%, 30.2% and 54.4%  . FICO's ROIC in FY2025 was 58.1%, against 6.7% for TransUnion, 8.5% for Equifax...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "roic",
+          "fico"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.FICO.roic.FY2025 = 58.1%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "6.7%",
+      "value": 6.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...32.6%, 30.2% and 54.4%  . FICO's ROIC in FY2025 was 58.1%, against 6.7% for TransUnion, 8.5% for Equifax and 20.7% for...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "roic"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.TRU.roic.FY2025 = 6.7%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "8.5%",
+      "value": 8.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": ".... FICO's ROIC in FY2025 was 58.1%, against 6.7% for TransUnion, 8.5% for Equifax and 20.7% for Verisk  . The returns...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "roic"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.EFX.roic.FY2022 = 8.6%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "20.7%",
+      "value": 20.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...FY2025 was 58.1%, against 6.7% for TransUnion, 8.5% for Equifax and 20.7% for Verisk  . The returns gap is large, and it...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.VRSK.roic.FY2025 = 20.7%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "33.6%",
+      "value": 33.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...but not explained by peer multiples alone. Verisk's ROIC fell from 33.6% in FY2024 to 20.7% in FY2025  , which shows that...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "roic"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.VRSK.roic.FY2024 = 33.6%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "20.7%",
+      "value": 20.7,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...by peer multiples alone. Verisk's ROIC fell from 33.6% in FY2024 to 20.7% in FY2025  , which shows that high returns can...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "roic"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.VRSK.roic.FY2025 = 20.7%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "72.5%",
+      "value": 72.5,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...can reverse. The same test applies to FICO's ROIC, which rose to 72.5% in FY2026  .",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "roic",
+          "fico"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.FICO.roic.FY2026 = 72.5%"
+      }
+    },
+    {
+      "kind": "multiple",
+      "text": "1.13x",
+      "value": 1.13,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...the comparison is cash conversion. FICO's FY2025 FCF conversion was 1.13x, below TransUnion at 1.45x, Equifax at 1.72x and...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "conversion",
+          "fico",
+          "cashflow"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.FICO.fcf_conversion.FY2025 = 1.13x"
+      }
+    },
+    {
+      "kind": "multiple",
+      "text": "1.45x",
+      "value": 1.45,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...FICO's FY2025 FCF conversion was 1.13x, below TransUnion at 1.45x, Equifax at 1.72x and Verisk at 1.31x  . The...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "conversion",
+          "cashflow"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.TRU.fcf_conversion.FY2025 = 1.45x"
+      }
+    },
+    {
+      "kind": "multiple",
+      "text": "1.72x",
+      "value": 1.72,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...FCF conversion was 1.13x, below TransUnion at 1.45x, Equifax at 1.72x and Verisk at 1.31x  . The data do not define...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "conversion",
+          "cashflow"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.EFX.fcf_conversion.FY2025 = 1.72x"
+      }
+    },
+    {
+      "kind": "multiple",
+      "text": "1.31x",
+      "value": 1.31,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...1.13x, below TransUnion at 1.45x, Equifax at 1.72x and Verisk at 1.31x  . The data do not define FCF conversion, so the...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.VRSK.fcf_conversion.FY2025 = 1.31x"
+      }
+    },
+    {
+      "kind": "multiple",
+      "text": "40.02x",
+      "value": 40.02,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...here. The valuation gap is also large. FICO's FY2025 EV/EBITDA was 40.02x, against 13.95x for TransUnion, 16.92x for...",
+      "section": "Competitors Analysis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "fico"
+        ],
+        "hl": "40",
+        "snippet": "...through consumer reporting agencies in those countries. FICO Scores have been made available in over 40 countries and we have also developed client-specific versions of the FICO Score in over ten countries."
+      }
+    },
+    {
+      "kind": "multiple",
+      "text": "13.95x",
+      "value": 13.95,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...gap is also large. FICO's FY2025 EV/EBITDA was 40.02x, against 13.95x for TransUnion, 16.92x for Equifax and 20.16x...",
+      "section": "Competitors Analysis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "ebitda"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.TRU.ev_ebitda.FY2022 = 13.97x"
+      }
+    },
+    {
+      "kind": "multiple",
+      "text": "16.92x",
+      "value": 16.92,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...FICO's FY2025 EV/EBITDA was 40.02x, against 13.95x for TransUnion, 16.92x for Equifax and 20.16x for Verisk  . FICO's...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "ebitda"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.EFX.ev_ebitda.FY2025 = 16.92x"
+      }
+    },
+    {
+      "kind": "multiple",
+      "text": "20.16x",
+      "value": 20.16,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...was 40.02x, against 13.95x for TransUnion, 16.92x for Equifax and 20.16x for Verisk  . FICO's FY2026 EV/EBITDA is 12.96x...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": false,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.VRSK.ev_ebitda.FY2025 = 20.16x"
+      }
+    },
+    {
+      "kind": "multiple",
+      "text": "12.96x",
+      "value": 12.96,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...for Equifax and 20.16x for Verisk  . FICO's FY2026 EV/EBITDA is 12.96x  , and that figure is not comparable with the...",
+      "section": "Competitors Analysis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "fico",
+          "ebitda"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from [4] Yahoo Finance, peer metrics: peer.FICO.ev_ebitda.FY2026 = 12.96x"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$1,489.9 million",
+      "value": 1489.9,
+      "unit": "million",
+      "money_mn": 1489.9,
+      "decimals": 1,
+      "context": "...income keeps compounding. Scores segment operating income was $1,489.9 million at a 90% margin, up from 88%, on revenue of...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "1,489,862",
+        "snippet": "...2026 2025 2024 2026 to 2025 2025 to 2024 2026 to 2025 2025 to 2024 (In thousands) (In thousands) Scores $ 1,489,862 $ 1,026,243 $ 813,354 $ 463,619 $ 212,889 45 % 26 % Software 249,621 247,694 257,529 1,927 (9,835) 1 % (4) %..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$1,652.2 million",
+      "value": 1652.2,
+      "unit": "million",
+      "money_mn": 1652.2,
+      "decimals": 1,
+      "context": "...was $1,489.9 million at a 90% margin, up from 88%, on revenue of $1,652.2 million  . Group operating income rose 36.9% to $1.27...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "1,652,222",
+        "snippet": "...2026 2025 2024 2026 to 2025 2025 to 2024 2026 to 2025 2025 to 2024 (In thousands) (In thousands) Scores $ 1,652,222 $ 1,168,575 $ 919,650 $ 483,647 $ 248,925 41 % 27 % Software 882,651 822,294 797,876 60,357 24,418 7 % 3 %..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$1.27 billion",
+      "value": 1.27,
+      "unit": "billion",
+      "money_mn": 1270.0,
+      "decimals": 2,
+      "context": "...revenue of $1,652.2 million  . Group operating income rose 36.9% to $1.27 billion  . Scores segment margin at or above 88% in each...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "1,269,179",
+        "snippet": "...— (917) — % (100) % Restructuring charges 27,293 10,922 — 16,371 10,922 150 % — % Total operating expenses 1,269,179 1,066,019 983,897 203,160 82,122 19 % 8 % Operating income 1,265,694 924,850 733,629 340,844 191,221 37 % 26..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$452.6 million",
+      "value": 452.6,
+      "unit": "million",
+      "money_mn": 452.6,
+      "decimals": 1,
+      "context": "...grows faster than its legacy licences decline. Platform ARR was $452.6 million, 53% of $850.9 million software ARR; platform...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "452.6 million",
+        "snippet": "Our annual recurring revenue (“ARR”) from FICO ® Platform-based products was $452.6 million as of September 30, 2026, representing 53% of our total software ARR. For information about ARR, refer to..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$850.9 million",
+      "value": 850.9,
+      "unit": "million",
+      "money_mn": 850.9,
+      "decimals": 1,
+      "context": "...legacy licences decline. Platform ARR was $452.6 million, 53% of $850.9 million software ARR; platform dollar-based net...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "850.9 million",
+        "snippet": "• Annual Recurring Revenue for our Software segment as of September 30, 2026 was $850.9 million, a 14% increase from September 30, 2025."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$44.36",
+      "value": 44.36,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...return 8.9% is below the 11.6% WACC  . FY2027 consensus EPS above $44.36 within 90 days, and estimate revisions turning...",
+      "section": "Investment Thesis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Inserted by Python from [3] Yahoo Finance consensus, retrieved 2026-12-08: cons.eps.FY2027 = $44.36"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$44.36",
+      "value": 44.36,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...raising in the last 30 days)  . FY2027 consensus EPS stays below $44.36 after the next quarterly report, or revenue...",
+      "section": "Investment Thesis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Inserted by Python from [3] Yahoo Finance consensus, retrieved 2026-12-08: cons.eps.FY2027 = $44.36"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$1.03 billion",
+      "value": 1.03,
+      "unit": "billion",
+      "money_mn": 1030.0,
+      "decimals": 2,
+      "context": "...and the debt, so leverage stays manageable. Free cash flow was $1.03 billion against share repurchases of $3.05 billion;...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "1,026,243",
+        "snippet": "...2024 2026 to 2025 2025 to 2024 2026 to 2025 2025 to 2024 (In thousands) (In thousands) Scores $ 1,489,862 $ 1,026,243 $ 813,354 $ 463,619 $ 212,889 45 % 26 % Software 249,621 247,694 257,529 1,927 (9,835) 1 % (4) % Total..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$3.05 billion",
+      "value": 3.05,
+      "unit": "billion",
+      "money_mn": 3050.0,
+      "decimals": 2,
+      "context": "...Free cash flow was $1.03 billion against share repurchases of $3.05 billion; total debt rose to $5.28 billion and net debt...",
+      "section": "Investment Thesis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Repurchase Of Capital Stock 2026-09-30: -3,045,991,000 USD"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$5.28 billion",
+      "value": 5.28,
+      "unit": "billion",
+      "money_mn": 5280.0,
+      "decimals": 2,
+      "context": "...against share repurchases of $3.05 billion; total debt rose to $5.28 billion and net debt is $5.06 billion  . The current...",
+      "section": "Investment Thesis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Total Debt 2026-09-30: 5,277,920,000 USD"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$5.06 billion",
+      "value": 5.06,
+      "unit": "billion",
+      "money_mn": 5060.0,
+      "decimals": 2,
+      "context": "...of $3.05 billion; total debt rose to $5.28 billion and net debt is $5.06 billion  . The current ratio is 0.99x, and $337.5...",
+      "section": "Investment Thesis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": null,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "hl": null,
+        "snippet": "Net debt FY2026 (computed from the statements): 5,060 million"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$337.5 million",
+      "value": 337.5,
+      "unit": "million",
+      "money_mn": 337.5,
+      "decimals": 1,
+      "context": "...and net debt is $5.06 billion  . The current ratio is 0.99x, and $337.5 million of term loan principal falls due within twelve...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "337.5 million",
+        "snippet": "...requirements for at least the next 12 months and thereafter for the foreseeable future, including the $337.5 million principal payments due on our term loan over the next 12 months. Under our current financing arrangements,..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "90%",
+      "value": 90.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...Scores segment operating income was $1,489.9 million at a 90% margin, up from 88%, on revenue of $1,652.2...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "segment",
+          "income",
+          "revenue",
+          "operating"
+        ],
+        "hl": "90 %",
+        "snippet": "...(142,332) (106,296) (10) % (12) % (12) % Segment operating income $ 1,489,862 $ 1,026,243 $ 813,354 90 % 88 % 88 %"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "88%",
+      "value": 88.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...operating income was $1,489.9 million at a 90% margin, up from 88%, on revenue of $1,652.2 million  . Group...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "income",
+          "revenue",
+          "operating"
+        ],
+        "hl": "88 %",
+        "snippet": "...(142,332) (106,296) (10) % (12) % (12) % Segment operating income $ 1,489,862 $ 1,026,243 $ 813,354 90 % 88 % 88 %"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "36.9%",
+      "value": 36.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...88%, on revenue of $1,652.2 million  . Group operating income rose 36.9% to $1.27 billion  . Scores segment margin at or...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "income",
+          "operating"
+        ],
+        "hl": "37%",
+        "snippet": "• Operating income was $1.3 billion during fiscal 2026, a 37% increase from fiscal 2025."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "88%",
+      "value": 88.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...rose 36.9% to $1.27 billion  . Scores segment margin at or above 88% in each quarterly report through fiscal 2027,...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "scor",
+          "segment"
+        ],
+        "hl": "88%",
+        "snippet": "...expenses. Segment operating income as a percentage of segment revenue for Scores increased to 90% from 88%, primarily due to higher business-to-business scores revenue driven by both a higher unit price and an..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "88%",
+      "value": 88.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...Program takes lender volume, or the segment margin falls back below 88%, the fiscal 2025 level. Software shifts to FICO...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "88 %",
+        "snippet": "...(142,332) (106,296) (10) % (12) % (12) % Segment operating income $ 1,489,862 $ 1,026,243 $ 813,354 90 % 88 % 88 %"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "53%",
+      "value": 53.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...than its legacy licences decline. Platform ARR was $452.6 million, 53% of $850.9 million software ARR; platform...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "platform"
+        ],
+        "hl": "53 %",
+        "snippet": "...714.6 $ 739.1 $ 747.3 $ 766.0 $ 788.8 $ 815.8 $ 850.9 Percentage Platform 31 % 33 % 34 % 35 % 40 % 44 % 51 % 53 % Non-platform 69 % 67 % 66 % 65 % 60 % 56 % 49 % 47 % Total 100 % 100 % 100 % 100 % 100 % 100 % 100 % 100 %..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "156%",
+      "value": 156.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...million software ARR; platform dollar-based net retention was 156% against 82% for non-platform products  ....",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "non-platform",
+          "platform"
+        ],
+        "hl": "156 %",
+        "snippet": "...March 31, 2026 June 30, 2026 September 30, 2026 DBNRR Platform 112 % 110 % 115 % 112 % 122 % 136 % 148 % 156 % Non-platform 100 % 96 % 97 % 97 % 91 % 90 % 82 % 82 % Total 105 % 102 % 103 % 102 % 103 % 109 % 109 % 112 %..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "82%",
+      "value": 82.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...software ARR; platform dollar-based net retention was 156% against 82% for non-platform products  . Non-platform ARR...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "non-platform",
+          "platform"
+        ],
+        "hl": "82 %",
+        "snippet": "...DBNRR Platform 112 % 110 % 115 % 112 % 122 % 136 % 148 % 156 % Non-platform 100 % 96 % 97 % 97 % 91 % 90 % 82 % 82 % Total 105 % 102 % 103 % 102 % 103 % 109 % 109 % 112 %"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "18%",
+      "value": 18.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...156% against 82% for non-platform products  . Non-platform ARR fell 18% year over year  . Platform ARR growth above 30%...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "non-platform"
+        ],
+        "hl": "18 %",
+        "snippet": "...65 % 60 % 56 % 49 % 47 % Total 100 % 100 % 100 % 100 % 100 % 100 % 100 % 100 % YoY Change Platform 20 % 17 % 18 % 16 % 33 % 49 % 62 % 72 % Non-platform 1 % (3) % (2) % (2) % (8) % (8) % (17) % (18) % Total 6 % 3 % 4 % 4 %..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "30%",
+      "value": 30.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...ARR fell 18% year over year  . Platform ARR growth above 30% year over year in the next annual report, and a...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "30 %",
+        "snippet": "...% 1 % Income before income taxes 43 % 40 % 38 % Provision for income taxes 10 % 7 % 8 % Net income 33 % 33 % 30 %"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "15%",
+      "value": 15.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...narrowing of the non-platform decline. Platform ARR growth below 15%, or the Software segment margin stays at or...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "15%",
+        "snippet": "...we incurred charges of $27.3 million in employee separation costs due to the elimination of approximately 15% of positions across the Company. Cash payments for the remaining employee separation costs will be paid by..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "28%",
+      "value": 28.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...growth below 15%, or the Software segment margin stays at or below 28% through fiscal 2027. The current share price...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "context_words": [
+          "software",
+          "segment"
+        ],
+        "hl": "28%",
+        "snippet": "...operating expenses. Segment operating income as a percentage of segment revenue for Software decreased to 28% from 30%, primarily attributable to the increases in third-party data center hosting costs and a decrease in..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "9.6%",
+      "value": 9.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...so the case fails unless estimates move up. Reverse DCF implies 9.6% revenue growth a year for ten years, against...",
+      "section": "Investment Thesis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "reverse",
+          "dcf"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from Own calculation (reverse DCF) from Yahoo Finance data [2][3]: rdcf.implied_growth = 9.6%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "18.8%",
+      "value": 18.8,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...DCF implies 9.6% revenue growth a year for ten years, against 18.8% historical three-year CAGR  . Consensus growth...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "cagr",
+          "dcf"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from Own calculation (reverse DCF) from Yahoo Finance data [2][3]: rdcf.hist_cagr3 = 18.8%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "2.2%",
+      "value": 2.2,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...against 18.8% historical three-year CAGR  . Consensus growth is 2.2% for FY2027  . Implied return 8.9% is below the...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "consensu"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from [3] Yahoo Finance consensus, retrieved 2026-12-08: cons.revenue_growth.FY2027 = 2.2%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "8.9%",
+      "value": 8.9,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...CAGR  . Consensus growth is 2.2% for FY2027  . Implied return 8.9% is below the 11.6% WACC  . FY2027 consensus EPS...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": false,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "9 %",
+        "snippet": "$ 808,118 $ 740,145 $ 711,340 $ 67,973 $ 28,805 9 % 4 % Professional services 74,533 82,149 86,536 (7,616) (4,387) (9) % (5) % Total $ 882,651 $ 822,294 $..."
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "11.6%",
+      "value": 11.6,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 1,
+      "context": "...growth is 2.2% for FY2027  . Implied return 8.9% is below the 11.6% WACC  . FY2027 consensus EPS above $44.36 within...",
+      "section": "Investment Thesis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "wacc"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from Own calculation (reverse DCF) from Yahoo Finance data [2][3]: rdcf.wacc = 11.6%"
+      }
+    },
+    {
+      "kind": "pct",
+      "text": "7%",
+      "value": 7.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...the next quarterly report, or revenue growth consensus stays below 7% for FY2028  . Cash generation can fund the...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "consensu",
+          "revenue"
+        ],
+        "hl": null,
+        "snippet": "Inserted by Python from [3] Yahoo Finance consensus, retrieved 2026-12-08: cons.revenue_growth.FY2028 = 6.5%"
+      }
+    },
+    {
+      "kind": "multiple",
+      "text": "0.99x",
+      "value": 0.99,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 2,
+      "context": "...$5.28 billion and net debt is $5.06 billion  . The current ratio is 0.99x, and $337.5 million of term loan principal falls...",
+      "section": "Investment Thesis",
+      "source": "[2] Yahoo Finance",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2] Yahoo Finance",
+        "origin": null,
+        "context_words": [
+          "ratio"
+        ],
+        "hl": null,
+        "snippet": "Current ratio FY2026 (computed from the statements): 0.99x"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "90",
+      "value": 90.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...is below the 11.6% WACC  . FY2027 consensus EPS above $44.36 within 90 days, and estimate revisions turning positive...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "context_words": [
+          "consensu",
+          "days"
+        ],
+        "hl": "90",
+        "snippet": "- EPS consensus current fiscal year: $44.36 today, $44.75 30 days ago, $53.06 90 days ago, change vs 90 days ago -16.4%; analysts raising/cutting in last 30 days: 1/18"
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "18",
+      "value": 18.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...90 days, and estimate revisions turning positive (currently 1 of 18 analysts raising in the last 30 days)  . FY2027...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "context_words": [
+          "raising",
+          "days",
+          "analyst"
+        ],
+        "hl": "18",
+        "snippet": "...30 days ago, $53.06 90 days ago, change vs 90 days ago -16.4%; analysts raising/cutting in last 30 days: 1/18 - EPS consensus next fiscal year: $50.95 today, $51.40 30 days ago, $64.28 90 days ago, change vs 90 days ago..."
+      }
+    },
+    {
+      "kind": "plain",
+      "text": "30",
+      "value": 30.0,
+      "unit": "",
+      "money_mn": null,
+      "decimals": 0,
+      "context": "...turning positive (currently 1 of 18 analysts raising in the last 30 days)  . FY2027 consensus EPS stays below $44.36...",
+      "section": "Investment Thesis",
+      "source": "[1] 10-K",
+      "context_ok": true,
+      "evidence": {
+        "source": "[2][3] Liquidity and consensus",
+        "origin": null,
+        "context_words": [
+          "raising",
+          "days",
+          "analyst"
+        ],
+        "hl": "30",
+        "snippet": "...$44.75 30 days ago, $53.06 90 days ago, change vs 90 days ago -16.4%; analysts raising/cutting in last 30 days: 1/18"
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$1652.2 million",
+      "value": 1652.2,
+      "unit": "million",
+      "money_mn": 1652.2,
+      "decimals": 1,
+      "context": "Scores: $1652.2 million, prior $1168.6 million; Software: $882.7...",
+      "section": "Segment table",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "1,652,222",
+        "snippet": "...2026 2025 2024 2026 to 2025 2025 to 2024 2026 to 2025 2025 to 2024 (In thousands) (In thousands) Scores $ 1,652,222 $ 1,168,575 $ 919,650 $ 483,647 $ 248,925 41 % 27 % Software 882,651 822,294 797,876 60,357 24,418 7 % 3 %..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$1168.6 million",
+      "value": 1168.6,
+      "unit": "million",
+      "money_mn": 1168.6,
+      "decimals": 1,
+      "context": "Scores: $1652.2 million, prior $1168.6 million; Software: $882.7 million, prior $822.3 million",
+      "section": "Segment table",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "1,168,575",
+        "snippet": "...2024 2026 to 2025 2025 to 2024 2026 to 2025 2025 to 2024 (In thousands) (In thousands) Scores $ 1,652,222 $ 1,168,575 $ 919,650 $ 483,647 $ 248,925 41 % 27 % Software 882,651 822,294 797,876 60,357 24,418 7 % 3 % Total $..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$882.7 million",
+      "value": 882.7,
+      "unit": "million",
+      "money_mn": 882.7,
+      "decimals": 1,
+      "context": "Scores: $1652.2 million, prior $1168.6 million; Software: $882.7 million, prior $822.3 million",
+      "section": "Segment table",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "882,651",
+        "snippet": "...thousands) (In thousands) Scores $ 1,652,222 $ 1,168,575 $ 919,650 $ 483,647 $ 248,925 41 % 27 % Software 882,651 822,294 797,876 60,357 24,418 7 % 3 % Total $ 2,534,873 $ 1,990,869 $ 1,717,526 544,004 273,343 27 % 16 %..."
+      }
+    },
+    {
+      "kind": "money",
+      "text": "$822.3 million",
+      "value": 822.3,
+      "unit": "million",
+      "money_mn": 822.3,
+      "decimals": 1,
+      "context": "...million, prior $1168.6 million; Software: $882.7 million, prior $822.3 million",
+      "section": "Segment table",
+      "source": "[1] 10-K",
+      "context_ok": null,
+      "evidence": {
+        "source": "[1] 10-K",
+        "origin": null,
+        "hl": "822,294",
+        "snippet": "...(In thousands) Scores $ 1,652,222 $ 1,168,575 $ 919,650 $ 483,647 $ 248,925 41 % 27 % Software 882,651 822,294 797,876 60,357 24,418 7 % 3 % Total $ 2,534,873 $ 1,990,869 $ 1,717,526 544,004 273,343 27 % 16 %"
+      }
+    }
+  ],
+  "peer_tickers": [
+    "TRU",
+    "EFX",
+    "VRSK"
+  ],
+  "build_round": 2,
+  "self_correct": true,
+  "round1": {
+    "total_claims": 190,
+    "matched": 188,
+    "match_rate": 0.989,
+    "name_issues": 0
+  }
+}

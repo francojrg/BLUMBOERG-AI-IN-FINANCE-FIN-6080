@@ -1,0 +1,25 @@
+{
+ "checked": 17,
+ "ok": 16,
+ "issues": [
+  {
+   "text": "€4.39 billion",
+   "section": "Investment Thesis",
+   "metric": "Total debt",
+   "found": "FY2025",
+   "expected": "FY2024",
+   "note": "Total debt: €4.39 billion is the FY2025 figure in the statements, but the sentence refers to the prior year (FY2024: 4,688 million). Check the period.",
+   "context": "plus dividends for a full year, or a rise in total debt from €4.39 billion",
+   "claim_context": "...plus dividends for a full year, or a rise in total debt from €4.39 billion."
+  }
+ ],
+ "ticker": "ASML",
+ "fyear": "2025",
+ "labels": [
+  "FY2025",
+  "FY2024",
+  "FY2023",
+  "FY2022"
+ ],
+ "created": "2026-12-08T21:23:42"
+}

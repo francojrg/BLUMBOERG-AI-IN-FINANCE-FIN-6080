@@ -102,5 +102,57 @@
         "current_status": "weakened"
       }
     ]
+  },
+  {
+    "date": "2026-12-08",
+    "fyear": "2025",
+    "quarters": [
+      "Q1 FY2026",
+      "Q2 FY2026",
+      "Q3 FY2026"
+    ],
+    "report": "../reports/ASML_earnings_multi_claude-haiku-5.5\\ASML_multi_quarter_update.pdf",
+    "theses": [
+      {
+        "thesis": "T1: Operating margin stays above 30% through 2026 because EUV and service mix offset lower unit volumes.",
+        "signpost": "Reported gross margin at or above the 51% floor of the 2026 guidance range in each quarter of 2026 [1].",
+        "statuses": {
+          "Q1 FY2026": "strengthened",
+          "Q2 FY2026": "intact",
+          "Q3 FY2026": "strengthened"
+        },
+        "current_status": "strengthened"
+      },
+      {
+        "thesis": "T2: Consensus FY2026 revenue of €44.4 billion is too high, so the company's own guidance of €34–39 billion is the better guide.",
+        "signpost": "FY2026 reported net sales within or below the €34–39 billion range, confirmed in the FY2026 annual report [1].",
+        "statuses": {
+          "Q1 FY2026": "weakened",
+          "Q2 FY2026": "intact",
+          "Q3 FY2026": "broken"
+        },
+        "current_status": "broken"
+      },
+      {
+        "thesis": "T3: Customer concentration rises rather than falls, so revenue stays lumpy and tied to a few buyers.",
+        "signpost": "Top-two customer share in the FY2026 annual report, and system unit shipments in 2026 against 327 in 2025 [1].",
+        "statuses": {
+          "Q1 FY2026": "intact",
+          "Q2 FY2026": "intact",
+          "Q3 FY2026": "intact"
+        },
+        "current_status": "intact"
+      },
+      {
+        "thesis": "T4: Shareholder returns stay covered by free cash flow, so the buyback programme does not need new debt.",
+        "signpost": "Free cash flow at or above buybacks plus dividends in FY2026, with the €12 billion buyback programme through 2028 [1].",
+        "statuses": {
+          "Q1 FY2026": "weakened",
+          "Q2 FY2026": "weakened",
+          "Q3 FY2026": "intact"
+        },
+        "current_status": "intact"
+      }
+    ]
   }
 ]

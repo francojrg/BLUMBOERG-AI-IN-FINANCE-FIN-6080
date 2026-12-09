@@ -360,8 +360,18 @@ def _paragraphs(text, style):
 # bekommt jede Zahl, die in keiner Quelle gefunden wurde, einen roten Stern (apply_unverified). So sieht man beim
 # Lesen, welche Zahl das Modell selbst gerechnet hat oder die nicht geprueft werden konnte.
 UNVERIFIED_MARK = "<font color='#B03A2E'><b>*</b></font>"
-UNVERIFIED_NOTE = ("<font color='#B03A2E'><b>*</b></font> in the text: number not found in the sources, i.e. calculated by "
-                   "the language model or not verified.")
+UNVERIFIED_NOTE = ("Stars in the text: <font color='#B03A2E'><b>*</b></font> number not found in the sources (or its "
+                   "calculation is wrong); <font color='#B9770E'><b>*</b></font> number found in the sources, but in a "
+                   "different context; <font color='#D9822B'><b>*</b><super><font size='6'>C1</font></super></font> calculated "
+                   "by the model from sourced figures; the formula and Python's recalculation are in the table "
+                   "\"Figures calculated by the model\" (row C1, C2, ...).")
+CONTEXT_MARK = "<font color='#B9770E'><b>*</b></font>"
+
+
+def _calc_mark(n, ok):
+    """Stern fuer eine Rechnung des Modells; die Formel selbst steht im Anhang (Zeile C<n>)."""
+    col = "#D9822B" if ok else "#B03A2E"
+    return f"<font color='{col}'><b>*</b>" + (f"<super><font size='6'>C{n}</font></super>" if n else "") + "</font>"
 _MARKABLE = []
 
 
@@ -406,19 +416,49 @@ def _unverified_spots(raw, unmatched):
 
 
 def apply_unverified(fc):
-    """Nach dem Faktencheck und vor doc.build aufrufen. Rueckgabe: Zahl der gekennzeichneten Stellen."""
+    """Nach dem Faktencheck und vor doc.build aufrufen. Rueckgabe: Zahl der gekennzeichneten Stellen.
+    Rot: nicht gefunden. Gelb: gefunden, aber in anderem Kontext. Orange mit C<n>: Rechnung des Modells; die Formel
+    "(derived: ...)" wird aus dem Fliesstext genommen und steht nur noch im Anhang (der Faktencheck hat sie vorher
+    gelesen und nachgerechnet)."""
     import html as _html
-    um = [(str(c.get("text") or ""), str(c.get("context") or "")) for c in ((fc or {}).get("unmatched") or [])]
+    from .fact_check import _DERIVED
+    fc = fc or {}
+    um = [(str(c.get("text") or ""), str(c.get("context") or "")) for c in (fc.get("unmatched") or [])]
+    cx = [(str(c.get("text") or ""), str(c.get("context") or "")) for c in (fc.get("number_only") or [])]
+    ders, used_d = list(fc.get("derivations") or [])[:40], set()
+
+    def d_index(formula):
+        for i, d in enumerate(ders):
+            if i not in used_d and d.get("formula") == formula[:200]:
+                used_d.add(i)
+                return i
+        return None
     n = 0
     for p, raw, style, prefix, wrap, kw in list(_MARKABLE):
-        spots = _unverified_spots(raw, um) if um else []
-        if not spots:
+        ev = []                                       # (Anfang, Ende, Ersatz-Markup)
+        for m in _DERIVED.finditer(raw):
+            a = m.start()
+            while a > 0 and raw[a - 1] == " ":
+                a -= 1
+            i = d_index(" ".join(m.group(1).split()))
+            ok = i is not None and ders[i].get("ok") is True and ders[i].get("inputs_found") is not False
+            ev.append((a, m.end(), _calc_mark(i + 1 if i is not None else 0, ok)))
+        calc = [(a, b) for a, b, _ in ev]
+        free = lambda e: not any(a - 3 <= e <= b for a, b in calc)       # noqa: E731  Zahl direkt vor einer Formel
+        for spots, mark in ((_unverified_spots(raw, um) if um else [], UNVERIFIED_MARK),
+                            (_unverified_spots(raw, cx) if cx else [], CONTEXT_MARK)):
+            ev += [(e, e, mark) for j, e in spots if free(e) and all(x[1] <= e - 1 or x[0] >= e for x in ev)]
+        if not ev:
             continue
+        ev.sort(key=lambda x: (x[0], x[1]))
         parts, last = [], 0
-        for j, e in spots:
-            parts += [_html.escape(raw[last:e], quote=False), UNVERIFIED_MARK]
-            last = e
+        for a, b, mark in ev:
+            if a < last:
+                continue
+            parts += [_html.escape(raw[last:a], quote=False), mark]
+            last = b
         parts.append(_html.escape(raw[last:], quote=False))
+        spots = ev
         try:
             p.__init__(prefix + wrap[0] + "".join(parts) + wrap[1], style, **kw)
             n += len(spots)
@@ -430,7 +470,8 @@ def apply_unverified(fc):
 
 def unverified_note(fc, style):
     """Erklaerzeile fuer den Faktencheck-Anhang (leer, wenn alle Zahlen belegt sind)."""
-    return [Paragraph(UNVERIFIED_NOTE, style)] if (fc or {}).get("unmatched") else []
+    fc = fc or {}
+    return [Paragraph(UNVERIFIED_NOTE, style)] if (fc.get("unmatched") or fc.get("number_only") or fc.get("derivations")) else []
 
 
 def _annual_form(ticker_symbol, filing_date):
@@ -518,6 +559,7 @@ def _fcf_margin(df):
         return "n/a"
 
 
+APPENDIX_HOOKS = []  # Funktionen (pdf_path, styles, usable, heading) -> Flowables, z. B. Herkunftsliste der Platzhalter
 TEXT_FILTERS = []    # Funktionen (ticker, Textargumente) -> Textargumente oder str (Ablehnung), z. B. lib/placeholders.py
 EXTRA_SOURCES = []   # Funktionen ticker -> [(Wert, Notiz)]: weitere Werte fuer Quelle [2], z. B. in Python gerechnete Kennzahlen
 
@@ -603,15 +645,16 @@ def derivation_flowables(fc, cell, small, line, usable, title_style):
         return []
     lab = {True: "<font color='#2D8A4E'><b>correct</b></font>", False: "<font color='#B03A2E'><b>wrong</b></font>",
            None: "<font color='#5A6472'>not readable</font>"}
-    rows = [[Paragraph(f"<font color='white'><b>{h}</b></font>", cell) for h in ("Figure", "Formula in the text", "Inputs in sources", "Recalculated")]]
-    for d in ds[:40]:
+    rows = [[Paragraph(f"<font color='white'><b>{h}</b></font>", cell) for h in ("", "Figure", "Formula (moved out of the text)", "Inputs in sources", "Recalculated")]]
+    for k, d in enumerate(ds[:40], start=1):
         inp = {True: "yes", False: "<font color='#B03A2E'>no</font>", None: "-"}[d.get("inputs_found")]
-        rows.append([Paragraph(escape(str(d.get("claim") or "-")), cell), Paragraph(escape(d.get("formula") or ""), cell),
+        rows.append([Paragraph(f"C{k}", cell), Paragraph(escape(str(d.get("claim") or "-")), cell), Paragraph(escape(d.get("formula") or ""), cell),
                      Paragraph(inp, cell), Paragraph(lab[d.get("ok")] + (f" ({escape(d['note'])})" if d.get("note") else ""), cell)])
-    t = Table(rows, colWidths=[usable * 0.13, usable * 0.47, usable * 0.13, usable * 0.27], repeatRows=1)
+    t = Table(rows, colWidths=[usable * 0.06, usable * 0.12, usable * 0.43, usable * 0.13, usable * 0.26], repeatRows=1)
     t.setStyle(TableStyle(line.getCommands() + [("VALIGN", (0, 0), (-1, -1), "TOP")]))
     return [Spacer(1, 8), Paragraph("Figures calculated by the model (recalculated by Python)", title_style), t,
-            Paragraph("The language model marks its own calculations as (derived: input / input). Python reads the formula, "
+            Paragraph("The language model marks its own calculations as (derived: input / input). In the text only an orange "
+                      "star with the row number remains; the formula is listed here. Python reads the formula, "
                       "recalculates it and checks the inputs against the sources. A correct formula with sourced inputs counts "
                       "as supported; a wrong one counts as not found.", small)]
 
@@ -1466,6 +1509,11 @@ def _build_report_v4(ticker_symbol, pdf_path, summary, sections, share_img, val_
     save_json(fc, base_ + "_factcheck.json")
     apply_unverified(fc)                                # nicht belegte Zahlen im Text mit Stern kennzeichnen
     content += _factcheck_flowables(fc, n_tenk, (h2, body, small, cell, cell_r, line), usable, heading)
+    for _hk in APPENDIX_HOOKS:
+        try:
+            content += _hk(pdf_path, (h2, body, small, cell, cell_r, line), usable, heading)
+        except Exception as _e:
+            print(f"Appendix hook skipped: {_e}")
 
     gen_date = date.today().strftime("%d %B %Y")
 

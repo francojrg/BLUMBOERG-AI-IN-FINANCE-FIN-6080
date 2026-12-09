@@ -1,0 +1,7 @@
+**Revenue.** Revenue reached {{revenue.FY2025}}, up {{revenue.growth.FY2025}}, after {{revenue.growth.FY2024}} growth in 2024 [2]. Service and field option sales rose 26.2%, faster than system sales at 12.4%.
+
+**Costs.** Cost of revenue rose {{cost_of_revenue.growth.FY2025}}, slower than revenue, lifting gross margin to {{gross_margin.FY2025}} from {{gross_margin.FY2024}} [2].
+
+**Profitability.** Operating margin reached {{operating_margin.FY2025}} (2024: {{operating_margin.FY2024}}) and net margin {{net_margin.FY2025}} (2024: {{net_margin.FY2024}}) [2]. Operating income fell 0.2% in 2024 before rising {{operating_income.growth.FY2025}} in 2025 [2].
+
+**EPS.** Basic EPS rose to €24.73 from €19.25, up 28.5% (derived: 24.73 / 19.25 - 1), as net income grew 26.9% and weighted average shares fell from 393.3 million to 388.5 million. Peer benchmarks are not in the provided resources.

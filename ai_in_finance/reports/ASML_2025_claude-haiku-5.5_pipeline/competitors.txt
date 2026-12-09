@@ -1,0 +1,372 @@
+Company names (use exactly these names): ASML = ASML Holding N.V.; AMAT = Applied Materials, Inc.; LRCX = Lam Research Corporation; KLAC = KLA Corporation
+
+
+Revenue:
+ASML: 2022    21173
+2023    27558
+2024    28263
+2025    32667
+Name: Revenue, dtype: object
+AMAT: 2022    25785
+2023    26517
+2024    27176
+2025    28368
+Name: Revenue, dtype: object
+LRCX: 2023    17429
+2024    14905
+2025    18436
+2026    23233
+Name: Revenue, dtype: object
+KLAC: 2023    10496
+2024     9812
+2025    12156
+2026    13579
+Name: Revenue, dtype: object
+
+
+Revenue Growth:
+ASML: 2022      n/a
+2023    30.2%
+2024     2.6%
+2025    15.6%
+Name: Revenue Growth, dtype: object
+AMAT: 2022     n/a
+2023    2.8%
+2024    2.5%
+2025    4.4%
+Name: Revenue Growth, dtype: object
+LRCX: 2023       n/a
+2024    -14.5%
+2025     23.7%
+2026     26.0%
+Name: Revenue Growth, dtype: object
+KLAC: 2023      n/a
+2024    -6.5%
+2025    23.9%
+2026    11.7%
+Name: Revenue Growth, dtype: object
+
+
+Gross Profit:
+ASML: 2022    10700
+2023    14136
+2024    14492
+2025    17258
+Name: Gross Profit, dtype: object
+AMAT: 2022    11993
+2023    12384
+2024    12897
+2025    13808
+Name: Gross Profit, dtype: object
+LRCX: 2023     7777
+2024     7053
+2025     8979
+2026    11725
+Name: Gross Profit, dtype: object
+KLAC: 2023    6278
+2024    5884
+2025    7404
+2026    8324
+Name: Gross Profit, dtype: object
+
+
+Gross Margin:
+ASML: 2022    50.5%
+2023    51.3%
+2024    51.3%
+2025    52.8%
+Name: Gross Margin, dtype: object
+AMAT: 2022    46.5%
+2023    46.7%
+2024    47.5%
+2025    48.7%
+Name: Gross Margin, dtype: object
+LRCX: 2023    44.6%
+2024    47.3%
+2025    48.7%
+2026    50.5%
+Name: Gross Margin, dtype: object
+KLAC: 2023    59.8%
+2024    60.0%
+2025    60.9%
+2026    61.3%
+Name: Gross Margin, dtype: object
+
+
+EBITDA:
+ASML: 2022     7100
+2023     9976
+2024    10124
+2025    12550
+Name: EBITDA, dtype: object
+AMAT: 2022     8267
+2023     8469
+2024     8791
+2025    10156
+Name: EBITDA, dtype: object
+LRCX: 2023    5687
+2024    4928
+2025    6549
+2026    8891
+Name: EBITDA, dtype: object
+KLAC: 2023    4516
+2024    4185
+2025    5583
+2026    6268
+Name: EBITDA, dtype: object
+
+
+EBITDA Margin:
+ASML: 2022    33.5%
+2023    36.2%
+2024    35.8%
+2025    38.4%
+Name: EBITDA Margin, dtype: object
+AMAT: 2022    32.1%
+2023    31.9%
+2024    32.3%
+2025    35.8%
+Name: EBITDA Margin, dtype: object
+LRCX: 2023    32.6%
+2024    33.1%
+2025    35.5%
+2026    38.3%
+Name: EBITDA Margin, dtype: object
+KLAC: 2023    43.0%
+2024    42.7%
+2025    45.9%
+2026    46.2%
+Name: EBITDA Margin, dtype: object
+
+
+FCF:
+ASML: 2022     7168
+2023     3247
+2024     9083
+2025    11027
+Name: FCF, dtype: object
+AMAT: 2022    4612
+2023    7594
+2024    7487
+2025    5698
+Name: FCF, dtype: object
+LRCX: 2023    4677
+2024    4256
+2025    5414
+2026    4891
+Name: FCF, dtype: object
+KLAC: 2023    3328
+2024    3031
+2025    3747
+2026    3767
+Name: FCF, dtype: object
+
+
+FCF Conversion:
+ASML: 2022    1.27
+2023    0.41
+2024     1.2
+2025    1.15
+Name: FCF Conversion, dtype: object
+AMAT: 2022    0.71
+2023    1.11
+2024    1.04
+2025    0.81
+Name: FCF Conversion, dtype: object
+LRCX: 2023    1.04
+2024    1.11
+2025    1.01
+2026    0.67
+Name: FCF Conversion, dtype: object
+KLAC: 2023    0.98
+2024     1.1
+2025    0.92
+2026    0.78
+Name: FCF Conversion, dtype: object
+
+
+ROIC:
+ASML: 2022    42.4%
+2023    43.0%
+2024    32.3%
+2025    39.5%
+Name: ROIC, dtype: object
+AMAT: 2022    38.1%
+2023    32.3%
+2024    29.3%
+2025    26.7%
+Name: ROIC, dtype: object
+LRCX: 2023    35.5%
+2024    29.5%
+2025    38.5%
+2026    45.7%
+Name: ROIC, dtype: object
+KLAC: 2023    41.5%
+2024    30.3%
+2025    40.9%
+2026    41.5%
+Name: ROIC, dtype: object
+
+
+EV/EBITDA:
+ASML: 2022    28.06
+2023    26.73
+2024    25.08
+2025    27.29
+Name: EV/EBITDA, dtype: object
+AMAT: 2022     9.48
+2023     13.0
+2024    16.73
+2025    18.18
+Name: EV/EBITDA, dtype: object
+LRCX: 2023    15.01
+2024     28.0
+2025    18.57
+2026    60.78
+Name: EV/EBITDA, dtype: object
+KLAC: 2023     15.6
+2024    27.64
+2025     21.9
+2026    63.63
+Name: EV/EBITDA, dtype: object
+
+
+EV/Sales:
+ASML: 2022     9.41
+2023     9.68
+2024     8.98
+2025    10.48
+Name: EV/Sales, dtype: object
+AMAT: 2022    3.04
+2023    4.15
+2024    5.41
+2025    6.51
+Name: EV/Sales, dtype: object
+LRCX: 2023      4.9
+2024     9.26
+2025      6.6
+2026    23.26
+Name: EV/Sales, dtype: object
+KLAC: 2023     6.71
+2024    11.79
+2025    10.06
+2026    29.37
+Name: EV/Sales, dtype: object
+
+
+PE Ratio:
+ASML: 2022    35.96
+2023    34.32
+2024    34.59
+2025    36.53
+Name: PE Ratio, dtype: object
+AMAT: 2022    n/m
+2023    n/m
+2024    n/m
+2025    n/m
+Name: PE Ratio, dtype: object
+LRCX: 2023    n/m
+2024    n/m
+2025    n/m
+2026    n/m
+Name: PE Ratio, dtype: object
+KLAC: 2023    n/m
+2024    n/m
+2025    n/m
+2026    n/m
+Name: PE Ratio, dtype: object
+
+
+PB Ratio:
+ASML: 2022    22.95
+2023     20.0
+2024    14.18
+2025     17.9
+Name: PB Ratio, dtype: object
+AMAT: 2022    6.11
+2023    6.74
+2024    7.82
+2025    9.05
+Name: PB Ratio, dtype: object
+LRCX: 2023    10.44
+2024    16.26
+2025    12.52
+2026    43.48
+Name: PB Ratio, dtype: object
+KLAC: 2023    22.72
+2024     32.9
+2025     25.2
+2026     62.1
+Name: PB Ratio, dtype: object
+
+
+Resource: Financial metrics for ASML and ['AMAT', 'LRCX', 'KLAC'].
+
+Instruction: 
+Analyze the financial metrics for {company}/ticker_symbol and its competitors: {competitors} across multiple fiscal years (the year labels in the data are the fiscal years; note that fiscal year ends can differ between companies). Focus on the following metrics: EBITDA Margin, EV/EBITDA, FCF Conversion, Gross Margin, ROIC, Revenue, and Revenue Growth. 
+For each year: Year-over-Year Trends: Identify and discuss the trends for each metric from the earliest to the latest fiscal year for {company}, using the fiscal year labels exactly as given in the data. Highlight any significant improvements, declines, or stability in these metrics over time.
+Competitor Comparison: For each year, compare {company} against its {competitors} for each metric. Evaluate how {company} performs relative to its {competitors}, noting where it outperforms or lags behind.
+Metric-Specific Insights:
+
+EBITDA Margin: Discuss the profitability of {company} compared to its {competitors}, particularly in the most recent year.
+EV/EBITDA: Provide insights on the valuation and whether {company} is over or undervalued compared to its {competitors} in each year.
+FCF Conversion: Evaluate the cash flow efficiency of {company} relative to its {competitors} over time.
+Gross Margin: Analyze the cost efficiency and profitability in each year.
+ROIC: Discuss the return on invested capital and what it suggests about the company's efficiency in generating returns from its investments, especially focusing on recent trends.
+Revenue and Revenue Growth: Provide a comprehensive view of {company}’s revenue performance and growth trajectory, noting any significant changes or patterns.
+Conclusion: Summarize the overall financial health of {company} based on these metrics. Discuss how {company}’s performance over these years and across these metrics might justify or contradict its current market valuation (as reflected in the EV/EBITDA ratio).
+Avoid using any bullet points.
+
+
+FIGURE IDS for the peer comparison of ASML (Yahoo Finance peer metrics, source [4]; amounts in millions of each company's reporting currency).
+For every figure in this table, do NOT write the number. Write its id with the fiscal year in double curly brackets, for example {{peer.ASML.revenue.FY2022}}, and cite it as [4]. Python inserts the figure with currency and unit, so put no currency symbol, unit, x or % sign next to a placeholder. revenue_vs_ASML is the company's revenue as a multiple of ASML's revenue in the same fiscal year: use it instead of computing the ratio yourself. Figures that are not in this table are written as digits.
+id                        values by fiscal year (append .FYyyyy to the id)   meaning
+peer.ASML.revenue         FY2022=21,173  FY2023=27,558  FY2024=28,263  FY2025=32,667   ASML Holding N.V.: Revenue
+peer.ASML.revenue_growth  FY2023=30.2%  FY2024=2.6%  FY2025=15.6%   ASML Holding N.V.: Revenue Growth
+peer.ASML.gross_profit    FY2022=10,700  FY2023=14,136  FY2024=14,492  FY2025=17,258   ASML Holding N.V.: Gross Profit
+peer.ASML.gross_margin    FY2022=50.5%  FY2023=51.3%  FY2024=51.3%  FY2025=52.8%   ASML Holding N.V.: Gross Margin
+peer.ASML.ebitda          FY2022=7,100  FY2023=9,976  FY2024=10,124  FY2025=12,550   ASML Holding N.V.: EBITDA
+peer.ASML.ebitda_margin   FY2022=33.5%  FY2023=36.2%  FY2024=35.8%  FY2025=38.4%   ASML Holding N.V.: EBITDA Margin
+peer.ASML.fcf             FY2022=7,168  FY2023=3,247  FY2024=9,083  FY2025=11,027   ASML Holding N.V.: FCF
+peer.ASML.fcf_conversion  FY2022=1.27x  FY2023=0.41x  FY2024=1.20x  FY2025=1.15x   ASML Holding N.V.: FCF Conversion
+peer.ASML.roic            FY2022=42.4%  FY2023=43.0%  FY2024=32.3%  FY2025=39.5%   ASML Holding N.V.: ROIC
+peer.ASML.ev_ebitda       FY2022=28.06x  FY2023=26.73x  FY2024=25.08x  FY2025=27.29x   ASML Holding N.V.: EV/EBITDA
+peer.ASML.ev_sales        FY2022=9.41x  FY2023=9.68x  FY2024=8.98x  FY2025=10.48x   ASML Holding N.V.: EV/Sales
+peer.ASML.pe              FY2022=35.96x  FY2023=34.32x  FY2024=34.59x  FY2025=36.53x   ASML Holding N.V.: PE Ratio
+peer.ASML.pb              FY2022=22.95x  FY2023=20.00x  FY2024=14.18x  FY2025=17.90x   ASML Holding N.V.: PB Ratio
+peer.AMAT.revenue         FY2022=25,785  FY2023=26,517  FY2024=27,176  FY2025=28,368   Applied Materials, Inc.: Revenue
+peer.AMAT.revenue_growth  FY2023=2.8%  FY2024=2.5%  FY2025=4.4%   Applied Materials, Inc.: Revenue Growth
+peer.AMAT.gross_profit    FY2022=11,993  FY2023=12,384  FY2024=12,897  FY2025=13,808   Applied Materials, Inc.: Gross Profit
+peer.AMAT.gross_margin    FY2022=46.5%  FY2023=46.7%  FY2024=47.5%  FY2025=48.7%   Applied Materials, Inc.: Gross Margin
+peer.AMAT.ebitda          FY2022=8,267  FY2023=8,469  FY2024=8,791  FY2025=10,156   Applied Materials, Inc.: EBITDA
+peer.AMAT.ebitda_margin   FY2022=32.1%  FY2023=31.9%  FY2024=32.3%  FY2025=35.8%   Applied Materials, Inc.: EBITDA Margin
+peer.AMAT.fcf             FY2022=4,612  FY2023=7,594  FY2024=7,487  FY2025=5,698   Applied Materials, Inc.: FCF
+peer.AMAT.fcf_conversion  FY2022=0.71x  FY2023=1.11x  FY2024=1.04x  FY2025=0.81x   Applied Materials, Inc.: FCF Conversion
+peer.AMAT.roic            FY2022=38.1%  FY2023=32.3%  FY2024=29.3%  FY2025=26.7%   Applied Materials, Inc.: ROIC
+peer.AMAT.ev_ebitda       FY2022=9.48x  FY2023=13.00x  FY2024=16.73x  FY2025=18.18x   Applied Materials, Inc.: EV/EBITDA
+peer.AMAT.ev_sales        FY2022=3.04x  FY2023=4.15x  FY2024=5.41x  FY2025=6.51x   Applied Materials, Inc.: EV/Sales
+peer.AMAT.pb              FY2022=6.11x  FY2023=6.74x  FY2024=7.82x  FY2025=9.05x   Applied Materials, Inc.: PB Ratio
+peer.LRCX.revenue         FY2023=17,429  FY2024=14,905  FY2025=18,436  FY2026=23,233   Lam Research Corporation: Revenue
+peer.LRCX.revenue_growth  FY2024=-14.5%  FY2025=23.7%  FY2026=26.0%   Lam Research Corporation: Revenue Growth
+peer.LRCX.gross_profit    FY2023=7,777  FY2024=7,053  FY2025=8,979  FY2026=11,725   Lam Research Corporation: Gross Profit
+peer.LRCX.gross_margin    FY2023=44.6%  FY2024=47.3%  FY2025=48.7%  FY2026=50.5%   Lam Research Corporation: Gross Margin
+peer.LRCX.ebitda          FY2023=5,687  FY2024=4,928  FY2025=6,549  FY2026=8,891   Lam Research Corporation: EBITDA
+peer.LRCX.ebitda_margin   FY2023=32.6%  FY2024=33.1%  FY2025=35.5%  FY2026=38.3%   Lam Research Corporation: EBITDA Margin
+peer.LRCX.fcf             FY2023=4,677  FY2024=4,256  FY2025=5,414  FY2026=4,891   Lam Research Corporation: FCF
+peer.LRCX.fcf_conversion  FY2023=1.04x  FY2024=1.11x  FY2025=1.01x  FY2026=0.67x   Lam Research Corporation: FCF Conversion
+peer.LRCX.roic            FY2023=35.5%  FY2024=29.5%  FY2025=38.5%  FY2026=45.7%   Lam Research Corporation: ROIC
+peer.LRCX.ev_ebitda       FY2023=15.01x  FY2024=28.00x  FY2025=18.57x  FY2026=60.78x   Lam Research Corporation: EV/EBITDA
+peer.LRCX.ev_sales        FY2023=4.90x  FY2024=9.26x  FY2025=6.60x  FY2026=23.26x   Lam Research Corporation: EV/Sales
+peer.LRCX.pb              FY2023=10.44x  FY2024=16.26x  FY2025=12.52x  FY2026=43.48x   Lam Research Corporation: PB Ratio
+peer.KLAC.revenue         FY2023=10,496  FY2024=9,812  FY2025=12,156  FY2026=13,579   KLA Corporation: Revenue
+peer.KLAC.revenue_growth  FY2024=-6.5%  FY2025=23.9%  FY2026=11.7%   KLA Corporation: Revenue Growth
+peer.KLAC.gross_profit    FY2023=6,278  FY2024=5,884  FY2025=7,404  FY2026=8,324   KLA Corporation: Gross Profit
+peer.KLAC.gross_margin    FY2023=59.8%  FY2024=60.0%  FY2025=60.9%  FY2026=61.3%   KLA Corporation: Gross Margin
+peer.KLAC.ebitda          FY2023=4,516  FY2024=4,185  FY2025=5,583  FY2026=6,268   KLA Corporation: EBITDA
+peer.KLAC.ebitda_margin   FY2023=43.0%  FY2024=42.7%  FY2025=45.9%  FY2026=46.2%   KLA Corporation: EBITDA Margin
+peer.KLAC.fcf             FY2023=3,328  FY2024=3,031  FY2025=3,747  FY2026=3,767   KLA Corporation: FCF
+peer.KLAC.fcf_conversion  FY2023=0.98x  FY2024=1.10x  FY2025=0.92x  FY2026=0.78x   KLA Corporation: FCF Conversion
+peer.KLAC.roic            FY2023=41.5%  FY2024=30.3%  FY2025=40.9%  FY2026=41.5%   KLA Corporation: ROIC
+peer.KLAC.ev_ebitda       FY2023=15.60x  FY2024=27.64x  FY2025=21.90x  FY2026=63.63x   KLA Corporation: EV/EBITDA
+peer.KLAC.ev_sales        FY2023=6.71x  FY2024=11.79x  FY2025=10.06x  FY2026=29.37x   KLA Corporation: EV/Sales
+peer.KLAC.pb              FY2023=22.72x  FY2024=32.90x  FY2025=25.20x  FY2026=62.10x   KLA Corporation: PB Ratio

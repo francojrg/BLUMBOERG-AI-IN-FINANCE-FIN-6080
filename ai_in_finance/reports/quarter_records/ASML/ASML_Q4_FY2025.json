@@ -5,42 +5,96 @@
  "release_date": "2026-01-28",
  "fyear": "2025",
  "book_fy": "2025",
- "created": "2026-12-04T00:01",
+ "created": "2026-12-08T21:24",
  "model": "anthropic/claude-haiku-5.5",
- "cost": 0.0026691,
- "headline": "Q4 2025: record €9.7bn sales, 52.2% gross margin and €13.2bn bookings support 2026 growth outlook.",
- "summary": "Q4 FY2025 total net sales were 9,718.1 (€m), gross margin 52.2% and net income 2,840 (€m). Net bookings were a record 13,158 (Q3: 5,399) and backlog reached 38,797. FY2025 net sales of 32,667 were up 15.6% on FY2024's 28,263 (derived). No year-ago quarterly revenue was disclosed, so quarterly y/y growth is not computed. The 112.6% free cash flow margin comes from Yahoo computed metrics, not the release, and is unusually high; I have not verified it. 2026 guidance of €34–39bn implies 4% to 19% growth (derived).",
- "guidance": "New 2026 guidance: total net sales €34–39bn and gross margin 51–53%. Q1 2026 guidance: net sales €8.2–8.9bn, gross margin 51–53%, R&D ~€1.2bn and SG&A ~€0.3bn.",
+ "cost": 0.005290899999999999,
+ "headline": "ASML Q4 2025: gross margin 52.2 in line with guidance; record bookings support intact margins but test the revenue guide ceiling",
+ "summary": "Q4 2025 net sales were 9718.1 million euros with gross margin 52.2 and net income 2840 million. Net bookings hit a record 13158 million and backlog reached 38797 million. Operating margin 35.3 and FCF margin 112.6 are Yahoo-derived, not company-reported. Q4 revenue growth cannot be computed because no year-ago Q4 figure is given. FY2025 net sales of 32667 million grew 15.6 percent (derived: 32667/28263 minus 1). The thesis book cites 327 system units for 2025, but the release reports 300 new lithography systems sold in FY2025.",
+ "guidance": "New Q1 2026 guidance: net sales 8.2 to 8.9 billion euros and gross margin 51 to 53 percent. FY2026 guidance of 34 to 39 billion euros net sales and 51 to 53 percent gross margin was issued in this release.",
  "narrative": [
-  "Customers have a notably more positive medium-term view, driven by more robust expectations for sustained AI-related demand.",
-  "2026 is expected to be another growth year, led by a significant increase in EUV sales and growth in installed base business.",
-  "Record order intake and a step-up in customer medium-term capacity plans support the outlook.",
-  "A new buyback of up to €12bn runs to end-2028, and the dividend for 2025 rises 17% to €7.50 per share."
+  "Management expects 2026 to be another growth year, driven by a significant increase in EUV sales and growth in installed base sales.",
+  "Customers have shared a more positive medium-term view, based mainly on expected sustainability of AI-related demand.",
+  "Q4 revenue included the revenue recognized for two High NA systems, which underlines the lumpiness of system sales.",
+  "A new buyback of up to 12 billion euros runs to December 31 2028, and the final dividend for 2025 is proposed at 2.70 per share.",
+  "Engineering and innovation focus is being strengthened through streamlining of the Technology and IT organizations."
  ],
  "risks": [
-  "Q1 2026 guidance of €8.2–8.9bn is a sequential decline from Q4's €9.7bn, which included revenue for two High NA systems.",
-  "FY2025 new lithography system units fell to 300 from 380 in 2024, even as net sales rose."
+  "Revenue concentration in a few large system orders, including High NA, could make quarterly revenue lumpy and miss guidance.",
+  "Record bookings depend on the sustainability of AI-related demand, which the forward-looking statements flag as uncertain.",
+  "Export controls and trade restrictions could delay shipments of ordered systems."
  ],
  "theses": [
   {
    "id": "T1",
    "status": "strengthened",
-   "evidence": "Q4 net bookings were 13,158 (Q3: 5,399) and backlog rose to 38,797 from 35,938 (Q3). The 2026 guide of €34–39bn is 4% to 19% above FY2025's 32,667 (derived), with midpoint growth of about 11.7% (derived), so the 15% milestone is not yet confirmed."
+   "evidence": "Q4 gross margin of 52.2 is above the 51 floor of the 2026 guidance range, and operating margin of 35.3 (Yahoo-derived) is above the 30 threshold with room to spare. Record net bookings of 13158 million add support."
   },
   {
    "id": "T2",
-   "status": "intact",
-   "evidence": "Gross margin was 52.2% in Q4 and 52.8% for FY2025, above the 50% threshold. The 2026 gross margin guide of 51–53% keeps the milestone in view, though the low end is only one point above 50%."
+   "status": "weakened",
+   "evidence": "Management reiterated 34 to 39 billion euros for FY2026, implying growth of about 4.1 to 19.4 percent (derived from 32667). Record bookings and the CEO's reference to a marked step-up in capacity plans raise the risk that revenue lands at or above the top of the range, which would challenge the thesis."
   },
   {
    "id": "T3",
    "status": "intact",
-   "evidence": "The release does not disclose largest-customer share, so this signpost cannot be assessed this quarter; it will be checked in the FY2026 20-F. Q4 new system units were 94 (Q3: 66), but FY2025 units fell to 300 from 380 in 2024."
+   "evidence": "No customer concentration disclosure was given this quarter. Two High NA systems recognized in Q4 show that revenue remains lumpy. The thesis cites 327 system units for 2025, but the release reports 300, so the baseline needs checking against the FY2025 annual report."
   },
   {
    "id": "T4",
-   "status": "weakened",
-   "evidence": "Neither bear milestone is met: FY2025 revenue growth of 15.6% (derived) is above 15%, and the 112.6% free cash flow margin is far above 20%. No share price or consensus FY2027 revenue was provided, so the valuation signpost could not be tested."
+   "status": "intact",
+   "evidence": "Cash and short-term investments rose from 5128 to 13322 million q/q, and net cash is 8931 million. Q4 FCF margin of 112.6 is Yahoo-derived, and the buyback of about 1.7 billion euros in Q4 was covered. Full-year FCF is not in the release, so coverage is not yet confirmed."
+  }
+ ],
+ "thesis_texts": [
+  {
+   "id": "T1",
+   "thesis": "Operating margin stays above 30% through 2026 because EUV and service mix offset lower unit volumes.",
+   "short": "Operating margin stays above 30% through 2026",
+   "milestones": [
+    {
+     "kpi": "Gross margin",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 51.0,
+     "unit": "%",
+     "text": "Gross margin >= 51% in each quarter of 2026"
+    },
+    {
+     "kpi": "Operating margin",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 30.0,
+     "unit": "%",
+     "text": "Operating margin >= 30% in each quarter of 2026"
+    }
+   ]
+  },
+  {
+   "id": "T2",
+   "thesis": "Consensus FY2026 revenue of €44.4 billion is too high, so the company's own guidance of €34–39 billion is the better guide.",
+   "short": "Consensus €44.4bn too high; guidance €34–39bn",
+   "milestones": [
+    {
+     "kpi": "Revenue growth y/y",
+     "measure": "yoy",
+     "op": "<=",
+     "threshold": 19.0,
+     "unit": "%",
+     "text": "Revenue growth <= 19% y/y, the top of the guided range, not consensus of ~36%"
+    }
+   ]
+  },
+  {
+   "id": "T3",
+   "thesis": "Customer concentration rises rather than falls, so revenue stays lumpy and tied to a few buyers.",
+   "short": "Customer concentration rises; revenue stays lumpy",
+   "milestones": []
+  },
+  {
+   "id": "T4",
+   "thesis": "Shareholder returns stay covered by free cash flow, so the buyback programme does not need new debt.",
+   "short": "Free cash flow covers buybacks without new debt",
+   "milestones": []
   }
  ],
  "kpis": [
@@ -54,9 +108,9 @@
    "source": "release"
   },
   {
-   "name": "Free cash flow margin",
+   "name": "Operating margin",
    "unit": "%",
-   "value": 112.6,
+   "value": 35.3,
    "prior": null,
    "good_direction": "up",
    "verified": "yes",
@@ -130,57 +184,26 @@
    "unit": "mn"
   }
  },
+ "metrics_source": "Yahoo Finance",
  "fc": {
   "matched": 36,
-  "total": 48,
+  "total": 40,
   "unmatched": [
    {
     "section": "Summary",
-    "text": "15.6%"
+    "text": "112.6"
    },
    {
     "section": "Summary",
-    "text": "4%"
-   },
-   {
-    "section": "Summary",
-    "text": "19%"
+    "text": "15.6"
    },
    {
     "section": "Theses",
-    "text": "4%"
+    "text": "4.1"
    },
    {
     "section": "Theses",
-    "text": "19%"
-   },
-   {
-    "section": "Theses",
-    "text": "11.7%"
-   },
-   {
-    "section": "Theses",
-    "text": "15%"
-   },
-   {
-    "section": "Theses",
-    "text": "50%"
-   },
-   {
-    "section": "Theses",
-    "text": "50%"
-   },
-   {
-    "section": "Theses",
-    "text": "15.6%"
-   },
-   {
-    "section": "Theses",
-    "text": "15%"
-   },
-   {
-    "section": "Theses",
-    "text": "20%"
+    "text": "112.6"
    }
   ]
  },

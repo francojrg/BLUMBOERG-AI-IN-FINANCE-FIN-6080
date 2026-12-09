@@ -1,0 +1,452 @@
+{
+  "mode": "placeholders v2",
+  "ticker": "FICO",
+  "stamp": "2026-12-09 13:22",
+  "facts": 370,
+  "filled": [
+    "revenue.growth.FY2026",
+    "revenue.FY2026",
+    "operating_margin.FY2026",
+    "fcf.FY2026",
+    "buybacks.FY2026",
+    "total_debt.FY2026",
+    "market.price",
+    "rdcf.ev",
+    "rdcf.implied_growth",
+    "rdcf.hist_cagr3",
+    "cons.revenue_growth.FY2027",
+    "irr.irr",
+    "rdcf.wacc",
+    "revenue.growth.FY2026",
+    "revenue.FY2026",
+    "market.price",
+    "revenue.growth.FY2026",
+    "revenue.FY2026",
+    "revenue.growth.FY2025",
+    "gross_margin.FY2026",
+    "operating_margin.FY2026",
+    "gross_margin.FY2025",
+    "operating_margin.FY2025",
+    "net_income.growth.FY2026",
+    "net_income.FY2026",
+    "net_margin.FY2026",
+    "tax_rate.FY2026",
+    "tax_rate.FY2025",
+    "cons.eps.FY2027",
+    "total_debt.FY2026",
+    "total_debt.FY2025",
+    "cash.FY2026",
+    "current_ratio.FY2026",
+    "current_ratio.FY2025",
+    "liq.share_change.FY2026",
+    "quality.altman_z",
+    "quality.piotroski",
+    "peer.TRU.revenue_vs_FICO.FY2025",
+    "peer.EFX.revenue_vs_FICO.FY2025",
+    "peer.VRSK.revenue_vs_FICO.FY2025",
+    "peer.FICO.revenue_growth.FY2025",
+    "peer.TRU.revenue_growth.FY2025",
+    "peer.EFX.revenue_growth.FY2025",
+    "peer.VRSK.revenue_growth.FY2025",
+    "peer.FICO.roic.FY2026",
+    "peer.FICO.roic.FY2025",
+    "peer.VRSK.roic.FY2025",
+    "peer.FICO.fcf_conversion.FY2025",
+    "peer.TRU.fcf_conversion.FY2025",
+    "peer.EFX.fcf_conversion.FY2025",
+    "peer.VRSK.fcf_conversion.FY2025",
+    "peer.FICO.ev_ebitda.FY2025",
+    "peer.TRU.ev_ebitda.FY2025",
+    "peer.EFX.ev_ebitda.FY2025",
+    "peer.VRSK.ev_ebitda.FY2025",
+    "peer.FICO.ev_ebitda.FY2026",
+    "rdcf.implied_growth",
+    "cons.revenue_growth.FY2027",
+    "total_debt.FY2026",
+    "cash.FY2026",
+    "fcf.FY2026",
+    "buybacks.FY2026",
+    "total_debt.FY2026",
+    "current_ratio.FY2026",
+    "rdcf.implied_growth",
+    "cons.revenue_growth.FY2027",
+    "irr.irr",
+    "rdcf.wacc",
+    "cons.eps.FY2027",
+    "cons.revenue.FY2027",
+    "cons.eps.FY2027"
+  ],
+  "alias": [],
+  "unknown": [],
+  "typed_with_id": [],
+  "year_notes": [],
+  "filled_n": 71,
+  "typed_with_id_n": 0,
+  "unknown_n": 0,
+  "rejections": 0,
+  "share_by_placeholder": 1.0,
+  "unknown_filled_as_na": false,
+  "provenance": [
+    {
+      "id": "revenue.growth.FY2026",
+      "inserted": "27.3%",
+      "meaning": "Revenue growth vs prior year, FY2026",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 3
+    },
+    {
+      "id": "revenue.FY2026",
+      "inserted": "$2.53 billion",
+      "meaning": "Revenue, FY2026",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 3
+    },
+    {
+      "id": "operating_margin.FY2026",
+      "inserted": "49.9%",
+      "meaning": "Operating margin, FY2026",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 2
+    },
+    {
+      "id": "fcf.FY2026",
+      "inserted": "$1.03 billion",
+      "meaning": "Free cash flow, FY2026",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 2
+    },
+    {
+      "id": "buybacks.FY2026",
+      "inserted": "$3.05 billion",
+      "meaning": "Share repurchases, FY2026",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 2
+    },
+    {
+      "id": "total_debt.FY2026",
+      "inserted": "$5.28 billion",
+      "meaning": "Total debt, FY2026",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 4
+    },
+    {
+      "id": "market.price",
+      "inserted": "$644.11",
+      "meaning": "Current share price",
+      "source": "[3] Yahoo Finance quote, retrieved 2026-12-09",
+      "times": 2
+    },
+    {
+      "id": "rdcf.ev",
+      "inserted": "$18.8 billion",
+      "meaning": "Current enterprise value",
+      "source": "[2][3] Yahoo Finance, enterprise value retrieved 2026-12-09",
+      "times": 1
+    },
+    {
+      "id": "rdcf.implied_growth",
+      "inserted": "9.5%",
+      "meaning": "Revenue growth per year implied by the current enterprise value (10 years)",
+      "source": "Own calculation (reverse DCF) from Yahoo Finance data [2][3]",
+      "times": 3
+    },
+    {
+      "id": "rdcf.hist_cagr3",
+      "inserted": "18.8%",
+      "meaning": "Historical 3-year revenue CAGR",
+      "source": "Own calculation (reverse DCF) from Yahoo Finance data [2][3]",
+      "times": 1
+    },
+    {
+      "id": "cons.revenue_growth.FY2027",
+      "inserted": "2.2%",
+      "meaning": "Consensus revenue growth FY2027E",
+      "source": "[3] Yahoo Finance consensus, retrieved 2026-12-09",
+      "times": 3
+    },
+    {
+      "id": "irr.irr",
+      "inserted": "9.0%",
+      "meaning": "Implied return (IRR) on the consensus path",
+      "source": "Own calculation (reverse DCF) from Yahoo Finance data [2][3]",
+      "times": 2
+    },
+    {
+      "id": "rdcf.wacc",
+      "inserted": "11.6%",
+      "meaning": "WACC used in the reverse DCF",
+      "source": "Own calculation (reverse DCF) from Yahoo Finance data [2][3]",
+      "times": 2
+    },
+    {
+      "id": "revenue.growth.FY2025",
+      "inserted": "15.9%",
+      "meaning": "Revenue growth vs prior year, FY2025",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 1
+    },
+    {
+      "id": "gross_margin.FY2026",
+      "inserted": "86.1%",
+      "meaning": "Gross margin, FY2026",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 1
+    },
+    {
+      "id": "gross_margin.FY2025",
+      "inserted": "82.2%",
+      "meaning": "Gross margin, FY2025",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 1
+    },
+    {
+      "id": "operating_margin.FY2025",
+      "inserted": "46.5%",
+      "meaning": "Operating margin, FY2025",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 1
+    },
+    {
+      "id": "net_income.growth.FY2026",
+      "inserted": "28.1%",
+      "meaning": "Net income growth vs prior year, FY2026",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 1
+    },
+    {
+      "id": "net_income.FY2026",
+      "inserted": "$835 million",
+      "meaning": "Net income, FY2026",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 1
+    },
+    {
+      "id": "net_margin.FY2026",
+      "inserted": "32.9%",
+      "meaning": "Net margin, FY2026",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 1
+    },
+    {
+      "id": "tax_rate.FY2026",
+      "inserted": "24.1%",
+      "meaning": "Effective tax rate, FY2026",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 1
+    },
+    {
+      "id": "tax_rate.FY2025",
+      "inserted": "18.8%",
+      "meaning": "Effective tax rate, FY2025",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 1
+    },
+    {
+      "id": "cons.eps.FY2027",
+      "inserted": "$44.36",
+      "meaning": "Consensus EPS FY2027E",
+      "source": "[3] Yahoo Finance consensus, retrieved 2026-12-09",
+      "times": 3
+    },
+    {
+      "id": "total_debt.FY2025",
+      "inserted": "$3.07 billion",
+      "meaning": "Total debt, FY2025",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 1
+    },
+    {
+      "id": "cash.FY2026",
+      "inserted": "$218 million",
+      "meaning": "Cash and short-term investments, FY2026",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 2
+    },
+    {
+      "id": "current_ratio.FY2026",
+      "inserted": "0.99x",
+      "meaning": "Current ratio, FY2026",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 2
+    },
+    {
+      "id": "current_ratio.FY2025",
+      "inserted": "0.83x",
+      "meaning": "Current ratio, FY2025",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 1
+    },
+    {
+      "id": "liq.share_change.FY2026",
+      "inserted": "-10.0%",
+      "meaning": "Change in share count y/y, FY2026 (10-K)",
+      "source": "[2] Yahoo Finance balance sheet and cash flow, FY2026 (10-K)",
+      "times": 1
+    },
+    {
+      "id": "quality.altman_z",
+      "inserted": "8.35",
+      "meaning": "Altman Z-Score",
+      "source": "Own calculation from Yahoo Finance statements [2]",
+      "times": 1
+    },
+    {
+      "id": "quality.piotroski",
+      "inserted": "8",
+      "meaning": "Piotroski F-Score (of 9 available criteria)",
+      "source": "Own calculation from Yahoo Finance statements [2]",
+      "times": 1
+    },
+    {
+      "id": "peer.TRU.revenue_vs_FICO.FY2025",
+      "inserted": "2.30x",
+      "meaning": "TransUnion: revenue as a multiple of Fair Isaac Corporation's revenue, FY2025",
+      "source": "Own calculation from [4] Yahoo Finance peer revenue",
+      "times": 1
+    },
+    {
+      "id": "peer.EFX.revenue_vs_FICO.FY2025",
+      "inserted": "3.05x",
+      "meaning": "Equifax Inc.: revenue as a multiple of Fair Isaac Corporation's revenue, FY2025",
+      "source": "Own calculation from [4] Yahoo Finance peer revenue",
+      "times": 1
+    },
+    {
+      "id": "peer.VRSK.revenue_vs_FICO.FY2025",
+      "inserted": "1.54x",
+      "meaning": "Verisk Analytics, Inc.: revenue as a multiple of Fair Isaac Corporation's revenue, FY2025",
+      "source": "Own calculation from [4] Yahoo Finance peer revenue",
+      "times": 1
+    },
+    {
+      "id": "peer.FICO.revenue_growth.FY2025",
+      "inserted": "15.9%",
+      "meaning": "Fair Isaac Corporation: Revenue Growth, FY2025",
+      "source": "[4] Yahoo Finance, peer metrics",
+      "times": 1
+    },
+    {
+      "id": "peer.TRU.revenue_growth.FY2025",
+      "inserted": "9.4%",
+      "meaning": "TransUnion: Revenue Growth, FY2025",
+      "source": "[4] Yahoo Finance, peer metrics",
+      "times": 1
+    },
+    {
+      "id": "peer.EFX.revenue_growth.FY2025",
+      "inserted": "6.9%",
+      "meaning": "Equifax Inc.: Revenue Growth, FY2025",
+      "source": "[4] Yahoo Finance, peer metrics",
+      "times": 1
+    },
+    {
+      "id": "peer.VRSK.revenue_growth.FY2025",
+      "inserted": "6.6%",
+      "meaning": "Verisk Analytics, Inc.: Revenue Growth, FY2025",
+      "source": "[4] Yahoo Finance, peer metrics",
+      "times": 1
+    },
+    {
+      "id": "peer.FICO.roic.FY2026",
+      "inserted": "72.5%",
+      "meaning": "Fair Isaac Corporation: ROIC, FY2026",
+      "source": "[4] Yahoo Finance, peer metrics",
+      "times": 1
+    },
+    {
+      "id": "peer.FICO.roic.FY2025",
+      "inserted": "58.1%",
+      "meaning": "Fair Isaac Corporation: ROIC, FY2025",
+      "source": "[4] Yahoo Finance, peer metrics",
+      "times": 1
+    },
+    {
+      "id": "peer.VRSK.roic.FY2025",
+      "inserted": "20.7%",
+      "meaning": "Verisk Analytics, Inc.: ROIC, FY2025",
+      "source": "[4] Yahoo Finance, peer metrics",
+      "times": 1
+    },
+    {
+      "id": "peer.FICO.fcf_conversion.FY2025",
+      "inserted": "1.13x",
+      "meaning": "Fair Isaac Corporation: FCF Conversion, FY2025",
+      "source": "[4] Yahoo Finance, peer metrics",
+      "times": 1
+    },
+    {
+      "id": "peer.TRU.fcf_conversion.FY2025",
+      "inserted": "1.45x",
+      "meaning": "TransUnion: FCF Conversion, FY2025",
+      "source": "[4] Yahoo Finance, peer metrics",
+      "times": 1
+    },
+    {
+      "id": "peer.EFX.fcf_conversion.FY2025",
+      "inserted": "1.72x",
+      "meaning": "Equifax Inc.: FCF Conversion, FY2025",
+      "source": "[4] Yahoo Finance, peer metrics",
+      "times": 1
+    },
+    {
+      "id": "peer.VRSK.fcf_conversion.FY2025",
+      "inserted": "1.31x",
+      "meaning": "Verisk Analytics, Inc.: FCF Conversion, FY2025",
+      "source": "[4] Yahoo Finance, peer metrics",
+      "times": 1
+    },
+    {
+      "id": "peer.FICO.ev_ebitda.FY2025",
+      "inserted": "40.02x",
+      "meaning": "Fair Isaac Corporation: EV/EBITDA, FY2025",
+      "source": "[4] Yahoo Finance, peer metrics",
+      "times": 1
+    },
+    {
+      "id": "peer.TRU.ev_ebitda.FY2025",
+      "inserted": "13.95x",
+      "meaning": "TransUnion: EV/EBITDA, FY2025",
+      "source": "[4] Yahoo Finance, peer metrics",
+      "times": 1
+    },
+    {
+      "id": "peer.EFX.ev_ebitda.FY2025",
+      "inserted": "16.92x",
+      "meaning": "Equifax Inc.: EV/EBITDA, FY2025",
+      "source": "[4] Yahoo Finance, peer metrics",
+      "times": 1
+    },
+    {
+      "id": "peer.VRSK.ev_ebitda.FY2025",
+      "inserted": "20.16x",
+      "meaning": "Verisk Analytics, Inc.: EV/EBITDA, FY2025",
+      "source": "[4] Yahoo Finance, peer metrics",
+      "times": 1
+    },
+    {
+      "id": "peer.FICO.ev_ebitda.FY2026",
+      "inserted": "12.96x",
+      "meaning": "Fair Isaac Corporation: EV/EBITDA, FY2026",
+      "source": "[4] Yahoo Finance, peer metrics",
+      "times": 1
+    },
+    {
+      "id": "cons.revenue.FY2027",
+      "inserted": "$2.59 billion",
+      "meaning": "Consensus revenue FY2027E",
+      "source": "[3] Yahoo Finance consensus, retrieved 2026-12-09",
+      "times": 1
+    }
+  ],
+  "by_family": {
+    "statements": 31,
+    "market": 2,
+    "rdcf": 7,
+    "cons": 7,
+    "irr": 2,
+    "liq": 1,
+    "quality": 2,
+    "peer": 19
+  },
+  "typed_rejections": 1
+}

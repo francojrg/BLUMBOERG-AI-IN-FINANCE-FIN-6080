@@ -98,3 +98,6 @@ ai_in_finance/forecasts/*
 !ai_in_finance/forecasts/SPGI_*
 !ai_in_finance/forecasts/TSM_*
 !ai_in_finance/forecasts/V_*
+
+# Belege fuer den Bericht (CSV sonst oben ausgeschlossen)
+!ai_in_finance/eval/*.csv

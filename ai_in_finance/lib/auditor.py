@@ -368,3 +368,111 @@ def summarize(rows):
                                                     "not_found", "unproven", "opinion", "error")},
             "factual_claims": facts, "supported_share": round(sup / facts, 4) if facts else None,
             "cost": round(sum(r.get("cost") or 0 for r in rows), 4)}
+
+
+# =============================================================== Audit aus der App (Report Archive, 9.12.)
+SEC_PER_CALL = 8.0          # gemessen: 289 Aufrufe in etwa 10 Minuten mit 4 parallelen Aufrufen
+USD_PER_CALL = 0.0008       # gemessen: USD 0.20 fuer 240 Saetze
+DEFAULT_MODEL = "anthropic/claude-haiku-5.5"
+
+
+def source_folder(entry):
+    """Report-Ordner mit den Quellen eines Archiv-Eintrags, falls sie zu genau diesem Lauf gehoeren (md5 der
+    build_args gleich); sonst None, denn ein neuer Lauf ueberschreibt die Quelldateien."""
+    from .company_data import current_reports, md5_variants
+    for t, kind, args, _ in current_reports():
+        if t == entry.get("ticker") and kind == entry.get("kind"):
+            try:
+                if entry.get("md5") in md5_variants(args):
+                    return Path(args).parent
+            except OSError:
+                pass
+    return None
+
+
+def audit_path(entry, aif):
+    """Ergebnisdatei neben der archivierten Kopie des Reports."""
+    args = Path(aif) / entry["args"]
+    return args.parent / (args.name[: -len("_build_args.json")] + "_audit.json")
+
+
+def estimate(entry, aif):
+    args = Path(aif) / entry["args"]
+    n = len(report_claims(json.load(open(args, encoding="utf-8"))))
+    return {"sentences": n, "usd": round(n * USD_PER_CALL, 2), "minutes": max(1, round(n * SEC_PER_CALL / 4 / 60))}
+
+
+def audit_report(entry, aif, ask=None, model=None, workers=4, progress=None):
+    """Alle Saetze eines archivierten Annual Reports pruefen und das Ergebnis speichern. ask(prompt)->(dict, Kosten);
+    ohne ask wird chat.ask_json mit dem Auditor-Modell benutzt. progress(i, n) wird nach jedem Satz aufgerufen."""
+    from concurrent.futures import ThreadPoolExecutor
+    folder = source_folder(entry)
+    if folder is None:
+        raise RuntimeError("The sources of this run are no longer stored; audit works for the latest annual report.")
+    src = load_sources(folder)
+    if not src:
+        raise RuntimeError("No source files in the report folder.")
+    idx = Index(chunk_sources(src))
+    claims = report_claims(json.load(open(Path(aif) / entry["args"], encoding="utf-8")))
+    if ask is None:
+        from . import chat
+        from . import agent_settings as AS
+        model = model or AS.model("auditor", DEFAULT_MODEL)
+
+        def ask(prompt):
+            return chat.ask_json([{"role": "user", "content": prompt}], model=model, max_tokens=700, tag="auditor",
+                                 require=("verdict",))
+    rows, done = [None] * len(claims), [0]
+
+    def one(i):
+        c = claims[i]
+        r = audit_claim(c["claim"], idx, ask, context=c["context"])
+        r["section"] = c["section"]
+        rows[i] = r
+        done[0] += 1
+        if progress:
+            try:
+                progress(done[0], len(claims))
+            except Exception:
+                pass
+
+    with ThreadPoolExecutor(max_workers=max(1, workers)) as ex:
+        list(ex.map(one, range(len(claims))))
+    import time as _t
+    out = {"entry": entry.get("id"), "ticker": entry.get("ticker"), "model": model, "run": _t.strftime("%Y-%m-%d %H:%M"),
+           "source_folder": folder.name, "summary": summarize(rows), "rows": rows, "labels": {}}
+    json.dump(out, open(audit_path(entry, aif), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    return out
+
+
+def load_audit(entry, aif):
+    p = audit_path(entry, aif)
+    return json.load(open(p, encoding="utf-8")) if p.exists() else None
+
+
+def save_labels(entry, aif, labels):
+    """Urteile von Hand zu den Auditor-Urteilen: {Zeilennummer: 'right'|'wrong'}."""
+    d = load_audit(entry, aif)
+    if d is None:
+        return None
+    d["labels"] = {str(k): v for k, v in labels.items() if v in ("right", "wrong")}
+    json.dump(d, open(audit_path(entry, aif), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    return d
+
+
+def label_stats(d):
+    """Wie oft das Auditor-Urteil von Hand bestaetigt wurde, gesamt und je Urteil."""
+    lab = (d or {}).get("labels") or {}
+    rows = (d or {}).get("rows") or []
+    by = {}
+    for k, v in lab.items():
+        try:
+            verdict = rows[int(k)]["verdict"]
+        except (ValueError, IndexError, KeyError):
+            continue
+        b = by.setdefault(verdict, [0, 0])
+        b[1] += 1
+        b[0] += v == "right"
+    right = sum(b[0] for b in by.values())
+    total = sum(b[1] for b in by.values())
+    return {"right": right, "total": total, "by_verdict": by}

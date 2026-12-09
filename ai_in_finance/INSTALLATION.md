@@ -80,7 +80,7 @@ ohne SEC-Bericht bekommen News, Portfolio Review und Brief, aber noch keine Repo
 
 ## Tests (ohne Kosten, ohne Sprachmodell)
 
-`Test Upload.bat` (CSV-Varianten), `Test App.bat` (jede Seite), `Test SEC-Abschnitte.bat`, `Test Vergleich sec-api.bat`,
+`Test Upload.bat` (CSV-Varianten), `Test alles.bat` (alle Prüfungen ohne Kosten), `Test App.bat` (jede Seite), `Test SEC-Abschnitte.bat`, `Test Vergleich sec-api.bat`,
 `Test 20-F.bat` (ausländische Emittenten), `Test Insights.bat`. Ergebnisse unter `ai_in_finance/eval/`. Die meisten
 laufen auch in der App unter **Log → Tools**.
 

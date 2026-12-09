@@ -123,6 +123,10 @@ try:
     from . import placeholders as _ph
     if _ph.apply not in _rl.TEXT_FILTERS:
         _rl.TEXT_FILTERS.append(_ph.apply)
+    if _ph.source_values not in _rl.EXTRA_SOURCES:          # eingesetzte Zusatzkennungen als Quelle [2]
+        _rl.EXTRA_SOURCES.append(_ph.source_values)
+    if hasattr(_rl, "APPENDIX_HOOKS") and _ph.appendix_flowables not in _rl.APPENDIX_HOOKS:
+        _rl.APPENDIX_HOOKS.append(_ph.appendix_flowables)   # Herkunftsliste im PDF
 except Exception as _e:
     print(f"Figure placeholders not available: {_e}")
     _ph = None
@@ -135,8 +139,18 @@ def _placeholders_on():
         return False
 
 
-def _ratio_block(func, args, kwargs):
-    kind = RATIO_TOOLS.get(getattr(func, "__name__", ""))
+def _ratio_block(func, args, kwargs, instruction=""):
+    name = getattr(func, "__name__", "")
+    if name == "get_competitors_analysis":             # Peer-Kennungen nur im Platzhalter-Modus
+        if not _placeholders_on():
+            return ""
+        try:
+            t = kwargs.get("ticker_symbol") or (args[0] if args else None)
+            return _ph.peer_block(t, instruction) if t else ""
+        except Exception as e:
+            print(f"Peer figure ids skipped: {e}")
+            return ""
+    kind = RATIO_TOOLS.get(name)
     if not kind or _ratios is None:
         return ""
     try:
@@ -176,7 +190,7 @@ def _wrap_analysis_tool(func, llm_config):
         path = result[len(PREFIX):].strip()
         with open(path, encoding="utf-8") as f:
             instruction = f.read()
-        ratio_block = _ratio_block(func, args, kwargs)
+        ratio_block = _ratio_block(func, args, kwargs, instruction)
         if ratio_block and "KEY RATIOS for" not in instruction and "FIGURE IDS for" not in instruction:
             instruction += "\n\n" + ratio_block
             with open(path, "a", encoding="utf-8") as f:      # der Ordner zeigt, was das Modell bekam
@@ -209,6 +223,22 @@ def _ignore_unknown_kwargs(func):
     return wrapper
 
 
+def _consensus_tool():
+    """Konsens-Tool; im Platzhalter-Modus mit Kennungen fuer Konsens, Kurs, Reverse DCF, Qualitaet und Liquiditaet."""
+    @functools.wraps(get_consensus_and_liquidity)
+    def wrapper(ticker_symbol, fyear):
+        text = get_consensus_and_liquidity(ticker_symbol, fyear)
+        if _placeholders_on() and not str(text).startswith("Consensus and liquidity data not available"):
+            try:
+                blk = _ph.outlook_block(ticker_symbol, fyear)
+                if blk:
+                    text += "\n\n" + blk
+            except Exception as e:
+                print(f"Consensus figure ids skipped: {e}")
+        return text
+    return wrapper
+
+
 def make_agent_config(llm_config):
     ANALYSIS_CLIENTS.clear()
     reset_build_rounds()
@@ -227,7 +257,7 @@ def make_agent_config(llm_config):
             tools.append(_ignore_unknown_kwargs(t))
         else:
             tools.append(t)
-    cfg["toolkits"] = tools + [get_peer_candidates, get_consensus_and_liquidity]
+    cfg["toolkits"] = tools + [get_peer_candidates, _consensus_tool()]
     cfg["profile"] = _AS.get("annual.system", AGENT_SYSTEM)   # statt des generischen FinRobot-Rollentexts
     return cfg
 

@@ -1,0 +1,2 @@
+# Windows-Startdateien immer mit Windows-Zeilenenden ausliefern, auch im ZIP-Download von GitHub
+*.bat text eol=crlf

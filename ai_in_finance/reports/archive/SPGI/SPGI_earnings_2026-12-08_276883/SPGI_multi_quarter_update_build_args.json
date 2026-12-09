@@ -1,0 +1,76 @@
+{
+  "ticker_symbol": "SPGI",
+  "fyear": "2025",
+  "save_dir": "../reports/SPGI_earnings_multi_claude-haiku-5.5",
+  "headline": "Margins and Indices held up through Q3 FY2026, but buybacks above free cash flow keep the capital-return thesis weakened.",
+  "summary": "Through Q3 FY2026 (quarter ended 30 September 2026), S&P Global grew revenue 10.4% in Q1 and 10.4% in Q2, then 6.8% in Q3 [3]. Q3 revenue was $3,678 million, up 7%, and adjusted diluted EPS rose 9% to $4.58 [1]. Full-year revenue growth guidance was raised to 7.4% to 8.4% [1]. Shareholder payouts still exceed free cash flow: Q3 buybacks were $2.6 billion, the 2026 buyback plan is more than $7 billion [1], and trailing free cash flow is $5,270 million [3]. Thesis T2 (payouts above free cash flow) stays weakened in all three quarters. Thesis T3 (valuation needs growth to return) moved from strengthened in Q1 to weakened in Q2 and Q3, after the post-spin EPS guidance reset. FY2026 consensus EPS of $17.94 is unchanged over 30 days, with 15 analysts raising and 2 cutting [3]. Thesis T1 (Indices fees) is intact or strengthened, and T4 (margin) is strengthened in Q2 and Q3. The new Capital IQ strategic review changes the Market Intelligence base [1][4].",
+  "results_commentary": "Revenue growth slowed in Q3, the main problem this quarter. Revenue grew 10.4% in Q1 and 10.4% in Q2 but 6.8% in Q3, to $3,678 million from $3,443 million [3][2]. Management credited Indices and Market Intelligence [1]. The Q3 10-Q says Market Intelligence benefited from retroactive revenue on delayed renewals [2], so the headline rate flatters the underlying trend; the filing does not quantify this. GAAP diluted EPS rose in each quarter ($4.69, $4.12 and $4.25 in Q1 to Q3) [3], but partly on disposal gains of $175 million in Q1 and $200 million in Q3 [1][2]. Adjusted diluted EPS grew 14% in Q1, 23% in Q2 and 9% in Q3 [1]. Yahoo reports a Q2 actual of $4.87 against a $5.02 estimate, a surprise of -2.9% [3].\n\nMargins and cash flow held up better than growth. Operating margin excluding disposal gains was 43.8% in Q1, 43.4% in Q2 and 47.7% in Q3 [4]. The Q3 figure is derived: (operating profit 1,956 - gain 200) / revenue 3,678 [1][2]. The year-ago Q3 margin was 45.0% [3]. Opex fell to 24.1% of revenue in Q3 from 26.4% a year earlier [3]. The free cash flow margin was 24.2% in Q1, below the 30% milestone, then 33.8% in Q2 and 31.5% in Q3, against 25.8% a year earlier [3][4]. Q3 free cash flow is roughly 1,159 (derived: 31.5% * 3,678), while Q3 buybacks were $2.6 billion [1]. Net debt was (11,024) at Q3 against (10,194) a year earlier, a widening of 8.1% (derived: 11,024 / 10,194 - 1) [3]. The share count fell to 289.9 million from 303.4 million, down 4.4% year on year [3].\n\nDrivers and guidance. Asset-linked fees grew 18% to $339 million in Q1 from $288 million, on higher ETF and mutual fund assets [1]. In Q3 the 10-Q again cites higher ETF and mutual fund AUM, but no fee growth rate was disclosed [2]. Ratings grew in Q3 on corporate bond issuance, partly offset by lower bank loan and structured finance revenue [2]. Guidance moved in three steps: reported revenue growth was trimmed about 30 bps in Q1 on FX [1][4]; after the Mobility spin on July 1 the FY2026 adjusted EPS guide was reset to $17.50 to $17.75 [1]; and in Q3 revenue growth was raised to 7.4% to 8.4% and adjusted EPS to $17.70 to $17.95, while GAAP EPS was cut to $16.25 to $16.50 on lower expected disposal gains [1].",
+  "thesis_check": [
+    {
+      "thesis": "T1: Indices asset-linked fees keep growing at mid-teens rates as ETF assets compound, so Indices remains the main earnings driver.",
+      "signpost": "Indices asset-linked fee growth of at least 10% reported in the FY2026 10-K (about February 2027). Interim test: ETF AUM rising, not falling, each quarter.",
+      "statuses": {
+        "Q1 FY2026": "strengthened",
+        "Q2 FY2026": "intact",
+        "Q3 FY2026": "intact"
+      },
+      "current_status": "intact",
+      "evidence": "Q1: asset-linked fees rose 18% to $339 million from $288 million [1], above the 10% signpost, so the status moved up. Q2 and Q3: the 10-Qs cite higher ETF and mutual fund AUM [2], but no fee growth rate was disclosed, so the status returns to intact until the FY2026 10-K confirms the full-year figure. No quarter shows ETF AUM falling.",
+      "from_records": [
+        "Q1 FY2026",
+        "Q2 FY2026",
+        "Q3 FY2026"
+      ]
+    },
+    {
+      "thesis": "T2: Shareholder payouts above free cash flow are not sustainable without disposal proceeds, so leverage keeps rising.",
+      "signpost": "FY2026 buybacks plus dividends at or below free cash flow, and total debt growth below 10%, in the FY2026 10-K (about February 2027).",
+      "statuses": {
+        "Q1 FY2026": "weakened",
+        "Q2 FY2026": "weakened",
+        "Q3 FY2026": "weakened"
+      },
+      "current_status": "weakened",
+      "evidence": "Q1 buybacks were $1 billion with a 24.2% free cash flow margin, and management now targets 100% or more of adjusted free cash flow returned [1]. In Q3 buybacks were $2.6 billion, more than $4 billion year to date, against a 2026 plan above $7 billion [1]; net debt widened 8.1% year on year (derived: 11,024 / 10,194 - 1) [3]. Total debt of $13,465 million is 0.9% below the FY2025 $13,582 million (derived: 13,465 / 13,582 - 1) [3], so the debt test is not yet breached, but payouts above free cash flow continue; the earlier thesis log showed intact, and this binding tracker status is weakened.",
+      "from_records": [
+        "Q1 FY2026",
+        "Q2 FY2026",
+        "Q3 FY2026"
+      ]
+    },
+    {
+      "thesis": "T3: The current valuation requires revenue growth to return to historical rates, which consensus does not yet forecast.",
+      "signpost": "FY2026 consensus EPS at or above $17.94 with more analysts raising than cutting estimates over the next 30 days, confirmed at the FY2026 results (about February 2027).",
+      "statuses": {
+        "Q1 FY2026": "strengthened",
+        "Q2 FY2026": "weakened",
+        "Q3 FY2026": "weakened"
+      },
+      "current_status": "weakened",
+      "evidence": "Q1 revenue growth of 10% cleared the 7% milestone [1]. In Q2 FY2026 adjusted EPS guidance of $17.50 to $17.75 sat below the $17.94 signpost after the Mobility spin [1], so the status fell. In Q3 revenue growth of 6.8% was just below the 7% milestone, though raised full-year guidance of 7.4% to 8.4% and FY2026 consensus EPS of $17.94 (15 raises, 2 cuts over 30 days) [1][3] support the case; the tracker keeps the status at weakened, while the earlier thesis log showed intact in Q1 and Q2 and strengthened in Q3. FY2027 consensus EPS is $20.12 against the $19.60 low end, but 12 analysts cut it in the last 30 days [3].",
+      "from_records": [
+        "Q1 FY2026",
+        "Q2 FY2026",
+        "Q3 FY2026"
+      ]
+    },
+    {
+      "thesis": "T4: Regulatory and legal costs will not erode the 42% operating margin, so the margin story holds despite supervision in Ratings, Indices and Energy.",
+      "signpost": "Operating margin excluding disposal gains of at least 40% in the FY2026 10-K (about February 2027).",
+      "statuses": {
+        "Q1 FY2026": "intact",
+        "Q2 FY2026": "strengthened",
+        "Q3 FY2026": "strengthened"
+      },
+      "current_status": "strengthened",
+      "evidence": "Q1 reported margin was 48.0% including a $175 million disposal gain, and 43.8% excluding it [1][4]. Q2 margin excluding disposal gains was 43.4% (derived: (operating profit 1,812 - 11) / revenue 4,146) [1], above the 40% signpost, with $79 million of disposition costs and $44 million of severance [2][4]. Q3 margin excluding the $200 million gain was 47.7% (derived: (operating profit 1,956 - gain 200) / revenue 3,678), against 45.0% a year earlier [1][2][3]. The filings do not separate supervision-related legal costs, so the test rests on the reported margin.",
+      "from_records": [
+        "Q2 FY2026",
+        "Q3 FY2026"
+      ]
+    }
+  ],
+  "risk_update": "Materialised: payouts still exceed free cash flow, with a 2026 buyback plan above $7 billion against trailing free cash flow of $5,270 million [1][3]. Reliance on disposal gains increased: the GAAP EPS guide was cut in Q3 because expected gains were lowered, and nine-month gains reached $386 million [1][2]. New: the strategic review of Capital IQ and associated data businesses could change the group's earnings mix [1]. Segment recasts after the Mobility spin changed the Market Intelligence and Energy base [2]. Current ratio fell to 0.74 from 0.97 a year earlier [3]. Eased: the Q3 free cash flow margin rose to 31.5% from 25.8% [3], and the share count fell 4.4% [3]. The Energy sanctions issue and the cyber and regulatory risks from the annual report have no new quantified data in these quarters [4].",
+  "outlook": "FY2026 guidance (Q3): revenue growth 7.4% to 8.4%, adjusted diluted EPS $17.70 to $17.95, GAAP diluted EPS $16.25 to $16.50 [1]. FY2026 consensus EPS of $17.94 sits near the top of the adjusted range, and the forward P/E is 26.5x at $475.38 [3]. FY2027 consensus EPS is $20.12, with 11 raising and 12 cutting over 30 days [3]. Watch the FY2026 10-K (about February 2027): asset-linked fee growth of at least 10%, buybacks plus dividends at or below free cash flow, total debt growth below 10%, margin excluding gains at least 40%, and FY2026 EPS at or above $17.94. Also watch the Capital IQ review and whether FY2027 consensus holds above $19.60.",
+  "company_kpis": []
+}

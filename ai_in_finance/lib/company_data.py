@@ -41,6 +41,14 @@ def _md5(p):
     return hashlib.md5(open(p, "rb").read()).hexdigest()
 
 
+def md5_variants(p):
+    """md5 der Datei wie gespeichert sowie mit Unix- und mit Windows-Zeilenenden. Git wandelt die Zeilenenden je nach
+    System um (ZIP-Download, Mac, Linux): So erkennt ein frischer Klon die bereits archivierten Reports wieder."""
+    b = open(p, "rb").read()
+    lf = b.replace(b"\r\n", b"\n")
+    return {hashlib.md5(x).hexdigest() for x in (b, lf, lf.replace(b"\n", b"\r\n"))}
+
+
 # =============================================================== aktuelle Reports finden
 def current_reports():
     """[(ticker, kind, build_args)] fuer alle aktuellen Annual Reports (je Geschaeftsjahr) und Earnings Reviews.
@@ -134,9 +142,9 @@ def archive_reports(build_pages=True):
     for t, kind, args, fy in current_reports():
         try:
             h = _md5(args)
+            if md5_variants(args) & known:          # schon archiviert (auch nach Umwandlung der Zeilenenden)
+                continue
         except OSError:
-            continue
-        if h in known:
             continue
         e = _summary(t, kind, args, fy)
         e["md5"] = h
@@ -151,6 +159,9 @@ def archive_reports(build_pages=True):
         pc = Path(str(args)[: -len("_build_args.json")] + "_periodcheck.json")
         if pc.exists():
             shutil.copy2(pc, dest / pc.name)
+        xb = Path(str(args)[: -len("_build_args.json")] + "_xbrlcheck.json")
+        if xb.exists():
+            shutil.copy2(xb, dest / xb.name)
         ph = Path(str(args)[: -len("_build_args.json")] + "_placeholders.json")
         if ph.exists():
             shutil.copy2(ph, dest / ph.name)

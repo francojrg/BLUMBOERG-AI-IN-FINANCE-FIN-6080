@@ -1,115 +1,470 @@
 {
-  "mode": "placeholders v1",
+  "mode": "placeholders v2",
   "ticker": "MA",
-  "stamp": "2026-12-08 12:03",
-  "facts": 152,
+  "stamp": "2026-12-08 20:26",
+  "facts": 361,
   "filled": [
     "revenue.growth.FY2025",
     "revenue.FY2025",
-    "fcf.growth.FY2025",
-    "fcf.FY2025",
-    "revenue.growth.FY2025",
-    "revenue.FY2025",
-    "revenue.growth.FY2025",
-    "revenue.FY2025",
-    "revenue.growth.FY2024",
-    "cost_of_revenue.growth.FY2025",
-    "gross_margin.FY2025",
     "operating_margin.FY2025",
+    "fcf.FY2025",
     "tax_rate.FY2025",
-    "net_margin.FY2025",
-    "ocf.growth.FY2025",
-    "ocf.FY2025",
-    "capex.FY2025",
-    "capex.growth.FY2025",
-    "capex_to_revenue.FY2025",
+    "market.price",
+    "rdcf.implied_growth",
+    "cons.revenue_growth.FY2026",
+    "cons.revenue_growth.FY2027",
+    "rdcf.hist_cagr3",
+    "irr.irr",
+    "rdcf.wacc",
+    "revenue.FY2025",
+    "revenue.growth.FY2025",
+    "operating_margin.FY2025",
     "fcf.FY2025",
     "fcf_margin.FY2025",
     "buybacks.FY2025",
     "dividends.FY2025",
-    "equity.FY2025",
-    "equity_ratio.FY2025",
-    "total_debt.FY2025",
-    "total_debt.growth.FY2025",
-    "current_assets.FY2025",
-    "current_liabilities.FY2025",
-    "current_ratio.FY2025",
-    "gross_margin.FY2025"
+    "capex.FY2025",
+    "capex_to_revenue.FY2025",
+    "net_ppe.FY2025",
+    "revenue.growth.FY2025",
+    "revenue.FY2025",
+    "cost_of_revenue.growth.FY2025",
+    "gross_margin.FY2025",
+    "gross_margin.FY2024",
+    "operating_income.growth.FY2025",
+    "operating_income.FY2025",
+    "operating_margin.FY2025",
+    "operating_margin.FY2024",
+    "tax_rate.FY2025",
+    "tax_rate.FY2024",
+    "pretax_income.FY2025",
+    "net_income.growth.FY2025",
+    "net_income.FY2025",
+    "net_margin.FY2025",
+    "net_margin.FY2024",
+    "tax_rate.FY2025",
+    "tax_rate.FY2024",
+    "peer.MA.ebitda_margin.FY2025",
+    "peer.V.ebitda_margin.FY2025",
+    "peer.PYPL.ebitda_margin.FY2025",
+    "peer.MA.roic.FY2025",
+    "peer.V.roic.FY2025",
+    "peer.PYPL.roic.FY2025",
+    "peer.MA.revenue_growth.FY2025",
+    "peer.V.revenue_growth.FY2025",
+    "peer.PYPL.revenue_growth.FY2025",
+    "peer.AXP.revenue_growth.FY2025",
+    "peer.V.revenue_vs_MA.FY2025",
+    "peer.PYPL.revenue_vs_MA.FY2025",
+    "peer.AXP.revenue_vs_MA.FY2025",
+    "peer.MA.ev_ebitda.FY2025",
+    "peer.V.ev_ebitda.FY2025",
+    "peer.PYPL.ev_ebitda.FY2025",
+    "peer.MA.fcf_conversion.FY2025",
+    "peer.V.fcf_conversion.FY2025",
+    "cons.eps.FY2026",
+    "cons.pe.FY2026",
+    "market.price",
+    "rdcf.implied_growth",
+    "fcf_margin.FY2025",
+    "net_debt.FY2025",
+    "tax_rate.FY2025",
+    "net_margin.FY2025",
+    "cons.revenue_growth.FY2026",
+    "cons.revenue_growth.FY2027",
+    "operating_margin.FY2025",
+    "operating_margin.FY2024",
+    "revenue.growth.FY2025",
+    "operating_margin.FY2025",
+    "operating_margin.FY2024",
+    "rdcf.implied_growth",
+    "irr.irr",
+    "rdcf.wacc",
+    "cons.eps.FY2027"
   ],
   "alias": [],
   "unknown": [],
-  "typed_with_id": [
-    {
-      "text": "$8.1 billion",
-      "id": "net_debt.FY2025",
-      "field": "business_overview"
-    },
-    {
-      "text": "76.3%",
-      "id": "gross_margin.FY2024",
-      "field": "operating_results"
-    },
-    {
-      "text": "21.3%",
-      "id": "operating_income.growth.FY2025",
-      "field": "operating_results"
-    },
-    {
-      "text": "16.3%",
-      "id": "net_income.growth.FY2025",
-      "field": "operating_results"
-    },
-    {
-      "text": "15.6%",
-      "id": "tax_rate.FY2024",
-      "field": "operating_results"
-    },
-    {
-      "text": "16.4%",
-      "id": "revenue.growth.FY2025",
-      "field": "competitors_analysis"
-    },
-    {
-      "text": "50.1%",
-      "id": "fcf_margin.FY2025",
-      "field": "competitors_analysis"
-    },
-    {
-      "text": "77.9%",
-      "id": "gross_margin.FY2025",
-      "field": "key_takeaways"
-    },
-    {
-      "text": "57.6%",
-      "id": "operating_margin.FY2025",
-      "field": "investment_theses"
-    },
-    {
-      "text": "55.3%",
-      "id": "operating_margin.FY2024",
-      "field": "investment_theses"
-    },
-    {
-      "text": "16.4%",
-      "id": "revenue.growth.FY2025",
-      "field": "investment_theses"
-    },
-    {
-      "text": "55.3%",
-      "id": "operating_margin.FY2024",
-      "field": "investment_theses"
-    },
-    {
-      "text": "55.3%",
-      "id": "operating_margin.FY2024",
-      "field": "investment_theses"
-    }
-  ],
+  "typed_with_id": [],
   "year_notes": [],
-  "filled_n": 31,
-  "typed_with_id_n": 13,
+  "filled_n": 77,
+  "typed_with_id_n": 0,
   "unknown_n": 0,
   "rejections": 0,
-  "share_by_placeholder": 0.705,
-  "unknown_filled_as_na": false
+  "share_by_placeholder": 1.0,
+  "unknown_filled_as_na": false,
+  "provenance": [
+    {
+      "id": "revenue.growth.FY2025",
+      "inserted": "16.4%",
+      "meaning": "Revenue growth vs prior year, FY2025",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 4
+    },
+    {
+      "id": "revenue.FY2025",
+      "inserted": "$32.8 billion",
+      "meaning": "Revenue, FY2025",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 3
+    },
+    {
+      "id": "operating_margin.FY2025",
+      "inserted": "57.6%",
+      "meaning": "Operating margin, FY2025",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 5
+    },
+    {
+      "id": "fcf.FY2025",
+      "inserted": "$16.4 billion",
+      "meaning": "Free cash flow, FY2025",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 2
+    },
+    {
+      "id": "tax_rate.FY2025",
+      "inserted": "19.4%",
+      "meaning": "Effective tax rate, FY2025",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 4
+    },
+    {
+      "id": "market.price",
+      "inserted": "$675.97",
+      "meaning": "Current share price",
+      "source": "[3] Yahoo Finance quote, retrieved 2026-12-08",
+      "times": 2
+    },
+    {
+      "id": "rdcf.implied_growth",
+      "inserted": "14.3%",
+      "meaning": "Revenue growth per year implied by the current enterprise value (10 years)",
+      "source": "Own calculation (reverse DCF) from Yahoo Finance data [2][3]",
+      "times": 3
+    },
+    {
+      "id": "cons.revenue_growth.FY2026",
+      "inserted": "14.0%",
+      "meaning": "Consensus revenue growth FY2026E",
+      "source": "[3] Yahoo Finance consensus, retrieved 2026-12-08",
+      "times": 2
+    },
+    {
+      "id": "cons.revenue_growth.FY2027",
+      "inserted": "12.6%",
+      "meaning": "Consensus revenue growth FY2027E",
+      "source": "[3] Yahoo Finance consensus, retrieved 2026-12-08",
+      "times": 2
+    },
+    {
+      "id": "rdcf.hist_cagr3",
+      "inserted": "13.8%",
+      "meaning": "Historical 3-year revenue CAGR",
+      "source": "Own calculation (reverse DCF) from Yahoo Finance data [2][3]",
+      "times": 1
+    },
+    {
+      "id": "irr.irr",
+      "inserted": "6.7%",
+      "meaning": "Implied return (IRR) on the consensus path",
+      "source": "Own calculation (reverse DCF) from Yahoo Finance data [2][3]",
+      "times": 2
+    },
+    {
+      "id": "rdcf.wacc",
+      "inserted": "8.8%",
+      "meaning": "WACC used in the reverse DCF",
+      "source": "Own calculation (reverse DCF) from Yahoo Finance data [2][3]",
+      "times": 2
+    },
+    {
+      "id": "fcf_margin.FY2025",
+      "inserted": "50.1%",
+      "meaning": "Free cash flow margin, FY2025",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 2
+    },
+    {
+      "id": "buybacks.FY2025",
+      "inserted": "$11.7 billion",
+      "meaning": "Share repurchases, FY2025",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 1
+    },
+    {
+      "id": "dividends.FY2025",
+      "inserted": "$2.76 billion",
+      "meaning": "Dividends paid, FY2025",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 1
+    },
+    {
+      "id": "capex.FY2025",
+      "inserted": "$1.22 billion",
+      "meaning": "Capital expenditure, FY2025",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 1
+    },
+    {
+      "id": "capex_to_revenue.FY2025",
+      "inserted": "3.7%",
+      "meaning": "Capital expenditure to revenue, FY2025",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 1
+    },
+    {
+      "id": "net_ppe.FY2025",
+      "inserted": "$2.30 billion",
+      "meaning": "Net PP&E, FY2025",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 1
+    },
+    {
+      "id": "cost_of_revenue.growth.FY2025",
+      "inserted": "8.7%",
+      "meaning": "Cost of revenue growth vs prior year, FY2025",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 1
+    },
+    {
+      "id": "gross_margin.FY2025",
+      "inserted": "77.9%",
+      "meaning": "Gross margin, FY2025",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 1
+    },
+    {
+      "id": "gross_margin.FY2024",
+      "inserted": "76.3%",
+      "meaning": "Gross margin, FY2024",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 1
+    },
+    {
+      "id": "operating_income.growth.FY2025",
+      "inserted": "21.3%",
+      "meaning": "Operating income growth vs prior year, FY2025",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 1
+    },
+    {
+      "id": "operating_income.FY2025",
+      "inserted": "$18.9 billion",
+      "meaning": "Operating income, FY2025",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 1
+    },
+    {
+      "id": "operating_margin.FY2024",
+      "inserted": "55.3%",
+      "meaning": "Operating margin, FY2024",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 3
+    },
+    {
+      "id": "tax_rate.FY2024",
+      "inserted": "15.6%",
+      "meaning": "Effective tax rate, FY2024",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 2
+    },
+    {
+      "id": "pretax_income.FY2025",
+      "inserted": "$18.6 billion",
+      "meaning": "Pretax income, FY2025",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 1
+    },
+    {
+      "id": "net_income.growth.FY2025",
+      "inserted": "16.3%",
+      "meaning": "Net income growth vs prior year, FY2025",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 1
+    },
+    {
+      "id": "net_income.FY2025",
+      "inserted": "$15.0 billion",
+      "meaning": "Net income, FY2025",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 1
+    },
+    {
+      "id": "net_margin.FY2025",
+      "inserted": "45.6%",
+      "meaning": "Net margin, FY2025",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 2
+    },
+    {
+      "id": "net_margin.FY2024",
+      "inserted": "45.7%",
+      "meaning": "Net margin, FY2024",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 1
+    },
+    {
+      "id": "peer.MA.ebitda_margin.FY2025",
+      "inserted": "63.5%",
+      "meaning": "Mastercard Incorporated: EBITDA Margin, FY2025",
+      "source": "[4] Yahoo Finance, peer metrics",
+      "times": 1
+    },
+    {
+      "id": "peer.V.ebitda_margin.FY2025",
+      "inserted": "53.7%",
+      "meaning": "Visa Inc.: EBITDA Margin, FY2025",
+      "source": "[4] Yahoo Finance, peer metrics",
+      "times": 1
+    },
+    {
+      "id": "peer.PYPL.ebitda_margin.FY2025",
+      "inserted": "23.7%",
+      "meaning": "PayPal Holdings, Inc.: EBITDA Margin, FY2025",
+      "source": "[4] Yahoo Finance, peer metrics",
+      "times": 1
+    },
+    {
+      "id": "peer.MA.roic.FY2025",
+      "inserted": "58.2%",
+      "meaning": "Mastercard Incorporated: ROIC, FY2025",
+      "source": "[4] Yahoo Finance, peer metrics",
+      "times": 1
+    },
+    {
+      "id": "peer.V.roic.FY2025",
+      "inserted": "33.0%",
+      "meaning": "Visa Inc.: ROIC, FY2025",
+      "source": "[4] Yahoo Finance, peer metrics",
+      "times": 1
+    },
+    {
+      "id": "peer.PYPL.roic.FY2025",
+      "inserted": "18.5%",
+      "meaning": "PayPal Holdings, Inc.: ROIC, FY2025",
+      "source": "[4] Yahoo Finance, peer metrics",
+      "times": 1
+    },
+    {
+      "id": "peer.MA.revenue_growth.FY2025",
+      "inserted": "16.4%",
+      "meaning": "Mastercard Incorporated: Revenue Growth, FY2025",
+      "source": "[4] Yahoo Finance, peer metrics",
+      "times": 1
+    },
+    {
+      "id": "peer.V.revenue_growth.FY2025",
+      "inserted": "11.2%",
+      "meaning": "Visa Inc.: Revenue Growth, FY2025",
+      "source": "[4] Yahoo Finance, peer metrics",
+      "times": 1
+    },
+    {
+      "id": "peer.PYPL.revenue_growth.FY2025",
+      "inserted": "4.3%",
+      "meaning": "PayPal Holdings, Inc.: Revenue Growth, FY2025",
+      "source": "[4] Yahoo Finance, peer metrics",
+      "times": 1
+    },
+    {
+      "id": "peer.AXP.revenue_growth.FY2025",
+      "inserted": "9.5%",
+      "meaning": "American Express Company: Revenue Growth, FY2025",
+      "source": "[4] Yahoo Finance, peer metrics",
+      "times": 1
+    },
+    {
+      "id": "peer.V.revenue_vs_MA.FY2025",
+      "inserted": "1.58x",
+      "meaning": "Visa Inc.: revenue as a multiple of Mastercard Incorporated's revenue, FY2025",
+      "source": "Own calculation from [4] Yahoo Finance peer revenue",
+      "times": 1
+    },
+    {
+      "id": "peer.PYPL.revenue_vs_MA.FY2025",
+      "inserted": "1.01x",
+      "meaning": "PayPal Holdings, Inc.: revenue as a multiple of Mastercard Incorporated's revenue, FY2025",
+      "source": "Own calculation from [4] Yahoo Finance peer revenue",
+      "times": 1
+    },
+    {
+      "id": "peer.AXP.revenue_vs_MA.FY2025",
+      "inserted": "2.20x",
+      "meaning": "American Express Company: revenue as a multiple of Mastercard Incorporated's revenue, FY2025",
+      "source": "Own calculation from [4] Yahoo Finance peer revenue",
+      "times": 1
+    },
+    {
+      "id": "peer.MA.ev_ebitda.FY2025",
+      "inserted": "24.92x",
+      "meaning": "Mastercard Incorporated: EV/EBITDA, FY2025",
+      "source": "[4] Yahoo Finance, peer metrics",
+      "times": 1
+    },
+    {
+      "id": "peer.V.ev_ebitda.FY2025",
+      "inserted": "23.95x",
+      "meaning": "Visa Inc.: EV/EBITDA, FY2025",
+      "source": "[4] Yahoo Finance, peer metrics",
+      "times": 1
+    },
+    {
+      "id": "peer.PYPL.ev_ebitda.FY2025",
+      "inserted": "7.08x",
+      "meaning": "PayPal Holdings, Inc.: EV/EBITDA, FY2025",
+      "source": "[4] Yahoo Finance, peer metrics",
+      "times": 1
+    },
+    {
+      "id": "peer.MA.fcf_conversion.FY2025",
+      "inserted": "1.10x",
+      "meaning": "Mastercard Incorporated: FCF Conversion, FY2025",
+      "source": "[4] Yahoo Finance, peer metrics",
+      "times": 1
+    },
+    {
+      "id": "peer.V.fcf_conversion.FY2025",
+      "inserted": "1.08x",
+      "meaning": "Visa Inc.: FCF Conversion, FY2025",
+      "source": "[4] Yahoo Finance, peer metrics",
+      "times": 1
+    },
+    {
+      "id": "cons.eps.FY2026",
+      "inserted": "$20.06",
+      "meaning": "Consensus EPS FY2026E",
+      "source": "[3] Yahoo Finance consensus, retrieved 2026-12-08",
+      "times": 1
+    },
+    {
+      "id": "cons.pe.FY2026",
+      "inserted": "33.70x",
+      "meaning": "Forward P/E on consensus EPS FY2026E",
+      "source": "[3] Yahoo Finance consensus, retrieved 2026-12-08",
+      "times": 1
+    },
+    {
+      "id": "net_debt.FY2025",
+      "inserted": "$8.10 billion",
+      "meaning": "Net debt, FY2025",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 1
+    },
+    {
+      "id": "cons.eps.FY2027",
+      "inserted": "$23.20",
+      "meaning": "Consensus EPS FY2027E",
+      "source": "[3] Yahoo Finance consensus, retrieved 2026-12-08",
+      "times": 1
+    }
+  ],
+  "by_family": {
+    "statements": 42,
+    "market": 2,
+    "rdcf": 6,
+    "cons": 7,
+    "irr": 2,
+    "peer": 18
+  },
+  "typed_rejections": 1
 }

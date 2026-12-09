@@ -1,0 +1,554 @@
+{
+  "mode": "placeholders v2",
+  "ticker": "TSM",
+  "stamp": "2026-12-08 20:56",
+  "facts": 389,
+  "filled": [
+    "revenue.growth.FY2025",
+    "revenue.FY2025",
+    "net_income.growth.FY2025",
+    "gross_margin.FY2025",
+    "fcf.FY2025",
+    "dividends.FY2025",
+    "liq.net_cash.FY2025",
+    "rdcf.implied_growth",
+    "rdcf.hist_cagr3",
+    "cons.revenue_growth.FY2026",
+    "irr.irr",
+    "rdcf.wacc",
+    "cons.ev_sales.FY2026",
+    "revenue.FY2025",
+    "revenue.growth.FY2025",
+    "cons.revenue.FY2026",
+    "cons.revenue_growth.FY2026",
+    "cons.revenue.FY2027",
+    "peer.TSM.roic.FY2025",
+    "market.price",
+    "revenue.growth.FY2025",
+    "revenue.FY2025",
+    "revenue.growth.FY2023",
+    "cost_of_revenue.growth.FY2025",
+    "rd.FY2025",
+    "tax_rate.FY2025",
+    "tax_rate.FY2024",
+    "gross_margin.FY2025",
+    "gross_margin.FY2024",
+    "operating_margin.FY2025",
+    "net_margin.FY2025",
+    "net_income.growth.FY2025",
+    "net_income.FY2025",
+    "ocf.growth.FY2025",
+    "ocf.FY2025",
+    "capex.growth.FY2025",
+    "capex.FY2025",
+    "capex_to_revenue.FY2025",
+    "fcf.FY2025",
+    "fcf_margin.FY2025",
+    "dividends.FY2025",
+    "equity.growth.FY2025",
+    "equity.FY2025",
+    "equity_ratio.FY2025",
+    "equity_ratio.FY2024",
+    "total_debt.growth.FY2025",
+    "total_debt.FY2025",
+    "current_ratio.FY2025",
+    "liq.net_cash.FY2025",
+    "cons.revenue.FY2026",
+    "cons.revenue_growth.FY2026",
+    "liq.net_cash.LQ",
+    "fcf.FY2025",
+    "cons.revenue_growth.FY2027",
+    "peer.TSM.gross_margin.FY2025",
+    "peer.UMC.gross_margin.FY2025",
+    "peer.GFS.gross_margin.FY2025",
+    "peer.INTC.gross_margin.FY2025",
+    "peer.UMC.revenue_vs_TSM.FY2025",
+    "peer.TSM.roic.FY2025",
+    "peer.UMC.roic.FY2025",
+    "peer.GFS.roic.FY2025",
+    "peer.INTC.roic.FY2025",
+    "peer.UMC.roic.FY2022",
+    "peer.TSM.ebitda_margin.FY2025",
+    "peer.UMC.ebitda_margin.FY2025",
+    "peer.GFS.ebitda_margin.FY2025",
+    "peer.INTC.ebitda_margin.FY2025",
+    "peer.TSM.fcf_conversion.FY2025",
+    "peer.UMC.fcf_conversion.FY2025",
+    "peer.GFS.fcf_conversion.FY2025",
+    "peer.TSM.ev_ebitda.FY2025",
+    "peer.UMC.ev_ebitda.FY2025",
+    "peer.GFS.ev_ebitda.FY2025",
+    "peer.INTC.ev_ebitda.FY2025",
+    "cons.ev_sales.FY2026",
+    "gross_margin.FY2025",
+    "rdcf.implied_growth",
+    "rdcf.hist_cagr3",
+    "liq.net_cash.FY2025",
+    "fcf.FY2025",
+    "gross_margin.FY2025",
+    "gross_margin.FY2024",
+    "gross_margin.FY2025",
+    "gross_margin.FY2024",
+    "rdcf.implied_growth",
+    "rdcf.hist_cagr3",
+    "cons.revenue_growth.FY2026",
+    "cons.revenue_growth.FY2027",
+    "irr.irr",
+    "rdcf.wacc",
+    "cons.revenue.FY2026",
+    "cons.revenue_growth.FY2026",
+    "ocf.FY2025",
+    "fcf.FY2025",
+    "liq.net_cash.FY2025",
+    "liq.net_cash.LQ"
+  ],
+  "alias": [],
+  "unknown": [],
+  "typed_with_id": [],
+  "year_notes": [],
+  "filled_n": 97,
+  "typed_with_id_n": 0,
+  "unknown_n": 0,
+  "rejections": 0,
+  "share_by_placeholder": 1.0,
+  "unknown_filled_as_na": false,
+  "provenance": [
+    {
+      "id": "revenue.growth.FY2025",
+      "inserted": "31.6%",
+      "meaning": "Revenue growth vs prior year, FY2025",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 3
+    },
+    {
+      "id": "revenue.FY2025",
+      "inserted": "NT$3.81 trillion",
+      "meaning": "Revenue, FY2025",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 3
+    },
+    {
+      "id": "net_income.growth.FY2025",
+      "inserted": "46.5%",
+      "meaning": "Net income growth vs prior year, FY2025",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 2
+    },
+    {
+      "id": "gross_margin.FY2025",
+      "inserted": "59.9%",
+      "meaning": "Gross margin, FY2025",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 5
+    },
+    {
+      "id": "fcf.FY2025",
+      "inserted": "NT$992.4 billion",
+      "meaning": "Free cash flow, FY2025",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 5
+    },
+    {
+      "id": "dividends.FY2025",
+      "inserted": "NT$466.8 billion",
+      "meaning": "Dividends paid, FY2025",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 2
+    },
+    {
+      "id": "liq.net_cash.FY2025",
+      "inserted": "NT$2.06 trillion",
+      "meaning": "Net cash (cash less total debt), FY2025 (10-K)",
+      "source": "[2] Yahoo Finance balance sheet and cash flow, FY2025 (10-K)",
+      "times": 4
+    },
+    {
+      "id": "rdcf.implied_growth",
+      "inserted": "24.5%",
+      "meaning": "Revenue growth per year implied by the current enterprise value (10 years)",
+      "source": "Own calculation (reverse DCF) from Yahoo Finance data [2][3]",
+      "times": 3
+    },
+    {
+      "id": "rdcf.hist_cagr3",
+      "inserted": "18.9%",
+      "meaning": "Historical 3-year revenue CAGR",
+      "source": "Own calculation (reverse DCF) from Yahoo Finance data [2][3]",
+      "times": 3
+    },
+    {
+      "id": "cons.revenue_growth.FY2026",
+      "inserted": "46.7%",
+      "meaning": "Consensus revenue growth FY2026E",
+      "source": "[3] Yahoo Finance consensus, retrieved 2026-12-08",
+      "times": 5
+    },
+    {
+      "id": "irr.irr",
+      "inserted": "10.9%",
+      "meaning": "Implied return (IRR) on the consensus path",
+      "source": "Own calculation (reverse DCF) from Yahoo Finance data [2][3]",
+      "times": 2
+    },
+    {
+      "id": "rdcf.wacc",
+      "inserted": "11.2%",
+      "meaning": "WACC used in the reverse DCF",
+      "source": "Own calculation (reverse DCF) from Yahoo Finance data [2][3]",
+      "times": 2
+    },
+    {
+      "id": "cons.ev_sales.FY2026",
+      "inserted": "9.99x",
+      "meaning": "EV/Sales on consensus revenue FY2026E",
+      "source": "[3] Yahoo Finance consensus, retrieved 2026-12-08",
+      "times": 2
+    },
+    {
+      "id": "cons.revenue.FY2026",
+      "inserted": "NT$5.59 trillion",
+      "meaning": "Consensus revenue FY2026E",
+      "source": "[3] Yahoo Finance consensus, retrieved 2026-12-08",
+      "times": 3
+    },
+    {
+      "id": "cons.revenue.FY2027",
+      "inserted": "NT$7.71 trillion",
+      "meaning": "Consensus revenue FY2027E",
+      "source": "[3] Yahoo Finance consensus, retrieved 2026-12-08",
+      "times": 1
+    },
+    {
+      "id": "peer.TSM.roic.FY2025",
+      "inserted": "26.7%",
+      "meaning": "Taiwan Semiconductor Manufacturing Company Limited: ROIC, FY2025",
+      "source": "[4] Yahoo Finance, peer metrics",
+      "times": 2
+    },
+    {
+      "id": "market.price",
+      "inserted": "$338.74",
+      "meaning": "Current share price",
+      "source": "[3] Yahoo Finance quote, retrieved 2026-12-08",
+      "times": 1
+    },
+    {
+      "id": "revenue.growth.FY2023",
+      "inserted": "4.5%",
+      "meaning": "Revenue growth vs prior year, FY2023",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 1
+    },
+    {
+      "id": "cost_of_revenue.growth.FY2025",
+      "inserted": "20.3%",
+      "meaning": "Cost of revenue growth vs prior year, FY2025",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 1
+    },
+    {
+      "id": "rd.FY2025",
+      "inserted": "NT$246.4 billion",
+      "meaning": "R&D expense, FY2025",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 1
+    },
+    {
+      "id": "tax_rate.FY2025",
+      "inserted": "17.0%",
+      "meaning": "Effective tax rate, FY2025",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 1
+    },
+    {
+      "id": "tax_rate.FY2024",
+      "inserted": "17.7%",
+      "meaning": "Effective tax rate, FY2024",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 1
+    },
+    {
+      "id": "gross_margin.FY2024",
+      "inserted": "56.1%",
+      "meaning": "Gross margin, FY2024",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 3
+    },
+    {
+      "id": "operating_margin.FY2025",
+      "inserted": "50.8%",
+      "meaning": "Operating margin, FY2025",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 1
+    },
+    {
+      "id": "net_margin.FY2025",
+      "inserted": "44.6%",
+      "meaning": "Net margin, FY2025",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 1
+    },
+    {
+      "id": "net_income.FY2025",
+      "inserted": "NT$1.70 trillion",
+      "meaning": "Net income, FY2025",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 1
+    },
+    {
+      "id": "ocf.growth.FY2025",
+      "inserted": "24.6%",
+      "meaning": "Operating cash flow growth vs prior year, FY2025",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 1
+    },
+    {
+      "id": "ocf.FY2025",
+      "inserted": "NT$2.27 trillion",
+      "meaning": "Operating cash flow, FY2025",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 2
+    },
+    {
+      "id": "capex.growth.FY2025",
+      "inserted": "32.9%",
+      "meaning": "Capital expenditure growth vs prior year, FY2025",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 1
+    },
+    {
+      "id": "capex.FY2025",
+      "inserted": "NT$1.28 trillion",
+      "meaning": "Capital expenditure, FY2025",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 1
+    },
+    {
+      "id": "capex_to_revenue.FY2025",
+      "inserted": "33.7%",
+      "meaning": "Capital expenditure to revenue, FY2025",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 1
+    },
+    {
+      "id": "fcf_margin.FY2025",
+      "inserted": "26.1%",
+      "meaning": "Free cash flow margin, FY2025",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 1
+    },
+    {
+      "id": "equity.growth.FY2025",
+      "inserted": "26.2%",
+      "meaning": "Shareholders' equity growth vs prior year, FY2025",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 1
+    },
+    {
+      "id": "equity.FY2025",
+      "inserted": "NT$5.36 trillion",
+      "meaning": "Shareholders' equity, FY2025",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 1
+    },
+    {
+      "id": "equity_ratio.FY2025",
+      "inserted": "67.5%",
+      "meaning": "Equity ratio (equity / total assets), FY2025",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 1
+    },
+    {
+      "id": "equity_ratio.FY2024",
+      "inserted": "63.4%",
+      "meaning": "Equity ratio (equity / total assets), FY2024",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 1
+    },
+    {
+      "id": "total_debt.growth.FY2025",
+      "inserted": "1.7%",
+      "meaning": "Total debt growth vs prior year, FY2025",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 1
+    },
+    {
+      "id": "total_debt.FY2025",
+      "inserted": "NT$1.06 trillion",
+      "meaning": "Total debt, FY2025",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 1
+    },
+    {
+      "id": "current_ratio.FY2025",
+      "inserted": "2.51x",
+      "meaning": "Current ratio, FY2025",
+      "source": "[2] Yahoo Finance financial statements",
+      "times": 1
+    },
+    {
+      "id": "liq.net_cash.LQ",
+      "inserted": "NT$3.03 trillion",
+      "meaning": "Net cash (cash less total debt), Latest quarter (2026-09-30), LQ",
+      "source": "[2] Yahoo Finance balance sheet and cash flow, Latest quarter (2026-09-30)",
+      "times": 2
+    },
+    {
+      "id": "cons.revenue_growth.FY2027",
+      "inserted": "38.1%",
+      "meaning": "Consensus revenue growth FY2027E",
+      "source": "[3] Yahoo Finance consensus, retrieved 2026-12-08",
+      "times": 2
+    },
+    {
+      "id": "peer.TSM.gross_margin.FY2025",
+      "inserted": "59.9%",
+      "meaning": "Taiwan Semiconductor Manufacturing Company Limited: Gross Margin, FY2025",
+      "source": "[4] Yahoo Finance, peer metrics",
+      "times": 1
+    },
+    {
+      "id": "peer.UMC.gross_margin.FY2025",
+      "inserted": "30.3%",
+      "meaning": "United Microelectronics Corporation: Gross Margin, FY2025",
+      "source": "[4] Yahoo Finance, peer metrics",
+      "times": 1
+    },
+    {
+      "id": "peer.GFS.gross_margin.FY2025",
+      "inserted": "24.9%",
+      "meaning": "GLOBALFOUNDRIES Inc.: Gross Margin, FY2025",
+      "source": "[4] Yahoo Finance, peer metrics",
+      "times": 1
+    },
+    {
+      "id": "peer.INTC.gross_margin.FY2025",
+      "inserted": "34.8%",
+      "meaning": "Intel Corporation: Gross Margin, FY2025",
+      "source": "[4] Yahoo Finance, peer metrics",
+      "times": 1
+    },
+    {
+      "id": "peer.UMC.revenue_vs_TSM.FY2025",
+      "inserted": "0.06x",
+      "meaning": "United Microelectronics Corporation: revenue as a multiple of Taiwan Semiconductor Manufacturing Company Limited's revenue, FY2025",
+      "source": "Own calculation from [4] Yahoo Finance peer revenue",
+      "times": 1
+    },
+    {
+      "id": "peer.UMC.roic.FY2025",
+      "inserted": "9.9%",
+      "meaning": "United Microelectronics Corporation: ROIC, FY2025",
+      "source": "[4] Yahoo Finance, peer metrics",
+      "times": 1
+    },
+    {
+      "id": "peer.GFS.roic.FY2025",
+      "inserted": "7.2%",
+      "meaning": "GLOBALFOUNDRIES Inc.: ROIC, FY2025",
+      "source": "[4] Yahoo Finance, peer metrics",
+      "times": 1
+    },
+    {
+      "id": "peer.INTC.roic.FY2025",
+      "inserted": "1.2%",
+      "meaning": "Intel Corporation: ROIC, FY2025",
+      "source": "[4] Yahoo Finance, peer metrics",
+      "times": 1
+    },
+    {
+      "id": "peer.UMC.roic.FY2022",
+      "inserted": "25.3%",
+      "meaning": "United Microelectronics Corporation: ROIC, FY2022",
+      "source": "[4] Yahoo Finance, peer metrics",
+      "times": 1
+    },
+    {
+      "id": "peer.TSM.ebitda_margin.FY2025",
+      "inserted": "71.8%",
+      "meaning": "Taiwan Semiconductor Manufacturing Company Limited: EBITDA Margin, FY2025",
+      "source": "[4] Yahoo Finance, peer metrics",
+      "times": 1
+    },
+    {
+      "id": "peer.UMC.ebitda_margin.FY2025",
+      "inserted": "47.6%",
+      "meaning": "United Microelectronics Corporation: EBITDA Margin, FY2025",
+      "source": "[4] Yahoo Finance, peer metrics",
+      "times": 1
+    },
+    {
+      "id": "peer.GFS.ebitda_margin.FY2025",
+      "inserted": "32.4%",
+      "meaning": "GLOBALFOUNDRIES Inc.: EBITDA Margin, FY2025",
+      "source": "[4] Yahoo Finance, peer metrics",
+      "times": 1
+    },
+    {
+      "id": "peer.INTC.ebitda_margin.FY2025",
+      "inserted": "23.7%",
+      "meaning": "Intel Corporation: EBITDA Margin, FY2025",
+      "source": "[4] Yahoo Finance, peer metrics",
+      "times": 1
+    },
+    {
+      "id": "peer.TSM.fcf_conversion.FY2025",
+      "inserted": "0.58x",
+      "meaning": "Taiwan Semiconductor Manufacturing Company Limited: FCF Conversion, FY2025",
+      "source": "[4] Yahoo Finance, peer metrics",
+      "times": 1
+    },
+    {
+      "id": "peer.UMC.fcf_conversion.FY2025",
+      "inserted": "1.22x",
+      "meaning": "United Microelectronics Corporation: FCF Conversion, FY2025",
+      "source": "[4] Yahoo Finance, peer metrics",
+      "times": 1
+    },
+    {
+      "id": "peer.GFS.fcf_conversion.FY2025",
+      "inserted": "1.14x",
+      "meaning": "GLOBALFOUNDRIES Inc.: FCF Conversion, FY2025",
+      "source": "[4] Yahoo Finance, peer metrics",
+      "times": 1
+    },
+    {
+      "id": "peer.TSM.ev_ebitda.FY2025",
+      "inserted": "17.37x",
+      "meaning": "Taiwan Semiconductor Manufacturing Company Limited: EV/EBITDA, FY2025",
+      "source": "[4] Yahoo Finance, peer metrics",
+      "times": 1
+    },
+    {
+      "id": "peer.UMC.ev_ebitda.FY2025",
+      "inserted": "5.22x",
+      "meaning": "United Microelectronics Corporation: EV/EBITDA, FY2025",
+      "source": "[4] Yahoo Finance, peer metrics",
+      "times": 1
+    },
+    {
+      "id": "peer.GFS.ev_ebitda.FY2025",
+      "inserted": "8.78x",
+      "meaning": "GLOBALFOUNDRIES Inc.: EV/EBITDA, FY2025",
+      "source": "[4] Yahoo Finance, peer metrics",
+      "times": 1
+    },
+    {
+      "id": "peer.INTC.ev_ebitda.FY2025",
+      "inserted": "17.32x",
+      "meaning": "Intel Corporation: EV/EBITDA, FY2025",
+      "source": "[4] Yahoo Finance, peer metrics",
+      "times": 1
+    }
+  ],
+  "by_family": {
+    "statements": 45,
+    "liq": 6,
+    "rdcf": 8,
+    "cons": 13,
+    "irr": 2,
+    "peer": 22,
+    "market": 1
+  },
+  "typed_rejections": 1
+}

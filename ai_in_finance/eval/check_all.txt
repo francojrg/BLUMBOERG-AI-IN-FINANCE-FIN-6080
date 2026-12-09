@@ -1,0 +1,10 @@
+BLUMBOERG checks 2026-12-08 (quick)
+
+OK    Syntax       107 files
+OK    JavaScript   8 scripts
+OK    Placeholder  1311 values in 8 companies, 0 not found by the fact check
+WARN  Period       25 reports, 433 figures checked, 432 in the right year, 1 flagged; swap test 266 of 283 detected (94%); flagged: ASML_2025_claude-haiku: €4.39 billion (Total debt)
+INFO  Formulas     Total: 53 figures accepted by a checked formula, 58 calculated or unverified figures without a correct formula -> compliance 48%.
+OK    Pages        11 of 11 views without crash
+
+6 of 6 checks without failure.

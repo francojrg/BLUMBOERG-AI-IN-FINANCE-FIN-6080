@@ -1,17 +1,25 @@
-**Company profile**
+**1. Company overview and industry**
 
-**Overview.** Founded in 1956, Fair Isaac Corporation (NYSE: FICO) is a global analytics software leader that provides the FICO Score, the standard U.S. measure of consumer credit risk, and decisioning software used in more than 70 countries. Fiscal 2026 revenue was $2.53 billion, up 27%: Scores $1.65 billion (65%) and Software $882.7 million (35%).
+Founded in 1956, Fair Isaac Corporation (NYSE: FICO) is a global analytics software leader that provides predictive scores and decisioning software to businesses in more than 70 countries. It reports two segments. Scores sells the FICO Score, a 300-850 measure that is the standard for U.S. consumer credit risk, mainly through the three nationwide consumer reporting agencies. Software sells decisioning capabilities, increasingly on FICO Platform, as SaaS or on-premises subscriptions. In fiscal 2026, revenue was $2.53 billion, up 27%, and Scores made up 65% of it. The company competes in intelligent decisioning platforms with IBM, SAS and Pegasystems.
 
-**Strengths and products.** The FICO Score, on a 300–850 scale, is used in most U.S. credit decisions. The Scores segment earned a 90% segment operating margin in fiscal 2026. In Software, FICO Platform ARR reached $452.6 million, 53% of total software ARR of $850.9 million as of September 30, 2026. Dollar-based net retention was 112%. The company holds 206 U.S. and 37 foreign patents.
+**2. Core strengths and competitive advantages**
 
-**Markets, customers and share.** The Americas generated 89% of fiscal 2026 revenue and financial services 92%. Customers include more than three-quarters of the 100 largest U.S. financial institutions, nearly all of the 100 largest banks worldwide, more than 600 insurers and more than 200 government agencies. Experian, TransUnion and Equifax provided 60% of revenue, up from 51% in fiscal 2025. The filing gives no overall market share figure.
+The FICO Score is used in most U.S. credit decisions. The company holds 206 U.S. and 37 foreign patents, with 96 applications pending. Platform-based ARR reached $452.6 million at September 30, 2026, 53% of software ARR. Platform dollar-based net retention was 156%, against 82% for non-platform products. Scores segment operating margin was 90%, versus 28% for Software.
 
-**Trends, opportunities and challenges.** FICO Score 10T was approved in April 2026 for future use in the conforming mortgage market. Challenges include VantageScore, a joint venture of the three agencies, which has gained regulatory acceptance in U.S. mortgage lending. The Mortgage Direct License Program lets distributors bypass the agencies, which is designed to reduce lender costs. AI rules in the EU, California and Colorado (the latter two effective January 2027) add compliance requirements. Large language model tools are also enabling do-it-yourself alternatives in Software.
+**3. End market, customers and market position**
 
-**Strategic initiatives and response.** The company launched the Mortgage Direct License Program in October 2025 and extended FICO Score 10T to it in April 2026. It also introduced UltraFICO with Plaid and expanded partnerships with systems integrators and payment processors. In the fourth quarter of fiscal 2026, it eliminated about 15% of positions, a $27.3 million charge. Total debt rose to $5.3 billion from $3.1 billion, funding $3.1 billion of share repurchases.
+Financial services represented 92% of fiscal 2026 revenue, and the Americas 89%. Customers include more than three-quarters of the largest 100 U.S. financial institutions, nearly all of the largest 100 banks worldwide, more than 600 insurers, and seven of the top ten Fortune 500 companies. Concentration is rising: agreements with Experian, TransUnion and Equifax generated 60% of revenue in fiscal 2026, up from 51% in fiscal 2025 and 45% in fiscal 2024. The filing does not disclose a market share figure. It names VantageScore, a joint venture of the three bureaus, as a competitor with growing acceptance in U.S. mortgage lending.
+
+**4. Industry trends, opportunities and challenges**
+
+The Mortgage Direct License Program lets third-party distributors produce FICO Scores without a bureau intermediary, with the stated aim of lowering costs for mortgage lenders. This affects the channel that generates most of the company's revenue. Customers' growing use of large language model tools for do-it-yourself solutions is a competitive challenge. Colorado and California automated decision-making rules, effective January 2027, add compliance requirements for credit decisions.
+
+**5. Strategic initiatives and response to market conditions**
+
+FICO Score 10T was approved for the conforming mortgage market in April 2026 and was made available through the Mortgage Direct License Program. The company partnered with Plaid on UltraFICO and expanded FICO Platform distribution through global systems integrators and payment processors. In response to cost pressure, it recorded $27.3 million of restructuring charges in fiscal 2026 for the elimination of about 15% of positions. It also issued $1.0 billion of 6.25% senior notes and a $1.5 billion term loan, and repurchased $3.1 billion of stock.
 
 ---
 
 **Summary**
 
-Fiscal 2026 grew at the top line but weakened in Software. Revenue rose 27% to $2.53 billion and operating income rose 37% to $1.27 billion, driven by Scores revenue up 41% on mortgage origination pricing and volume. Software revenue grew only 7%, non-platform ARR fell 18% year over year to $398.3 million, and Software segment margin slipped to 28% from 30% on third-party hosting costs. Interest expense rose 67% to $223.3 million as debt reached $5.3 billion. The thesis is wrong if non-platform ARR decline does not slow, or if Scores pricing weakens as mortgage distribution moves away from the consumer reporting agencies.
+Fiscal 2026 revenue rose 27% to $2.53 billion and operating income rose 37% to $1,265.7 million. The problems are concentrated. Non-platform software ARR fell 18% year over year, and Software segment margin dropped to 28% from 30%, partly from higher data center costs. Total debt rose to $5.3 billion from $3.1 billion, and net interest expense rose 67%. Three bureau agreements now provide 60% of revenue. The thesis would be challenged if platform ARR growth slowed sharply, or if the mortgage direct program moves meaningful score volume away from the bureaus.

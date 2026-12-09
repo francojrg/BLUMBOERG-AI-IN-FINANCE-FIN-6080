@@ -193,7 +193,7 @@ Two changes to the annual report, both without a model call. Neither has run wit
 
 Limits. The rules were set on these same 26 reports: a first version raised 14 flags, all of them false alarms (thresholds in theses, a GAAP margin against Yahoo's operating income, whole percentages that matched another year by chance), and the rules were tightened until none remained. Zero flags is therefore partly by construction, and the false-alarm rate on new reports is unknown. The check covers one figure in nine and only the annual report. It shows that the prior-year mix-up is rare where a sentence is unambiguous; it says nothing about the other 89%.
 
-## 14. Figure placeholders: the model writes ids, Python inserts the numbers (8 December, experimental, off by default)
+## 14. Figure placeholders: the model writes ids, Python inserts the numbers (8 December; on by default since the evening of 8 December)
 
 The checks above look for errors after the model has typed a number. This change avoids the typing for statement figures. It is behind a switch on the Agents page (Annual Report, "Figure placeholders", default 0) and has not run with the model yet; with the switch off the pipeline behaves as before.
 
@@ -230,3 +230,36 @@ Where the model kept the placeholders: investment summary 4, business overview 2
 
 A data change surfaced on the same day: Yahoo no longer returns the line "Total Revenue" for some companies (Mastercard, Spotify), only "Operating Revenue". The valuation chart, reverse DCF and forecast model read "Total Revenue" and failed, so the first two attempts built no report. `lib/yf_compat.py` copies "Operating Revenue" into "Total Revenue" where the latter is missing; nothing changes where it exists.
 
+
+**Version 2 (8 December, evening; offline-tested, not yet run live).** The ids now also cover the peer table of the competitor tool (`{{peer.V.gross_margin.FY2025}}`, and a peer's revenue as a multiple of the company's, `{{peer.AXP.revenue_vs_MA.FY2025}}`), consensus, share price, reverse DCF, implied return, quality scores and liquidity (`{{cons.revenue.FY2026}}`, `{{rdcf.implied_growth}}`, `{{quality.altman_z}}`, `{{liq.current_ratio.LQ}}`). A figure the model types as digits although an id exists is returned once with a list "figure -> id". Every inserted figure is listed with its id and source in `*_placeholders.json` and in a new PDF appendix "Figures inserted by Python", so its origin is known by construction rather than found by searching. On the seven stored pipeline reports, the conservative detector finds 245 of 1,434 typed numbers that a statement id would have covered and 286 with the peer ids (consensus and valuation ids need live data and are not counted). The two wrong peer ratios of the manual sample (rows 45 and 50) would have been inserted as 2.20x and 1.78x.
+
+**First live run of version 2 (Mastercard, 8 December, 20:17).** Python inserted 77 figures: 42 statement figures, 18 peer figures (including the revenue multiples 2.20x, 1.58x and 1.01x), 7 consensus, 6 reverse DCF, 2 implied return and 2 share price. The typed-figure rule returned the report once; after that the detector found no figure with an id written as digits, and no unknown id. Of the 158 numbers in the report, 77 (49%) were inserted by Python against 31 of 202 (15%) in the first run; almost all of the remaining numbers come from the 10-K text (segments, volumes, cross-border growth), for which no ids exist. The theses, which used no placeholder in the first run, now carry 11. Fact check 157 of 159 in round 1 and 158 of 158 in the final report; 7 of 7 formulas reproduce; period check 19 of 19. Cost USD 0.12 and 11 minutes for the annual report (first run USD 0.10). The PDF ends with the new appendix "Figures inserted by Python". One run, one company.
+
+**Two further runs of version 2 (TSMC and ASML, 20-F filers in NT$ and €, 8 December evening).** TSMC: 97 figures inserted by Python (45 statements, 22 peers, 13 consensus, 8 reverse DCF, 6 liquidity, 2 implied return, 1 share price), fact check 221 of 222, 12 of 13 formulas reproduce, period check 24 of 24. ASML: 80 figures inserted (32 statements, 24 peers, 9 reverse DCF, 6 consensus, 3 implied return, 2 quality scores, 2 liquidity, 2 share price), fact check 207 of 207, 6 of 6 formulas. In both runs the typed-figure rule returned the report once, after which no figure with an id was typed and no id was unknown; currencies were inserted correctly (NT$3.81 trillion, €32.7 billion; ADR prices in $). The period check flagged one ASML figure ("a rise in total debt from €4.39 billion"): the placeholder inserted the FY2025 value, which is what the sentence means, so this is a false alarm of the period check's "from" rule, not an error. Across the three runs Python inserted 254 of 587 numbers (43%); nearly all others come from the filing text, for which no ids exist. Costs USD 0.12 to 0.14 per annual report.
+
+## 15. The fact check on a report it was not tuned on; word rule for amounts (9 December)
+
+`scripts/verify_flow.py` re-runs the chain of one report from its stored files, without a model call: source files and their time stamps, revenue recomputed from the raw Yahoo line against the inserted value, a fact check against the source files only, the falsification test of section 2, and the recalculation of the formulas.
+
+**Falsification test on the Mastercard report of 8 December** (every found amount and percentage changed ten times by 10 to 50%; sources merged into one index):
+
+| | Section 2 (six November reports, rule tuned on them) | Mastercard, 8 December |
+| --- | --- | --- |
+| False amounts accepted | 20% | 64% (24% without the peer statements) |
+| False percentages accepted | 23% | 41% |
+
+The difference comes from the sources: the newer runs hand over full statements of three peers and more tables, so a false value more often stands somewhere by chance. Section 2 therefore overstates how well the check separates right from wrong numbers.
+
+**Word rule extended to amounts.** Amounts had no context test (section 2). Amounts are now in `CONTEXT_KINDS`, with the parameters unchanged. On eight stored annual reports (ABNB, ADBE, AMZN, ASML, AVGO, BE, DHR, EFX):
+
+| | |
+| --- | --- |
+| Found amounts that keep a fitting word | 281 of 382 (74%) |
+| False amounts accepted, number only | 29% |
+| False amounts accepted, number plus word | 8% |
+
+Cost: a quarter of the amounts found turn from green to yellow ("number found, other context"). On the Mastercard report: 128 of 154 numbers found with a fitting word, 22 number only, 4 not found. Limits: offline, sources merged into one index; percentages are unchanged.
+
+**Two further live results (9 December).** FICO, a company not used before and with a fiscal year ending in September, annual report FY2026: 147 of 147 numbers found (130 with a fitting word), 71 figures inserted by Python, none typed although an id existed, no unknown ids, period check 10 of 10, no red figure for the XBRL re-check. Auditor run from the report archive on the Amazon annual report of 7 December: 34 of 76 factual sentences supported (15 by quote, 19 by calculation), 1 contradicted, 31 not found, 7 unproven, 3 partly supported, USD 0.06.
+
+**Conflicting metric words (9 December).** A sentence about an operating margin could count as supported by an "EBITDA margin" line with the same value, because both share "margin". The context match now skips a passage whose metric word (gross, operating, EBITDA, pre-tax, free) differs from the one in the sentence. On ten stored annual reports: 718 instead of 729 of 1,088 found amounts and percentages keep green (11 turn yellow, among them ABNB's operating margin matched to Yahoo's EBITDA margin and an AVGO EPS figure matched to a share count); false values accepted 15% → 14%. The rule removes a specific kind of wrong match; it does little against chance matches in general.

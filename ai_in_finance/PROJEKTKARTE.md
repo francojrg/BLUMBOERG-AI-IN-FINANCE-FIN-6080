@@ -150,7 +150,8 @@ Aufbau jeder `*_view.py`: oben `CSS`, dann `JS` (der Browser-Teil als Text), unt
 |---|---|
 | `Start BLUMBÖRG.bat` | App starten (auch über die Desktop-Verknüpfung) |
 | `Desktop-Verknuepfung erstellen.bat` | Verknüpfung mit Logo anlegen |
-| `Test App.bat` | öffnet jede Seite der App und meldet Abstürze ([scripts/test_app.py](scripts/test_app.py)) |
+| `Test App.bat` | öffnet jede Seite der App und jede Firma mit jedem Reiter und meldet Abstürze ([scripts/test_app.py](scripts/test_app.py)) |
+| `Test alles.bat` | alle Prüfungen ohne Kosten in einem Schritt: Syntax, JavaScript, Platzhalter, Periodenprüfung, Formelregel, Seitentest; Ergebnis in `eval/check_all.txt` ([scripts/check_all.py](scripts/check_all.py)) |
 | `Musterdepot 13F bauen.bat` | Valley-Forge-Musterdepot aus 13F-Meldungen ([scripts/build_13f_portfolio.py](scripts/build_13f_portfolio.py)) |
 | [scripts/run_app_pipeline.py](scripts/run_app_pipeline.py) | der Hintergrundlauf, den „Start analysis“ startet |
 | [scripts/run_scheduled.py](scripts/run_scheduled.py) | der tägliche Automatik-Lauf |

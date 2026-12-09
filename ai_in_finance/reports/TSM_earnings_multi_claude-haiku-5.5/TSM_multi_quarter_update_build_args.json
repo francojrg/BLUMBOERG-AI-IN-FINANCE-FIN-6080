@@ -2,20 +2,20 @@
   "ticker_symbol": "TSM",
   "fyear": "2025",
   "save_dir": "../reports/TSM_earnings_multi_claude-haiku-5.5",
-  "headline": "Q1–Q3 FY2026: revenue growth accelerated to 50.9% and gross margin held above 66%, but Q4 margin guidance is lower and concentration remains untested.",
-  "summary": "Three quarters since the 2025 annual report show revenue growth accelerating and every thesis at strengthened or intact. Revenue was NT$1,134,103.4 million in Q1 FY2026 (+35.1% y/y), NT$1,270,381 million in Q2 (+36.0%) and NT$1,494,243 million in Q3 (+50.9%) [1]. Gross margin was 66.2%, 67.7% and 66.4%, all above the 56.1% signpost [1][3]. Net cash rose from NT$2,063,485.4 million at year-end 2025 to NT$3,028,664.4 million at 2026-09-30 [2][4]. The Q4 FY2026 gross margin guide of 65% to 67% sits below the Q2 peak, the first sign that margins may be past their high [1]. The customer-concentration thesis cannot be tested until the 2026 annual report discloses the top-ten share [1][4]. Consensus FY2026 EPS of 17.50 equals the invalidation level [3]. Valuation remains the constraint: the reverse DCF implies 24.7% revenue growth for ten years [2][3].",
-  "results_commentary": "The first issue is margin direction, not growth. Gross margin was 66.2% in Q1 FY2026, peaked at 67.7% in Q2 and eased to 66.4% in Q3 [1][3]. Operating margin followed the same path: 58.1%, 60.3% and 58.7% [1]. Q3 gross margin is still above the 59.5% of Q3 FY2025 [3]. The Q4 guide of 65% to 67% gross margin and 56.5% to 58.5% operating margin has its lower end below Q3's 66.4% and 58.7% [1]. The release names the 2-nanometer ramp as the execution risk but gives no cost driver for the lower guide. Free cash flow margin fell from 30.6% in Q1 to 21.6% in Q2 and recovered to 31.5% in Q3, on Yahoo data [3]. The releases do not explain the Q2 dip.\n\nRevenue growth in NT dollars accelerated each quarter: 35.1% in Q1, 36.0% in Q2 and 50.9% in Q3 [1][3]. Sequential growth was 12.0% in Q2 and 17.6% in Q3 [1]. In US dollars, growth was 33.7% in Q2 and 41.2% in Q3 [1], below the NT dollar rates. The gap points to currency translation, but the releases do not quantify it. Q4 FY2025 had been the first miss, at 20.5% growth in NT dollars against 25.5% in US dollars [1]. Q1 FY2026 recovered to 35.1%. Management attributes demand to leading-edge technologies, and the advanced-node share of wafer revenue rose from 74% in Q1 to 77% in Q2 and 79% in Q3 [1]. The 2-nanometer share went from 3% of wafer revenue in Q2 to 8% in Q3 [1]. Q4 guidance of US$52.3 to 54.3 billion implies further growth, as set out in the outlook.\n\nCash generation and earnings held up. Net cash rose each quarter, to NT$2,361,828.0 million, NT$2,532,487.9 million and NT$3,028,664.4 million [2]. Quarterly EPS beat consensus by 4.7% in Q1, 10.9% in Q2 and 1.7% in Q3 [3]. Consensus FY2026 EPS rose 3.6% over 90 days [3]. The top-ten customer share was not disclosed in any of the three releases, so the concentration signpost has no new data point this year [1].",
+  "headline": "TSMC's Q1-Q3 FY2026 revenue growth accelerated and margins stayed above milestones, but margins eased in Q3; customer concentration stays untestable until the FY2026 20-F.",
+  "summary": "TSMC has reported three quarters since the FY2025 annual report. Revenue rose 35.1%, 36.0% and 50.9% year over year in Q1, Q2 and Q3 FY2026 [1][3], and gross margin stayed between 66.2% and 67.7% [1]. Margins have stopped rising: Q3 gross margin was 66.4% against 67.7% in Q2, and the Q4 guide of 65-67% sits at or below Q3 [1]. Net cash rose to NT$3,028,664.4 million at 2026-09-30 [2][3], against NT$2,063,485.4 million at year-end [4]. Thesis status: T1 strengthened in all three quarters; T2 intact in Q1 and strengthened in Q2 and Q3; T3 and T4 intact. Two signposts, the HPC share and the top-ten customer share, can only be tested in the FY2026 20-F [4].",
+  "results_commentary": "Q1 FY2026 revenue was NT$1,134,103 million, up 35.1% year over year, and net income was NT$572,480 million, up 58.3% [1]. The first issue in the quarter was mix: advanced technologies (7nm and more advanced) fell to 74% of wafer revenue from 77% in Q4 FY2025, and 3nm fell to 25% from 28% [1]. Margins still came in above the initial Q1 guidance given in January: gross margin was 66.2% and operating margin 58.1%, against 58.8% (derived: 493,395 / 839,254) and 48.5% (derived: 407,081 / 839,254) a year earlier [1][4].\n\nQ2 FY2026 accelerated on revenue and improved on margins. Revenue was NT$1,270,381 million, up 36.0% year over year and 12.0% quarter over quarter; US$40.20 billion sat at the top of the US$39.0-40.2 billion guide [1]. Gross margin rose to 67.7% and operating margin to 60.3%, against 58.6% (derived: 547,369 / 933,792) and 49.6% (derived: 463,423 / 933,792) a year earlier [1]. Advanced technologies returned to 77% of wafer revenue, and 2nm was 3% [1]. Net income rose 77.4% to NT$706,562 million, and EPS of US$4.31 per ADR beat the Yahoo consensus of 3.89 by 10.9% [1][3].\n\nQ3 FY2026 is where revenue accelerated: NT$1,494,243 million, up 50.9% year over year and 17.6% quarter over quarter [1]. In US dollars it was US$46.72 billion, 2.0% above the top of the US$44.6-45.8 billion guide (derived: 46.72 / 45.8 - 1) [1]. Margins deteriorated from Q2: gross margin fell to 66.4% and operating margin to 58.7%, down 1.3 points and 1.6 points quarter over quarter (derived: 67.7 - 66.4; derived: 60.3 - 58.7) [1]. The release gives no cause for the step-down. Both margins were still above the year-ago 59.5% and 50.6% [1][3]. Advanced technologies reached 79% of wafer revenue and 2nm reached 8% [1].\n\nTaken together, revenue growth accelerated across the three quarters (35.1%, 36.0%, 50.9%), gross margin stayed between 66.2% and 67.7%, and net income grew faster than revenue in every quarter [1]. The Q4 FY2026 guide (revenue US$52.3-54.3 billion, gross margin 65-67%, operating margin 56.5% and 58.5%) [1] points to margins holding near Q3 levels rather than rising further.",
   "thesis_check": [
     {
-      "thesis": "T1: HPC demand keeps the mix moving toward advanced nodes, so gross margin stays at or above the 2024 level of 56.1% through 2026.",
-      "signpost": "Gross margin at or above 56.1% in each 2026 quarterly report, starting with the Q1 2026 release [1][2]. Invalidation: gross margin below the 2023 level in any 2026 quarter [4].",
+      "thesis": "T1: HPC demand keeps lifting TSMC's gross margin above its FY2024 level.",
+      "signpost": "FY2026 20-F (filed 2027) shows HPC above 58% of net revenue and gross margin at or above 59.9%.",
       "statuses": {
         "Q1 FY2026": "strengthened",
         "Q2 FY2026": "strengthened",
         "Q3 FY2026": "strengthened"
       },
       "current_status": "strengthened",
-      "evidence": "Gross margin was 66.2% in Q1, 67.7% in Q2 and 66.4% in Q3 FY2026, against the 56.1% signpost [1][3]. Advanced nodes were 74%, 77% and 79% of wafer revenue, above the 70 percent milestone [1]. Q3 eased from Q2, and the Q4 guide of 65% to 67% stays above the signpost. The status stays strengthened as recorded; the margin trend is the item to watch.",
+      "evidence": "Gross margin was 66.2% in Q1, 67.7% in Q2 and 66.4% in Q3 FY2026, all above the 59.9% milestone and above the year-ago 58.8%, 58.6% and 59.5% [1]. Q3 is 6.5 points above the milestone (derived: 66.4 - 59.9), but the step-down from Q2 and the Q4 guide of 65-67% show margin is now flat rather than rising [1]. The HPC share above 58% is not disclosed in the quarterly releases and remains open until the FY2026 20-F [4].",
       "from_records": [
         "Q1 FY2026",
         "Q2 FY2026",
@@ -23,15 +23,15 @@
       ]
     },
     {
-      "thesis": "T2: Revenue growth stays above the 24.7% the reverse DCF requires, at least through 2027.",
-      "signpost": "Year-on-year revenue growth above 25 percent in each 2026 quarterly report, with FY2026 consensus revenue near NT$5,586,709.9 million [3]. Invalidation: growth below 20 percent for two consecutive quarters, or FY2026 consensus EPS below 17.50 [3][4].",
+      "thesis": "T2: Revenue growth stays near consensus, so the current price is supported by earnings growth rather than a re-rating.",
+      "signpost": "FY2026 20-F (filed 2027) reports revenue at or above the consensus of NT$5.59 trillion.",
       "statuses": {
         "Q1 FY2026": "intact",
         "Q2 FY2026": "strengthened",
         "Q3 FY2026": "strengthened"
       },
       "current_status": "strengthened",
-      "evidence": "Revenue growth was 35.1% in Q1, recovering from the Q4 FY2025 miss at 20.5 percent in NT dollars [1]. It was 36.0% in Q2 and 50.9% in Q3 [1][3]. US dollar growth was 33.7% in Q2 and 41.2% in Q3 [1]. Consensus FY2026 EPS is 17.50, equal to the invalidation level, so there is no headroom on that test [3].",
+      "evidence": "Revenue growth was 35.1% in Q1, 36.0% in Q2 and 50.9% in Q3, with net income growing faster than revenue each quarter [1][3]. Nine-month revenue of NT$3,898,727 million (derived: 1,134,103 + 1,270,381 + 1,494,243) implies a Q4 of about NT$1,687,983 million to reach the FY2026 consensus of NT$5,586,709.9 million (derived: 5,586,709.9 - 3,898,727) [3]. That is close to the Q4 guide midpoint of NT$1,694,940 million (derived: (52.3 + 54.3) / 2 * 31.8 * 1000) [1]. FY2026 EPS consensus rose 3.6% over 90 days, so the invalidation condition is not met [3].",
       "from_records": [
         "Q1 FY2026",
         "Q2 FY2026",
@@ -39,15 +39,15 @@
       ]
     },
     {
-      "thesis": "T3: Customer concentration rises further, so the top-ten share stays above 75% and single-customer order cycles matter more.",
-      "signpost": "The 2026 annual report shows a top-ten share above 75 percent [1][4]. Invalidation: top-ten share below 70 percent, or second-largest customer share below 12 percent [4].",
+      "thesis": "T3: Customer concentration stays high, so the cycle of a few large customers remains the main earnings swing factor.",
+      "signpost": "The top-ten customer share in the FY2026 20-F (filed 2027) stays above 70%.",
       "statuses": {
         "Q1 FY2026": "intact",
         "Q2 FY2026": "intact",
         "Q3 FY2026": "intact"
       },
       "current_status": "intact",
-      "evidence": "The top-ten customer share was not disclosed in the Q1, Q2 or Q3 FY2026 releases [1], so the signpost cannot be tested before the 2026 annual report. The proxy, the advanced-node share of wafer revenue, rose to 74%, 77% and 79% [1], consistent with continued concentration in leading customers. The status stays intact as recorded.",
+      "evidence": "No quarterly release disclosed the top-ten customer share, so the 70% test cannot be run this year; the record keeps the status intact on operating margins of 58.1%, 60.3% and 58.7%, which are a proxy for large-customer volume rather than a concentration measure [1][4]. The 2025 top-ten share of about 78% [4] stands until the FY2026 20-F. I treat this thesis as unverified for FY2026 rather than confirmed.",
       "from_records": [
         "Q1 FY2026",
         "Q2 FY2026",
@@ -55,15 +55,15 @@
       ]
     },
     {
-      "thesis": "T4: The 2026 capex plan of US$52 to 56 billion is funded from operating cash, and net cash does not fall.",
-      "signpost": "Net cash above the year-end 2025 level of NT$2,063,485.4 million at each 2026 quarter-end [2]. Invalidation: net cash below that level, or total debt rising faster than operating cash flow [2][4].",
+      "thesis": "T4: Operating cash flow funds the 2026 capex plan without taking on net debt.",
+      "signpost": "The FY2026 20-F (filed 2027) shows net cash still positive after the capex plan of US$52 to 56 billion and the dividend.",
       "statuses": {
-        "Q1 FY2026": "strengthened",
-        "Q2 FY2026": "strengthened",
-        "Q3 FY2026": "strengthened"
+        "Q1 FY2026": "intact",
+        "Q2 FY2026": "intact",
+        "Q3 FY2026": "intact"
       },
-      "current_status": "strengthened",
-      "evidence": "Net cash was NT$2,361,828.0 million at Q1, NT$2,532,487.9 million at Q2 and NT$3,028,664.4 million at Q3 [2], all above the year-end 2025 level. Trailing free cash flow was NT$1,457,584.3 million at Q3 [2]. Quarterly capex is not in the data provided, so the capex funding test is partly open. Q2 cash figures and FCF margins come from Yahoo data [3], not the release.",
+      "current_status": "intact",
+      "evidence": "Net cash was NT$2,361,828 million in Q1, NT$2,532,487.9 million in Q2 and NT$3,028,664.4 million in Q3, against NT$2,063,485.4 million at year-end; Q3 is 46.8% above year-end (derived: 3,028,664.4 / 2,063,485.4 - 1) with trailing free cash flow of NT$1,457,584.3 million [2][3]. The US$52-56 billion capex plan was reaffirmed in the Q4 FY2025 release and not updated in the three releases since [1], so the dividend and capex test waits for the FY2026 20-F [4].",
       "from_records": [
         "Q1 FY2026",
         "Q2 FY2026",
@@ -71,9 +71,25 @@
       ]
     }
   ],
-  "risk_update": "Risks that materialised or grew: margin peak. Q4 FY2026 guidance (gross margin 65% to 67%) has its lower end below Q3's 66.4% [1]. This is new since the annual report. Node and customer concentration rose: advanced nodes went from 74% of wafer revenue in Q1 to 79% in Q3, and the 2-nanometer share rose from 3% in Q2 to 8% in Q3 [1]. The 2-nanometer ramp adds execution risk. Currency: guidance assumes 31.7, 32 and 31.8 NT dollars per US dollar [1]. A stronger NT dollar would lower reported NT dollar revenue. Eased: funding risk, as net cash rose to NT$3,028,664.4 million [2]. Still open: the 2026 capex plan of US$52 to 56 billion, with no quarterly capex figure in the data [1]. Consensus FY2026 EPS of 17.50 sits on the invalidation line [3].",
-  "outlook": "Q4 FY2026 guidance: revenue US$52.3 to 54.3 billion, gross margin 65% to 67%, operating margin 56.5% to 58.5%, at 31.8 NT dollars per US dollar [1]. The guide converts to NT$1,663,140 million to NT$1,726,740 million (derived: 52.3 * 31.8 * 1000; 54.3 * 31.8 * 1000). Q1 to Q3 revenue sums to NT$3,898,727.4 million (derived: 1,134,103.4 + 1,270,381 + 1,494,243). Consensus FY2026 revenue of NT$5,586,709.9 million [3] therefore implies Q4 revenue of NT$1,687,982.5 million (derived: 5,586,709.9 - 3,898,727.4), inside the guided range. Consensus FY2026 EPS is 17.50, unchanged over 30 days and up 3.6% over 90 days [3]; it equals the invalidation level. Watch: Q4 gross margin against the 65% guide floor, the top-ten share in the 2026 annual report, quarterly capex against net cash, and 2-nanometer mix.",
+  "risk_update": "Materialised: margins have stopped rising. Q3 gross margin of 66.4% and operating margin of 58.7% were below Q2's 67.7% and 60.3%, and the Q4 gross margin guide of 65-67% sits at or below Q3 [1]. Mix also moved: advanced technologies fell to 74% of wafer revenue in Q1 before reaching 79% in Q3 [1]. Currency is a recurring factor: guidance used 31.7, 32 and 31.8 NT$ per US$ for Q2, Q3 and Q4 [1], and the annual report puts each 1% dollar depreciation at about 0.3 points of operating margin [4]. Eased: funding, as net cash rose to NT$3,028,664.4 million at Q3 [2][3]. Unchanged: customer concentration has no new disclosure; the top-ten share is only reported in the 20-F [4]. New: Q4 growth now relies on the steep 2nm ramp that management cites [1]; 2nm was 8% of Q3 wafer revenue [1].",
+  "outlook": "Q4 FY2026 guidance is revenue of US$52.3-54.3 billion, gross margin of 65-67% and operating margin of 56.5% and 58.5% at 31.8 NT$ per US$ [1]. The FY2026 revenue consensus is NT$5,586,709.9 million (+46.7%), and the FY2026 EPS consensus rose 3.6% over 90 days, with 9 analysts raising and 2 cutting in the last 30 days [3]. The FY2027 consensus is NT$7,714,642.2 million (+38.1%) [3]. What to watch: whether Q4 margins hold within 65-67%, the 2nm share of wafer revenue, the FX rate used in guidance, and any update to the US$52-56 billion capex plan. The view would be proven wrong by gross margin below 59.9% or FY2026 revenue growth clearly below 46.7% [4].",
   "company_kpis": [
+    {
+      "name": "Revenue",
+      "unit": "NT$ mn",
+      "good_direction": "up",
+      "values": {
+        "Q1 FY2026": 1134103,
+        "Q2 FY2026": 1270381,
+        "Q3 FY2026": 1494243
+      },
+      "prior_values": {
+        "Q1 FY2026": 839254,
+        "Q2 FY2026": 933792,
+        "Q3 FY2026": 989918
+      },
+      "source": "[1]"
+    },
     {
       "name": "Gross margin",
       "unit": "%",
@@ -83,8 +99,12 @@
         "Q2 FY2026": 67.7,
         "Q3 FY2026": 66.4
       },
-      "prior_values": {},
-      "source": "[1] releases and quarter records; Q1 and Q2 year-ago figures are derived and not stated in the releases"
+      "prior_values": {
+        "Q1 FY2026": 58.8,
+        "Q2 FY2026": 58.6,
+        "Q3 FY2026": 59.5
+      },
+      "source": "[1] and [3]; prior-year Q1 and Q2 derived in the quarter records"
     },
     {
       "name": "Operating margin",
@@ -95,20 +115,12 @@
         "Q2 FY2026": 60.3,
         "Q3 FY2026": 58.7
       },
-      "prior_values": {},
-      "source": "[1] releases and quarter records"
-    },
-    {
-      "name": "Advanced nodes (7nm and below) share of wafer revenue",
-      "unit": "%",
-      "good_direction": "up",
-      "values": {
-        "Q1 FY2026": 74,
-        "Q2 FY2026": 77,
-        "Q3 FY2026": 79
+      "prior_values": {
+        "Q1 FY2026": 48.5,
+        "Q2 FY2026": 49.6,
+        "Q3 FY2026": 50.6
       },
-      "prior_values": {},
-      "source": "[1] releases; year-ago share not in the data provided"
+      "source": "[1] and [3]; prior-year Q1 and Q2 derived in the quarter records"
     }
   ]
 }

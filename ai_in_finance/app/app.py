@@ -2747,6 +2747,109 @@ def _chat_message(m, i):
         _chat_actions(res, i)
 
 
+AUDIT_LABEL = {"supported": "✓ supported", "supported_derived": "✓ supported (calculated)", "partial": "◐ partly supported",
+               "contradicted": "✗ contradicted", "not_found": "? not found", "unproven": "– verdict discarded",
+               "opinion": "· opinion", "error": "! error"}
+
+
+def audit_view(entry, has_key):
+    """Auditor fuer einen archivierten Annual Report: Satz fuer Satz gegen die Quellen, mit woertlichem Zitat als Beleg."""
+    from lib import auditor as au
+    d = au.load_audit(entry, ab.AIF)
+    folder = au.source_folder(entry)
+    st.caption("The auditor checks every sentence of the report against the sources the agent received. For "
+               "\"supported\" and \"contradicted\" it must quote the decisive words, and Python discards any verdict "
+               "whose quote is not in the source word for word. A second model call by the same model; how often its "
+               "verdicts are right is what your own judgement below measures.")
+    if folder is not None and not d:
+        try:
+            est = au.estimate(entry, ab.AIF)
+        except Exception as ex:
+            st.error(f"Report text not readable ({ex})")
+            return
+        st.markdown(f"**{est['sentences']} sentences** · about USD {est['usd']:.2f} · about {est['minutes']} min")
+    if folder is None:
+        st.info("The sources of this run are no longer stored (a newer run of this company replaced them), so this "
+                "report cannot be audited. The audit works for the latest annual report of each company."
+                + (" The result of an earlier audit is shown below." if d else ""))
+    elif st.button("Audit this report" if not d else "Run the audit again", key=f"aud_{entry['id']}",
+                   icon=":material/fact_check:", disabled=not has_key,
+                   help=None if has_key else "Enter the OpenRouter key under Settings first."):
+        bar = st.progress(0.0, text="Auditing sentences …")
+        try:
+            d = au.audit_report(entry, ab.AIF, progress=lambda i, n: bar.progress(i / n, text=f"Auditing sentences … {i} of {n}"))
+        except Exception as ex:
+            st.error(f"Audit failed: {ex}")
+            return
+        bar.empty()
+    if not d:
+        return
+    s = d["summary"]
+    sup = s.get("supported", 0) + s.get("supported_derived", 0)
+    st.markdown(f"**{sup} of {s.get('factual_claims', 0)} factual sentences supported"
+                + (f" ({s['supported_share'] * 100:.0f}%)" if s.get("supported_share") is not None else "")
+                + f"** · {s.get('contradicted', 0)} contradicted · {s.get('not_found', 0)} not found · "
+                f"{s.get('opinion', 0)} opinions · USD {s.get('cost', 0):.2f} · run {escape(str(d.get('run', '')))} "
+                f"· {escape(str(d.get('model') or ''))}", unsafe_allow_html=True)
+    lst = au.label_stats(d)
+    if lst["total"]:
+        st.markdown(f"Your judgement so far: the auditor was right in **{lst['right']} of {lst['total']}** verdicts you "
+                    "checked (" + ", ".join(f"{AUDIT_LABEL.get(k, k)} {v[0]}/{v[1]}" for k, v in lst["by_verdict"].items())
+                    + ").")
+    flt = st.segmented_control("Show", ["Problems first", "Contradicted", "Not found", "Supported", "All"],
+                               default="Problems first", key=f"audf_{entry['id']}", label_visibility="collapsed") or "All"
+    order = {"contradicted": 0, "partial": 1, "unproven": 2, "not_found": 3, "error": 4, "supported_derived": 5,
+             "supported": 6, "opinion": 7}
+    want = {"Contradicted": {"contradicted"}, "Not found": {"not_found", "unproven", "partial"},
+            "Supported": {"supported", "supported_derived"}}.get(flt)
+    labels = d.get("labels") or {}
+    recs = []
+    for i, r in enumerate(d["rows"]):
+        if want and r["verdict"] not in want:
+            continue
+        ev = r.get("quote") or ""
+        if r.get("calculation"):
+            ev = (ev + " · " if ev else "") + "calculation: " + r["calculation"]
+        recs.append({"#": i, "Verdict": AUDIT_LABEL.get(r["verdict"], r["verdict"]), "Sentence": r["claim"],
+                     "Evidence (quote or reason)": ev or r.get("reason") or "", "Source file": r.get("file") or "",
+                     "Section": str(r.get("section") or "").replace("_", " "),
+                     "Your judgement": {"right": "right", "wrong": "wrong"}.get(labels.get(str(i)), ""),
+                     "_o": order.get(r["verdict"], 9)})
+    if not recs:
+        st.caption("No sentences in this group.")
+        return
+    if flt == "Problems first":
+        recs.sort(key=lambda x: (x["_o"], x["#"]))
+    # Karten statt Tabelle: st.data_editor braucht pyarrow, das je nach numpy-Version nicht laedt
+    PER = 15
+    n_pages = (len(recs) + PER - 1) // PER
+    pg = 1
+    if n_pages > 1:
+        pg = st.selectbox("Page", list(range(1, n_pages + 1)), key=f"audp_{entry['id']}_{flt}",
+                          format_func=lambda k: f"Sentences {(k - 1) * PER + 1}-{min(k * PER, len(recs))} of {len(recs)}")
+    shown = recs[(pg - 1) * PER:pg * PER]
+    col = {"Contradicted": "no", "Supported": "ok", "Supported (calculated)": "ok"}
+    for x in shown:
+        with st.container(border=True):
+            c1, c2 = st.columns([5, 1.25])
+            c1.markdown(f"<span class='ui-pill {col.get(x['Verdict'], 'wait')}'>{escape(x['Verdict'])}</span>"
+                        f"<span class='small'>#{x['#']} · {escape(x['Section'])} · {escape(x['Source file'])}</span><br>"
+                        f"{escape(x['Sentence'])}<div class='small' style='margin-top:4px'>"
+                        f"{escape(x['Evidence (quote or reason)'])}</div>", unsafe_allow_html=True)
+            c2.segmented_control("Your judgement", ["right", "wrong"], default=x["Your judgement"] or None,
+                                 key=f"audj_{entry['id']}_{x['#']}", help="Is the auditor's verdict right?")
+    if st.button("Save my judgements", key=f"auds_{entry['id']}", icon=":material/save:"):
+        new = dict(labels)
+        for x in shown:
+            v = st.session_state.get(f"audj_{entry['id']}_{x['#']}")
+            if v in ("right", "wrong"):
+                new[str(x["#"])] = v
+            else:
+                new.pop(str(x["#"]), None)
+        au.save_labels(entry, ab.AIF, new)
+        st.rerun()
+
+
 def page_chat():
     """Deep Dive: links alle Reports, in der Mitte der geoeffnete Report, rechts Fragen zu diesem Report oder zu allem."""
     from lib import chat, deep_dive as dd
@@ -2762,8 +2865,12 @@ def page_chat():
         kinds = ["All"] + [v for k, v in dd.KINDS.items() if any(i["kind"] == k for i in lib_)]
         kind = st.selectbox("Kind", kinds, key="dd_kind", label_visibility="collapsed",
                             format_func=lambda k: "All report types" if k == "All" else k) or "All"
+        held = {str(x).upper() for x in current_tickers()}
+        scope_ = st.segmented_control("Companies", ["All companies", "In my portfolio"], default="All companies",
+                                      key="dd_held", label_visibility="collapsed") or "All companies"
         _ttl = lambda x: str(x).replace(" bis ", " to ")
         sel = [i for i in lib_ if (kind == "All" or dd.KINDS.get(i["kind"]) == kind)
+               and (scope_ == "All companies" or i["group"] == "Portfolio" or str(i["group"]).upper() in held)
                and (not q_ or q_.lower() in f"{i['group']} {i['title']} {i['date']}".lower())]
         cur = st.session_state.get("dd_id")
         with st.container(height=820, border=False):
@@ -2799,11 +2906,30 @@ def page_chat():
         else:
             st.markdown(f"**{escape(item['group'])} · {escape(_ttl(item['title']))}** <span class='small'>· {escape(item['date'])}"
                         + (f" · fact check {escape(item['fc'])}" if item.get("fc") else "") + "</span>", unsafe_allow_html=True)
-            view = "PDF" if item.get("pdf") else ("Text" if item.get("md") else None)
+            # Faktencheck-Ansicht: Firmenreports (Archivseite) und der neueste Weekly Brief (wie auf der Startseite)
+            fc_html = item.get("html")
+            if not fc_html and item["kind"] == "brief" and (ab.site_dir() / "weekly_brief.html").exists() \
+                    and item["id"] == next((i["id"] for i in lib_ if i["kind"] == "brief"), None):
+                fc_html = "weekly_brief.html"
+            opts = (["PDF"] if item.get("pdf") else []) + (["With fact check"] if fc_html else []) \
+                + (["Audit (beta)"] if item["kind"] == "annual" and item.get("entry") else [])
+            view = opts[0] if opts else ("Text" if item.get("md") else None)
+            if len(opts) > 1:
+                view = st.segmented_control("View", opts, default="PDF", key=f"dd_view_{item['id']}",
+                                            label_visibility="collapsed") or "PDF"
             with st.container(height=860, border=True):
                 if view == "PDF":
                     for img in pdf_pages(item["pdf"], os.path.getmtime(item["pdf"])):
                         st.image(img, width="stretch")
+                elif view == "With fact check":
+                    st.caption("Green = number and context found in the sources (hover to see source and passage), "
+                               "yellow = number found in a different context, red = not found.")
+                    if item.get("html") and not (ab.site_dir() / item["html"]).exists():
+                        from lib import company_data as cd
+                        cd.archive_pages()
+                    embed(fc_html, 3200)
+                elif view == "Audit (beta)":
+                    audit_view(item["entry"], has_key)
                 elif view == "Text":
                     st.markdown(Path(item["md"]).read_text(encoding="utf-8", errors="replace"))
                 else:

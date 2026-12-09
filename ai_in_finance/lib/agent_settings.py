@@ -38,10 +38,11 @@ AGENTS = [
      "extra": "annual.extra",
      "params": [_x("annual.section_words", "Words per report section (about)", 400, kind="int", lo=200, hi=700, step=50),
                 _x("annual.summary_words", "Words in the investment summary (about)", 150, kind="int", lo=80, hi=300, step=10),
-                _x("annual.placeholders", "Figure placeholders, experimental (0 = off, 1 = on)", 0, kind="int", lo=0, hi=1, step=1,
+                _x("annual.placeholders", "Figure placeholders (0 = off, 1 = on)", 1, kind="int", lo=0, hi=1, step=1,
                    help_="On: the model writes ids such as {{revenue.FY2025}} for statement figures and Python inserts the "
-                         "numbers when the report is built. Covers income statement, balance sheet and cash flow items, "
-                         "margins and growth rates; all other figures are typed and fact-checked as before.")]},
+                         "numbers when the report is built. Covers statement items, margins and growth rates, peer metrics, "
+                         "consensus, share price, reverse DCF, quality scores and liquidity; figures from the filing text "
+                         "are typed and fact-checked as before. The PDF lists every inserted figure with its source.")]},
     {"key": "quarter_review", "name": "Quarter records (Thesis Tracker)", "desc": "Turns theses into measurable milestones (thesis book) and reviews every quarter separately.",
      "prompts": [_p("thesis.book", "Thesis book prompt", "lib.thesis_tracker", "BOOK_PROMPT", True),
                  _p("thesis.quarter", "Quarter record prompt", "lib.thesis_tracker", "QPROMPT", True)],

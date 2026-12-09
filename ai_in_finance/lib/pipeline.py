@@ -464,6 +464,12 @@ def _run_step(step, cfgs, ctx):
                           f"the sentence refers to, {len(pc['issues'])} flagged")
             except Exception as e:
                 print(f"Period check for {t} skipped: {e}")
+            try:                                   # rote Zahlen gegen die XBRL-Daten der SEC (kein Modellaufruf)
+                from . import xbrl_check
+                xc = xbrl_check.recheck_file(t, pdfs[-1], step.get("fyear"))
+                print(f"XBRL recheck for {t}: {xc['found']} of {xc['checked']} unsupported amounts found in the SEC data")
+            except Exception as e:
+                print(f"XBRL recheck for {t} skipped: {e}")
             try:                                   # Platzhalter-Modus: was Python eingesetzt hat (nur wenn eingeschaltet)
                 from . import placeholders
                 pl = placeholders.summary_line(pdfs[-1]) if placeholders.enabled() else None

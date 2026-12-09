@@ -50,6 +50,19 @@ font-size:12px;background:#e8eef0;color:var(--c);margin-right:6px}.bar{height:8p
 overflow:hidden;width:120px;display:inline-block;vertical-align:middle;margin-right:6px}.bar i{display:block;height:100%;
 background:var(--okb)}ul{margin:4px 0 8px 20px;padding:0}footer{color:var(--g);font-size:12px;margin-top:40px}
 details summary{cursor:pointer;color:var(--c);font-weight:600}
+.num.py{background:#E3ECF8;border-bottom:2px solid #2F6DB5}.num.dv{background:#FBEBDD;border-bottom:2px solid #D9822B}.num.xb{background:#EEF6EA;border-bottom:2px dotted #2D8A4E}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:12px 0}
+.tile{border:1px solid #e1e4e8;border-radius:12px;padding:10px 14px;background:#fff}.tile b{display:block;font-size:22px;
+font-family:Georgia,serif}.tile span{font-size:12.5px;color:var(--g)}.tile.py b{color:#2F6DB5}.tile.ok b{color:var(--okb)}
+.tile.cx b{color:var(--cxb)}.tile.no b{color:var(--nob)}.tile.xb b{color:#2D8A4E}
+/* App-Design (BLUMBOERG): Gold-Akzent, dunkel wenn das System dunkel ist */
+header{background:#1d1a16;border-bottom:2px solid #B89A5A}header .brand{letter-spacing:4px;font-family:Georgia,serif}
+h1,h2{color:#8a6f35}h2{border-bottom-color:#B89A5A}th{background:#8a6f35}
+@media (prefers-color-scheme: dark){body{background:#17150f;color:#e8e3d8}.card,.tile,table,td{background:#211e17!important;
+border-color:#3a3427!important;color:#e8e3d8}tr:nth-child(even) td{background:#26221a!important}h1,h2,a,details summary{color:#d4b878}
+.sub,.tile span{color:#a39b8a}.num.ok{background:rgba(45,138,78,.22)}.num.no{background:rgba(176,58,46,.25)}
+.num.ctx{background:rgba(185,119,14,.25)}.num.un{background:rgba(255,255,255,.08)}.num.py{background:rgba(47,109,181,.28)}
+.num.xb{background:rgba(45,138,78,.12)}.num.dv{background:rgba(217,130,43,.28)}th{background:#5c4a24}}
 """
 
 
@@ -89,6 +102,26 @@ def _status(c, by_key, by_text):
     return ("un", None, None)
 
 
+_MARKS = {}     # je Report-Seite: Zahlen, die Python eingesetzt hat ("py") oder die XBRL bestaetigt ("xb")
+
+
+def _marks(rep):
+    """Herkunftsliste der Platzhalter und XBRL-Zweitpruefung des Reports als {Text: [Eintraege]}."""
+    base = str(rep["args"])[: -len("_build_args.json")]
+    out = {"py": {}, "xb": {}}
+    try:
+        for p in json.load(open(base + "_placeholders.json", encoding="utf-8")).get("provenance") or []:
+            out["py"].setdefault(p["inserted"], []).extend([p] * int(p.get("times") or 1))
+    except Exception:
+        pass
+    try:
+        for x in json.load(open(base + "_xbrlcheck.json", encoding="utf-8")).get("items") or []:
+            out["xb"].setdefault(x["text"], []).append(x)
+    except Exception:
+        pass
+    return out
+
+
 TIP_HEAD = {"ok": "Found in {src}", "ctx": "Figure appears in {src}, but in a different context - check",
             "no": "Not found in the sources the agent received - check manually (it may be a derived figure)",
             "un": "Not part of the fact check"}
@@ -105,6 +138,8 @@ def _period_check(rep):
 def _tip_attrs(st, src, ev):
     """data-Attribute fuer den ausfuehrlichen Tooltip (TIP_JS): Kopfzeile, Textstelle, markierte Zahl, gemeinsame Woerter."""
     ev = ev or {}
+    if st in ("py", "xb", "dv") or src == "Calculated by the model":
+        return f'data-head="{escape(ev.get("origin") or "")}"' + (f' data-snip="{escape(str(src))}"' if src else "")
     where = ev.get("origin") or src or ""
     head = TIP_HEAD[st].format(src=where + (f" ({src})" if ev.get("origin") and src else ""))
     if st == "ctx" and ev.get("period_note"):
@@ -140,10 +175,42 @@ def _tip(st, src, ev):
 def highlight(text, by_key, by_text):
     """Text als HTML; jede Zahl, die der Faktencheck erkennt, wird markiert (Tooltip: Quelle und Textstelle)."""
     from finrobot.functional.fact_check import extract_claims
+    from finrobot.functional.fact_check import _DERIVED, find_derivations
     text = str(text or "")
     spans, used = [], []
+    # Rechnungen des Modells "(derived: ...)": aus dem Text nehmen, die Formel steht im Tooltip der Zahl davor
+    cut = []
+    for m in _DERIVED.finditer(text):
+        a = m.start()
+        while a > 0 and text[a - 1] == " ":
+            a -= 1
+        cut.append((a, m.end()))
+    calc = {}
+    for d in find_derivations(text) if cut else []:
+        calc.setdefault(d.get("claim"), []).append(d)
+    used += cut
     for c in extract_claims(text):
         st, src, ev = _status(c, by_key, by_text)
+        dv = (calc.get(c["text"]) or [None])[0]
+        if dv:
+            calc[c["text"]].pop(0)
+            res = {True: "correct", False: "wrong", None: "not readable"}[dv.get("ok")]
+            st = "dv" if dv.get("ok") else "no"
+            src = "Calculated by the model"
+            ev = {"origin": f"Calculated by the model: {c['text']} = {dv['formula']}. Python recalculated it: {res}"
+                            + (f" ({dv['note']})" if dv.get("note") else "") + ".", "snippet": ""}
+        py = (_MARKS.get("py") or {}).get(c["text"])
+        if dv:
+            pass
+        elif py:                                    # von Python eingesetzt: Herkunft bekannt, nicht gesucht
+            p = py.pop(0)
+            st, src = "py", p.get("source")
+            ev = {"origin": f"Inserted by Python: {p['id']} = {p['inserted']} ({p['meaning']})", "snippet": ""}
+        elif st == "no" and (_MARKS.get("xb") or {}).get(c["text"]):
+            x = _MARKS["xb"][c["text"]][0]
+            st, src = "xb", "SEC XBRL"
+            ev = {"origin": f"Not in the agent's sources, but in the SEC filing data: {x['tag']} = "
+                            f"{x['value']:,.0f} {x['unit']}, period ending {x['end']}", "snippet": ""}
         pat = r"(?<![\d.])" + re.escape(c["text"]) + r"(?!\d)"
         for m in re.finditer(pat, text):
             if any(not (m.end() <= a or m.start() >= b) for a, b in used):
@@ -153,9 +220,16 @@ def highlight(text, by_key, by_text):
             break
     spans.sort()
     out, pos = [], 0
+    for a, b in cut:
+        spans.append((a, b, None, None, None))
+    spans.sort()
     for a, b, st, src, ev in spans:
+        if st is None:                              # Formel: nicht anzeigen
+            out.append(escape(text[pos:a]))
+            pos = b
+            continue
         out.append(escape(text[pos:a]))
-        tip = escape(_tip(st, src, ev)).replace("\n", "&#10;")
+        tip = escape(_tip(st, src, ev) if st not in ("py", "xb", "dv") and src != "Calculated by the model" else (ev or {}).get("origin", "")).replace("\n", "&#10;")
         out.append(f'<span class="num {st}" tabindex="0" data-tip="{tip}" {_tip_attrs(st, src, ev)}>{escape(text[a:b])}</span>')
         pos = b
     out.append(escape(text[pos:]))
@@ -243,6 +317,10 @@ def report_page(rep, out_dir):
     args = json.load(open(rep["args"], encoding="utf-8"))
     fc = json.load(open(rep["factcheck"], encoding="utf-8")) if rep.get("factcheck") and Path(rep["factcheck"]).exists() else {}
     by_key, by_text = _claims_index(fc)
+    global _MARKS
+    _MARKS = _marks(rep)
+    n_py = sum(len(v) for v in _MARKS["py"].values())
+    n_xb = sum(len(v) for v in _MARKS["xb"].values())
     per = _period_check(rep)
     for i in per.get("issues") or []:              # Zahl steht im Abschluss, aber in einem anderen Geschaeftsjahr
         k = (i.get("text"), i.get("claim_context") or "")
@@ -250,9 +328,21 @@ def report_page(rep, out_dir):
             by_key[k] = (by_key[k][0], dict(by_key[k][1] or {}, ctx_mismatch=True, period_note=i.get("note")))
     rate, r = _rate(fc)
     n_ctx = sum(1 for c in fc.get("claims", []) if c.get("source") and c.get("context_ok") is False)
-    body = [f"<div class='card legend'><span class='num ok'>green</span> figure found in the sources (hover: source and the exact "
+    cl = fc.get("claims", [])
+    n_ok = sum(1 for c in cl if c.get("source") and c.get("context_ok") is not False)
+    n_no = sum(1 for c in cl if not c.get("source"))
+    tiles = ("<div class='tiles'>"
+             + (f"<div class='tile py'><b>{n_py}</b><span>inserted by Python (origin known)</span></div>" if n_py else "")
+             + f"<div class='tile ok'><b>{max(0, n_ok - n_py)}</b><span>found in the sources</span></div>"
+             + f"<div class='tile cx'><b>{n_ctx}</b><span>number only, other context</span></div>"
+             + (f"<div class='tile xb'><b>{n_xb}</b><span>red, but in SEC XBRL data</span></div>" if n_xb else "")
+             + f"<div class='tile no'><b>{max(0, n_no - n_xb)}</b><span>not found</span></div></div>")
+    body = [tiles + f"<div class='card legend'><span class='num py'>blue</span> inserted by Python from a known source "
+            f"(hover: id and source) &nbsp; <span class='num ok'>green</span> figure found in the sources (hover: source and the exact "
             f"passage, figure highlighted) &nbsp; <span class='num ctx'>amber</span> figure appears in the sources, but in a "
-            f"different context &nbsp; <span class='num no'>red</span> not found &nbsp; <span class='num un'>grey</span> not part of "
+            f"different context &nbsp; <span class='num xb'>pale green</span> not in the agent's sources, but in the SEC's XBRL "
+            f"data &nbsp; <span class='num dv'>orange</span> calculated by the model, formula checked (hover: formula) &nbsp; "
+            f"<span class='num no'>red</span> not found &nbsp; <span class='num un'>grey</span> not part of "
             f"the check<br><span class='sub'>Fact check: {_bar(r)}{rate} figures found"
             + (f", {n_ctx} of them only as a number without matching context" if n_ctx else "") + "."
             + (f" Period check: {per.get('ok')} of {per.get('checked')} statement figures sit in the fiscal year the "

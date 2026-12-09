@@ -5,69 +5,121 @@
  "release_date": "2026-07-15",
  "fyear": "2025",
  "book_fy": "2025",
- "created": "2026-12-04T15:46",
+ "created": "2026-12-08T21:25",
  "model": "anthropic/claude-haiku-5.5",
- "cost": 0.0060656,
- "headline": "ASML H1 2026: revenue up 17.2%, service up 28.1%, gross margin 50.9%; theses hold, cash flow and margin pressure rising.",
- "summary": "Q2 2026 data is thin: the 8-K reports six-month figures. H1 2026 total net sales were 18,093.4 (EUR m), up 17.2% y/y, with net service and field option sales up 28.1% to 5,249.2. H1 gross margin fell to 50.9% from 53.3%, mainly from higher amortization of capitalized development expenditures. Operating income rose only 4.2% to 6,124.5 as R&D rose 40.0% to 2,475.9. Computed Q2 metrics (Yahoo Finance): revenue 9,326.5, gross margin 54.0%, FCF margin 14.1%. H1 operating cash flow was -481.5 versus 1,287.4.",
- "guidance": "No guidance change identified. The 2026 Second-half Outlook section is listed in the contents, but its text was not supplied, so any change to outlook cannot be verified.",
+ "cost": 0.0067864,
+ "headline": "ASML Q2 2026: quarterly margins strong, but H1 gross margin dipped below 51% and operating cash flow turned negative",
+ "summary": "Q2 2026 (Yahoo-derived): revenue 9,326.5m, gross margin 54.0%, operating margin 37.1%, FCF margin 14.1%. The 8-K statutory interim report covers H1 2026 only: net sales €18,093.4m (+17.2%), gross margin 50.9% (below the 51% floor), operating margin 33.8% (vs 38.1%), R&D up 40.0% to €2,475.9m, operating cash flow −€481.5m (vs €1,287.4m). Cash and short-term investments €7,581.5m; net cash €5,597.1m. Year-ago quarterly comparatives are unavailable.",
+ "guidance": "No guidance change could be verified: the 2026 Second-half Outlook section is listed in the report, but its text was not included in the provided release.",
  "narrative": [
-  "Sales growth came from higher EXE and NXE system volumes, a favorable EXE and NXT immersion mix, and higher service sales.",
-  "Service growth reflects the growing installed base and customer demand for productivity upgrades.",
-  "Gross margin declined because amortization of capitalized development expenditures increased.",
-  "R&D increased on EXE, NXE, DUV, e-beam and the estimated costs of the Technology transformation.",
-  "No new risk factors were added to the report, and the existing risk list was carried forward from the 2025 Annual Report."
+  "First-half net sales rose 17.2%, driven by higher EXE and NXE system volumes, a favorable EXE and NXT immersion mix, and service growth.",
+  "Net service and field option sales grew 28.1% on a growing installed base and demand for productivity upgrades.",
+  "Gross margin declined year on year, mainly because amortization of capitalized development expenditures increased.",
+  "R&D rose 40.0% on the product and technology roadmap and the recognition of estimated Technology transformation costs.",
+  "No new risk factors were added in this report; the existing risk factors, including reliance on a few customers, are carried forward."
  ],
  "risks": [
-  "Gross margin pressure from rising amortization of capitalized development costs (H1 down 2.4 points y/y).",
-  "R&D up 40.0% to 2,475.9 pushed operating margin down to 33.8% from 38.1%.",
-  "Negative H1 operating cash flow of -481.5 versus 1,287.4 a year earlier."
+  "Operating cash flow turned negative in H1 2026 (−€481.5m), which weakens the buyback-funding case.",
+  "R&D growth of 40.0% and higher amortization of capitalized development costs are compressing gross and operating margins.",
+  "Technology transformation costs are being recognized in R&D, adding to near-term cost pressure."
  ],
  "theses": [
   {
    "id": "T1",
-   "status": "strengthened",
-   "evidence": "H1 2026 revenue growth of 17.2% clears the 15% milestone, and service growth of 28.1% is well above the 20% signpost. The full-year 2026 test in Q4 remains pending."
+   "status": "intact",
+   "evidence": "H1 2026 reported gross margin of 50.9% sits just below the 51% floor, and H1 operating margin fell to 33.8% from 38.1% as R&D rose 40.0%; the Q2 quarter figures (gross margin 54.0%, operating margin 37.1%, Yahoo-derived) clear both milestones. Downgraded from strengthened because of the H1 floor miss."
   },
   {
    "id": "T2",
    "status": "intact",
-   "evidence": "H1 gross margin was 50.9% (quarter 54.0% per computed Yahoo metrics), above 50% but down from 53.3% a year earlier. The EPS-beat part of the signpost cannot be verified from the supplied data."
+   "evidence": "H1 2026 net sales growth of 17.2% (€18,093.4m vs €15,433.2m) is under the 19% ceiling and consistent with the €34–39bn guide. Full-year revenue is not yet reported, and the consensus comparison is not in the provided data."
   },
   {
    "id": "T3",
    "status": "intact",
-   "evidence": "No 20-F or largest-customer share was disclosed this quarter. The risk factor on a high share of sales from a few customers is unchanged, so there is no new evidence."
+   "evidence": "No top-two customer share was disclosed. H1 2026 lithography system units were 170 vs 153 (+11.1%), and the few-customer risk factor is carried forward unchanged, so there is no new evidence either way."
   },
   {
    "id": "T4",
-   "status": "intact",
-   "evidence": "Quarterly FCF margin of 14.1% meets the 20% or lower milestone, but revenue growth of 17.2% does not meet the 15% or lower milestone. The FY2027 consensus test is not updated in this quarter's data."
+   "status": "weakened",
+   "evidence": "H1 2026 net cash from operating activities was −€481.5m vs +€1,287.4m a year earlier. Dividend and buyback amounts (Note 7) are not in the provided data, so coverage cannot be confirmed, although net cash of €5,597.1m (Yahoo) is positive and no new debt is disclosed."
+  }
+ ],
+ "thesis_texts": [
+  {
+   "id": "T1",
+   "thesis": "Operating margin stays above 30% through 2026 because EUV and service mix offset lower unit volumes.",
+   "short": "Operating margin stays above 30% through 2026",
+   "milestones": [
+    {
+     "kpi": "Gross margin",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 51.0,
+     "unit": "%",
+     "text": "Gross margin >= 51% in each quarter of 2026"
+    },
+    {
+     "kpi": "Operating margin",
+     "measure": "level",
+     "op": ">=",
+     "threshold": 30.0,
+     "unit": "%",
+     "text": "Operating margin >= 30% in each quarter of 2026"
+    }
+   ]
+  },
+  {
+   "id": "T2",
+   "thesis": "Consensus FY2026 revenue of €44.4 billion is too high, so the company's own guidance of €34–39 billion is the better guide.",
+   "short": "Consensus €44.4bn too high; guidance €34–39bn",
+   "milestones": [
+    {
+     "kpi": "Revenue growth y/y",
+     "measure": "yoy",
+     "op": "<=",
+     "threshold": 19.0,
+     "unit": "%",
+     "text": "Revenue growth <= 19% y/y, the top of the guided range, not consensus of ~36%"
+    }
+   ]
+  },
+  {
+   "id": "T3",
+   "thesis": "Customer concentration rises rather than falls, so revenue stays lumpy and tied to a few buyers.",
+   "short": "Customer concentration rises; revenue stays lumpy",
+   "milestones": []
+  },
+  {
+   "id": "T4",
+   "thesis": "Shareholder returns stay covered by free cash flow, so the buyback programme does not need new debt.",
+   "short": "Free cash flow covers buybacks without new debt",
+   "milestones": []
   }
  ],
  "kpis": [
   {
-   "name": "Revenue growth y/y",
+   "name": "Gross margin",
    "unit": "%",
-   "value": 17.2,
+   "value": 54.0,
    "prior": null,
    "good_direction": "up",
    "verified": "yes",
    "source": "release"
   },
   {
-   "name": "Gross margin",
+   "name": "Operating margin",
    "unit": "%",
-   "value": 50.9,
-   "prior": 53.3,
+   "value": 37.1,
+   "prior": null,
    "good_direction": "up",
    "verified": "yes",
    "source": "release"
   },
   {
-   "name": "Free cash flow margin",
+   "name": "Revenue growth y/y",
    "unit": "%",
-   "value": 14.1,
+   "value": 17.2,
    "prior": null,
    "good_direction": "up",
    "verified": "yes",
@@ -141,37 +193,46 @@
    "unit": "mn"
   }
  },
+ "metrics_source": "Yahoo Finance",
  "fc": {
-  "matched": 19,
-  "total": 26,
+  "matched": 29,
+  "total": 38,
   "unmatched": [
    {
     "section": "Summary",
-    "text": "4.2%"
+    "text": "33.8%"
+   },
+   {
+    "section": "Summary",
+    "text": "38.1%"
    },
    {
     "section": "Summary",
     "text": "40.0%"
    },
    {
-    "section": "Theses",
-    "text": "15%"
+    "section": "Management",
+    "text": "40.0%"
    },
    {
     "section": "Theses",
-    "text": "20%"
+    "text": "33.8%"
    },
    {
     "section": "Theses",
-    "text": "50%"
+    "text": "38.1%"
    },
    {
     "section": "Theses",
-    "text": "20%"
+    "text": "40.0%"
    },
    {
     "section": "Theses",
-    "text": "15%"
+    "text": "19%"
+   },
+   {
+    "section": "Theses",
+    "text": "11.1%"
    }
   ]
  },
