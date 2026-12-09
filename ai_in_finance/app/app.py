@@ -2922,8 +2922,7 @@ def page_chat():
                     for img in pdf_pages(item["pdf"], os.path.getmtime(item["pdf"])):
                         st.image(img, width="stretch")
                 elif view == "With fact check":
-                    st.caption("Green = number and context found in the sources (hover to see source and passage), "
-                               "yellow = number found in a different context, red = not found.")
+                    st.caption("Hover a marked number to see its source, passage or formula; the colours are explained at the top.")
                     if item.get("html") and not (ab.site_dir() / item["html"]).exists():
                         from lib import company_data as cd
                         cd.archive_pages()

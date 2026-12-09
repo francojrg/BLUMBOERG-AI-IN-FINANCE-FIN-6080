@@ -6,7 +6,7 @@ It runs locally on your own computer. Project for FIN 6080 AI in Finance (Univer
 
 ![Agent brief with the action list](ai_in_finance/docs/img/04_agent_brief.png)
 
-All screenshots show the demo portfolio that ships with the repository: the holdings of Valley Forge Capital Management, rebuilt from its 13F filings with synthetic transactions. They were taken in dark mode on 4 December 2026; the app follows the light or dark setting of your system. The tabs on the company and fund pages have since been redesigned as tiles.
+All screenshots show the demo portfolio that ships with the repository: the holdings of Valley Forge Capital Management, rebuilt from its 13F filings with synthetic transactions. They were taken in dark mode on 9 December 2026 on a fresh installation without keys, as described under "Look around first" (the analysis setup on 4 December); the app follows the light or dark setting of your system.
 
 ## Why BLUMBÖRG
 
@@ -34,7 +34,7 @@ BLUMBÖRG does not replace the database of a research terminal; it replaces the 
 | Funds | Holdings and quarterly trades of the funds you follow from their 13F filings, matched to your portfolio. Investor letters are stored locally and summarised | One model call per letter |
 | Decision | Weekly brief, an action list in three levels (decide, read up, calm), a workbench to resolve a broken thesis, "since your last visit" | Brief and workbench agents |
 
-The design rule: **Python fetches and computes every number, the language model writes and judges, and Python checks every number in the text against the sources.** In the annual report the model no longer types figures that Python already holds: it writes an id such as `{{revenue.FY2025}}` and Python inserts the value; the PDF lists every inserted figure with its source. In the app each number is marked blue (inserted by Python), green (number and context found in the sources), yellow (number only), orange (calculated by the model, formula checked) or red (not found).
+The design rule: **Python fetches and computes every number, the language model writes and judges, and Python checks every number in the text against the sources.** In the annual report the model no longer types figures that Python already holds: it writes an id such as `{{revenue.FY2025}}` and Python inserts the value; the PDF lists every inserted figure with its source. In the app each number is marked blue (inserted by Python), green (number and context found in the sources), yellow (number only), orange (calculated by the model, formula checked), pale green (found only in the SEC's XBRL data) or red (not found).
 
 ## Customisation
 
@@ -63,9 +63,11 @@ streamlit run ai_in_finance/app/app.py
 
 ### Look around first (no keys, no costs)
 
-The repository ships with the research of the demo portfolio as of 4 December 2026 in `ai_in_finance/demo_data/`. On the first start the app copies it into place, so every page is filled before you enter a key: the agent brief, the portfolio pages, ten company pages with their reports, the news and the 13F data of the funds. Open any page from the menu.
+The repository ships with the research of the demo portfolio as of 4 December 2026 in `ai_in_finance/demo_data/`. On the first start the app copies it into place, so every page is filled before you enter a key: the agent brief, the portfolio pages, the company pages of the ten holdings, the news and the 13F data of the funds. Open any page from the menu.
 
-Prices, news and reports stay at that date until you refresh them. **Update market data** reloads the free data. A run under **Setup and automation** brings the reports up to date; it needs the keys below and creates only what is missing or outdated.
+The reports themselves are part of the repository (`ai_in_finance/reports/`), the newest from 9 December. The **Report archive** holds about 50 annual reports and earnings reviews of 25 companies (15 of them outside the demo portfolio, also under **Company research → All**), 40 quarter records, the votes of the investment committee and the weekly brief, each as PDF and with the fact check; earlier versions are kept. Reports of your own portfolios stay on your computer and never go to the repository.
+
+Without a key everything can be read; questions about a report, the Audit and new runs need the OpenRouter key. Prices and news stay at their date until you press **Update market data**, which reloads the free data. A run under **Setup and automation** brings the reports up to date; it needs the keys below and creates only what is missing or outdated.
 
 ### Step 1: enter three keys
 
@@ -119,7 +121,7 @@ A detailed guide in German is in [`ai_in_finance/INSTALLATION.md`](ai_in_finance
 
 ![Company research](ai_in_finance/docs/img/08_company_research.png)
 
-**Company page.** Eight tabs per company: Overview, Theses, Earnings, KPIs, News, Ratings & Forecast, Valuation & Peers, Downloads. The overview shows the latest results, the key takeaways and the reasons behind the current status. Reports are listed with their latest version; earlier runs are kept under "Earlier versions". Each quarter record is also available as a one-page PDF in the same list, set from the stored record without a model call. A rebuilt annual report sets new theses: quarter records written before it count as missing and are reviewed again, the earnings review is built only with exactly the current theses, and the page marks a review that still rates earlier ones.
+**Company page.** Eight sections per company, chosen from tiles: Overview, Theses, Earnings, KPIs, News, Ratings & Forecast, Valuation & Peers, Downloads. The overview shows the latest results, the key takeaways and the reasons behind the current status. Reports are listed with their latest version; earlier runs are kept under "Earlier versions". Each quarter record is also available as a one-page PDF in the same list, set from the stored record without a model call. A rebuilt annual report sets new theses: quarter records written before it count as missing and are reviewed again, the earnings review is built only with exactly the current theses, and the page marks a review that still rates earlier ones.
 
 ![Company page: overview](ai_in_finance/docs/img/09_company_page.png)
 
@@ -143,12 +145,7 @@ A detailed guide in German is in [`ai_in_finance/INSTALLATION.md`](ai_in_finance
 
 ![News](ai_in_finance/docs/img/13_news.png)
 
-**Report archive.** Every report in one library: annual reports, earnings reviews, quarter records, investor letters and
-the weekly brief, filterable by type and by "In my portfolio". Reports can be read as PDF or With fact check: blue figures
-inserted by Python, green found, yellow other context, orange the model's own calculation, pale green found only in the
-SEC's XBRL data, red not found; hover for source, passage or formula. Annual reports also offer Audit (beta), a
-sentence-by-sentence check with verbatim quotes for about USD 0.07, where you mark each verdict right or wrong. Open one
-and ask questions about it; answers cite the report.
+**Report archive.** Every report in one library: annual reports, earnings reviews, quarter records, investor letters and the weekly brief, filterable by type and by "In my portfolio". Reports can be read as PDF or With fact check: blue figures inserted by Python, green found, yellow other context, orange the model's own calculation, pale green found only in the SEC's XBRL data, red not found; hover for source, passage or formula. Annual reports also offer Audit (beta), a sentence-by-sentence check with verbatim quotes for about USD 0.06 to 0.10, where you mark each verdict right or wrong. Open one and ask questions about it; answers cite the report.
 
 ![Report archive](ai_in_finance/docs/img/14_report_archive.png)
 
@@ -162,11 +159,11 @@ Three variants wrote the same annual report for Amazon, Alphabet and Mastercard 
 | Agent with tools | 93.5% |
 | Agent with one round of self-correction | 99.8% |
 
-The check itself was tested with deliberately falsified numbers: it accepts 23% of them with the context match switched on (39% without). "Found in the sources" therefore means traceable, not proven correct.
+The check itself was tested with deliberately falsified numbers. On the six reports it was tuned on, requiring a fitting word near the number cut the false numbers it accepts from 39% to 23%. On a report it was not tuned on (Mastercard, 8 December), 41% of falsified percentages still passed, because more source tables offer more chance matches; extending the word rule to amounts cut accepted false amounts from 29% to 8%. "Found in the sources" therefore means traceable, not proven correct.
 
 | Risk | Safeguard (runs in every annual report) | Test | Result |
 | --- | --- | --- | --- |
-| Number mistyped | Python inserts the figures it holds (placeholders, on by default) | 3 live runs (Mastercard, TSMC, ASML) | 254 of 587 numbers inserted by Python (43%); no figure with an id typed by the model |
+| Number mistyped | Python inserts the figures it holds (placeholders, on by default) | 3 live runs (Mastercard, TSMC, ASML) | 254 of 587 numbers inserted by Python (43%); no figure with an id typed by the model. First run on a new company (FICO): 71 inserted, none typed |
 | Number from the wrong year | Period check | 274 figures swapped for the prior year's value | 261 caught (95%); covers about 1 figure in 9 |
 | Own calculation wrong | The model writes the formula, Python recomputes it | 9 reports | 100 of 102 formulas right; a formula for about 7 in 10 computed figures |
 
@@ -174,12 +171,10 @@ The fact check runs in all agents (annual report, earnings review, quarter recor
 
 Further tests, each with method and full tables in [`ai_in_finance/docs/EVIDENCE.md`](ai_in_finance/docs/EVIDENCE.md):
 
-- **Auditor for whole sentences.** On request (button "Audit this report" in the report archive, about USD 0.10 per annual report) a second model call judges each sentence of a report against the sources and must prove its verdict with a verbatim quote, which code then verifies. On 240 sentences from the six evaluation reports it supports 106 of 206 factual sentences, rejects 46 of 49 deliberately falsified ones and found one wrong ratio that the number check had missed. The 51% is a lower bound, not an error rate (section 9).
-- **Calculated figures.** A number the model computes itself (a margin, a growth rate) cannot be found in a source. The model writes its calculation behind the figure;
-  Python redoes it and then moves the formula out of the text. In the PDF the figure keeps an orange star with a row
-  number (red if the calculation is wrong), and the appendix table "Figures calculated by the model" lists the formula
-  with Python's result. Yellow stars mark numbers found only in a different context, red stars numbers not found. In nine reports of 7 and 8 December the model wrote 102 formulas: 100 reproduce the figure and 2 could not be read; 44 further calculated figures carry no formula (section 10).
+- **Auditor for whole sentences.** On request (button "Audit this report" in the report archive, about USD 0.06 to 0.10 per annual report) a second model call judges each sentence of a report against the sources and must prove its verdict with a verbatim quote, which code then verifies. On 240 sentences from the six evaluation reports it supports 106 of 206 factual sentences, rejects 46 of 49 deliberately falsified ones and found one wrong ratio that the number check had missed. The 51% is a lower bound, not an error rate (section 9).
+- **Calculated figures.** A number the model computes itself (a margin, a growth rate) cannot be found in a source. The model writes its calculation behind the figure; Python redoes it and then moves the formula out of the text. In the PDF the figure keeps an orange star with a row number (red if the calculation is wrong), and the appendix table "Figures calculated by the model" lists the formula with Python's result. Yellow stars mark numbers found only in a different context, red stars numbers not found. In nine reports of 7 and 8 December the model wrote 102 formulas: 100 reproduce the figure and 2 could not be read; 44 further calculated figures carry no formula (section 10).
 - **Figure placeholders and period check.** Method, the swap test and the three live runs are in sections 13 and 14. Every number of the evaluation reports with its source passage is in `ai_in_finance/eval/claims_evaluation_3_1.csv`.
+- **Checking the check.** `scripts/verify_flow.py <TICKER>` replays one report from its stored files without a model call: source files with time stamps, revenue recomputed from the raw Yahoo line, the fact check, a falsification test and the formulas. Run on the Mastercard report of 8 December, it exposed the weakness above, which led to the word rule for amounts and a rule against conflicting metric words such as operating versus EBITDA margin (section 15).
 - **Manual sample.** 50 numbers from the six evaluation reports are prepared for a hand check in `ai_in_finance/eval/manual_review_50.xlsx`. A pre-check by the AI assistant sits in separate columns; the author's own verdicts go in column J.
 - **Real broker data.** The importer was run on exports from Trade Republic, Scalable Capital and Smartbroker.
 - **Outside benchmark.** Anthropic's equity research plugin analysed Alphabet from the same filings; 43 key numbers were compared. Both reach the same conclusions; the comparison exposed two errors and one gap in BLUMBÖRG.
@@ -195,9 +190,7 @@ Known limits:
 - A summary of an investor letter is the model's reading of the manager's opinion. Companies it names are kept only if the name appears in the letter text.
 - A long report can hit the model's output limit. The app then asks for the missing parts. On 7 December one annual report was saved without its theses before that check covered them; an annual report without theses is now rejected.
 - A rebuilt annual report sets new theses. Until the quarter records and the earnings review have run again, the company page shows the new theses without a status and says so.
-- Statement figures, prices and consensus come from Yahoo Finance, a secondary source. A match in the fact check shows agreement with Yahoo or with the app's own calculation (reverse DCF, quality scores), not with the filing. The SEC's XBRL data is used for quarterly history and, since 9 December, to re-check red figures: an amount the fact
-  check cannot find in the agent's sources is looked up in the company's XBRL filing data and, if found there, shown pale
-  green with its tag. Percentages are not in XBRL and stay red.
+- Statement figures, prices and consensus come from Yahoo Finance, a secondary source. A match in the fact check shows agreement with Yahoo or with the app's own calculation (reverse DCF, quality scores), not with the filing. The SEC's XBRL data is used for quarterly history and, since 9 December, to re-check red figures: an amount the fact check cannot find in the agent's sources is looked up in the company's XBRL filing data and, if found there, shown pale green with its tag. Percentages are not in XBRL and stay red.
 - Research covers companies with SEC filings only, which excludes most European stocks.
 - Prompts and the reading of answers are tuned to Claude Haiku 5.5; a run with a second model failed in 12 of 14 steps.
 - Features marked Beta in the app were not part of the evaluation.
@@ -251,9 +244,12 @@ BLUMBOERG-AI-IN-FINANCE-FIN-6080
 │   │   ├── placeholders.py            figure ids, insertion by Python, provenance list
 │   │   ├── ratios.py                  key ratios computed in Python, period check
 │   │   ├── auditor.py                 sentence-by-sentence audit with verbatim quotes (on request)
+│   │   ├── xbrl_check.py              second look-up of red amounts in the SEC's XBRL data
+│   │   ├── html_site.py               fact-check pages: every number coloured, source on hover
+│   │   ├── company_data.py            report archive and company dashboards
 │   │   ├── agent_settings.py          prompts, parameters and model per agent (Agents page)
 │   │   └── ...                        further agents and data modules
-│   ├── scripts                        command-line runs: pipeline, evaluation, tests (check_all.py, factcheck_fpr.py, audit_reports.py)
+│   ├── scripts                        command-line runs: pipeline, evaluation, tests (check_all.py, verify_flow.py, factcheck_fpr.py, audit_reports.py, build_demo_data.py, make_screenshots.py)
 │   ├── portfolios                     sample portfolios (own broker exports stay local)
 │   ├── demo_data                      state of the demo portfolio, copied into place on a fresh installation
 │   ├── reports                        agent output per company (PDF, text, fact check), archive
