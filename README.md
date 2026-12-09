@@ -10,6 +10,8 @@ All screenshots show the demo portfolio that ships with the repository: the hold
 
 ## Why BLUMBÖRG
 
+*This section is adapted from chapter 1 of the project report (customer problem and value proposition).*
+
 **The customer.** A private investor who holds 10 to 30 individual stocks and reads an annual report at least occasionally.
 
 **The problem.** Personal investing is split across tools that do not know each other. A portfolio tracker (getquin EUR 9.99, Parqet EUR 11.99 a month) analyses data that already sits in the broker's export, and it knows what you hold but not why. A research tool such as Fiscal.ai (USD 49 a month for filings, statements and screens) knows the company but not your position or your reasons. Searchable investor letters cost extra (Buyside Digest, USD 30 a month). News is the same for every reader. Your broker app shows no benchmark and no review of your own trades. A general chatbot has no portfolio, no memory of a thesis from one quarter to the next, and no check of the numbers it writes.
@@ -149,42 +151,11 @@ A detailed guide in German is in [`ai_in_finance/INSTALLATION.md`](ai_in_finance
 
 ![Report archive](ai_in_finance/docs/img/14_report_archive.png)
 
-## How reliable is it?
+## Known limits
 
-Three variants wrote the same annual report for Amazon, Alphabet and Mastercard (fiscal year 2025, Claude Haiku 5.5).
+The tests behind these statements, with method and full tables, are in the project report and in [`ai_in_finance/docs/EVIDENCE.md`](ai_in_finance/docs/EVIDENCE.md); how AI output was checked and corrected while the app was built is logged in [`ai_in_finance/docs/AI_WORKFLOW_LOG.md`](ai_in_finance/docs/AI_WORKFLOW_LOG.md).
 
-| Variant | Numbers found in the sources |
-| --- | --- |
-| Plain prompt without tools | 74.6% |
-| Agent with tools | 93.5% |
-| Agent with one round of self-correction | 99.8% |
-
-The check itself was tested with deliberately falsified numbers. On the six reports it was tuned on, requiring a fitting word near the number cut the false numbers it accepts from 39% to 23%. On a report it was not tuned on (Mastercard, 8 December), 41% of falsified percentages still passed, because more source tables offer more chance matches; extending the word rule to amounts cut accepted false amounts from 29% to 8%. "Found in the sources" therefore means traceable, not proven correct.
-
-| Risk | Safeguard (runs in every annual report) | Test | Result |
-| --- | --- | --- | --- |
-| Number mistyped | Python inserts the figures it holds (placeholders, on by default) | 3 live runs (Mastercard, TSMC, ASML) | 254 of 587 numbers inserted by Python (43%); no figure with an id typed by the model. First run on a new company (FICO): 71 inserted, none typed |
-| Number from the wrong year | Period check | 274 figures swapped for the prior year's value | 261 caught (95%); covers about 1 figure in 9 |
-| Own calculation wrong | The model writes the formula, Python recomputes it | 9 reports | 100 of 102 formulas right; a formula for about 7 in 10 computed figures |
-
-The fact check runs in all agents (annual report, earnings review, quarter records, brief, news digest, portfolio review, preview, chat answers). The period check and the placeholders run in the annual report only. `Test alles.bat` (`scripts/check_all.py`) repeats the offline checks on the stored reports without costs.
-
-Further tests, each with method and full tables in [`ai_in_finance/docs/EVIDENCE.md`](ai_in_finance/docs/EVIDENCE.md):
-
-- **Auditor for whole sentences.** On request (button "Audit this report" in the report archive, about USD 0.06 to 0.10 per annual report) a second model call judges each sentence of a report against the sources and must prove its verdict with a verbatim quote, which code then verifies. On 240 sentences from the six evaluation reports it supports 106 of 206 factual sentences, rejects 46 of 49 deliberately falsified ones and found one wrong ratio that the number check had missed. The 51% is a lower bound, not an error rate (section 9).
-- **Calculated figures.** A number the model computes itself (a margin, a growth rate) cannot be found in a source. The model writes its calculation behind the figure; Python redoes it and then moves the formula out of the text. In the PDF the figure keeps an orange star with a row number (red if the calculation is wrong), and the appendix table "Figures calculated by the model" lists the formula with Python's result. Yellow stars mark numbers found only in a different context, red stars numbers not found. In nine reports of 7 and 8 December the model wrote 102 formulas: 100 reproduce the figure and 2 could not be read; 44 further calculated figures carry no formula (section 10).
-- **Figure placeholders and period check.** Method, the swap test and the three live runs are in sections 13 and 14. Every number of the evaluation reports with its source passage is in `ai_in_finance/eval/claims_evaluation_3_1.csv`.
-- **Checking the check.** `scripts/verify_flow.py <TICKER>` replays one report from its stored files without a model call: source files with time stamps, revenue recomputed from the raw Yahoo line, the fact check, a falsification test and the formulas. Run on the Mastercard report of 8 December, it exposed the weakness above, which led to the word rule for amounts and a rule against conflicting metric words such as operating versus EBITDA margin (section 15).
-- **Manual sample.** 50 numbers from the six evaluation reports are prepared for a hand check in `ai_in_finance/eval/manual_review_50.xlsx`. A pre-check by the AI assistant sits in separate columns; the author's own verdicts go in column J.
-- **Real broker data.** The importer was run on exports from Trade Republic, Scalable Capital and Smartbroker.
-- **Outside benchmark.** Anthropic's equity research plugin analysed Alphabet from the same filings; 43 key numbers were compared. Both reach the same conclusions; the comparison exposed two errors and one gap in BLUMBÖRG.
-- **Fund data.** Akre Capital's 13F for the third quarter of 2026 matches a second source in all 20 positions. A ticker check on 257 positions found 4 wrong and 20 missing tickers, which are corrected.
-- **Operation.** Two unattended runs for the ten demo holdings on 4 December produced 32 of 33 planned quarter records for USD 0.21.
-
-How AI output was checked and corrected while the app was built is logged in [`ai_in_finance/docs/AI_WORKFLOW_LOG.md`](ai_in_finance/docs/AI_WORKFLOW_LOG.md).
-
-Known limits:
-
+- A green number was found in the sources: it is traceable, not proven correct. The fact check compares numbers and the words next to them, not meaning; on a report it was not tuned on, 41% of deliberately falsified percentages still passed.
 - 13F filings cover US-listed long positions only and are filed up to 45 days after the quarter ends. They show a fund's positions at quarter end, not its portfolio today.
 - The forecast model gives no own price target for companies that report in one currency and trade in another (for example ASML and TSMC).
 - A summary of an investor letter is the model's reading of the manager's opinion. Companies it names are kept only if the name appears in the letter text.
@@ -194,22 +165,6 @@ Known limits:
 - Research covers companies with SEC filings only, which excludes most European stocks.
 - Prompts and the reading of answers are tuned to Claude Haiku 5.5; a run with a second model failed in 12 of 14 steps.
 - Features marked Beta in the app were not part of the evaluation.
-
-## Business model and running costs
-
-The portfolio layer costs nothing to run. The research layer uses Claude Haiku 5.5 through OpenRouter; all data comes from free sources.
-
-| Item | Cost per run | Runs per year, 10 holdings | Cost per month |
-| --- | --- | --- | --- |
-| Annual report | USD 0.10 | 10 | USD 0.08 |
-| Earnings review | USD 0.04 | 40 | USD 0.13 |
-| Quarter record (thesis status) | under USD 0.01 | 40 | USD 0.01 |
-| News, portfolio review and brief | USD 0.06 | 52 | USD 0.26 |
-| **Total** | | | **about USD 0.50** |
-
-The table describes steady use: one annual report per company and year, one review per quarter. The figures are as billed by OpenRouter and hold for this one model; costs grow in proportion to the number of holdings. With figure placeholders an annual report costs about USD 0.12 to 0.14. The cost of every call is shown on the app's **Log** page.
-
-**Business model: open source with "bring your own key".** The user enters an own OpenRouter key and pays the model provider directly, about USD 0.50 a month for ten holdings, with no subscription to forget. A hosted version billing usage at twice the model cost (about EUR 1 a month for ten holdings) would also have to pay for licensed market data, because Yahoo Finance data is meant for personal use; at that price it could not, so open source is the base case. First users would come from student investment clubs and FinTwit communities on X.
 
 ## Repository layout
 
