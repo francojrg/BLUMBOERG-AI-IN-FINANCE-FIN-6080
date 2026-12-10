@@ -103,7 +103,7 @@ The **Agent brief** shows what changed since your last visit and which positions
 
 The button **Update market data** at the top of every page reloads prices, analyst data, the calendar, news feeds and fund filings and recalculates the portfolio. It uses free sources only and causes no AI costs.
 
-A detailed guide in German is in [`ai_in_finance/INSTALLATION.md`](ai_in_finance/INSTALLATION.md) and [`ai_in_finance/ANLEITUNG_APP.md`](ai_in_finance/ANLEITUNG_APP.md).
+A weekly, quarterly and yearly routine with the app, and what runs by itself, is described in [`ai_in_finance/docs/INVESTOR_WORKFLOW.md`](ai_in_finance/docs/INVESTOR_WORKFLOW.md). A detailed guide in German is in [`ai_in_finance/INSTALLATION.md`](ai_in_finance/INSTALLATION.md) and [`ai_in_finance/ANLEITUNG_APP.md`](ai_in_finance/ANLEITUNG_APP.md).
 
 ## Tour
 
@@ -213,6 +213,7 @@ BLUMBOERG-AI-IN-FINANCE-FIN-6080
 │   ├── notebooks                      one notebook per agent
 │   ├── notes                          logs of the first runs of the original FinRobot
 │   ├── docs
+│   │   ├── INVESTOR_WORKFLOW.md       a regular routine with the app (weekly, quarterly, yearly)
 │   │   ├── EVIDENCE.md                every measurement with method and full tables
 │   │   ├── AI_WORKFLOW_LOG.md         how AI output was checked and corrected (29 cases)
 │   │   └── img                        screenshots used in this file
